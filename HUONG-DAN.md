@@ -27,10 +27,15 @@ Khoảng 1–2 phút sau website tự cập nhật. Xem tiến trình build ở 
 ## Ảnh công thức
 Bỏ ảnh vào `public/anh/` rồi thêm `"anh": "ten-anh.jpg"` vào file công thức. Chỉ cần chụp tay và ly, không cần lộ mặt. Google cần ảnh thì mới hiện công thức dạng nổi bật.
 
-## Sau khi website chạy
-1. Google Search Console: thêm website và gửi sitemap `/sitemap.xml`.
-2. Bing Webmaster Tools: thêm website. ChatGPT tìm kiếm web dựa nhiều vào dữ liệu của Bing, nên bước này quan trọng cho GEO.
-3. Dán link một bài vào ChatGPT và nhờ nó tóm tắt, để kiểm tra trợ lý AI đọc được trang.
+## Google và Bing
+Website đã được xác minh và đã gửi sitemap trên Google Search Console và Bing Webmaster Tools (ngày 01/12/2026).
+Bing quan trọng cho GEO vì ChatGPT tìm kiếm web dựa nhiều vào dữ liệu của Bing.
+
+Đừng xóa hai thứ sau, nếu không sẽ mất xác minh:
+- tệp `public/google3d870794fc130304.html` (Google)
+- dòng `<meta name="msvalidate.01" ...>` trong `src/layouts/Goc.astro` (Bing)
+
+Mẹo: dán link một bài vào ChatGPT và nhờ nó tóm tắt, để kiểm tra trợ lý AI đọc được trang.
 
 ## Nguyên tắc nội dung
 Cẩm nang quán bar: chỉ thêm những quán bạn đã tự đến hoặc đã tự kiểm tra thông tin.
