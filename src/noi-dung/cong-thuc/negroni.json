@@ -1,0 +1,49 @@
+{
+  "slug": "negroni",
+  "thu_tu": 2,
+  "ten": "Negroni",
+  "tieu_de_seo": "Cách pha Negroni chuẩn tỉ lệ 1:1:1 | Saigon Shake & Stir",
+  "ten_phu": "Ba phần bằng nhau: gin, Campari và vermouth đỏ",
+  "mo_ta": "Công thức Negroni chuẩn tỉ lệ 1:1:1: 30 ml gin, 30 ml Campari, 30 ml vermouth đỏ ngọt, khuấy với đá. Kèm các biến tấu Boulevardier, Americano, Negroni Sbagliato.",
+  "tom_tat": "Negroni gồm **ba phần bằng nhau: 30 ml gin, 30 ml Campari và 30 ml vermouth đỏ ngọt**, khuấy với đá rồi rót ra ly rocks có một viên đá lớn, trang trí bằng vỏ cam. Vị đắng, ngọt, thơm thảo mộc. Đây là cocktail toàn rượu nên khá nặng, hãy nhâm nhi chậm.",
+  "ly": "rocks",
+  "kieu": "khuay",
+  "cach_pha": "Khuấy (stir)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 3,
+  "ruou_nen": "Gin",
+  "nguyen_lieu": [
+    {"luong": "30 ml", "ten": "gin"},
+    {"luong": "30 ml", "ten": "Campari"},
+    {"luong": "30 ml", "ten": "vermouth đỏ ngọt (sweet vermouth / vermouth rosso)"},
+    {"luong": "1 miếng", "ten": "vỏ cam"},
+    {"luong": "1 viên", "ten": "đá lớn để phục vụ, cùng đá viên để khuấy"}
+  ],
+  "cac_buoc": [
+    "Cho đá viên vào ly khuấy (hoặc một cốc thủy tinh lớn) đến gần đầy.",
+    "Rót gin, Campari và vermouth vào.",
+    "Khuấy đều, nhẹ tay khoảng 20–30 giây cho rượu lạnh và loãng vừa phải.",
+    "Đặt một viên đá lớn vào ly rocks, rồi lọc rượu vào ly, giữ đá khuấy lại.",
+    "Cầm miếng vỏ cam, mặt vỏ hướng xuống ly, bóp nhẹ để tinh dầu bắn lên mặt rượu, rồi thả vỏ vào ly."
+  ],
+  "meo": [
+    "**Tỉ lệ 1:1:1 rất dễ nhớ.** Không có cốc đong thì dùng cùng một chiếc thìa canh hoặc chén nhỏ cho cả ba loại rượu.",
+    "**Khuấy, đừng lắc.** Negroni chỉ có rượu, nên khuấy giữ cho rượu trong và mượt. Xem thêm [khi nào lắc, khi nào khuấy](/kien-thuc/khi-nao-lac-khi-nao-khuay/).",
+    "**Viên đá càng to càng tốt.** Đá to tan chậm, ly rượu không bị nhạt khi bạn nhâm nhi lâu.",
+    "**Bảo quản vermouth trong tủ lạnh.** Vermouth là rượu vang nên sau khi mở nắp sẽ mất mùi dần; dùng trong khoảng một tháng là ngon nhất."
+  ],
+  "bien_tau": [
+    {"ten": "Boulevardier", "mo_ta": "Thay gin bằng whiskey bourbon hoặc rye. Vị ấm, ngọt và tròn hơn."},
+    {"ten": "Americano", "mo_ta": "Bỏ gin, thêm soda cho đầy ly highball. Nhẹ hơn nhiều, hợp để mở đầu buổi tối."},
+    {"ten": "Negroni Sbagliato", "mo_ta": "Thay gin bằng rượu vang sủi (prosecco), rót thẳng vào ly có đá. Nhẹ và có bọt."}
+  ],
+  "nguon_goc": "Theo giai thoại được kể nhiều nhất, Negroni ra đời khoảng năm 1919 ở Florence (Ý), khi Bá tước Camillo Negroni nhờ người pha chế thay soda trong ly Americano bằng gin cho đậm hơn. Câu chuyện này chưa được kiểm chứng hoàn toàn, nhưng Negroni đã trở thành một trong những cocktail kinh điển nổi tiếng nhất.",
+  "faq": [
+    {"hoi": "Negroni có đắng không?", "dap": "Có. Campari tạo nên vị đắng đặc trưng của Negroni. Nếu mới uống lần đầu, bạn có thể giảm Campari xuống 20 ml rồi tăng dần."},
+    {"hoi": "Không có Campari thì thay bằng gì?", "dap": "Có thể dùng các loại rượu khai vị đắng màu đỏ khác (bitter aperitivo). Vị sẽ khác một chút, nhưng cấu trúc ly rượu vẫn giữ nguyên."},
+    {"hoi": "Negroni có nặng không?", "dap": "Khá nặng, vì cả ly chỉ có rượu và không được pha loãng bằng soda. Hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha negroni", "công thức negroni", "cocktail gin campari", "negroni 1:1:1"],
+  "ngay_dang": "2026-12-01",
+  "ngay_cap_nhat": "2026-12-01"
+}

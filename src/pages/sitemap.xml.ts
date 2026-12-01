@@ -1,0 +1,25 @@
+// Sơ đồ website cho Google và Bing, tự cập nhật theo nội dung.
+import type { APIRoute } from 'astro';
+import { layCongThuc, layKienThuc, layTrang, moiNhat } from '../lib/du-lieu';
+import { URL_GOC, ngayIso } from '../lib/site';
+
+export const GET: APIRoute = async () => {
+  const congThuc = await layCongThuc();
+  const kienThuc = await layKienThuc();
+  const trang = await layTrang();
+  const ds: [string, Date][] = [
+    ['/', moiNhat([...congThuc, ...kienThuc, ...trang])],
+    ['/cong-thuc/', moiNhat(congThuc)],
+    ['/kien-thuc/', moiNhat(kienThuc)],
+    ...congThuc.map((r): [string, Date] => [`/cong-thuc/${r.id}/`, r.data.ngay_cap_nhat]),
+    ...kienThuc.map((b): [string, Date] => [`/kien-thuc/${b.id}/`, b.data.ngay_cap_nhat]),
+    ...trang.map((t): [string, Date] => [`/${t.id}/`, t.data.ngay_cap_nhat]),
+  ];
+  const dong = ds.map(([p, d]) => `  <url><loc>${URL_GOC}${p}</loc><lastmod>${ngayIso(d)}</lastmod></url>`);
+  const xml =
+    '<?xml version="1.0" encoding="UTF-8"?>\n' +
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+    dong.join('\n') +
+    '\n</urlset>\n';
+  return new Response(xml, { headers: { 'Content-Type': 'application/xml; charset=utf-8' } });
+};

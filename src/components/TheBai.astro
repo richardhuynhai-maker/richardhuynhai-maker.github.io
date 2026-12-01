@@ -1,0 +1,14 @@
+---
+import type { CollectionEntry } from 'astro:content';
+
+interface Props {
+  b: CollectionEntry<'kienThuc'>;
+}
+const { b } = Astro.props;
+const d = b.data;
+---
+<a class="card" href={`/kien-thuc/${b.id}/`}>
+  <p class="eyebrow">Kiến thức · {d.thoi_gian_doc} phút đọc</p>
+  <h3>{d.tieu_de}</h3>
+  <p>{d.mo_ta}</p>
+</a>

@@ -1,0 +1,58 @@
+---
+import { render } from 'astro:content';
+import Goc from '../../layouts/Goc.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import DuongDan from '../../components/DuongDan.astro';
+import HoiDap from '../../components/HoiDap.astro';
+import TheCongThuc from '../../components/TheCongThuc.astro';
+import { layCongThuc, layKienThuc } from '../../lib/du-lieu';
+import { TEN, URL_GOC, fmt, ngayIso, ngayVn, toChuc, tron } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const ds = await layKienThuc();
+  return ds.map((b) => ({ params: { slug: b.id }, props: { b } }));
+}
+
+const { b } = Astro.props;
+const d = b.data;
+const p = `/kien-thuc/${b.id}/`;
+const { Content } = await render(b);
+const goiY = (await layCongThuc()).slice(0, 3);
+const duLieu = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: d.tieu_de,
+  description: tron(d.mo_ta),
+  url: URL_GOC + p,
+  mainEntityOfPage: URL_GOC + p,
+  inLanguage: 'vi-VN',
+  datePublished: ngayIso(d.ngay_dang),
+  dateModified: ngayIso(d.ngay_cap_nhat),
+  author: toChuc(),
+  publisher: toChuc(),
+};
+---
+<Goc tieuDe={d.tieu_de_seo ?? `${d.tieu_de} | ${TEN}`} moTa={d.mo_ta} loaiOg="article" muc="/kien-thuc/">
+  <JsonLd slot="head" data={duLieu} />
+  <article>
+    <header class="page-head">
+      <div class="prose-wrap">
+        <DuongDan muc={[['Trang chủ', '/'], ['Kiến thức', '/kien-thuc/'], [d.tieu_de, p]]} />
+        <p class="eyebrow">Kiến thức · {d.thoi_gian_doc} phút đọc</p>
+        <h1>{d.tieu_de}</h1>
+        <div class="answer"><p class="label">Tóm tắt nhanh</p><p set:html={fmt(d.tom_tat)} /></div>
+        <p class="updated">Cập nhật ngày {ngayVn(d.ngay_cap_nhat)}</p>
+      </div>
+    </header>
+    <div class="prose-wrap prose">
+      <Content />
+      <HoiDap ds={d.faq} />
+    </div>
+  </article>
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><h2>Thực hành với công thức</h2><a href="/cong-thuc/">Xem tất cả →</a></div>
+      <div class="grid">{goiY.map((x) => <TheCongThuc r={x} />)}</div>
+    </div>
+  </section>
+</Goc>

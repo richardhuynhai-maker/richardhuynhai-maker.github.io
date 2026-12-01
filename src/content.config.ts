@@ -1,0 +1,68 @@
+// Khai báo các loại nội dung. Astro kiểm tra từng file theo mẫu dưới đây
+// và báo lỗi rõ ràng nếu thiếu trường hoặc sai kiểu.
+import { defineCollection } from 'astro:content';
+import { glob } from 'astro/loaders';
+import { z } from 'astro/zod';
+
+const hoiDap = z.array(z.object({ hoi: z.string(), dap: z.string() })).default([]);
+
+const congThuc = defineCollection({
+  loader: glob({ pattern: '*.json', base: './src/noi-dung/cong-thuc' }),
+  schema: z.object({
+    slug: z.string().optional(),
+    thu_tu: z.number().default(99),
+    ten: z.string(),
+    tieu_de_seo: z.string().optional(),
+    ten_phu: z.string(),
+    mo_ta: z.string(),
+    tom_tat: z.string(),
+    la_bien_tau: z.boolean().default(false),
+    ly: z.enum(['highball', 'rocks', 'coupe']),
+    kieu: z.enum(['lac', 'khuay', 'dam']),
+    cach_pha: z.string(),
+    do_kho: z.string(),
+    thoi_gian_phut: z.number(),
+    ruou_nen: z.string(),
+    nguyen_lieu: z.array(z.object({ luong: z.string(), ten: z.string() })),
+    cac_buoc: z.array(z.string()),
+    meo: z.array(z.string()).default([]),
+    bien_tau: z.array(z.object({ ten: z.string(), mo_ta: z.string() })).default([]),
+    nguon_goc: z.string().optional(),
+    faq: hoiDap,
+    tu_khoa: z.array(z.string()).default([]),
+    anh: z.string().optional(),
+    ngay_dang: z.coerce.date(),
+    ngay_cap_nhat: z.coerce.date(),
+  }),
+});
+
+const kienThuc = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/noi-dung/kien-thuc' }),
+  schema: z.object({
+    thu_tu: z.number().default(99),
+    tieu_de: z.string(),
+    tieu_de_seo: z.string().optional(),
+    mo_ta: z.string(),
+    tom_tat: z.string(),
+    thoi_gian_doc: z.number(),
+    faq: hoiDap,
+    ngay_dang: z.coerce.date(),
+    ngay_cap_nhat: z.coerce.date(),
+  }),
+});
+
+const trang = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/noi-dung/trang' }),
+  schema: z.object({
+    thu_tu: z.number().default(99),
+    tieu_de: z.string(),
+    tieu_de_seo: z.string().optional(),
+    mo_ta: z.string(),
+    tom_tat: z.string().optional(),
+    loai_schema: z.string().default('WebPage'),
+    hien_lien_he: z.boolean().default(false),
+    ngay_cap_nhat: z.coerce.date(),
+  }),
+});
+
+export const collections = { congThuc, kienThuc, trang };

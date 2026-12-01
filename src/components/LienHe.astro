@@ -1,0 +1,13 @@
+---
+// Thông tin liên hệ lấy từ src/cau-hinh.json.
+import { CH, mangXaHoi } from '../lib/site';
+const kenh = mangXaHoi();
+---
+{CH.email || kenh.length ? (
+  <ul>
+    {CH.email && <li>Email: <a href={`mailto:${CH.email}`}>{CH.email}</a></li>}
+    {kenh.map(([u, t]) => <li>{t}: <a href={u} rel="me noopener">{u}</a></li>)}
+  </ul>
+) : (
+  <p class="note">Thông tin liên hệ sẽ được cập nhật sớm.</p>
+)}

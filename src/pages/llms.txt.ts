@@ -1,0 +1,30 @@
+// llms.txt: bản tóm tắt website dành cho các trợ lý AI như ChatGPT, Gemini, Perplexity.
+import type { APIRoute } from 'astro';
+import { layCongThuc, layKienThuc, layTrang } from '../lib/du-lieu';
+import { CH, TEN, URL_GOC, tron } from '../lib/site';
+
+export const GET: APIRoute = async () => {
+  const phan: string[] = [
+    `# ${TEN}`,
+    '',
+    `> ${CH.gioi_thieu_ngan}`,
+    '',
+    'Website tiếng Việt về pha chế cocktail tại nhà và quán bar cocktail ở Sài Gòn (TP. Hồ Chí Minh, Việt Nam). ' +
+      'Định lượng ghi theo ml. Công thức gốc được đối chiếu với tài liệu pha chế uy tín như danh sách cocktail của ' +
+      'Hiệp hội Bartender Quốc tế (IBA); các bản biến tấu được ghi chú rõ.',
+    '',
+    '## Công thức',
+    '',
+    ...(await layCongThuc()).map((r) => `- [Cách pha ${r.data.ten}](${URL_GOC}/cong-thuc/${r.id}/): ${tron(r.data.mo_ta)}`),
+    '',
+    '## Kiến thức',
+    '',
+    ...(await layKienThuc()).map((b) => `- [${b.data.tieu_de}](${URL_GOC}/kien-thuc/${b.id}/): ${tron(b.data.mo_ta)}`),
+    '',
+    '## Trang khác',
+    '',
+    ...(await layTrang()).map((t) => `- [${t.data.tieu_de}](${URL_GOC}/${t.id}/): ${tron(t.data.mo_ta)}`),
+    '',
+  ];
+  return new Response(phan.join('\n'), { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
+};

@@ -1,0 +1,78 @@
+---
+// Khung chung của mọi trang: thẻ head (SEO), đầu trang, chân trang.
+import '../styles/global.css';
+import Ly from '../components/Ly.astro';
+import { CH, MENU, TEN, URL_GOC, mangXaHoi } from '../lib/site';
+
+interface Props {
+  tieuDe: string;
+  moTa: string;
+  loaiOg?: string;
+  muc?: string;
+  lapChiMuc?: boolean;
+}
+const { tieuDe, moTa, loaiOg = 'website', muc, lapChiMuc = true } = Astro.props;
+const urlDayDu = URL_GOC + Astro.url.pathname;
+const kenh = mangXaHoi();
+---
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{tieuDe}</title>
+    <meta name="description" content={moTa} />
+    {lapChiMuc ? <link rel="canonical" href={urlDayDu} /> : <meta name="robots" content="noindex" />}
+    <meta property="og:site_name" content={TEN} />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:type" content={loaiOg} />
+    <meta property="og:title" content={tieuDe} />
+    <meta property="og:description" content={moTa} />
+    <meta property="og:url" content={urlDayDu} />
+    <meta name="twitter:card" content="summary" />
+    <meta name="theme-color" content="#17302a" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" />
+    <slot name="head" />
+  </head>
+  <body>
+    <a class="skip" href="#noi-dung">Bỏ qua, đến nội dung chính</a>
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="/"><Ly ly="coupe" lop="logo" /><span>{TEN}</span></a>
+        <nav class="nav" aria-label="Menu chính">
+          {MENU.map(([h, t]) => <a href={h} aria-current={h === muc ? 'page' : undefined}>{t}</a>)}
+        </nav>
+      </div>
+    </header>
+    <main id="noi-dung">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div>
+            <p class="footer-brand"><Ly ly="coupe" lop="logo" /><span>{TEN}</span></p>
+            <p>{CH.gioi_thieu_ngan}</p>
+          </div>
+          <div>
+            <h2 class="footer-h">Khám phá</h2>
+            <ul class="footer-list">{MENU.map(([h, t]) => <li><a href={h}>{t}</a></li>)}</ul>
+          </div>
+          <div>
+            <h2 class="footer-h">Theo dõi</h2>
+            <ul class="footer-list">
+              {kenh.length
+                ? kenh.map(([u, t]) => <li><a href={u} rel="me noopener">{t}</a></li>)
+                : <li class="soon">Threads, Instagram, TikTok: sắp ra mắt</li>}
+            </ul>
+          </div>
+        </div>
+        <p class="responsible">Nội dung dành cho người từ 18 tuổi trở lên. Hãy uống có trách nhiệm. Đã uống rượu bia thì không lái xe.</p>
+        <p class="copy">© {new Date().getFullYear()} {TEN}</p>
+      </div>
+    </footer>
+  </body>
+</html>

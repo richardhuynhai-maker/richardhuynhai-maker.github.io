@@ -1,0 +1,47 @@
+---
+// Các trang tĩnh: Giới thiệu, Cẩm nang quán bar... (nội dung ở src/noi-dung/trang/)
+import { render } from 'astro:content';
+import Goc from '../layouts/Goc.astro';
+import JsonLd from '../components/JsonLd.astro';
+import DuongDan from '../components/DuongDan.astro';
+import LienHe from '../components/LienHe.astro';
+import { layTrang } from '../lib/du-lieu';
+import { TEN, URL_GOC, fmt, ngayIso, ngayVn, tron } from '../lib/site';
+
+export async function getStaticPaths() {
+  const ds = await layTrang();
+  return ds.map((t) => ({ params: { slug: t.id }, props: { t } }));
+}
+
+const { t } = Astro.props;
+const d = t.data;
+const p = `/${t.id}/`;
+const { Content } = await render(t);
+const duLieu = {
+  '@context': 'https://schema.org',
+  '@type': d.loai_schema,
+  name: d.tieu_de,
+  description: tron(d.mo_ta),
+  url: URL_GOC + p,
+  inLanguage: 'vi-VN',
+  dateModified: ngayIso(d.ngay_cap_nhat),
+  isPartOf: { '@type': 'WebSite', name: TEN, url: URL_GOC + '/' },
+};
+---
+<Goc tieuDe={d.tieu_de_seo ?? `${d.tieu_de} | ${TEN}`} moTa={d.mo_ta} muc={p}>
+  <JsonLd slot="head" data={duLieu} />
+  <article>
+    <header class="page-head">
+      <div class="prose-wrap">
+        <DuongDan muc={[['Trang chủ', '/'], [d.tieu_de, p]]} />
+        <h1>{d.tieu_de}</h1>
+        {d.tom_tat && <div class="answer"><p class="label">Tóm tắt</p><p set:html={fmt(d.tom_tat)} /></div>}
+        <p class="updated">Cập nhật ngày {ngayVn(d.ngay_cap_nhat)}</p>
+      </div>
+    </header>
+    <div class="prose-wrap prose">
+      <Content />
+      {d.hien_lien_he && <LienHe />}
+    </div>
+  </article>
+</Goc>

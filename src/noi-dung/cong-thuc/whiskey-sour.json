@@ -1,0 +1,50 @@
+{
+  "slug": "whiskey-sour",
+  "thu_tu": 3,
+  "ten": "Whiskey Sour",
+  "tieu_de_seo": "Cách pha Whiskey Sour có lớp bọt mịn | Saigon Shake & Stir",
+  "ten_phu": "Whiskey, chanh và đường, có lớp bọt mịn như kem",
+  "mo_ta": "Công thức Whiskey Sour chuẩn: 45 ml bourbon, 25 ml nước cốt chanh vàng, 20 ml syrup đường, lòng trắng trứng tùy chọn. Cách lắc khô (dry shake) để có lớp bọt mịn.",
+  "tom_tat": "Whiskey Sour gồm **45 ml bourbon, 25 ml nước cốt chanh vàng, 20 ml syrup đường và 20 ml lòng trắng trứng (tùy chọn)**, lắc mạnh với đá rồi lọc vào ly. Lòng trắng trứng tạo lớp bọt mịn trên mặt; muốn bọt dày thì lắc không đá trước (dry shake).",
+  "ly": "rocks",
+  "kieu": "lac",
+  "cach_pha": "Lắc (shake)",
+  "do_kho": "Trung bình",
+  "thoi_gian_phut": 5,
+  "ruou_nen": "Whiskey",
+  "nguyen_lieu": [
+    {"luong": "45 ml", "ten": "whiskey bourbon"},
+    {"luong": "25 ml", "ten": "nước cốt chanh vàng"},
+    {"luong": "20 ml", "ten": "syrup đường"},
+    {"luong": "20 ml", "ten": "lòng trắng trứng (tùy chọn)"},
+    {"luong": "Vài giọt", "ten": "Angostura bitters để trang trí (tùy chọn)"},
+    {"luong": "Đầy bình", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Cho bourbon, nước cốt chanh, syrup đường và lòng trắng trứng vào bình lắc.",
+    "Nếu có lòng trắng trứng: đậy nắp và **lắc không đá** (dry shake) khoảng 10–15 giây để trứng nổi bọt.",
+    "Cho đá vào bình, lắc thật mạnh thêm 10–15 giây, đến khi thành bình lạnh buốt.",
+    "Lọc vào ly rocks có đá, hoặc vào ly coupe không đá.",
+    "Nhỏ vài giọt bitters lên lớp bọt để trang trí."
+  ],
+  "meo": [
+    "**Lắc không đá trước** giúp lòng trắng trứng nở đều, cho lớp bọt dày và mịn hơn hẳn.",
+    "**Dùng trứng thật tươi** và rửa sạch vỏ. Nếu ngại trứng sống, thay bằng 20 ml nước luộc đậu gà (aquafaba); loại nước này cũng tạo bọt rất tốt.",
+    "**Tự chỉnh vị chua ngọt:** thấy chua quá thì thêm 5 ml syrup, thấy ngọt quá thì thêm 5 ml chanh.",
+    "**Dùng chanh xanh cũng được** nhưng vị chua gắt hơn; khi đó hãy giảm xuống còn 20 ml."
+  ],
+  "bien_tau": [
+    {"ten": "New York Sour", "mo_ta": "Rót nhẹ khoảng 15–20 ml rượu vang đỏ lên mặt ly để tạo một lớp màu đỏ nổi bên trên."},
+    {"ten": "Amaretto Sour", "mo_ta": "Thay bourbon bằng rượu amaretto (vị hạnh nhân, ngọt hơn) và giảm syrup đường."},
+    {"ten": "Không dùng trứng", "mo_ta": "Bỏ lòng trắng trứng và bước lắc khô. Ly rượu sẽ trong, chua và nhẹ hơn, không có bọt."}
+  ],
+  "nguon_goc": "Dòng cocktail \"sour\" (rượu mạnh, vị chua và vị ngọt) là một trong những kiểu pha chế lâu đời nhất. Whiskey Sour đã có mặt trong cuốn sách pha chế nổi tiếng của bartender người Mỹ Jerry Thomas, xuất bản năm 1862.",
+  "faq": [
+    {"hoi": "Có bắt buộc dùng lòng trắng trứng không?", "dap": "Không. Lòng trắng trứng chỉ tạo lớp bọt và kết cấu mượt hơn. Không dùng trứng thì ly rượu vẫn đúng là Whiskey Sour, chỉ là không có bọt."},
+    {"hoi": "Uống trứng sống trong cocktail có an toàn không?", "dap": "Trứng sống luôn có một rủi ro nhỏ nhiễm khuẩn. Hãy dùng trứng tươi, vỏ sạch. Phụ nữ mang thai, trẻ nhỏ, người lớn tuổi hoặc có sức đề kháng yếu nên dùng aquafaba hoặc bỏ trứng."},
+    {"hoi": "Nên dùng loại whiskey nào?", "dap": "Bourbon là lựa chọn kinh điển nhờ vị ngọt của vani và caramel. Whisky Scotch pha trộn (blended) cũng dùng được, cho vị khô hơn."}
+  ],
+  "tu_khoa": ["cách pha whiskey sour", "công thức whiskey sour", "cocktail bourbon", "dry shake lòng trắng trứng"],
+  "ngay_dang": "2026-12-01",
+  "ngay_cap_nhat": "2026-12-01"
+}

@@ -1,0 +1,21 @@
+---
+// Thanh đường dẫn (breadcrumb), kèm dữ liệu có cấu trúc tương ứng.
+import JsonLd from './JsonLd.astro';
+import { URL_GOC } from '../lib/site';
+
+interface Props {
+  muc: [string, string][];
+}
+const { muc } = Astro.props;
+const duLieu = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: muc.map(([ten, p], i) => ({ '@type': 'ListItem', position: i + 1, name: ten, item: URL_GOC + p })),
+};
+---
+<nav class="crumbs" aria-label="Đường dẫn">
+  <ol>
+    {muc.map(([ten, p], i) => (i < muc.length - 1 ? <li><a href={p}>{ten}</a></li> : <li aria-current="page">{ten}</li>))}
+  </ol>
+</nav>
+<JsonLd data={duLieu} />

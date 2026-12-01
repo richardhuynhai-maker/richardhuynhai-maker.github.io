@@ -1,0 +1,34 @@
+---
+import Goc from '../../layouts/Goc.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import DuongDan from '../../components/DuongDan.astro';
+import TheCongThuc from '../../components/TheCongThuc.astro';
+import { layCongThuc } from '../../lib/du-lieu';
+import { TEN, URL_GOC } from '../../lib/site';
+
+const ds = await layCongThuc();
+const ten = ds.slice(0, 4).map((r) => r.data.ten).join(', ');
+const duLieu = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: 'Công thức cocktail',
+  itemListElement: ds.map((r, i) => ({ '@type': 'ListItem', position: i + 1, url: `${URL_GOC}/cong-thuc/${r.id}/` })),
+};
+---
+<Goc
+  tieuDe={`Công thức cocktail | ${TEN}`}
+  moTa={`Công thức cocktail chuẩn, định lượng theo ml, hướng dẫn từng bước cho người mới: ${ten}.`}
+  muc="/cong-thuc/"
+>
+  <JsonLd slot="head" data={duLieu} />
+  <header class="page-head">
+    <div class="wrap">
+      <DuongDan muc={[['Trang chủ', '/'], ['Công thức', '/cong-thuc/']]} />
+      <h1>Công thức cocktail</h1>
+      <p class="subtitle">Định lượng theo ml, hướng dẫn từng bước, kèm mẹo và biến tấu cho người mới.</p>
+    </div>
+  </header>
+  <section class="section" style="padding-top:24px">
+    <div class="wrap"><div class="grid">{ds.map((r) => <TheCongThuc r={r} />)}</div></div>
+  </section>
+</Goc>

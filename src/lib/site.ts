@@ -1,0 +1,58 @@
+// Thông tin chung của website và các hàm định dạng dùng ở nhiều trang.
+import caiDat from '../cau-hinh.json';
+
+type MangXaHoi = 'threads' | 'instagram' | 'tiktok';
+
+export const CH = caiDat as {
+  ten: string;
+  gioi_thieu_ngan: string;
+  dia_chi_web: string;
+  email: string;
+} & Record<MangXaHoi, string>;
+
+export const TEN = CH.ten;
+export const URL_GOC = CH.dia_chi_web.replace(/\/+$/, '');
+
+export const MENU: [string, string][] = [
+  ['/cong-thuc/', 'Công thức'],
+  ['/kien-thuc/', 'Kiến thức'],
+  ['/quan-bar/', 'Quán bar Sài Gòn'],
+  ['/gioi-thieu/', 'Giới thiệu'],
+];
+
+export const KIEU = { lac: 'Lắc', khuay: 'Khuấy', dam: 'Dầm' } as const;
+export const TEN_LY = {
+  highball: 'Highball (ly cao)',
+  rocks: 'Rocks (ly thấp)',
+  coupe: 'Coupe (ly chân cao)',
+} as const;
+
+/** Các kênh mạng xã hội đã điền link trong cau-hinh.json, dạng [link, tên kênh]. */
+export function mangXaHoi(): [string, string][] {
+  const kenh: [MangXaHoi, string][] = [['threads', 'Threads'], ['instagram', 'Instagram'], ['tiktok', 'TikTok']];
+  return kenh.filter(([k]) => CH[k]).map(([k, t]) => [CH[k], t]);
+}
+
+const thoat = (s: string) =>
+  s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const LIEN_KET = /\[([^\]]+)\]\((\/[^)\s]*)\)/g;
+
+/** Đổi **chữ đậm** và [chữ](/duong-dan/) trong dữ liệu thành HTML an toàn. */
+export function fmt(s: string): string {
+  return thoat(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(LIEN_KET, '<a href="$2">$1</a>');
+}
+
+/** Bỏ định dạng, dùng cho dữ liệu có cấu trúc và llms.txt. */
+export function tron(s: string): string {
+  return s.replace(/\*\*(.+?)\*\*/g, '$1').replace(LIEN_KET, '$1');
+}
+
+export const ngayIso = (d: Date) => d.toISOString().slice(0, 10);
+export const ngayVn = (d: Date) => `${d.getUTCDate()}/${d.getUTCMonth() + 1}/${d.getUTCFullYear()}`;
+
+export function toChuc() {
+  const o: Record<string, unknown> = { '@type': 'Organization', name: TEN, url: URL_GOC + '/' };
+  const lienKet = mangXaHoi().map(([u]) => u);
+  if (lienKet.length) o.sameAs = lienKet;
+  return o;
+}

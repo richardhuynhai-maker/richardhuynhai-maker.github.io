@@ -1,0 +1,33 @@
+---
+import Goc from '../../layouts/Goc.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import DuongDan from '../../components/DuongDan.astro';
+import TheBai from '../../components/TheBai.astro';
+import { layKienThuc } from '../../lib/du-lieu';
+import { TEN, URL_GOC } from '../../lib/site';
+
+const ds = await layKienThuc();
+const duLieu = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: 'Kiến thức pha chế',
+  itemListElement: ds.map((b, i) => ({ '@type': 'ListItem', position: i + 1, url: `${URL_GOC}/kien-thuc/${b.id}/` })),
+};
+---
+<Goc
+  tieuDe={`Kiến thức pha chế | ${TEN}`}
+  moTa="Kiến thức pha chế cocktail cơ bản cho người mới: dụng cụ, kỹ thuật lắc và khuấy, quy đổi đơn vị."
+  muc="/kien-thuc/"
+>
+  <JsonLd slot="head" data={duLieu} />
+  <header class="page-head">
+    <div class="wrap">
+      <DuongDan muc={[['Trang chủ', '/'], ['Kiến thức', '/kien-thuc/']]} />
+      <h1>Kiến thức pha chế</h1>
+      <p class="subtitle">Những điều cơ bản cần biết trước khi bắt đầu pha cocktail tại nhà.</p>
+    </div>
+  </header>
+  <section class="section" style="padding-top:24px">
+    <div class="wrap"><div class="grid">{ds.map((b) => <TheBai b={b} />)}</div></div>
+  </section>
+</Goc>

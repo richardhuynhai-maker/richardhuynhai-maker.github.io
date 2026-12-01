@@ -1,0 +1,84 @@
+---
+import Goc from '../layouts/Goc.astro';
+import Ly from '../components/Ly.astro';
+import JsonLd from '../components/JsonLd.astro';
+import TheCongThuc from '../components/TheCongThuc.astro';
+import TheBai from '../components/TheBai.astro';
+import { layCongThuc, layKienThuc } from '../lib/du-lieu';
+import { CH, TEN, URL_GOC, toChuc } from '../lib/site';
+
+const congThuc = await layCongThuc();
+const kienThuc = await layKienThuc();
+const duLieuWeb = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: TEN,
+  url: URL_GOC + '/',
+  inLanguage: 'vi-VN',
+  description: CH.gioi_thieu_ngan,
+  publisher: toChuc(),
+};
+const duLieuToChuc = { '@context': 'https://schema.org', ...toChuc(), description: CH.gioi_thieu_ngan };
+---
+<Goc
+  tieuDe={`${TEN}: Học pha cocktail tại nhà, khám phá quầy bar Sài Gòn`}
+  moTa="Công thức cocktail chuẩn định lượng theo ml, hướng dẫn pha chế dễ hiểu cho người mới và cẩm nang quán bar cocktail ở Sài Gòn."
+  muc="/"
+>
+  <JsonLd slot="head" data={duLieuWeb} />
+  <JsonLd slot="head" data={duLieuToChuc} />
+
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">{TEN}</p>
+        <h1>Học pha cocktail tại nhà, khám phá quầy bar Sài Gòn</h1>
+        <p class="lead">Công thức chuẩn, định lượng rõ ràng theo ml, giải thích dễ hiểu cho người mới. Không cần đồ nghề đắt tiền, chỉ cần vài thứ có sẵn trong bếp.</p>
+        <div class="btns">
+          <a class="btn" href="/cong-thuc/">Xem công thức</a>
+          <a class="btn ghost" href="/kien-thuc/khi-nao-lac-khi-nao-khuay/">Lắc hay khuấy?</a>
+          {CH.threads && <a class="btn ghost" href={CH.threads} rel="me noopener">Theo dõi trên Threads</a>}
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><Ly ly="highball" /><Ly ly="coupe" /><Ly ly="rocks" /></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><h2>Mới bắt đầu? Đi theo 3 bước</h2></div>
+      <ol class="start">
+        <li><a href="/kien-thuc/dung-cu-pha-che-co-ban/"><span class="num">1</span><strong>Chuẩn bị dụng cụ</strong><span class="desc">Dùng đồ có sẵn trong nhà, chưa cần mua gì.</span></a></li>
+        <li><a href="/kien-thuc/khi-nao-lac-khi-nao-khuay/"><span class="num">2</span><strong>Hiểu lắc và khuấy</strong><span class="desc">Một quy tắc ngắn giúp bạn pha đúng phần lớn công thức.</span></a></li>
+        <li><a href="/cong-thuc/mojito/"><span class="num">3</span><strong>Pha ly đầu tiên</strong><span class="desc">Mojito: dễ pha, mát lạnh, chanh và bạc hà mua ở chợ là có.</span></a></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <div class="section-head"><h2>Công thức cocktail</h2><a href="/cong-thuc/">Xem tất cả →</a></div>
+      <div class="grid">{congThuc.map((r) => <TheCongThuc r={r} />)}</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><h2>Kiến thức pha chế</h2><a href="/kien-thuc/">Xem tất cả →</a></div>
+      <div class="grid">{kienThuc.map((b) => <TheBai b={b} />)}</div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <div class="banner">
+        <div>
+          <p class="eyebrow">Đang xây dựng</p>
+          <h2>Cẩm nang quán bar cocktail Sài Gòn</h2>
+          <p>Speakeasy, rooftop, quán giá mềm cho người mới. Mỗi quán đều được kiểm tra thông tin trước khi đăng.</p>
+        </div>
+        <a class="btn" href="/quan-bar/">Xem cẩm nang</a>
+      </div>
+    </div>
+  </section>
+</Goc>

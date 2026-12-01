@@ -1,0 +1,29 @@
+---
+// Biểu tượng ly cocktail vẽ bằng nét (không cần ảnh).
+interface Props {
+  ly: 'highball' | 'rocks' | 'coupe';
+  lop?: string;
+}
+const { ly, lop = 'glass' } = Astro.props;
+---
+<svg class={lop} viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  {ly === 'highball' && (
+    <>
+      <path d="M20 10h24l-2.5 46h-19z" /><path d="M21 24h22" /><path d="M39 3l-6 28" />
+      <rect x="25" y="33" width="7" height="7" rx="1.5" /><rect x="31" y="43" width="7" height="7" rx="1.5" />
+    </>
+  )}
+  {ly === 'rocks' && (
+    <>
+      <path d="M12 22h40l-3.5 32h-33z" /><path d="M13 31h38" />
+      <rect x="20" y="36" width="10" height="10" rx="2" />
+      <rect x="32" y="37" width="10" height="10" rx="2" transform="rotate(12 37 42)" />
+    </>
+  )}
+  {ly === 'coupe' && (
+    <>
+      <path d="M8 16h48c0 13-10.7 20-24 20S8 29 8 16z" /><path d="M12 22h40" />
+      <path d="M32 36v18" /><path d="M22 56h20" />
+    </>
+  )}
+</svg>

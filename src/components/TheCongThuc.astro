@@ -1,0 +1,19 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import Ly from './Ly.astro';
+import { KIEU } from '../lib/site';
+
+interface Props {
+  r: CollectionEntry<'congThuc'>;
+}
+const { r } = Astro.props;
+const d = r.data;
+---
+<a class="card" href={`/cong-thuc/${r.id}/`}>
+  <Ly ly={d.ly} />
+  <h3>{d.ten}</h3>
+  <p>{d.ten_phu}</p>
+  <div class="chips">
+    <span class="chip">{d.ruou_nen}</span><span class="chip">{KIEU[d.kieu]}</span><span class="chip">{d.do_kho}</span>
+  </div>
+</a>

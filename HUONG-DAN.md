@@ -1,0 +1,36 @@
+# Saigon Shake & Stir: hướng dẫn
+
+Website làm bằng **Astro**. Máy chủ của GitHub tự build và đăng website mỗi khi có thay đổi trên nhánh `main`.
+Không build trên máy này được, vì Smart App Control của Windows chặn công cụ build của Astro.
+
+## Sửa nội dung ở đâu
+- `src/cau-hinh.json`: tên thương hiệu, địa chỉ web, email, link Threads/Instagram/TikTok
+- `src/noi-dung/cong-thuc/*.json`: mỗi file là một công thức
+- `src/noi-dung/kien-thuc/*.md`: bài kiến thức, viết bằng Markdown
+- `src/noi-dung/trang/*.md`: trang Giới thiệu, Cẩm nang quán bar
+- `src/styles/global.css`: giao diện (màu sắc, chữ)
+- `public/`: file đăng nguyên trạng (biểu tượng, ảnh)
+
+Muốn thêm công thức, chép một file trong `src/noi-dung/cong-thuc/`, đổi tên file (tên file chính là đường dẫn, ví dụ `daiquiri.json` thành `/cong-thuc/daiquiri/`) rồi sửa nội dung. Astro sẽ báo lỗi rõ ràng nếu thiếu trường nào.
+
+Trong nội dung, `**chữ**` là chữ đậm và `[chữ](/duong-dan/)` là liên kết.
+
+## Đăng thay đổi
+Lưu thay đổi bằng git rồi đẩy lên GitHub:
+
+    git add -A
+    git commit -m "Them cong thuc Daiquiri"
+    git push
+
+Khoảng 1–2 phút sau website tự cập nhật. Xem tiến trình build ở tab **Actions** trên trang kho GitHub.
+
+## Ảnh công thức
+Bỏ ảnh vào `public/anh/` rồi thêm `"anh": "ten-anh.jpg"` vào file công thức. Chỉ cần chụp tay và ly, không cần lộ mặt. Google cần ảnh thì mới hiện công thức dạng nổi bật.
+
+## Sau khi website chạy
+1. Google Search Console: thêm website và gửi sitemap `/sitemap.xml`.
+2. Bing Webmaster Tools: thêm website. ChatGPT tìm kiếm web dựa nhiều vào dữ liệu của Bing, nên bước này quan trọng cho GEO.
+3. Dán link một bài vào ChatGPT và nhờ nó tóm tắt, để kiểm tra trợ lý AI đọc được trang.
+
+## Nguyên tắc nội dung
+Cẩm nang quán bar: chỉ thêm những quán bạn đã tự đến hoặc đã tự kiểm tra thông tin.

@@ -1,0 +1,52 @@
+{
+  "slug": "mojito",
+  "thu_tu": 1,
+  "ten": "Mojito",
+  "tieu_de_seo": "Cách pha Mojito chuẩn: công thức và mẹo dầm bạc hà | Saigon Shake & Stir",
+  "ten_phu": "Cocktail rum, chanh và bạc hà kinh điển của Cuba",
+  "mo_ta": "Công thức Mojito chuẩn: 45 ml rum trắng, 20 ml nước cốt chanh, syrup đường, lá bạc hà và soda. Hướng dẫn từng bước, mẹo dầm bạc hà không bị đắng.",
+  "tom_tat": "Mojito gồm **45 ml rum trắng, 20 ml nước cốt chanh tươi, 15 ml syrup đường, 6–8 lá bạc hà** và soda, pha trực tiếp trong ly highball đầy đá. Bí quyết là dầm bạc hà thật nhẹ để lấy tinh dầu mà lá không bị đắng.",
+  "ly": "highball",
+  "kieu": "dam",
+  "cach_pha": "Dầm, pha trực tiếp trong ly",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 5,
+  "ruou_nen": "Rum",
+  "nguyen_lieu": [
+    {"luong": "45 ml", "ten": "rum trắng"},
+    {"luong": "20 ml", "ten": "nước cốt chanh tươi (chanh xanh)"},
+    {"luong": "15 ml", "ten": "syrup đường, hoặc 2 thìa cà phê đường trắng"},
+    {"luong": "6–8 lá", "ten": "bạc hà (húng lủi)"},
+    {"luong": "~60 ml", "ten": "soda không đường"},
+    {"luong": "Đầy ly", "ten": "đá viên hoặc đá bào"}
+  ],
+  "cac_buoc": [
+    "Cho lá bạc hà, syrup đường và nước cốt chanh vào đáy ly highball.",
+    "Dầm nhẹ 3–4 lần, chỉ ép cho lá dậy mùi. **Không giã nát lá**, vì gân lá bị dập sẽ tiết ra vị đắng.",
+    "Rót rum vào, rồi cho đá gần đầy ly.",
+    "Thêm soda cho đầy ly. Dùng thìa dài khuấy nhẹ từ đáy lên để bạc hà và chanh trộn đều.",
+    "Trang trí bằng một nhánh bạc hà. Vỗ nhẹ nhánh bạc hà vào lòng bàn tay trước khi cắm vào ly để mùi thơm dậy lên."
+  ],
+  "meo": [
+    "**Dầm nhẹ tay.** Mục tiêu là làm vỡ túi tinh dầu trên mặt lá, không phải nghiền nát lá.",
+    "**Vắt chanh tươi.** Nước cốt chanh đóng chai có vị gắt và mất mùi thơm.",
+    "**Tự làm syrup đường:** hòa tan đường trắng với nước nóng theo tỉ lệ 1:1, để nguội rồi cất tủ lạnh, dùng được khoảng 2 tuần.",
+    "**Cho thật nhiều đá.** Ly đầy đá giúp đồ uống lạnh nhanh và đá tan chậm hơn, nên không bị nhạt.",
+    "**Mua đúng loại lá.** Ở miền Nam, \"bạc hà\" ngoài chợ có thể là dọc mùng dùng nấu canh chua. Khi mua, hãy hỏi lá húng lủi."
+  ],
+  "bien_tau": [
+    {"ten": "Mojito chanh dây", "mo_ta": "Thêm 20 ml nước cốt chanh dây, giảm syrup đường còn 10 ml."},
+    {"ten": "Mojito dâu", "mo_ta": "Dầm thêm 2–3 quả dâu tây cùng bạc hà ở bước 2."},
+    {"ten": "Virgin Mojito (không cồn)", "mo_ta": "Bỏ rum, thêm soda cho đầy ly. Hợp với người không uống rượu và người phải lái xe."}
+  ],
+  "nguon_goc": "Mojito ra đời ở Cuba, quê hương của rum, và nổi tiếng nhất ở các quán bar tại thủ đô Havana. Ngày nay đây là một trong những cocktail được gọi nhiều nhất thế giới nhờ vị chua ngọt, mát lạnh, rất hợp với thời tiết nóng như Sài Gòn.",
+  "faq": [
+    {"hoi": "Mojito có nặng không?", "dap": "Mojito thuộc nhóm cocktail nhẹ và dễ uống vì được pha loãng bằng soda và đá. Tuy vậy mỗi ly vẫn có khoảng 45 ml rum, nên hãy uống có chừng mực."},
+    {"hoi": "Dùng chanh vàng thay chanh xanh được không?", "dap": "Được, nhưng vị sẽ khác. Công thức gốc dùng chanh xanh (lime) cho vị chua gắt và thơm hơn. Chanh vàng cho vị dịu và ít thơm hơn."},
+    {"hoi": "Không có syrup đường thì dùng gì?", "dap": "Dùng 2 thìa cà phê đường trắng, dầm cùng bạc hà và nước cốt chanh cho đường tan hết rồi mới cho đá vào."},
+    {"hoi": "Pha Mojito dùng lá bạc hà nào?", "dap": "Ở Việt Nam, loại dễ mua và hợp nhất là húng lủi: mùi bạc hà rõ, lá mềm, dễ dậy mùi khi dầm."}
+  ],
+  "tu_khoa": ["cách pha mojito", "công thức mojito", "mojito chanh bạc hà", "cocktail rum dễ làm"],
+  "ngay_dang": "2026-12-01",
+  "ngay_cap_nhat": "2026-12-01"
+}

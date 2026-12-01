@@ -1,0 +1,92 @@
+---
+import Goc from '../../layouts/Goc.astro';
+import Ly from '../../components/Ly.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import DuongDan from '../../components/DuongDan.astro';
+import HoiDap from '../../components/HoiDap.astro';
+import TheCongThuc from '../../components/TheCongThuc.astro';
+import { layCongThuc } from '../../lib/du-lieu';
+import { TEN, TEN_LY, URL_GOC, fmt, ngayIso, ngayVn, toChuc, tron } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const ds = await layCongThuc();
+  return ds.map((r) => ({ params: { slug: r.id }, props: { r, ds } }));
+}
+
+const { r, ds } = Astro.props;
+const d = r.data;
+const p = `/cong-thuc/${r.id}/`;
+const khac = ds.filter((x) => x.id !== r.id).slice(0, 3);
+const chips: [string, string][] = [
+  ['Ly', TEN_LY[d.ly]],
+  ['Cách pha', d.cach_pha],
+  ['Thời gian', `${d.thoi_gian_phut} phút`],
+  ['Độ khó', d.do_kho],
+];
+const duLieu: Record<string, unknown> = {
+  '@context': 'https://schema.org',
+  '@type': 'Recipe',
+  name: d.ten,
+  description: tron(d.mo_ta),
+  url: URL_GOC + p,
+  inLanguage: 'vi-VN',
+  recipeCategory: 'Cocktail',
+  recipeYield: '1 ly',
+  prepTime: `PT${d.thoi_gian_phut}M`,
+  totalTime: `PT${d.thoi_gian_phut}M`,
+  recipeIngredient: d.nguyen_lieu.map((x) => `${x.luong} ${tron(x.ten)}`),
+  recipeInstructions: d.cac_buoc.map((s, i) => ({ '@type': 'HowToStep', position: i + 1, text: tron(s) })),
+  keywords: d.tu_khoa.join(', '),
+  datePublished: ngayIso(d.ngay_dang),
+  dateModified: ngayIso(d.ngay_cap_nhat),
+  author: toChuc(),
+  publisher: toChuc(),
+};
+if (d.anh) duLieu.image = [`${URL_GOC}/anh/${d.anh}`];
+---
+<Goc tieuDe={d.tieu_de_seo ?? `Cách pha ${d.ten}: công thức chuẩn | ${TEN}`} moTa={d.mo_ta} loaiOg="article" muc="/cong-thuc/">
+  <JsonLd slot="head" data={duLieu} />
+  <article>
+    <header class="page-head">
+      <div class="wrap">
+        <DuongDan muc={[['Trang chủ', '/'], ['Công thức', '/cong-thuc/'], [d.ten, p]]} />
+        <div class="title-row">
+          <Ly ly={d.ly} />
+          <div><p class="eyebrow">Công thức cocktail · {d.ruou_nen}</p><h1>Cách pha {d.ten}</h1></div>
+        </div>
+        <p class="subtitle">{d.ten_phu}</p>
+        <div class="chips meta">{chips.map(([k, v]) => <span class="chip"><b>{k}:</b> {v}</span>)}</div>
+        {d.anh && <img class="hero-img" src={`/anh/${d.anh}`} alt={`Ly ${d.ten}`} width="1200" height="800" fetchpriority="high" />}
+        <div class="answer"><p class="label">Tóm tắt nhanh</p><p set:html={fmt(d.tom_tat)} /></div>
+        {d.la_bien_tau && <p class="note">Đây là bản biến tấu của {TEN}, không phải công thức gốc. Công thức gốc nằm trong mục Biến tấu bên dưới.</p>}
+        <p class="updated">Cập nhật ngày {ngayVn(d.ngay_cap_nhat)}</p>
+      </div>
+    </header>
+    <div class="wrap recipe-grid">
+      <aside class="ingredients" aria-labelledby="nguyen-lieu">
+        <h2 id="nguyen-lieu">Nguyên liệu <span class="muted">(1 ly)</span></h2>
+        <ul>{d.nguyen_lieu.map((x) => <li><span class="qty">{x.luong}</span><span set:html={fmt(x.ten)} /></li>)}</ul>
+      </aside>
+      <div class="recipe-body">
+        <section><h2>Cách pha từng bước</h2><ol class="steps">{d.cac_buoc.map((s) => <li set:html={fmt(s)} />)}</ol></section>
+        {d.meo.length > 0 && (
+          <section><h2>Mẹo để ly {d.ten} ngon hơn</h2><ul class="tips">{d.meo.map((s) => <li set:html={fmt(s)} />)}</ul></section>
+        )}
+        {d.bien_tau.length > 0 && (
+          <section>
+            <h2>Biến tấu</h2>
+            <div class="variations">{d.bien_tau.map((x) => <div class="variation"><h3>{x.ten}</h3><p set:html={fmt(x.mo_ta)} /></div>)}</div>
+          </section>
+        )}
+        {d.nguon_goc && <section><h2>Nguồn gốc</h2><p set:html={fmt(d.nguon_goc)} /></section>}
+        <HoiDap ds={d.faq} />
+      </div>
+    </div>
+  </article>
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head"><h2>Công thức khác</h2><a href="/cong-thuc/">Xem tất cả →</a></div>
+      <div class="grid">{khac.map((x) => <TheCongThuc r={x} />)}</div>
+    </div>
+  </section>
+</Goc>

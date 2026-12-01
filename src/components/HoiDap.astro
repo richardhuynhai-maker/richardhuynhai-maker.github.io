@@ -1,0 +1,27 @@
+---
+// Mục "Câu hỏi thường gặp", kèm dữ liệu FAQPage.
+import JsonLd from './JsonLd.astro';
+import { fmt, tron } from '../lib/site';
+
+interface Props {
+  ds: { hoi: string; dap: string }[];
+}
+const { ds } = Astro.props;
+const duLieu = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: ds.map((x) => ({ '@type': 'Question', name: x.hoi, acceptedAnswer: { '@type': 'Answer', text: tron(x.dap) } })),
+};
+---
+{ds.length > 0 && (
+  <section class="faq">
+    <h2>Câu hỏi thường gặp</h2>
+    {ds.map((x) => (
+      <details>
+        <summary>{x.hoi}</summary>
+        <p set:html={fmt(x.dap)} />
+      </details>
+    ))}
+    <JsonLd data={duLieu} />
+  </section>
+)}
