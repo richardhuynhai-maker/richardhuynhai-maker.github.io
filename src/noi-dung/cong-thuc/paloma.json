@@ -1,0 +1,51 @@
+{
+  "slug": "paloma",
+  "anh": "paloma.jpg",
+  "thu_tu": 21,
+  "ten": "Paloma",
+  "tieu_de_seo": "Cách pha Paloma: cocktail tequila bưởi mát lạnh kiểu Mexico | Saigon Shake & Stir",
+  "ten_phu": "Tequila, soda bưởi, chút chanh và muối, cocktail quốc dân của Mexico",
+  "mo_ta": "Công thức Paloma chuẩn: 50 ml tequila, 5 ml nước cốt chanh, một nhúm muối và 100 ml soda bưởi, rót thẳng vào ly highball đầy đá. Kèm cách pha bằng bưởi ruột hồng Việt Nam khi không có soda bưởi.",
+  "tom_tat": "Paloma gồm **50 ml tequila, 5 ml nước cốt chanh, một nhúm muối và 100 ml soda bưởi hồng**, rót thẳng vào ly highball đầy đá rồi khuấy nhẹ. Không có soda bưởi thì dùng **60 ml nước bưởi ép, 15 ml syrup đường và 60 ml soda**. Vị chua đắng nhẹ của bưởi, mặn mặn và rất mát.",
+  "ly": "highball",
+  "kieu": "rot",
+  "cach_pha": "Rót thẳng (build)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 3,
+  "ruou_nen": "Tequila",
+  "nguyen_lieu": [
+    {"luong": "50 ml", "ten": "tequila trắng (blanco), loại 100% agave"},
+    {"luong": "5 ml", "ten": "nước cốt chanh xanh vắt tươi"},
+    {"luong": "1 nhúm", "ten": "muối"},
+    {"luong": "100 ml", "ten": "soda bưởi hồng (nước ngọt có ga vị bưởi)"},
+    {"luong": "1 lát", "ten": "chanh hoặc 1 miếng bưởi để trang trí"},
+    {"luong": "Đầy ly", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Rót tequila vào ly highball, vắt nước cốt chanh vào.",
+    "Thêm một nhúm muối và cho đá đầy ly.",
+    "Rót soda bưởi cho gần đầy ly.",
+    "Khuấy nhẹ một hai vòng cho muối tan mà không mất ga.",
+    "Cài lát chanh hoặc miếng bưởi lên miệng ly."
+  ],
+  "meo": [
+    "**Không có soda bưởi?** Dùng 60 ml nước bưởi ruột hồng vắt tươi, 15 ml syrup đường và 60 ml soda không đường, tăng nước cốt chanh lên 15 ml. Bản này thơm và tươi hơn cả soda đóng chai.",
+    "**Chỉ cần một nhúm muối nhỏ.** Muối không làm ly rượu mặn mà làm vị bưởi rõ hơn và bớt đắng.",
+    "**Viền muối là tùy chọn.** Muốn có, chà chanh lên nửa miệng ly rồi lăn qua đĩa muối, giống cách làm [Margarita](/cong-thuc/margarita/).",
+    "**Rót soda sau cùng và khuấy nhẹ** để giữ ga."
+  ],
+  "bien_tau": [
+    {"ten": "Paloma bưởi da xanh", "mo_ta": "Dùng 60 ml nước bưởi da xanh ruột hồng ép tươi thay soda bưởi, thêm 15 ml syrup đường, 15 ml nước cốt chanh và 60 ml soda. Trang trí bằng một múi bưởi đã lột màng."},
+    {"ten": "Paloma mezcal", "mo_ta": "Thay một nửa tequila bằng mezcal. Có thêm mùi khói nhẹ, hợp với người thích vị đậm."},
+    {"ten": "Paloma không cồn", "mo_ta": "Bỏ tequila, giữ nước bưởi, chanh, muối và soda. Một ly giải khát chua mặn rất hợp trời nóng Sài Gòn."}
+  ],
+  "nguon_goc": "Paloma nghĩa là \"chim bồ câu\" trong tiếng Tây Ban Nha. Không rõ ai là người pha ly đầu tiên; nhiều khả năng nó trở nên phổ biến ở Mexico vào giữa thế kỷ 20, khi nước ngọt vị bưởi được bán rộng rãi. Ngày nay Paloma thường được xem là cocktail tequila được người Mexico uống nhiều nhất, còn phổ biến hơn cả Margarita.",
+  "faq": [
+    {"hoi": "Paloma khác Margarita thế nào?", "dap": "Cả hai đều dùng tequila. [Margarita](/cong-thuc/margarita/) lắc với chanh và rượu mùi cam, rót vào ly chân cao. Paloma pha thẳng với soda bưởi trong ly cao đầy đá, nhẹ và có ga."},
+    {"hoi": "Dùng bưởi nào ngon nhất?", "dap": "Bưởi ruột hồng như bưởi da xanh cho màu đẹp và vị ngọt dịu. Bưởi ruột trắng vẫn dùng được nhưng đắng hơn, nên tăng chút syrup."},
+    {"hoi": "Paloma có mạnh không?", "dap": "Vừa phải. Một ly có 50 ml tequila pha với nhiều soda nên dễ uống, nhưng đừng vì thế mà uống quá nhanh."}
+  ],
+  "tu_khoa": ["cách pha paloma", "công thức paloma", "cocktail tequila bưởi", "cocktail bưởi"],
+  "ngay_dang": "2026-12-02",
+  "ngay_cap_nhat": "2026-12-02"
+}

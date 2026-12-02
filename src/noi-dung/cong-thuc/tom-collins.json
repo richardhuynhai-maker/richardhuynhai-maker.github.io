@@ -1,0 +1,52 @@
+{
+  "slug": "tom-collins",
+  "anh": "tom-collins.jpg",
+  "thu_tu": 23,
+  "ten": "Tom Collins",
+  "tieu_de_seo": "Cách pha Tom Collins: gin, chanh vàng và soda mát lạnh | Saigon Shake & Stir",
+  "ten_phu": "Gin, chanh vàng, đường và soda, ly nước chanh có cồn kinh điển",
+  "mo_ta": "Công thức Tom Collins: 45 ml gin, 25 ml nước cốt chanh vàng, 15 ml syrup đường, lắc với đá rồi rót vào ly cao đầy đá, thêm soda. Kèm mẹo giữ ga và các biến tấu với vodka, whiskey.",
+  "tom_tat": "Tom Collins gồm **45 ml gin, 25 ml nước cốt chanh vàng, 15 ml syrup đường và khoảng 60 ml soda**. Lắc gin, chanh và syrup với đá, lọc vào ly highball đầy đá, rồi rót soda lên trên và khuấy nhẹ. Giống một ly nước chanh có ga, chua ngọt và thơm gin.",
+  "ly": "highball",
+  "kieu": "lac",
+  "cach_pha": "Lắc (shake), thêm soda",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Gin",
+  "nguyen_lieu": [
+    {"luong": "45 ml", "ten": "gin"},
+    {"luong": "25 ml", "ten": "nước cốt chanh vàng vắt tươi"},
+    {"luong": "15 ml", "ten": "syrup đường"},
+    {"luong": "Khoảng 60 ml", "ten": "soda không đường"},
+    {"luong": "1 lát", "ten": "chanh vàng và 1 quả cherry để trang trí"},
+    {"luong": "Đầy ly", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Cho đá đầy ly highball.",
+    "Cho gin, nước cốt chanh vàng và syrup đường vào bình lắc, thêm đá.",
+    "Lắc mạnh khoảng 10 giây.",
+    "Lọc rượu vào ly đầy đá.",
+    "Rót soda lên trên cho gần đầy, khuấy nhẹ một vòng.",
+    "Cài lát chanh vàng và quả cherry lên miệng ly."
+  ],
+  "meo": [
+    "**Chanh vàng cho mùi thơm dịu hơn chanh xanh.** Không có chanh vàng thì dùng chanh xanh, giảm còn 20 ml vì chanh xanh chua gắt hơn.",
+    "**Soda phải thật lạnh** và rót sau cùng. Soda ấm làm tan đá nhanh và mất ga.",
+    "**Không cần lắc lâu** vì soda sẽ pha loãng thêm. Lắc khoảng 10 giây là đủ.",
+    "**Muốn nhanh hơn** có thể pha thẳng trong ly: cho gin, chanh, syrup vào ly đầy đá, khuấy đều rồi thêm soda."
+  ],
+  "bien_tau": [
+    {"ten": "Vodka Collins", "mo_ta": "Thay gin bằng vodka. Vị trung tính hơn, gần như nước chanh có ga."},
+    {"ten": "Whiskey Collins", "mo_ta": "Thay gin bằng bourbon, giữ nguyên chanh, syrup và soda. Vị ấm và ngọt hơn. Một số nơi gọi bản này là John Collins."},
+    {"ten": "Collins tắc", "mo_ta": "Thay nước cốt chanh vàng bằng 25 ml nước cốt tắc (quất) và thêm 5 ml syrup. Thơm mùi vỏ tắc rất Việt Nam."}
+  ],
+  "nguon_goc": "Tên gọi Tom Collins có hai giả thuyết chính. Một là theo tên John Collins, bồi bàn trưởng ở quán Limmer's, London, thế kỷ 19. Hai là gắn với trò đùa \"Bạn đã gặp Tom Collins chưa?\" lan khắp New York năm 1874. Công thức Tom Collins có trong sách pha chế của Jerry Thomas năm 1876.",
+  "faq": [
+    {"hoi": "Tom Collins khác Gin Tonic thế nào?", "dap": "[Gin Tonic](/cong-thuc/gin-tonic/) chỉ có gin và nước tonic, vị đắng nhẹ. Tom Collins có nước cốt chanh và đường, pha với soda không đường, vị chua ngọt như nước chanh."},
+    {"hoi": "Soda là loại nào?", "dap": "Soda không đường, không vị (nước có ga). Đừng dùng nước ngọt có ga vì sẽ quá ngọt."},
+    {"hoi": "Tom Collins có mạnh không?", "dap": "Vừa phải. Một ly có 45 ml gin pha với nhiều nước chanh và soda, dễ uống trong ngày nóng."}
+  ],
+  "tu_khoa": ["cách pha tom collins", "công thức tom collins", "cocktail gin chanh soda", "cocktail gin dễ làm"],
+  "ngay_dang": "2026-12-02",
+  "ngay_cap_nhat": "2026-12-02"
+}

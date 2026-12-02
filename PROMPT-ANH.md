@@ -29,5 +29,13 @@ Photorealistic editorial cocktail photograph, landscape 3:2. One single drink ce
 - **blue-lagoon**: A tall highball glass filled with ice, bright clear ocean-blue sparkling drink with bubbles, a thin lime wheel on the rim.
 - **mai-tai**: A double rocks glass packed with crushed ice, amber-gold drink, a lush fresh mint sprig, a pineapple wedge and a spent lime shell as garnish.
 - **lychee-martini-vai**: A V-shaped martini glass with a pale pearl-white, slightly cloudy drink with fine froth on top, one peeled white lychee on a cocktail pick resting across the rim, a few fresh red-skinned lychees out of focus beside the glass.
+- **paloma**: A tall highball glass filled with ice, pale pink sparkling grapefruit drink with bubbles, a pink grapefruit wedge on the rim, a few salt flakes on part of the rim.
+- **caipirinha**: A heavy rocks glass filled with small ice cubes, chunky muddled lime wedges visible at the bottom and among the ice, pale slightly cloudy drink, no other garnish.
+- **tom-collins**: A tall slim Collins glass filled with ice, clear pale sparkling lemon drink with fine bubbles, a lemon wheel and a red cocktail cherry on a pick at the rim.
+- **martini-chanh-day**: A coupe glass with a golden-yellow passion fruit cocktail topped with fine froth, half a purple passion fruit floating on top, a small shot glass of sparkling wine beside it.
+- **french-75**: A tall champagne flute with a pale golden sparkling drink with fine rising bubbles, a long thin spiral of lemon peel inside the glass.
+- **sidecar**: A chilled coupe glass served straight up with no ice in the glass, a fine sugar-crusted rim, a clear amber-orange drink, a thin orange peel twist resting on the rim.
 
 Mẹo: mỗi ảnh nên tạo trong một cuộc trò chuyện mới. Tạo nhiều ảnh trong cùng một cuộc trò chuyện, ChatGPT có thể ngừng trả lời.
+
+Mẹo: với ly không đá (coupe, martini, flute), nếu ảnh vẫn có đá trong ly thì ghi rõ "no ice in the glass" và bỏ cụm "crisp realistic ice" ở phần chung.

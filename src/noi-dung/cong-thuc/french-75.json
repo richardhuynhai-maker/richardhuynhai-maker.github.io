@@ -1,0 +1,51 @@
+{
+  "slug": "french-75",
+  "anh": "french-75.jpg",
+  "thu_tu": 25,
+  "ten": "French 75",
+  "tieu_de_seo": "Cách pha French 75: gin, chanh vàng và vang nổ sang trọng | Saigon Shake & Stir",
+  "ten_phu": "Gin, chanh vàng, chút đường và vang nổ, ly cocktail của những dịp vui",
+  "mo_ta": "Công thức French 75: 30 ml gin, 15 ml nước cốt chanh vàng, 10 ml syrup đường, lắc với đá, lọc vào ly flute rồi rót 60 ml vang nổ lên trên. Kèm mẹo chọn vang nổ giá vừa phải.",
+  "tom_tat": "French 75 gồm **30 ml gin, 15 ml nước cốt chanh vàng, 10 ml syrup đường và 60 ml vang nổ (champagne, prosecco hoặc cava)**. Lắc gin, chanh và syrup với đá, lọc vào ly flute lạnh, rồi rót vang nổ lên trên. Vị chua thanh, sủi bọt và rất sang.",
+  "ly": "flute",
+  "kieu": "lac",
+  "cach_pha": "Lắc (shake), thêm vang nổ",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Gin",
+  "nguyen_lieu": [
+    {"luong": "30 ml", "ten": "gin"},
+    {"luong": "15 ml", "ten": "nước cốt chanh vàng vắt tươi"},
+    {"luong": "10 ml", "ten": "syrup đường"},
+    {"luong": "60 ml", "ten": "vang nổ để lạnh (champagne, prosecco hoặc cava)"},
+    {"luong": "1 dải", "ten": "vỏ chanh vàng dài để trang trí"},
+    {"luong": "Đầy bình", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Làm lạnh ly flute trong ngăn đá, và để chai vang nổ trong tủ lạnh từ trước.",
+    "Cho gin, nước cốt chanh vàng và syrup đường vào bình lắc, thêm đá.",
+    "Lắc mạnh khoảng 10 giây rồi lọc vào ly flute.",
+    "Rót vang nổ thật chậm, nghiêng ly để bọt không trào.",
+    "Xoắn dải vỏ chanh vàng trên mặt ly cho tinh dầu rơi xuống, rồi thả vào ly."
+  ],
+  "meo": [
+    "**Không cần champagne đắt tiền.** Prosecco hoặc cava giá vừa phải đã rất ngon trong cocktail này.",
+    "**Rót vang nổ sau cùng và chậm.** Lắc vang nổ trong bình sẽ mất hết ga, có thể làm bật nắp bình.",
+    "**Mở chai vang nổ an toàn:** giữ nút bằng khăn, xoay chai chứ không xoay nút, và không chĩa vào người.",
+    "**Còn thừa vang nổ?** Đậy kín bằng nút chuyên dụng và để tủ lạnh, nên dùng hết trong 1–2 ngày."
+  ],
+  "bien_tau": [
+    {"ten": "French 75 cognac", "mo_ta": "Thay gin bằng cognac hoặc brandy, một số quán ở New Orleans pha kiểu này. Vị ấm và tròn hơn."},
+    {"ten": "French 75 không cồn", "mo_ta": "Bỏ gin, thay vang nổ bằng nước có ga hoặc vang nổ không cồn, giữ chanh vàng và syrup."},
+    {"ten": "French 75 tắc", "mo_ta": "Thay chanh vàng bằng nước cốt tắc (quất), giữ nguyên lượng, thêm vài giọt syrup nếu cần. Thơm và hợp dịp Tết."}
+  ],
+  "nguon_goc": "Tên French 75 lấy từ khẩu pháo 75 mm của quân đội Pháp thời Thế chiến I, ý nói ly rượu \"mạnh như trúng pháo\". Những công thức đầu tiên mang tên này xuất hiện vào đầu thập niên 1920 và khác hẳn bây giờ. Phiên bản gin, chanh, đường và champagne quen thuộc được in trong The Savoy Cocktail Book năm 1930.",
+  "faq": [
+    {"hoi": "Không có ly flute thì dùng ly gì?", "dap": "Ly coupe hoặc ly vang trắng đều được. Ly flute cao và hẹp giúp giữ ga lâu hơn."},
+    {"hoi": "Champagne, prosecco và cava khác nhau thế nào?", "dap": "Đều là vang nổ. Champagne đến từ vùng Champagne của Pháp và thường đắt nhất. Prosecco từ Ý thơm mùi trái cây, cava từ Tây Ban Nha khô hơn. Cả ba đều dùng được."},
+    {"hoi": "French 75 có mạnh không?", "dap": "Mạnh hơn vẻ ngoài: 30 ml gin cộng với vang nổ. Bọt ga làm cồn ngấm nhanh hơn, hãy uống chậm."}
+  ],
+  "tu_khoa": ["cách pha french 75", "công thức french 75", "cocktail champagne", "cocktail vang nổ"],
+  "ngay_dang": "2026-12-02",
+  "ngay_cap_nhat": "2026-12-02"
+}

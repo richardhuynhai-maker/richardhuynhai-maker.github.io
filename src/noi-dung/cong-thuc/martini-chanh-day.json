@@ -1,0 +1,53 @@
+{
+  "slug": "martini-chanh-day",
+  "anh": "martini-chanh-day.jpg",
+  "thu_tu": 24,
+  "ten": "Martini chanh dây (Passion Fruit Martini)",
+  "tieu_de_seo": "Cách pha Martini chanh dây (Passion Fruit Martini) với chanh dây Việt Nam | Saigon Shake & Stir",
+  "ten_phu": "Vodka lắc với chanh dây tươi và vani, kèm một ly vang nổ nhỏ",
+  "mo_ta": "Công thức Martini chanh dây (Passion Fruit Martini): 45 ml vodka, 30 ml cốt chanh dây tươi, 15 ml rượu mùi chanh dây, 10 ml nước cốt chanh, 15 ml syrup vani, lắc với đá, lọc vào ly coupe. Kèm cách làm syrup vani tại nhà.",
+  "tom_tat": "Martini chanh dây gồm **45 ml vodka, 30 ml cốt chanh dây tươi, 15 ml rượu mùi chanh dây, 10 ml nước cốt chanh và 15 ml syrup vani**, lắc mạnh với đá rồi lọc vào ly coupe lạnh, thả nửa quả chanh dây lên mặt. Theo kiểu gốc, ly được phục vụ kèm một ly nhỏ vang nổ. Vị chua thơm nhiệt đới, béo nhẹ mùi vani.",
+  "ly": "coupe",
+  "kieu": "lac",
+  "cach_pha": "Lắc (shake)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 5,
+  "ruou_nen": "Vodka",
+  "nguyen_lieu": [
+    {"luong": "45 ml", "ten": "vodka, tốt nhất là vodka hương vani"},
+    {"luong": "30 ml", "ten": "cốt chanh dây tươi (khoảng 2 quả)"},
+    {"luong": "15 ml", "ten": "rượu mùi chanh dây, không bắt buộc"},
+    {"luong": "10 ml", "ten": "nước cốt chanh xanh vắt tươi"},
+    {"luong": "15 ml", "ten": "syrup vani hoặc syrup đường"},
+    {"luong": "1/2 quả", "ten": "chanh dây để trang trí"},
+    {"luong": "60 ml", "ten": "vang nổ (prosecco, cava), rót ly nhỏ để bên cạnh, không bắt buộc"},
+    {"luong": "Đầy bình", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Làm lạnh ly coupe: để ly trong ngăn đá, hoặc cho đá và nước vào ly trong lúc pha.",
+    "Bổ đôi chanh dây, nạo ruột cho vào bình lắc. Giữ lại một nửa vỏ còn ruột để trang trí.",
+    "Thêm vodka, rượu mùi chanh dây, nước cốt chanh và syrup vani vào bình.",
+    "Thêm đá đến khoảng 2/3 bình, đậy chặt và lắc thật mạnh khoảng 15 giây.",
+    "Đổ bỏ đá trong ly, lọc rượu qua thêm một lưới lọc nhỏ để giữ lại hạt.",
+    "Thả nửa quả chanh dây nổi trên mặt ly. Nếu có, rót vang nổ vào một ly nhỏ đặt bên cạnh."
+  ],
+  "meo": [
+    "**Chọn chanh dây tím, vỏ hơi nhăn.** Quả chín kỹ thơm và ngọt hơn quả vỏ căng bóng.",
+    "**Tự làm syrup vani:** đun 100 g đường với 100 ml nước đến khi tan, tắt bếp, thêm nửa thìa cà phê tinh chất vani. Để nguội, bảo quản lạnh khoảng hai tuần.",
+    "**Lắc thật mạnh** để ruột chanh dây tách nước và mặt ly có lớp bọt mịn.",
+    "**Uống vang nổ thế nào?** Tùy bạn: nhấp xen kẽ để làm sạch vị, hoặc rót thẳng vào ly cocktail."
+  ],
+  "bien_tau": [
+    {"ten": "Martini chanh dây không rượu mùi", "mo_ta": "Bỏ rượu mùi chanh dây, tăng cốt chanh dây lên 45 ml và syrup vani lên 20 ml. Nguyên liệu dễ tìm, vị vẫn rất thơm."},
+    {"ten": "Martini chanh dây mật ong", "mo_ta": "Thay syrup vani bằng 15 ml mật ong pha loãng với 5 ml nước ấm. Ngọt dịu, hợp với chanh dây Đà Lạt."}
+  ],
+  "nguon_goc": "Ly cocktail này do bartender Douglas Ankrah sáng tạo ở London năm 2002, với tên gốc gây chú ý là Pornstar Martini. Vì tên gốc khá nhạy cảm, nhiều quầy bar và nhà hàng gọi nó là Passion Fruit Martini. Đến cuối thập niên 2010, đây đã là một trong những cocktail được gọi nhiều nhất ở Anh. Việt Nam trồng nhiều chanh dây ở Lâm Đồng và Tây Nguyên, nên nguyên liệu chính rất dễ mua.",
+  "faq": [
+    {"hoi": "Không có vodka vani thì sao?", "dap": "Dùng vodka thường và syrup vani như công thức trên. Mùi vani từ syrup đã đủ thơm."},
+    {"hoi": "Có cần lọc bỏ hạt chanh dây không?", "dap": "Nên lọc để ly rượu mịn. Nửa quả chanh dây thả trên mặt ly đã đủ đẹp và có hạt để trang trí."},
+    {"hoi": "Martini chanh dây có mạnh không?", "dap": "Khá mạnh dù vị chua ngọt dễ uống: một ly có 45 ml vodka, chưa tính ly vang nổ. Hãy uống chậm."}
+  ],
+  "tu_khoa": ["cocktail chanh dây", "passion fruit martini", "cách pha cocktail chanh dây", "martini chanh dây"],
+  "ngay_dang": "2026-12-02",
+  "ngay_cap_nhat": "2026-12-02"
+}

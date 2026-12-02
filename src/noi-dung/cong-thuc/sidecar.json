@@ -1,0 +1,51 @@
+{
+  "slug": "sidecar",
+  "anh": "sidecar.jpg",
+  "thu_tu": 26,
+  "ten": "Sidecar",
+  "tieu_de_seo": "Cách pha Sidecar chuẩn: cognac, rượu mùi cam và chanh vàng | Saigon Shake & Stir",
+  "ten_phu": "Cognac, rượu mùi cam và chanh vàng, viền đường lấp lánh",
+  "mo_ta": "Công thức Sidecar chuẩn: 50 ml cognac hoặc brandy, 20 ml Cointreau, 20 ml nước cốt chanh vàng, lắc với đá, lọc vào ly coupe có viền đường. Kèm mẹo chỉnh độ chua ngọt và chọn brandy.",
+  "tom_tat": "Sidecar gồm **50 ml cognac (hoặc brandy), 20 ml Cointreau và 20 ml nước cốt chanh vàng**, lắc mạnh với đá rồi lọc vào ly coupe lạnh, có thể làm viền đường. Vị ấm của cognac, thơm cam và chua thanh.",
+  "ly": "coupe",
+  "kieu": "lac",
+  "cach_pha": "Lắc (shake)",
+  "do_kho": "Trung bình",
+  "thoi_gian_phut": 5,
+  "ruou_nen": "Brandy",
+  "nguyen_lieu": [
+    {"luong": "50 ml", "ten": "cognac hoặc brandy"},
+    {"luong": "20 ml", "ten": "Cointreau hoặc triple sec"},
+    {"luong": "20 ml", "ten": "nước cốt chanh vàng vắt tươi"},
+    {"luong": "1 đĩa nhỏ", "ten": "đường cát trắng để làm viền ly, không bắt buộc"},
+    {"luong": "1 miếng", "ten": "vỏ cam để trang trí"},
+    {"luong": "Đầy bình", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Làm viền đường (nếu muốn): chà miếng chanh quanh nửa miệng ly coupe, lăn mép ngoài qua đĩa đường, rồi để ly vào ngăn đá cho lạnh.",
+    "Cho cognac, Cointreau và nước cốt chanh vàng vào bình lắc.",
+    "Thêm đá đến khoảng 2/3 bình, đậy chặt và lắc mạnh khoảng 10–15 giây.",
+    "Lọc rượu vào ly coupe qua thêm một lưới lọc nhỏ.",
+    "Bóp tinh dầu vỏ cam lên mặt ly rồi cài vỏ lên miệng ly."
+  ],
+  "meo": [
+    "**Chỉ đường bám mép ngoài ly.** Đường rơi vào trong sẽ làm ly rượu ngọt hơn dự định.",
+    "**Viền nửa ly** để người uống tự chọn nhấp chỗ có đường hay không.",
+    "**Brandy giá vừa phải là đủ.** Cognac loại VS hoặc brandy tốt đều ngon; không cần loại đắt tiền vì sẽ pha với chanh và rượu mùi.",
+    "**Thấy chua quá?** Thêm 5 ml syrup đường. Thấy ngọt quá thì tăng thêm 5 ml chanh vàng."
+  ],
+  "bien_tau": [
+    {"ten": "Sidecar tỉ lệ đều", "mo_ta": "Pha theo tỉ lệ 1:1:1, mỗi thứ 30 ml, như nhiều sách cổ. Vị ngọt và chua rõ hơn, ít mùi cognac hơn."},
+    {"ten": "Between the Sheets", "mo_ta": "Chia đôi phần cognac thành 25 ml cognac và 25 ml rum trắng, giữ nguyên Cointreau và chanh. Nhẹ và thơm hơn."},
+    {"ten": "Sidecar rượu nếp", "mo_ta": "Thay một nửa cognac bằng rượu nếp cái hoa vàng, thêm 5 ml syrup. Thơm mùi nếp rất Việt Nam."}
+  ],
+  "nguon_goc": "Sidecar xuất hiện khoảng cuối Thế chiến I, nhưng không rõ ra đời ở Paris hay London. Hai cuốn sách pha chế năm 1922 đã in công thức này, một trong số đó của Harry MacElhone, chủ Harry's New York Bar ở Paris. Câu chuyện về một sĩ quan hay đi xe mô tô có thùng bên cạnh (sidecar) đến quán thường được kể kèm, nhưng chưa được kiểm chứng.",
+  "faq": [
+    {"hoi": "Cognac và brandy khác nhau thế nào?", "dap": "Brandy là rượu chưng cất từ rượu vang hoặc nước trái cây lên men. Cognac là brandy làm từ nho ở vùng Cognac của Pháp, theo quy định riêng. Mọi cognac đều là brandy, nhưng không phải brandy nào cũng là cognac."},
+    {"hoi": "Không có Cointreau thì sao?", "dap": "Dùng triple sec hoặc rượu mùi cam khác với cùng lượng. Nếu triple sec ngọt hơn, tăng chút nước cốt chanh."},
+    {"hoi": "Sidecar có mạnh không?", "dap": "Khá mạnh. Một ly có 50 ml cognac và 20 ml rượu mùi cam. Hãy nhâm nhi chậm."}
+  ],
+  "tu_khoa": ["cách pha sidecar", "công thức sidecar", "cocktail cognac", "cocktail brandy"],
+  "ngay_dang": "2026-12-02",
+  "ngay_cap_nhat": "2026-12-02"
+}

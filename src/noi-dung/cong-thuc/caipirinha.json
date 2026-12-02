@@ -1,0 +1,49 @@
+{
+  "slug": "caipirinha",
+  "anh": "caipirinha.jpg",
+  "thu_tu": 22,
+  "ten": "Caipirinha",
+  "tieu_de_seo": "Cách pha Caipirinha: cocktail quốc gia Brazil với chanh dầm và cachaça | Saigon Shake & Stir",
+  "ten_phu": "Cachaça, chanh dầm và đường, cocktail quốc gia của Brazil",
+  "mo_ta": "Công thức Caipirinha chuẩn: 60 ml cachaça, nửa quả chanh cắt miếng, 2–4 thìa cà phê đường, dầm ngay trong ly rồi thêm đá. Kèm mẹo dầm chanh không đắng và cách thay cachaça bằng rum hoặc vodka.",
+  "tom_tat": "Caipirinha gồm **60 ml cachaça, nửa quả chanh xanh cắt 4 miếng và 2–4 thìa cà phê đường**. Dầm chanh với đường ngay trong ly rocks, cho đầy đá rồi rót cachaça và khuấy đều. Vị chua ngọt, thơm tinh dầu vỏ chanh và hơi nồng mùi mía.",
+  "ly": "rocks",
+  "kieu": "dam",
+  "cach_pha": "Dầm, pha trực tiếp trong ly",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Cachaça",
+  "nguyen_lieu": [
+    {"luong": "60 ml", "ten": "cachaça (rượu mía Brazil)"},
+    {"luong": "1/2 quả", "ten": "chanh xanh, bỏ lõi trắng ở giữa, cắt 4 miếng"},
+    {"luong": "2–4 thìa cà phê", "ten": "đường cát trắng hạt nhỏ (khoảng 10–20 g)"},
+    {"luong": "Đầy ly", "ten": "đá viên nhỏ hoặc đá đập vụn"}
+  ],
+  "cac_buoc": [
+    "Cắt bỏ phần lõi trắng ở giữa nửa quả chanh, rồi cắt thành 4 miếng.",
+    "Cho chanh và đường vào ly rocks.",
+    "Dầm chắc tay để ép nước chanh ra và làm tan đường, khoảng 5–6 lần ấn.",
+    "Cho đá đầy ly, rót cachaça vào.",
+    "Khuấy đều từ đáy lên để đường và nước chanh hòa với rượu. Không cần trang trí thêm."
+  ],
+  "meo": [
+    "**Bỏ lõi trắng của chanh.** Phần lõi và màng trắng là thứ làm ly rượu đắng nhất.",
+    "**Dầm ép, đừng giã nát.** Ấn chắc để chanh ra nước và tinh dầu vỏ, nhưng đừng nghiền vỏ thành bã. Đọc thêm cách dầm ở công thức [Mojito](/cong-thuc/mojito/).",
+    "**Chanh không hạt** (loại quả to, vỏ mỏng bán ở siêu thị) nhiều nước và ít đắng, rất hợp với Caipirinha.",
+    "**Bắt đầu với 2 thìa đường** rồi nếm và thêm dần. Công thức truyền thống khá ngọt."
+  ],
+  "bien_tau": [
+    {"ten": "Caipiroska", "mo_ta": "Thay cachaça bằng vodka. Vị sạch và trung tính hơn, dễ mua nguyên liệu ở Việt Nam."},
+    {"ten": "Caipirissima", "mo_ta": "Thay cachaça bằng rum trắng. Gần với vị gốc vì cả hai đều làm từ mía."},
+    {"ten": "Caipirinha chanh dây", "mo_ta": "Thêm ruột của một quả chanh dây vào ly khi dầm, giảm đường một chút. Thơm và chua hơn."}
+  ],
+  "nguon_goc": "Caipirinha ra đời ở vùng nông thôn bang São Paulo, Brazil, có lẽ vào đầu thế kỷ 20. Tên gọi xuất phát từ \"caipira\", chỉ người dân quê. Một câu chuyện phổ biến kể rằng ban đầu đây là bài thuốc pha chanh, tỏi và mật ong với cachaça trong đợt dịch cúm năm 1918, nhưng chưa có bằng chứng chắc chắn. Ngày nay Caipirinha được xem là cocktail quốc gia của Brazil.",
+  "faq": [
+    {"hoi": "Cachaça khác rum thế nào?", "dap": "Cachaça làm từ nước mía tươi lên men, còn đa số rum làm từ mật rỉ đường. Vì vậy cachaça có mùi mía tươi, hơi cỏ và nồng hơn rum."},
+    {"hoi": "Mua cachaça ở đâu?", "dap": "Cachaça có ở một số cửa hàng rượu nhập khẩu nhưng không phổ biến. Nếu không tìm được, pha bằng rum trắng (Caipirissima) hoặc vodka (Caipiroska)."},
+    {"hoi": "Caipirinha có mạnh không?", "dap": "Mạnh. Một ly có 60 ml cachaça, chỉ pha với nước chanh, đường và đá tan. Hãy uống chậm."}
+  ],
+  "tu_khoa": ["cách pha caipirinha", "công thức caipirinha", "cocktail brazil", "cocktail chanh dầm"],
+  "ngay_dang": "2026-12-02",
+  "ngay_cap_nhat": "2026-12-02"
+}

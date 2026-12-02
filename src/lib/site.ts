@@ -27,6 +27,7 @@ export const TEN_LY = {
   coupe: 'Coupe (ly chân cao)',
   vang: 'Ly vang (chân cao, miệng rộng)',
   martini: 'Ly martini (miệng chữ V)',
+  flute: 'Ly flute (ly sâm panh cao)',
 } as const;
 
 /** Các kênh mạng xã hội đã điền link trong cau-hinh.json, dạng [link, tên kênh]. */
