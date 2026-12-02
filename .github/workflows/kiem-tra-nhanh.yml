@@ -1,0 +1,25 @@
+# Kiểm tra các nhánh khác main: build và soát lỗi y như khi đăng web, nhưng KHÔNG đăng.
+# Dùng để thử tính năng mới trước khi chủ dự án duyệt gộp vào main.
+name: Kiem tra nhanh
+
+on:
+  push:
+    branches-ignore: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  kiem-tra:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run kiem-tra:nguon
+      - run: npm run build
+      - run: npm run kiem-tra:dist
