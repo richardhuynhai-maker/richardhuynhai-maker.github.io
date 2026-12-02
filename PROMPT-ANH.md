@@ -35,6 +35,12 @@ Photorealistic editorial cocktail photograph, landscape 3:2. One single drink ce
 - **martini-chanh-day**: A coupe glass with a golden-yellow passion fruit cocktail topped with fine froth, half a purple passion fruit floating on top, a small shot glass of sparkling wine beside it.
 - **french-75**: A tall champagne flute with a pale golden sparkling drink with fine rising bubbles, a long thin spiral of lemon peel inside the glass.
 - **sidecar**: A chilled coupe glass served straight up with no ice in the glass, a fine sugar-crusted rim, a clear amber-orange drink, a thin orange peel twist resting on the rim.
+- **virgin-mojito**: A tall highball glass filled with ice, clear sparkling drink with muddled fresh mint leaves and two thin lime wheels pressed against the inside of the glass, a generous fresh mint sprig on top.
+- **mocktail-chanh-day**: A tall highball glass filled with ice, bright golden-yellow sparkling passion fruit drink with a few dark passion fruit seeds visible, half a purple passion fruit and a few mint leaves on top.
+- **mocktail-dua-hau-bac-ha**: A stemmed wine glass filled with ice, vivid watermelon-pink drink, a small triangular watermelon wedge with green rind on the rim and a fresh mint sprig.
+- **sex-on-the-beach**: A tall highball glass filled with ice, drink with an orange-to-deep-red sunset gradient, half an orange slice on the rim.
+- **mimosa**: A tall champagne flute with a bright orange, lightly sparkling orange juice drink with fine bubbles, a thin orange peel twist on the rim, no ice in the glass.
+- **white-russian**: A heavy rocks glass with large ice cubes, dark coffee-brown drink with a layer of white cream floating on top and slowly swirling into the coffee color.
 
 Mẹo: mỗi ảnh nên tạo trong một cuộc trò chuyện mới. Tạo nhiều ảnh trong cùng một cuộc trò chuyện, ChatGPT có thể ngừng trả lời.
 

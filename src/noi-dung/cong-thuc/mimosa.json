@@ -1,0 +1,52 @@
+{
+  "slug": "mimosa",
+  "anh": "mimosa.jpg",
+  "thu_tu": 31,
+  "ten": "Mimosa",
+  "tieu_de_seo": "Cách pha Mimosa: nước cam và vang nổ cho bữa sáng cuối tuần | Saigon Shake & Stir",
+  "ten_phu": "Nước cam tươi và vang nổ, ly cocktail hai nguyên liệu cho bữa sáng cuối tuần",
+  "mo_ta": "Công thức Mimosa theo IBA: 75 ml nước cam vắt tươi và 75 ml prosecco, rót vào ly flute rồi khuấy thật nhẹ. Kèm mẹo chọn vang nổ và cách pha cả bình cho tiệc.",
+  "tom_tat": "Mimosa chỉ cần **75 ml nước cam vắt tươi và 75 ml vang nổ (prosecco)**, tỉ lệ 1:1. Rót nước cam vào ly flute trước, rồi rót vang nổ thật chậm và khuấy rất nhẹ. Vị tươi, chua ngọt, độ cồn thấp, hợp với bữa sáng muộn cuối tuần.",
+  "ly": "flute",
+  "kieu": "rot",
+  "cach_pha": "Rót thẳng vào ly (build)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 2,
+  "ruou_nen": "Vang nổ",
+  "nguyen_lieu": [
+    {"luong": "75 ml", "ten": "nước cam vắt tươi, đã lọc tép, để lạnh"},
+    {"luong": "75 ml", "ten": "vang nổ để lạnh (prosecco, cava hoặc champagne)"},
+    {"luong": "1 dải", "ten": "vỏ cam để trang trí, không bắt buộc"}
+  ],
+  "cac_buoc": [
+    "Để cả nước cam và chai vang nổ trong tủ lạnh ít nhất 2 giờ. Mimosa không dùng đá.",
+    "Rót nước cam vào ly flute.",
+    "Nghiêng ly, rót vang nổ thật chậm cho bọt không trào.",
+    "Khuấy rất nhẹ một vòng bằng thìa dài.",
+    "Nếu thích, xoắn dải vỏ cam trên mặt ly rồi thả vào."
+  ],
+  "meo": [
+    "**Lọc bỏ tép cam.** Tép làm vang nổ sủi trào và mất ga nhanh.",
+    "**Không cần champagne đắt tiền.** Prosecco hoặc cava khô là đủ ngon; nước cam đã che bớt khác biệt giữa các loại vang.",
+    "**Pha cho tiệc:** xếp ly flute, rót nước cam sẵn, chỉ rót vang nổ khi khách đến để giữ ga.",
+    "**Muốn nhẹ hơn:** tăng nước cam lên 100 ml, giảm vang nổ còn 50 ml."
+  ],
+  "bien_tau": [
+    {"ten": "Mimosa cam sành", "mo_ta": "Dùng nước cam sành vắt tươi. Cam sành chua hơn cam nhập, nên nếm trước và thêm 5 ml syrup đường nếu cần."},
+    {"ten": "Mimosa bưởi", "mo_ta": "Thay nước cam bằng nước bưởi hồng vắt tươi. Vị hơi đắng nhẹ, rất thanh."},
+    {"ten": "Mimosa không cồn", "mo_ta": "Thay vang nổ bằng nước có ga hoặc vang nổ không cồn."}
+  ],
+  "nguon_goc": "Mimosa thường được cho là ra đời ở Paris vào giữa thập niên 1920, và mang tên loài hoa mimosa có màu vàng giống màu ly rượu. IBA ghi chú rằng ly này còn được gọi là Buck's Fizz, tên của một ly tương tự xuất hiện ở London cùng thời kỳ.",
+  "so_voi_iba": "Giống công thức IBA: 75 ml nước cam vắt tươi và 75 ml prosecco, rót nước cam vào ly flute trước rồi rót vang nổ, khuấy nhẹ. Vỏ cam trang trí là tùy chọn, giống IBA.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Mimosa", "url": "https://iba-world.com/iba-cocktail/mimosa/"}
+  ],
+  "faq": [
+    {"hoi": "Mimosa có cần đá không?", "dap": "Không. Đá làm loãng và làm vang nổ mất ga. Hãy để nước cam và vang nổ thật lạnh trước khi pha."},
+    {"hoi": "Tỉ lệ nước cam và vang nổ là bao nhiêu?", "dap": "IBA dùng tỉ lệ 1:1, mỗi thứ 75 ml. Bạn có thể tăng nước cam nếu muốn nhẹ hơn."},
+    {"hoi": "Mimosa có mạnh không?", "dap": "Nhẹ. Một ly chỉ có khoảng 75 ml vang nổ, tức chừng nửa ly vang. Tuy vậy đây vẫn là đồ uống có cồn."}
+  ],
+  "tu_khoa": ["mimosa", "cách pha mimosa", "cocktail nước cam", "cocktail vang nổ"],
+  "ngay_dang": "2026-12-02",
+  "ngay_cap_nhat": "2026-12-02"
+}

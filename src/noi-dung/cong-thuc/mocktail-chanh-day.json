@@ -1,0 +1,54 @@
+{
+  "slug": "mocktail-chanh-day",
+  "anh": "mocktail-chanh-day.jpg",
+  "thu_tu": 28,
+  "ten": "Mocktail chanh dây",
+  "tieu_de_seo": "Cách pha mocktail chanh dây soda không cồn tại nhà | Saigon Shake & Stir",
+  "ten_phu": "Chanh dây tươi, chút chanh xanh và soda, chua ngọt kiểu nhiệt đới",
+  "mo_ta": "Công thức mocktail chanh dây không cồn: ruột 2 quả chanh dây, 10 ml nước cốt chanh, 20 ml syrup đường, lắc với đá rồi thêm soda. Kèm mẹo chọn chanh dây và biến tấu với sả.",
+  "tom_tat": "Mocktail chanh dây gồm **ruột 2 quả chanh dây (khoảng 40 ml), 10 ml nước cốt chanh xanh, 20 ml syrup đường và khoảng 120 ml soda**. Lắc chanh dây, chanh và syrup với đá, lọc vào ly cao đầy đá, rồi rót soda lên trên. Không cồn, chua ngọt, thơm mùi trái cây nhiệt đới.",
+  "khong_con": true,
+  "ly": "highball",
+  "kieu": "lac",
+  "cach_pha": "Lắc (shake), thêm soda",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Không cồn",
+  "nguyen_lieu": [
+    {"luong": "Khoảng 40 ml", "ten": "ruột chanh dây (khoảng 2 quả)"},
+    {"luong": "10 ml", "ten": "nước cốt chanh xanh vắt tươi"},
+    {"luong": "20 ml", "ten": "syrup đường, hoặc mật ong pha loãng (xem mẹo)"},
+    {"luong": "Khoảng 120 ml", "ten": "soda không đường để lạnh"},
+    {"luong": "1/2 quả", "ten": "chanh dây và vài lá bạc hà để trang trí"},
+    {"luong": "Đầy ly", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Cho đá đầy ly highball.",
+    "Cho ruột chanh dây, nước cốt chanh và syrup vào bình lắc, thêm đá.",
+    "Lắc mạnh khoảng 10 giây để ruột chanh dây tách nước.",
+    "Lọc qua rây nhỏ vào ly đầy đá. Muốn có hạt cho đẹp thì để lại vài muỗng ruột.",
+    "Rót soda lên trên cho gần đầy ly, khuấy nhẹ một vòng.",
+    "Thả nửa quả chanh dây lên mặt ly, thêm vài lá bạc hà."
+  ],
+  "meo": [
+    "**Chọn chanh dây tím, vỏ hơi nhăn.** Quả chín kỹ thơm và ngọt hơn quả vỏ căng bóng.",
+    "**Mật ong pha loãng:** trộn 2 phần mật ong với 1 phần nước ấm cho dễ tan khi lắc lạnh. Mật ong hợp với vị chua của chanh dây.",
+    "**Không có bình lắc** thì dùng hũ thủy tinh có nắp vặn chặt.",
+    "**Tự làm syrup đường:** xem [cách làm syrup đường tại nhà](/kien-thuc/cach-lam-syrup-duong/)."
+  ],
+  "bien_tau": [
+    {"ten": "Chanh dây sả", "mo_ta": "Đập dập 1 khúc sả dài khoảng 5 cm, cho vào bình lắc cùng chanh dây. Thơm kiểu Việt Nam, rất hợp ngày nóng."},
+    {"ten": "Chanh dây trà", "mo_ta": "Thay soda bằng 120 ml trà xanh hoặc trà nhài pha loãng, để nguội. Không ga, vị thanh hơn."},
+    {"ten": "Bản có cồn", "mo_ta": "Thêm 45 ml vodka vào bình lắc. Muốn kiểu cocktail hơn thì xem [Martini chanh dây](/cong-thuc/martini-chanh-day/)."}
+  ],
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên kiểu nước chanh dây pha soda rất quen thuộc ở các quán nước Việt Nam. Chanh dây được trồng nhiều ở Lâm Đồng và Tây Nguyên nên quanh năm đều dễ mua.",
+  "so_voi_iba": "Đồ uống không cồn này không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir.",
+  "faq": [
+    {"hoi": "Có cần lọc hạt chanh dây không?", "dap": "Không bắt buộc. Lọc thì nước mịn hơn; để lại ít hạt thì ly trông đẹp và có độ giòn khi uống."},
+    {"hoi": "Dùng chanh dây đông lạnh được không?", "dap": "Được. Rã đông trong ngăn mát rồi dùng như chanh dây tươi. Nên nếm trước vì độ chua có thể khác."},
+    {"hoi": "Pha sẵn trước được không?", "dap": "Pha trước phần chanh dây, chanh và syrup rồi để tủ lạnh, nên dùng trong ngày. Chỉ rót soda khi uống để giữ ga."}
+  ],
+  "tu_khoa": ["mocktail chanh dây", "chanh dây soda", "cách pha chanh dây soda", "đồ uống không cồn"],
+  "ngay_dang": "2026-12-02",
+  "ngay_cap_nhat": "2026-12-02"
+}

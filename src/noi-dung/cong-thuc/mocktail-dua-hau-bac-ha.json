@@ -1,0 +1,55 @@
+{
+  "slug": "mocktail-dua-hau-bac-ha",
+  "anh": "mocktail-dua-hau-bac-ha.jpg",
+  "thu_tu": 29,
+  "ten": "Mocktail dưa hấu bạc hà",
+  "tieu_de_seo": "Cách pha mocktail dưa hấu bạc hà giải nhiệt, không cồn | Saigon Shake & Stir",
+  "ten_phu": "Nước dưa hấu tươi, chanh và bạc hà, giải nhiệt ngày nắng",
+  "mo_ta": "Công thức mocktail dưa hấu bạc hà không cồn: 120 ml nước dưa hấu tươi, 15 ml nước cốt chanh, 10 ml syrup đường, vài lá bạc hà, lắc với đá. Kèm mẹo làm đá dưa hấu để ly không bị nhạt.",
+  "tom_tat": "Mocktail dưa hấu bạc hà gồm **120 ml nước dưa hấu tươi (khoảng 200 g dưa), 15 ml nước cốt chanh xanh, 10 ml syrup đường và 6 lá bạc hà**. Dầm nhẹ bạc hà, lắc cùng dưa hấu, chanh và syrup với đá, rồi lọc vào ly vang đầy đá. Thêm chút soda nếu thích có ga.",
+  "khong_con": true,
+  "ly": "vang",
+  "kieu": "lac",
+  "cach_pha": "Lắc (shake)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 6,
+  "ruou_nen": "Không cồn",
+  "nguyen_lieu": [
+    {"luong": "120 ml", "ten": "nước dưa hấu tươi, xay rồi lọc (khoảng 200 g dưa bỏ hạt)"},
+    {"luong": "15 ml", "ten": "nước cốt chanh xanh vắt tươi"},
+    {"luong": "10 ml", "ten": "syrup đường, tùy độ ngọt của dưa"},
+    {"luong": "6 lá", "ten": "bạc hà (húng lủi), thêm 1 nhánh để trang trí"},
+    {"luong": "Khoảng 60 ml", "ten": "soda không đường, không bắt buộc"},
+    {"luong": "1 miếng", "ten": "dưa hấu nhỏ để trang trí"},
+    {"luong": "Đầy bình", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Xay dưa hấu đã bỏ hạt, lọc qua rây để lấy nước trong.",
+    "Cho lá bạc hà vào bình lắc, dầm nhẹ 2–3 lần cho dậy mùi.",
+    "Thêm nước dưa hấu, nước cốt chanh, syrup và đá vào bình. Lắc mạnh khoảng 10 giây.",
+    "Lọc vào ly vang đầy đá.",
+    "Nếu thích có ga, rót thêm soda lên trên.",
+    "Cài miếng dưa hấu lên miệng ly, thêm nhánh bạc hà."
+  ],
+  "meo": [
+    "**Nếm dưa trước khi cho syrup.** Dưa ngọt đậm thì có thể bỏ syrup hoàn toàn.",
+    "**Xay ngay trước khi pha.** Nước dưa hấu để lâu sẽ tách lớp và nhạt màu.",
+    "**Làm đá dưa hấu:** đổ nước dưa hấu vào khay đá, để đông rồi dùng thay đá thường. Ly sẽ không bị nhạt khi đá tan.",
+    "**Tự làm syrup đường:** xem [cách làm syrup đường tại nhà](/kien-thuc/cach-lam-syrup-duong/)."
+  ],
+  "bien_tau": [
+    {"ten": "Dưa hấu gừng", "mo_ta": "Dầm thêm 2 lát gừng tươi mỏng cùng bạc hà. Ấm và cay nhẹ."},
+    {"ten": "Dưa hấu ruột vàng", "mo_ta": "Dùng dưa hấu ruột vàng, giữ nguyên công thức. Ly có màu vàng nhạt, vị tương tự."},
+    {"ten": "Bản có cồn", "mo_ta": "Thêm 40 ml vodka hoặc gin vào bình lắc trước khi lắc."}
+  ],
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir. Dưa hấu bán quanh năm ở Việt Nam, rẻ và nhiều nước, rất hợp để làm đồ uống không cồn cho những ngày nắng ở Sài Gòn.",
+  "so_voi_iba": "Đồ uống không cồn này không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir.",
+  "faq": [
+    {"hoi": "Có cần lọc nước dưa hấu không?", "dap": "Nên lọc để nước trong và mịn. Không lọc vẫn uống được, nhưng xác dưa sẽ nổi thành lớp trên mặt ly."},
+    {"hoi": "Không có máy xay thì làm sao?", "dap": "Dầm dưa hấu trong bình lắc bằng chày dầm hoặc muỗng, rồi lắc và lọc như bình thường."},
+    {"hoi": "Pha sẵn được bao lâu?", "dap": "Nước dưa hấu tươi nên uống trong ngày, để trong tủ lạnh và lắc lại trước khi pha."}
+  ],
+  "tu_khoa": ["mocktail dưa hấu", "nước dưa hấu bạc hà", "đồ uống giải nhiệt", "mocktail dễ làm"],
+  "ngay_dang": "2026-12-02",
+  "ngay_cap_nhat": "2026-12-02"
+}

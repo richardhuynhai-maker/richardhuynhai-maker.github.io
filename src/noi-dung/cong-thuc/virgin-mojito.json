@@ -1,0 +1,56 @@
+{
+  "slug": "virgin-mojito",
+  "anh": "virgin-mojito.jpg",
+  "thu_tu": 27,
+  "ten": "Virgin Mojito",
+  "tieu_de_seo": "Cách pha Virgin Mojito (Mojito không cồn) mát lạnh tại nhà | Saigon Shake & Stir",
+  "ten_phu": "Mojito không cồn: chanh, bạc hà và soda, ai cũng uống được",
+  "mo_ta": "Công thức Virgin Mojito không cồn: 30 ml nước cốt chanh, 20 ml syrup đường, 8–10 lá bạc hà, soda và nhiều đá. Pha trong 3 phút, hợp với người không uống rượu, người phải lái xe và trẻ em.",
+  "tom_tat": "Virgin Mojito gồm **30 ml nước cốt chanh tươi, 20 ml syrup đường, 8–10 lá bạc hà (húng lủi) và khoảng 150 ml soda**, dầm nhẹ rồi pha thẳng trong ly highball đầy đá. Đây là Mojito bỏ rum, tăng chanh và syrup một chút để vị vẫn đậm đà.",
+  "khong_con": true,
+  "ly": "highball",
+  "kieu": "dam",
+  "cach_pha": "Dầm, pha trực tiếp trong ly",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 3,
+  "ruou_nen": "Không cồn",
+  "nguyen_lieu": [
+    {"luong": "30 ml", "ten": "nước cốt chanh xanh vắt tươi"},
+    {"luong": "20 ml", "ten": "syrup đường, hoặc 3 thìa cà phê đường trắng"},
+    {"luong": "8–10 lá", "ten": "bạc hà (húng lủi), thêm 1 nhánh để trang trí"},
+    {"luong": "Khoảng 150 ml", "ten": "soda không đường để lạnh"},
+    {"luong": "2 lát", "ten": "chanh xanh"},
+    {"luong": "Đầy ly", "ten": "đá viên hoặc đá bào"}
+  ],
+  "cac_buoc": [
+    "Cho lá bạc hà, syrup đường và nước cốt chanh vào đáy ly highball.",
+    "Dầm nhẹ 3–4 lần cho lá dậy mùi. **Không giã nát lá**, vì gân lá bị dập sẽ làm nước đắng.",
+    "Cho đá gần đầy ly và thả thêm 2 lát chanh.",
+    "Rót soda cho đầy ly, dùng thìa dài khuấy nhẹ từ đáy lên.",
+    "Cắm một nhánh bạc hà lên trên. Vỗ nhẹ nhánh bạc hà vào lòng bàn tay trước để mùi thơm dậy lên."
+  ],
+  "meo": [
+    "**Tăng chanh và syrup so với Mojito có rượu.** Bỏ rum thì ly nước dễ bị nhạt, nên công thức này dùng 30 ml chanh và 20 ml syrup.",
+    "**Thay soda bằng nước tonic** nếu thích vị hơi đắng, uống giống cocktail hơn.",
+    "**Pha cả bình cho tiệc:** dầm bạc hà, chanh và syrup trong bình, cho đá, rồi chỉ rót soda ngay trước khi uống để giữ ga.",
+    "**Tự làm syrup đường:** xem [cách làm syrup đường tại nhà](/kien-thuc/cach-lam-syrup-duong/)."
+  ],
+  "bien_tau": [
+    {"ten": "Virgin Mojito chanh dây", "mo_ta": "Dầm thêm ruột 1 quả chanh dây cùng bạc hà, giảm syrup còn 15 ml."},
+    {"ten": "Virgin Mojito dưa hấu", "mo_ta": "Dầm thêm 4–5 miếng dưa hấu bỏ hạt cùng bạc hà. Màu hồng đẹp, vị ngọt dịu."},
+    {"ten": "Mojito có cồn", "mo_ta": "Thêm 45 ml rum trắng, giảm chanh về 20 ml và syrup về 15 ml. Xem [công thức Mojito](/cong-thuc/mojito/)."}
+  ],
+  "nguon_goc": "Virgin Mojito là cách gọi chung cho Mojito bỏ rum. Chữ \"virgin\" trong tiếng Anh được dùng để chỉ phiên bản không cồn của một cocktail, như Virgin Piña Colada hay Virgin Mary. Ly này giữ được vị chanh và bạc hà quen thuộc của [Mojito](/cong-thuc/mojito/) mà ai cũng uống được.",
+  "so_voi_iba": "IBA chỉ có công thức Mojito có rượu: 45 ml rum trắng, 20 ml nước cốt chanh, 2 thìa cà phê đường mía trắng, bạc hà và soda. Virgin Mojito ở đây bỏ rum, tăng chanh và syrup để bù vị.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Mojito", "url": "https://iba-world.com/iba-cocktail/mojito/"}
+  ],
+  "faq": [
+    {"hoi": "Virgin Mojito có cồn không?", "dap": "Không. Công thức chỉ có chanh, đường, bạc hà, soda và đá, nên người phải lái xe và trẻ em đều uống được."},
+    {"hoi": "Không có soda thì dùng gì?", "dap": "Dùng nước khoáng có ga, hoặc nước ngọt có ga vị chanh nếu thích ngọt. Khi dùng nước ngọt thì bỏ bớt syrup đường."},
+    {"hoi": "Virgin Mojito khác Mojito thế nào?", "dap": "Virgin Mojito bỏ 45 ml rum trắng và tăng chút chanh, syrup. Cách pha giống hệt: dầm bạc hà, cho đá, rót soda."}
+  ],
+  "tu_khoa": ["virgin mojito", "mojito không cồn", "cách pha mojito không cồn", "mocktail bạc hà"],
+  "ngay_dang": "2026-12-02",
+  "ngay_cap_nhat": "2026-12-02"
+}
