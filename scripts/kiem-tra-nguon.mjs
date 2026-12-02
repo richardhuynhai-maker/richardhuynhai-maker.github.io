@@ -1,0 +1,216 @@
+// Kiểm tra nội dung trước build; giữ các luật của kiem_tra_cong_thuc.py.
+import { readFileSync } from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { baoKetQua, docHtml, giaiMaEntity, laLienKetNgoai, lietKeTep } from './thu-vien-kiem-tra.mjs';
+
+const goc = fileURLToPath(new URL('../', import.meta.url));
+const loi = [];
+const tenTep = (tep) => path.relative(goc, tep).split(path.sep).join('/');
+const baoLoi = (tep, vanDe) => loi.push(`${tenTep(tep) || 'src'}: ${vanDe}`);
+const doc = (tep) => readFileSync(tep, 'utf8');
+const laDoiTuong = (giaTri) => giaTri !== null && typeof giaTri === 'object' && !Array.isArray(giaTri);
+const dungKieu = (giaTri, kieu) => kieu === 'mảng' ? Array.isArray(giaTri)
+  : kieu === 'đối tượng' ? laDoiTuong(giaTri)
+    : kieu === 'số' ? typeof giaTri === 'number' && Number.isFinite(giaTri)
+      : typeof giaTri === ({ chuỗi: 'string', boolean: 'boolean' })[kieu];
+
+const batBuoc = {
+  ten: 'chuỗi', ten_phu: 'chuỗi', mo_ta: 'chuỗi', tom_tat: 'chuỗi', ly: 'chuỗi', kieu: 'chuỗi',
+  cach_pha: 'chuỗi', do_kho: 'chuỗi', thoi_gian_phut: 'số', ruou_nen: 'chuỗi',
+  nguyen_lieu: 'mảng', cac_buoc: 'mảng', ngay_dang: 'chuỗi', ngay_cap_nhat: 'chuỗi',
+};
+const tuyChon = {
+  slug: 'chuỗi', thu_tu: 'số', tieu_de_seo: 'chuỗi', la_bien_tau: 'boolean', meo: 'mảng',
+  bien_tau: 'mảng', nguon_goc: 'chuỗi', faq: 'mảng', tu_khoa: 'mảng', anh: 'chuỗi',
+  khong_con: 'boolean', so_voi_iba: 'chuỗi', nguon: 'mảng', kiem_chung: 'đối tượng',
+};
+
+function kiemTraTruong(tep, duLieu, canCo, coTheCo = {}, tienTo = '') {
+  if (!laDoiTuong(duLieu)) {
+    baoLoi(tep, `${tienTo || 'gốc JSON'} phải là đối tượng`);
+    return false;
+  }
+  const cacTruong = { ...canCo, ...coTheCo };
+  for (const truong of Object.keys(canCo)) {
+    if (!Object.hasOwn(duLieu, truong)) baoLoi(tep, `thiếu ${tienTo}${truong}`);
+  }
+  for (const [truong, giaTri] of Object.entries(duLieu)) {
+    if (!Object.hasOwn(cacTruong, truong)) baoLoi(tep, `trường lạ ${tienTo}${truong}`);
+    else if (!dungKieu(giaTri, cacTruong[truong])) {
+      baoLoi(tep, `${tienTo}${truong} sai kiểu (cần ${cacTruong[truong]})`);
+    }
+  }
+  return true;
+}
+
+function ngayHopLe(ngay) {
+  // Không để Date tự chuyển 2026-02-30 sang tháng 3.
+  if (typeof ngay !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(ngay) || ngay.startsWith('0000')) return false;
+  const moc = new Date(`${ngay}T00:00:00.000Z`);
+  return !Number.isNaN(moc.getTime()) && moc.toISOString().slice(0, 10) === ngay;
+}
+
+function urlHopLe(url, chiHttps = false) {
+  if (typeof url !== 'string' || (chiHttps && !url.startsWith('https://'))) return false;
+  try { new URL(url); return true; } catch { return false; }
+}
+
+function layChuoi(duLieu) {
+  if (typeof duLieu === 'string') return [duLieu];
+  if (Array.isArray(duLieu)) return duLieu.flatMap(layChuoi);
+  if (laDoiTuong(duLieu)) return Object.values(duLieu).flatMap(layChuoi);
+  return [];
+}
+
+function kiemTraNoiDung(tep, vanBan, trangHienTai, cacTrang) {
+  const lienKet = [];
+  // Các liên kết inline đang dùng bởi fmt() và Markdown; bỏ ảnh ![...](...).
+  for (const khop of vanBan.matchAll(/(?<!!)\[[^\]\r\n]*\]\(\s*(?:<([^>]+)>|([^\s)]+))(?:\s+["'][^\r\n]*?["'])?\s*\)/g)) {
+    lienKet.push(giaiMaEntity(khop[1] ?? khop[2]));
+  }
+  for (const the of docHtml(vanBan)) {
+    if (Object.hasOwn(the.thuocTinh, 'href')) lienKet.push(the.thuocTinh.href);
+  }
+  for (const lien of new Set(lienKet)) {
+    if (!lien.trim() || laLienKetNgoai(lien.trim())) continue;
+    try {
+      let duongDan = decodeURIComponent(new URL(lien, `https://noi-bo.invalid${trangHienTai}`).pathname);
+      duongDan = duongDan.replace(/\/index\.html$/, '/');
+      if (!path.posix.extname(duongDan) && !duongDan.endsWith('/')) duongDan += '/';
+      if (!cacTrang.has(duongDan)) baoLoi(tep, `liên kết nội bộ hỏng: ${lien}`);
+    } catch {
+      baoLoi(tep, `liên kết nội bộ không hợp lệ: ${lien}`);
+    }
+  }
+}
+
+function chay() {
+  const thuMuc = (ten) => path.join(goc, 'src', 'noi-dung', ten);
+  const cacTep = (ten, duoi) => lietKeTep(thuMuc(ten))
+    .filter((tep) => path.dirname(tep) === thuMuc(ten) && tep.endsWith(duoi));
+  const congThuc = cacTep('cong-thuc', '.json');
+  const kienThuc = cacTep('kien-thuc', '.md');
+  const trang = cacTep('trang', '.md');
+  const tepSchema = path.join(goc, 'src/content.config.ts');
+  const tepSite = path.join(goc, 'src/lib/site.ts');
+  const tepLy = path.join(goc, 'src/components/Ly.astro');
+  const schema = doc(tepSchema);
+  const site = doc(tepSite);
+  const hinhLy = doc(tepLy);
+  function layEnum(ten) {
+    const khop = new RegExp(`\\b${ten}:\\s*z\\.enum\\(\\[([^\\]]+)\\]\\)`).exec(schema);
+    if (!khop) throw new Error(`không đọc được enum ${ten} trong src/content.config.ts`);
+    return new Set([...khop[1].matchAll(/['"]([^'"]+)['"]/g)].map((m) => m[1]));
+  }
+  function layNhan(ten) {
+    const khop = new RegExp(`\\b${ten}\\s*=\\s*\\{([^}]+)\\}`).exec(site);
+    if (!khop) throw new Error(`không đọc được ${ten} trong src/lib/site.ts`);
+    return new Set([...khop[1].matchAll(/(\w+)\s*:\s*['"]/g)].map((m) => m[1]));
+  }
+  const kieu = layEnum('kieu');
+  const ly = layEnum('ly');
+  const nhanKieu = layNhan('KIEU');
+  const tenLy = layNhan('TEN_LY');
+  if (kieu.size !== nhanKieu.size || [...kieu].some((ten) => !nhanKieu.has(ten))) {
+    baoLoi(tepSite, `KIEU (${[...nhanKieu].join(', ')}) không khớp enum (${[...kieu].join(', ')})`);
+  }
+  for (const ten of ly) {
+    if (!tenLy.has(ten)) baoLoi(tepSite, `ly ${ten} thiếu tên hiển thị trong TEN_LY`);
+    if (!new RegExp(`ly\\s*===\\s*['"]${ten}['"]`).test(hinhLy)) baoLoi(tepLy, `ly ${ten} thiếu hình vẽ`);
+  }
+
+  const cacTrang = new Set([
+    ...congThuc.map((tep) => `/cong-thuc/${path.basename(tep, '.json')}/`),
+    ...kienThuc.map((tep) => `/kien-thuc/${path.basename(tep, '.md')}/`),
+    ...trang.map((tep) => `/${path.basename(tep, '.md')}/`),
+  ]);
+  // Lấy cả trang tĩnh (như /cong-cu/); route động đã được suy ra từ nội dung ở trên.
+  const thuMucTrang = path.join(goc, 'src/pages');
+  for (const tep of lietKeTep(thuMucTrang)) {
+    const ten = path.relative(thuMucTrang, tep).split(path.sep).join('/');
+    if (ten.includes('[') || !/\.(astro|md|html)$/.test(ten)) continue;
+    const duongDan = ten.replace(/\.(astro|md|html)$/, '').replace(/(^|\/)index$/, '$1');
+    cacTrang.add(duongDan === '404' ? '/404.html' : `/${duongDan.replace(/\/$/, '')}${duongDan ? '/' : ''}`);
+  }
+
+  const homNay = new Date(Date.now() + 7 * 60 * 60 * 1000).toISOString().slice(0, 10);
+  const thuTu = new Map();
+  for (const tep of congThuc) {
+    let duLieu;
+    try { duLieu = JSON.parse(doc(tep)); } catch (loiDoc) {
+      baoLoi(tep, `JSON không hợp lệ: ${loiDoc.message}`);
+      continue;
+    }
+    if (!kiemTraTruong(tep, duLieu, batBuoc, tuyChon)) continue;
+    if (!ly.has(duLieu.ly)) baoLoi(tep, `ly không thuộc enum: ${JSON.stringify(duLieu.ly)}`);
+    if (!kieu.has(duLieu.kieu)) baoLoi(tep, `kieu không thuộc enum: ${JSON.stringify(duLieu.kieu)}`);
+    if (Object.hasOwn(duLieu, 'slug') && duLieu.slug !== path.basename(tep, '.json')) {
+      baoLoi(tep, `slug ${JSON.stringify(duLieu.slug)} khác tên file ${path.basename(tep, '.json')}`);
+    }
+    for (const truong of ['cac_buoc', 'meo', 'tu_khoa']) {
+      if (Array.isArray(duLieu[truong])) duLieu[truong].forEach((muc, i) => {
+        if (typeof muc !== 'string') baoLoi(tep, `${truong}[${i}] phải là chuỗi`);
+      });
+    }
+    for (const [truong, cacKhoa] of Object.entries({
+      nguyen_lieu: { luong: 'chuỗi', ten: 'chuỗi' }, bien_tau: { ten: 'chuỗi', mo_ta: 'chuỗi' },
+      nguon: { ten: 'chuỗi' }, faq: { hoi: 'chuỗi', dap: 'chuỗi' },
+    })) {
+      if (!Array.isArray(duLieu[truong])) continue;
+      duLieu[truong].forEach((muc, i) => {
+        const tienTo = `${truong}[${i}].`;
+        if (!kiemTraTruong(tep, muc, cacKhoa, truong === 'nguon' ? { url: 'chuỗi' } : {}, tienTo)) return;
+        if (truong === 'nguyen_lieu') for (const khoa of ['luong', 'ten']) {
+          if (typeof muc[khoa] === 'string' && !muc[khoa].trim()) baoLoi(tep, `${tienTo}${khoa} không được rỗng`);
+        }
+        if (truong === 'nguon' && Object.hasOwn(muc, 'url') && !urlHopLe(muc.url, true)) {
+          baoLoi(tep, `${tienTo}url phải là URL https:// hợp lệ`);
+        }
+      });
+    }
+    for (const truong of ['ngay_dang', 'ngay_cap_nhat']) {
+      if (!ngayHopLe(duLieu[truong])) baoLoi(tep, `${truong} không phải ngày hợp lệ (YYYY-MM-DD)`);
+    }
+    if (laDoiTuong(duLieu.kiem_chung)) for (const [muc, giaTri] of Object.entries(duLieu.kiem_chung)) {
+      const tienTo = `kiem_chung.${muc}.`;
+      if (!['pha_thu', 'duyet'].includes(muc)) { baoLoi(tep, `trường lạ kiem_chung.${muc}`); continue; }
+      const canCo = muc === 'duyet' ? { ngay: 'chuỗi', ten: 'chuỗi', vai_tro: 'chuỗi' } : { ngay: 'chuỗi' };
+      const coTheCo = muc === 'duyet' ? { url: 'chuỗi' } : { ghi_chu: 'chuỗi' };
+      if (!kiemTraTruong(tep, giaTri, canCo, coTheCo, tienTo)) continue;
+      if (!ngayHopLe(giaTri.ngay)) baoLoi(tep, `${tienTo}ngay không phải ngày hợp lệ (YYYY-MM-DD)`);
+      else if (giaTri.ngay > homNay) baoLoi(tep, `${tienTo}ngay ở tương lai: ${giaTri.ngay} (hôm nay UTC+7: ${homNay})`);
+      if (muc === 'duyet') {
+        for (const khoa of ['ten', 'vai_tro']) {
+          if (typeof giaTri[khoa] === 'string' && giaTri[khoa].trim().length < 2) {
+            baoLoi(tep, `${tienTo}${khoa} cần ít nhất 2 ký tự không tính khoảng trắng hai đầu`);
+          }
+        }
+        if (Object.hasOwn(giaTri, 'url') && !urlHopLe(giaTri.url)) baoLoi(tep, `${tienTo}url không hợp lệ`);
+      }
+    }
+    const soThuTu = Object.hasOwn(duLieu, 'thu_tu') ? duLieu.thu_tu : 99;
+    if (dungKieu(soThuTu, 'số')) {
+      if (!thuTu.has(soThuTu)) thuTu.set(soThuTu, []);
+      thuTu.get(soThuTu).push(tep);
+    }
+    const noiDung = layChuoi(duLieu).join('\n');
+    kiemTraNoiDung(tep, noiDung, `/cong-thuc/${path.basename(tep, '.json')}/`, cacTrang);
+    if ((noiDung.match(/\*\*/g) ?? []).length % 2) baoLoi(tep, 'số dấu ** phải chẵn');
+  }
+  for (const [so, ds] of thuTu) if (ds.length > 1) {
+    for (const tep of ds) baoLoi(tep, `trùng thu_tu ${so}: ${ds.map((t) => path.basename(t)).join(', ')}`);
+  }
+  for (const tep of [...kienThuc, ...trang]) {
+    const noiDung = doc(tep);
+    const duongDan = `${kienThuc.includes(tep) ? '/kien-thuc' : ''}/${path.basename(tep, '.md')}/`;
+    kiemTraNoiDung(tep, noiDung, duongDan, cacTrang);
+    if ((noiDung.match(/\*\*/g) ?? []).length % 2) baoLoi(tep, 'số dấu ** phải chẵn');
+  }
+  baoKetQua(loi, `Đã kiểm tra ${congThuc.length + kienThuc.length + trang.length} file nội dung (${congThuc.length} công thức, ${kienThuc.length + trang.length} Markdown) và enum/nhãn/hình ly: không có lỗi.`);
+}
+
+try { chay(); } catch (loiDoc) {
+  baoLoi(goc, `không hoàn tất kiểm tra nguồn: ${loiDoc.message}`);
+  baoKetQua(loi, '');
+}

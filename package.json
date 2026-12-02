@@ -6,7 +6,9 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "kiem-tra:nguon": "node scripts/kiem-tra-nguon.mjs",
+    "kiem-tra:dist": "node scripts/kiem-tra-dist.mjs dist"
   },
   "dependencies": {
     "astro": "5.18.2"

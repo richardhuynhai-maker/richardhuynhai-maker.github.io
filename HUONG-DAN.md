@@ -73,5 +73,14 @@ Bing quan trọng cho GEO vì ChatGPT tìm kiếm web dựa nhiều vào dữ li
 
 Mẹo: dán link một bài vào ChatGPT và nhờ nó tóm tắt, để kiểm tra trợ lý AI đọc được trang.
 
+## Kiểm tra tự động khi build
+
+Mỗi lần đẩy lên GitHub, trước khi đăng web, GitHub Actions chạy hai bước kiểm tra. Có lỗi thì bản mới **không được đăng**, web vẫn giữ bản cũ; xem lỗi ở tab Actions của repo.
+
+- `npm run kiem-tra:nguon` (trước build): soát file trong `src/noi-dung/`: trường bắt buộc, kiểu dữ liệu, ngày hợp lệ, `kiem_chung` không có ngày ở tương lai, `thu_tu` không trùng, liên kết nội bộ trỏ tới trang có thật, dấu `**` chẵn.
+- `npm run kiem-tra:dist` (sau build): soát từng trang trong `dist/`: đúng 1 thẻ h1, có title, description và canonical, JSON-LD đọc được, ảnh có alt, link và `#mục` nội bộ không hỏng, sitemap khớp với các trang.
+
+Thêm trường mới vào schema công thức (`src/content.config.ts`) thì thêm cả vào danh sách `batBuoc` hoặc `tuyChon` trong `scripts/kiem-tra-nguon.mjs`, nếu không bước kiểm tra sẽ báo "trường lạ".
+
 ## Nguyên tắc nội dung
 Cẩm nang quán bar: chỉ thêm những quán bạn đã tự đến hoặc đã tự kiểm tra thông tin.
