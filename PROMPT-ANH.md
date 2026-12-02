@@ -23,3 +23,11 @@ Photorealistic editorial cocktail photograph, landscape 3:2. One single drink ce
 - **aperol-spritz**: A large stemmed wine glass filled with ice, bright orange sparkling drink with bubbles, an orange slice inside the glass.
 - **cuba-libre**: A tall highball glass with ice, dark cola-brown sparkling drink, a lime wedge on the rim.
 - **cosmopolitan**: A coupe glass with a pale pink-red drink, an orange peel twist on the rim.
+- **dry-martini**: A classic V-shaped martini glass with a crystal-clear, ice-cold drink, a cocktail pick with two green olives inside the glass.
+- **manhattan**: A chilled coupe glass with a clear deep amber-red drink, a single dark red cocktail cherry on a pick in the glass.
+- **tequila-sunrise**: A tall highball glass filled with ice, orange drink with a deep red gradient settling at the bottom like a sunrise, an orange slice and a red cherry on the rim.
+- **blue-lagoon**: A tall highball glass filled with ice, bright clear ocean-blue sparkling drink with bubbles, a thin lime wheel on the rim.
+- **mai-tai**: A double rocks glass packed with crushed ice, amber-gold drink, a lush fresh mint sprig, a pineapple wedge and a spent lime shell as garnish.
+- **lychee-martini-vai**: A V-shaped martini glass with a pale pearl-white, slightly cloudy drink with fine froth on top, one peeled white lychee on a cocktail pick resting across the rim, a few fresh red-skinned lychees out of focus beside the glass.
+
+Mẹo: mỗi ảnh nên tạo trong một cuộc trò chuyện mới. Tạo nhiều ảnh trong cùng một cuộc trò chuyện, ChatGPT có thể ngừng trả lời.

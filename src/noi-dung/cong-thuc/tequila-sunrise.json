@@ -1,0 +1,49 @@
+{
+  "slug": "tequila-sunrise",
+  "anh": "tequila-sunrise.jpg",
+  "thu_tu": 17,
+  "ten": "Tequila Sunrise",
+  "tieu_de_seo": "Cách pha Tequila Sunrise: tequila, nước cam và siro lựu tạo màu bình minh | Saigon Shake & Stir",
+  "ten_phu": "Tequila, nước cam và siro lựu, màu chuyển như bình minh",
+  "mo_ta": "Công thức Tequila Sunrise chuẩn: 45 ml tequila, 90 ml nước cam vắt, 15 ml siro lựu (grenadine), rót thẳng vào ly highball đầy đá để siro lựu chìm xuống tạo màu bình minh. Kèm mẹo rót cho lớp màu đẹp.",
+  "tom_tat": "Tequila Sunrise gồm **45 ml tequila, 90 ml nước cam vắt tươi và 15 ml siro lựu (grenadine)**, rót thẳng vào ly highball đầy đá. Siro lựu rót sau cùng sẽ chìm xuống đáy, tạo dải màu đỏ chuyển sang cam như bình minh. Không khuấy sau khi rót siro lựu.",
+  "ly": "highball",
+  "kieu": "rot",
+  "cach_pha": "Rót thẳng (build), không khuấy",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 3,
+  "ruou_nen": "Tequila",
+  "nguyen_lieu": [
+    {"luong": "45 ml", "ten": "tequila trắng (blanco)"},
+    {"luong": "90 ml", "ten": "nước cam vắt tươi, đã lọc bỏ tép"},
+    {"luong": "15 ml", "ten": "siro lựu (grenadine)"},
+    {"luong": "1 lát", "ten": "cam và 1 quả cherry để trang trí"},
+    {"luong": "Đầy ly", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Cho đá đầy ly highball.",
+    "Rót tequila rồi đến nước cam vào ly, khuấy nhẹ một vòng cho hai thứ hòa vào nhau.",
+    "Rót siro lựu thật chậm sát thành ly, hoặc rót qua lưng thìa khuấy. Siro nặng hơn sẽ chìm xuống đáy.",
+    "Không khuấy nữa. Cài lát cam và quả cherry lên miệng ly."
+  ],
+  "meo": [
+    "**Rót siro lựu chậm và sát thành ly** để siro chìm thẳng xuống đáy. Rót nhanh từ trên cao, siro sẽ hòa vào nước cam và mất lớp màu.",
+    "**Lọc bỏ tép cam.** Nước cam trong hơn thì dải màu bình minh rõ hơn.",
+    "**Cam sành chua hơn cam vàng nhập.** Nếu dùng cam sành, nếm thử và thêm 5 ml syrup đường nếu thấy gắt.",
+    "**Tự làm siro lựu:** đun nhỏ lửa 100 ml nước ép lựu với 100 g đường đến khi tan hết, để nguội, bảo quản lạnh trong khoảng hai tuần. Nhiều chai siro bán sẵn chỉ có hương lựu và phẩm màu, vị kém hơn."
+  ],
+  "bien_tau": [
+    {"ten": "Vodka Sunrise", "mo_ta": "Thay tequila bằng vodka, giữ nguyên nước cam và siro lựu. Vị nhẹ và trung tính hơn."},
+    {"ten": "Sunrise chanh dây", "mo_ta": "Thêm 15 ml nước cốt chanh dây vào cùng nước cam. Thơm và chua hơn, hợp khẩu vị miền Nam."},
+    {"ten": "Sunrise không cồn", "mo_ta": "Bỏ tequila, dùng 120 ml nước cam và thêm chút soda cho sủi nhẹ. Vẫn giữ được lớp màu bình minh."}
+  ],
+  "nguon_goc": "Phiên bản quen thuộc ngày nay (tequila, nước cam, siro lựu) thường được cho là của hai bartender Bobby Lozoff và Billy Rice ở quán The Trident, Sausalito, California, đầu thập niên 1970. Ly rượu nổi tiếng khắp nước Mỹ sau khi ban nhạc Rolling Stones uống nó trong chuyến lưu diễn năm 1972. Trước đó đã có một ly cùng tên ở khách sạn Arizona Biltmore, nhưng công thức khác hẳn: tequila, rượu mùi lý chua đen, nước cốt chanh và soda.",
+  "faq": [
+    {"hoi": "Vì sao siro lựu chìm xuống đáy?", "dap": "Siro lựu chứa nhiều đường nên nặng hơn tequila và nước cam. Rót chậm thì siro chìm xuống đáy, tạo dải màu đỏ chuyển dần sang cam."},
+    {"hoi": "Có nên khuấy trước khi uống không?", "dap": "Tùy bạn. Ngắm màu xong có thể khuấy để vị đều hơn, vì siro lựu ở đáy rất ngọt."},
+    {"hoi": "Mua siro lựu (grenadine) ở đâu?", "dap": "Siro lựu có ở cửa hàng nguyên liệu pha chế và các sàn thương mại điện tử. Hoặc tự làm từ nước ép lựu và đường theo mẹo ở trên."}
+  ],
+  "tu_khoa": ["cách pha tequila sunrise", "công thức tequila sunrise", "cocktail tequila nước cam", "cocktail bình minh"],
+  "ngay_dang": "2026-12-02",
+  "ngay_cap_nhat": "2026-12-02"
+}

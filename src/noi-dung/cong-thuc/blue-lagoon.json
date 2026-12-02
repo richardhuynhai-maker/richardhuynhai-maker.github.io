@@ -1,0 +1,51 @@
+{
+  "slug": "blue-lagoon",
+  "anh": "blue-lagoon.jpg",
+  "thu_tu": 18,
+  "ten": "Blue Lagoon",
+  "tieu_de_seo": "Cách pha Blue Lagoon: cocktail xanh với vodka và blue curaçao | Saigon Shake & Stir",
+  "ten_phu": "Vodka, blue curaçao và soda chanh, màu xanh biển mát lạnh",
+  "mo_ta": "Công thức Blue Lagoon: 40 ml vodka, 20 ml blue curaçao, 10 ml nước cốt chanh và soda chanh, rót thẳng vào ly highball đầy đá. Kèm mẹo giữ màu xanh trong và phiên bản không cồn.",
+  "tom_tat": "Blue Lagoon gồm **40 ml vodka, 20 ml blue curaçao, 10 ml nước cốt chanh và khoảng 100 ml soda chanh**, rót thẳng vào ly highball đầy đá rồi khuấy nhẹ. Ly rượu màu xanh biển, vị cam chanh chua ngọt, mát và dễ uống.",
+  "ly": "highball",
+  "kieu": "rot",
+  "cach_pha": "Rót thẳng (build)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 3,
+  "ruou_nen": "Vodka",
+  "nguyen_lieu": [
+    {"luong": "40 ml", "ten": "vodka"},
+    {"luong": "20 ml", "ten": "blue curaçao (rượu mùi vỏ cam màu xanh)"},
+    {"luong": "10 ml", "ten": "nước cốt chanh xanh vắt tươi"},
+    {"luong": "Khoảng 100 ml", "ten": "soda chanh (nước ngọt có ga vị chanh, loại trong suốt)"},
+    {"luong": "1 lát", "ten": "chanh để trang trí"},
+    {"luong": "Đầy ly", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Cho đá đầy ly highball.",
+    "Rót vodka, blue curaçao và nước cốt chanh vào ly.",
+    "Rót soda chanh cho gần đầy ly.",
+    "Khuấy nhẹ một hai vòng từ đáy lên cho màu xanh đều mà không mất ga.",
+    "Cài lát chanh lên miệng ly."
+  ],
+  "meo": [
+    "**Dùng nước nền trong suốt.** Soda chanh trong giúp màu xanh sáng và đẹp. Nước cam hay nước dứa sẽ làm ly chuyển sang xanh lá.",
+    "**Rót soda sau cùng và khuấy nhẹ** để giữ ga, giống cách pha [Gin Tonic](/cong-thuc/gin-tonic/).",
+    "**Muốn bớt ngọt** thì thay soda chanh bằng soda không đường, thêm 10 ml syrup đường và tăng nước cốt chanh lên 15 ml.",
+    "**Blue curaçao có vị cam, không phải vị việt quất.** Màu xanh là phẩm màu thực phẩm, còn mùi vị đến từ vỏ cam."
+  ],
+  "bien_tau": [
+    {"ten": "Blue Lagoon đá xay", "mo_ta": "Cho vodka, blue curaçao, nước cốt chanh, 10 ml syrup đường và một cốc đá vào máy xay, xay mịn rồi rót vào ly. Bỏ soda."},
+    {"ten": "Blue Lagoon gin", "mo_ta": "Thay vodka bằng gin. Thơm mùi thảo mộc hơn, hợp với người thích Gin Tonic."},
+    {"ten": "Blue Lagoon không cồn", "mo_ta": "Bỏ vodka, thay blue curaçao bằng 15 ml siro curaçao xanh không cồn, giữ nước cốt chanh và soda chanh."}
+  ],
+  "nguon_goc": "Blue Lagoon thường được cho là do Andy MacElhone, con trai của Harry MacElhone, pha tại Harry's New York Bar ở Paris vào khoảng năm 1960, nhưng chưa có tài liệu nào xác nhận chắc chắn. Đây không phải cocktail có công thức chuẩn quốc tế; công thức ở trên là phiên bản phổ biến, mỗi quầy bar có thể pha hơi khác.",
+  "faq": [
+    {"hoi": "Blue curaçao có vị gì?", "dap": "Vị cam ngọt đắng nhẹ, khá giống triple sec. Màu xanh là phẩm màu, không phải từ trái cây màu xanh."},
+    {"hoi": "Không có blue curaçao thì sao?", "dap": "Dùng siro curaçao xanh không cồn, giảm bớt soda chanh vì siro đã ngọt. Màu vẫn xanh nhưng ly rượu nhẹ hơn."},
+    {"hoi": "Blue Lagoon có mạnh không?", "dap": "Vừa phải, nhưng vị ngọt mát rất dễ uống nên dễ quá chén. Một ly có 40 ml vodka và 20 ml rượu mùi."}
+  ],
+  "tu_khoa": ["cách pha blue lagoon", "công thức blue lagoon", "cocktail màu xanh", "cocktail blue curaçao"],
+  "ngay_dang": "2026-12-02",
+  "ngay_cap_nhat": "2026-12-02"
+}

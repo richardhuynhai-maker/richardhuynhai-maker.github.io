@@ -1,7 +1,7 @@
 ---
 // Biểu tượng ly cocktail vẽ bằng nét (không cần ảnh).
 interface Props {
-  ly: 'highball' | 'rocks' | 'coupe' | 'vang';
+  ly: 'highball' | 'rocks' | 'coupe' | 'vang' | 'martini';
   lop?: string;
 }
 const { ly, lop = 'glass' } = Astro.props;
@@ -30,6 +30,13 @@ const { ly, lop = 'glass' } = Astro.props;
     <>
       <path d="M18 6h28c1 14-4 26-14 26S17 20 18 6z" /><path d="M20 17h24" />
       <path d="M32 32v22" /><path d="M22 56h20" />
+    </>
+  )}
+  {ly === 'martini' && (
+    <>
+      <path d="M8 10h48L32 34z" /><path d="M14 15h36" />
+      <path d="M32 34v20" /><path d="M22 56h20" />
+      <path d="M45 4L33 24" /><circle cx="36" cy="19" r="3" />
     </>
   )}
 </svg>

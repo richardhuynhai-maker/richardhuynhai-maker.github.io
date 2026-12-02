@@ -37,7 +37,7 @@ Ví dụ trên website: [Margarita](/cong-thuc/margarita/), [Daiquiri](/cong-thu
 
 Rượu mạnh hòa với rượu mạnh rất dễ, nên không cần lắc. Khuấy với đá giúp rượu lạnh và loãng vừa phải mà **không tạo bọt khí**. Kết quả là ly rượu trong, mượt và có cảm giác đầm trong miệng.
 
-Ví dụ: [Negroni](/cong-thuc/negroni/), [Old Fashioned](/cong-thuc/old-fashioned/), Manhattan, Martini.
+Ví dụ: [Negroni](/cong-thuc/negroni/), [Old Fashioned](/cong-thuc/old-fashioned/), [Manhattan](/cong-thuc/manhattan/), [Dry Martini](/cong-thuc/dry-martini/).
 
 ## So sánh nhanh
 
@@ -48,7 +48,7 @@ Ví dụ: [Negroni](/cong-thuc/negroni/), [Old Fashioned](/cong-thuc/old-fashion
     <tr><th scope="row">Thời gian</th><td data-label="Lắc">10–15 giây, thật mạnh</td><td data-label="Khuấy">20–30 giây, nhẹ tay</td></tr>
     <tr><th scope="row">Kết quả</th><td data-label="Lắc">Lạnh sâu, hơi đục, có bọt</td><td data-label="Khuấy">Lạnh, trong, mượt</td></tr>
     <tr><th scope="row">Dụng cụ</th><td data-label="Lắc">Bình lắc, dụng cụ lọc đá</td><td data-label="Khuấy">Ly khuấy, thìa khuấy dài</td></tr>
-    <tr><th scope="row">Ví dụ</th><td data-label="Lắc"><a href="/cong-thuc/whiskey-sour/">Whiskey Sour</a>, <a href="/cong-thuc/daiquiri/">Daiquiri</a>, <a href="/cong-thuc/margarita/">Margarita</a></td><td data-label="Khuấy"><a href="/cong-thuc/negroni/">Negroni</a>, <a href="/cong-thuc/old-fashioned/">Old Fashioned</a>, Martini</td></tr>
+    <tr><th scope="row">Ví dụ</th><td data-label="Lắc"><a href="/cong-thuc/whiskey-sour/">Whiskey Sour</a>, <a href="/cong-thuc/daiquiri/">Daiquiri</a>, <a href="/cong-thuc/margarita/">Margarita</a></td><td data-label="Khuấy"><a href="/cong-thuc/negroni/">Negroni</a>, <a href="/cong-thuc/old-fashioned/">Old Fashioned</a>, <a href="/cong-thuc/dry-martini/">Martini</a></td></tr>
   </tbody>
 </table></div>
 
@@ -74,6 +74,6 @@ Còn [Piña Colada](/cong-thuc/pina-colada/) thì không lắc cũng không khu�
 
 ## Còn câu "shaken, not stirred" của James Bond?
 
-Martini là cocktail toàn rượu, nên theo quy tắc thì phải khuấy. Lắc một ly Martini làm rượu lạnh hơn nhưng đục và loãng hơn. Đó là sở thích riêng của nhân vật, không phải cách pha chuẩn. Dù vậy, nếu bạn thích uống kiểu đó thì cũng không có gì sai.
+[Martini](/cong-thuc/dry-martini/) là cocktail toàn rượu, nên theo quy tắc thì phải khuấy. Lắc một ly Martini làm rượu lạnh hơn nhưng đục và loãng hơn. Đó là sở thích riêng của nhân vật, không phải cách pha chuẩn. Dù vậy, nếu bạn thích uống kiểu đó thì cũng không có gì sai.
 
 <div class="callout"><p><strong>Thử ngay:</strong> pha một ly <a href="/cong-thuc/negroni/">Negroni</a> (khuấy) và một ly <a href="/cong-thuc/whiskey-sour/">Whiskey Sour</a> (lắc) để cảm nhận hai kết cấu khác nhau thế nào.</p></div>

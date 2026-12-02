@@ -1,0 +1,52 @@
+{
+  "slug": "mai-tai",
+  "anh": "mai-tai.jpg",
+  "thu_tu": 19,
+  "ten": "Mai Tai",
+  "tieu_de_seo": "Cách pha Mai Tai chuẩn: rum, chanh, siro hạnh nhân kiểu tiki | Saigon Shake & Stir",
+  "ten_phu": "Cocktail tiki với hai loại rum, chanh và siro hạnh nhân",
+  "mo_ta": "Công thức Mai Tai chuẩn: 60 ml rum vàng, 15 ml rượu mùi cam, 15 ml siro hạnh nhân (orgeat), 30 ml nước cốt chanh, lắc với đá, rót trên đá bào, trang trí bạc hà. Kèm mẹo làm đá bào và chọn rum.",
+  "tom_tat": "Mai Tai gồm **60 ml rum vàng (lý tưởng là 30 ml rum Jamaica và 30 ml rum Martinique), 15 ml rượu mùi cam, 15 ml siro hạnh nhân (orgeat), 30 ml nước cốt chanh và 7,5 ml syrup đường**, lắc với đá rồi rót vào ly rocks đầy đá bào, trang trí nhánh bạc hà. Vị rum đậm, chua thanh và thơm hạnh nhân.",
+  "ly": "rocks",
+  "kieu": "lac",
+  "cach_pha": "Lắc (shake), rót trên đá bào",
+  "do_kho": "Trung bình",
+  "thoi_gian_phut": 6,
+  "ruou_nen": "Rum",
+  "nguyen_lieu": [
+    {"luong": "30 ml", "ten": "rum vàng Jamaica (aged rum)"},
+    {"luong": "30 ml", "ten": "rum Martinique, hoặc thêm 30 ml rum vàng bất kỳ"},
+    {"luong": "15 ml", "ten": "rượu mùi cam (orange curaçao, Cointreau hoặc triple sec)"},
+    {"luong": "15 ml", "ten": "siro hạnh nhân (orgeat)"},
+    {"luong": "30 ml", "ten": "nước cốt chanh xanh vắt tươi"},
+    {"luong": "7,5 ml", "ten": "syrup đường"},
+    {"luong": "1 nhánh", "ten": "bạc hà, thêm 1 miếng dứa hoặc vỏ chanh để trang trí"},
+    {"luong": "Đầy ly", "ten": "đá bào"}
+  ],
+  "cac_buoc": [
+    "Cho đá bào đầy ly rocks.",
+    "Cho cả hai loại rum, rượu mùi cam, siro hạnh nhân, nước cốt chanh và syrup đường vào bình lắc.",
+    "Thêm đá viên, đậy chặt và lắc mạnh khoảng 10–15 giây.",
+    "Lọc rượu vào ly đá bào. Nếu đá bị lún, bổ sung thêm đá bào cho đầy.",
+    "Vỗ nhẹ nhánh bạc hà giữa hai lòng bàn tay cho dậy mùi rồi cắm cạnh ống hút, thêm miếng dứa hoặc vỏ chanh."
+  ],
+  "meo": [
+    "**Siro hạnh nhân (orgeat) là linh hồn của Mai Tai.** Thiếu nó, ly rượu chỉ còn là rum chanh. Orgeat thường có ở cửa hàng nguyên liệu pha chế.",
+    "**Tự làm đá bào:** cho đá viên vào túi vải hoặc khăn sạch, đập bằng chày hoặc cán dao cho vụn.",
+    "**Mai Tai gốc không có nước dứa hay nước cam.** Nhiều quầy bar pha thêm nước trái cây nên ly rượu ngọt và đục; bản gốc chua thanh và đậm vị rum.",
+    "**Đặt bạc hà sát ống hút** để mũi ngửi thấy mùi bạc hà mỗi lần uống."
+  ],
+  "bien_tau": [
+    {"ten": "Mai Tai kiểu Hawaii", "mo_ta": "Thêm 30 ml nước dứa và 30 ml nước cam vào bình lắc, sau khi rót thì rưới 15 ml rum đậm lên mặt. Ngọt, nhiều trái cây và có hai lớp màu."},
+    {"ten": "Mai Tai một loại rum", "mo_ta": "Dùng 60 ml một loại rum vàng bất kỳ thay cho hai loại rum. Dễ mua nguyên liệu hơn, vị vẫn cân bằng."}
+  ],
+  "nguon_goc": "Victor Bergeron, chủ chuỗi nhà hàng Trader Vic's, kể rằng ông pha ly Mai Tai đầu tiên năm 1944 tại nhà hàng ở Oakland, California. Một người bạn đến từ Tahiti nếm thử và thốt lên \"Maita'i roa ae!\", nghĩa là \"Ngon nhất!\", và ly rượu có tên từ đó. Donn Beach (Don the Beachcomber) cũng nhận đã có ly cùng tên từ thập niên 1930, nhưng công thức của ông khác hẳn.",
+  "faq": [
+    {"hoi": "Không có siro hạnh nhân (orgeat) thì thay bằng gì?", "dap": "Có thể dùng syrup đường với vài giọt tinh chất hạnh nhân, nhưng vị sẽ kém béo và kém thơm. Nên mua orgeat nếu muốn đúng vị Mai Tai."},
+    {"hoi": "Vì sao Mai Tai dùng đá bào?", "dap": "Đá bào làm ly rượu lạnh rất nhanh và loãng vừa đủ, đúng phong cách tiki. Có thể dùng đá viên nhỏ nếu không có đá bào."},
+    {"hoi": "Mai Tai có mạnh không?", "dap": "Rất mạnh. Một ly có 60 ml rum và 15 ml rượu mùi cam, nhưng vị chua ngọt dễ uống. Hãy nhâm nhi chậm."}
+  ],
+  "tu_khoa": ["cách pha mai tai", "công thức mai tai", "cocktail rum tiki", "mai tai cocktail"],
+  "ngay_dang": "2026-12-02",
+  "ngay_cap_nhat": "2026-12-02"
+}

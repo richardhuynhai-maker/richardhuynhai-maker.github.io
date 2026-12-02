@@ -1,0 +1,50 @@
+{
+  "slug": "manhattan",
+  "anh": "manhattan.jpg",
+  "thu_tu": 16,
+  "ten": "Manhattan",
+  "tieu_de_seo": "Cách pha Manhattan chuẩn: whiskey, vermouth đỏ và bitters | Saigon Shake & Stir",
+  "ten_phu": "Whiskey, vermouth đỏ và bitters khuấy lạnh, trang trí cherry",
+  "mo_ta": "Công thức Manhattan chuẩn: 50 ml rye whiskey hoặc bourbon, 20 ml vermouth đỏ, 2–3 giọt Angostura bitters, khuấy với đá, lọc vào ly coupe lạnh, trang trí cherry. Kèm mẹo chọn whiskey và các biến tấu.",
+  "tom_tat": "Manhattan gồm **50 ml whiskey (rye hoặc bourbon), 20 ml vermouth đỏ và 2–3 giọt Angostura bitters**, khuấy với đá khoảng 20–30 giây rồi lọc vào ly coupe lạnh, trang trí một quả cherry. Vị whiskey đậm, ngọt nhẹ của vermouth và thơm gia vị.",
+  "ly": "coupe",
+  "kieu": "khuay",
+  "cach_pha": "Khuấy (stir)",
+  "do_kho": "Trung bình",
+  "thoi_gian_phut": 5,
+  "ruou_nen": "Whiskey",
+  "nguyen_lieu": [
+    {"luong": "50 ml", "ten": "rye whiskey hoặc bourbon"},
+    {"luong": "20 ml", "ten": "vermouth đỏ (sweet vermouth)"},
+    {"luong": "2–3 giọt", "ten": "Angostura bitters"},
+    {"luong": "1 quả", "ten": "cherry ngâm rượu để trang trí"},
+    {"luong": "Đầy ly khuấy", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Làm lạnh ly coupe: để ly trong ngăn đá, hoặc cho đá và nước vào ly trong lúc pha.",
+    "Cho whiskey, vermouth đỏ và bitters vào ly khuấy.",
+    "Thêm đá gần đầy, khuấy đều và nhẹ tay khoảng 20–30 giây.",
+    "Đổ bỏ đá trong ly coupe, rồi lọc rượu vào ly qua dụng cụ lọc đá.",
+    "Thả một quả cherry vào đáy ly hoặc xiên trên que."
+  ],
+  "meo": [
+    "**Rye hay bourbon?** Rye cho vị cay và khô hơn, đúng kiểu Manhattan cổ điển. Bourbon ngọt và tròn vị hơn, lại dễ mua ở Việt Nam. Cả hai đều ngon.",
+    "**Vermouth đỏ để tủ lạnh sau khi mở.** Đây là rượu vang pha thảo mộc, để ở nhiệt độ phòng vài tuần sẽ mất mùi và chua đi.",
+    "**Chọn cherry sẫm màu ngâm rượu hoặc siro đặc** thay vì cherry đỏ tươi trong nước đường. Loại đỏ tươi rất ngọt và dễ làm hỏng vị ly rượu.",
+    "**Khuấy, không lắc.** Manhattan là cocktail toàn rượu, lắc sẽ làm rượu đục và loãng. Xem thêm: [khi nào lắc, khi nào khuấy](/kien-thuc/khi-nao-lac-khi-nao-khuay/)."
+  ],
+  "bien_tau": [
+    {"ten": "Perfect Manhattan", "mo_ta": "Chia đôi phần vermouth: 10 ml vermouth đỏ và 10 ml vermouth khô, trang trí vỏ chanh vàng. Vị khô và nhẹ hơn."},
+    {"ten": "Rob Roy", "mo_ta": "Thay whiskey Mỹ bằng Scotch whisky, giữ nguyên vermouth đỏ và bitters. Có mùi mạch nha, đôi khi có mùi khói."},
+    {"ten": "Manhattan rót trên đá", "mo_ta": "Rót vào ly rocks có một viên đá lớn thay vì ly coupe. Ly rượu lạnh lâu hơn, hợp với người uống chậm."}
+  ],
+  "nguon_goc": "Câu chuyện hay được kể nhất là Manhattan ra đời năm 1874 ở câu lạc bộ Manhattan Club, New York, trong một bữa tiệc do bà Jennie Jerome, mẹ của Winston Churchill, tổ chức. Tuy nhiên, lúc đó bà đang ở Anh, nên câu chuyện nhiều khả năng chỉ là giai thoại. Điều chắc chắn là cocktail này đã có mặt ở New York và xuất hiện trong sách pha chế Mỹ từ thập niên 1880.",
+  "faq": [
+    {"hoi": "Manhattan khác Old Fashioned thế nào?", "dap": "Cả hai đều có whiskey và bitters. Manhattan dùng vermouth đỏ, lọc vào ly chân cao không đá. [Old Fashioned](/cong-thuc/old-fashioned/) dùng đường, rót trong ly thấp với viên đá lớn và có mùi vỏ cam."},
+    {"hoi": "Vermouth đỏ mua ở đâu?", "dap": "Vermouth đỏ (còn gọi là sweet vermouth hoặc rosso) thường có ở siêu thị lớn và cửa hàng rượu nhập khẩu. Nhớ cất tủ lạnh sau khi mở."},
+    {"hoi": "Manhattan có mạnh không?", "dap": "Khá mạnh. Một ly có 50 ml whiskey và 20 ml vermouth, gần như không có nước pha cùng. Hãy nhâm nhi chậm."}
+  ],
+  "tu_khoa": ["cách pha manhattan", "công thức manhattan", "cocktail whiskey vermouth", "manhattan cocktail"],
+  "ngay_dang": "2026-12-02",
+  "ngay_cap_nhat": "2026-12-02"
+}

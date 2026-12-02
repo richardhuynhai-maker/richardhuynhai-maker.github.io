@@ -1,0 +1,49 @@
+{
+  "slug": "dry-martini",
+  "anh": "dry-martini.jpg",
+  "thu_tu": 15,
+  "ten": "Dry Martini",
+  "tieu_de_seo": "Cách pha Dry Martini chuẩn: gin, vermouth khô và cách khuấy | Saigon Shake & Stir",
+  "ten_phu": "Gin và vermouth khô khuấy lạnh, ly cocktail kinh điển nhất",
+  "mo_ta": "Công thức Dry Martini chuẩn: 60 ml gin, 10 ml vermouth khô, khuấy với đá rồi lọc vào ly martini lạnh, trang trí vỏ chanh vàng hoặc ô liu. Kèm tỉ lệ khô, ướt và mẹo giữ rượu thật lạnh.",
+  "tom_tat": "Dry Martini gồm **60 ml gin và 10 ml vermouth khô**, khuấy với nhiều đá khoảng 20–30 giây rồi lọc vào ly martini đã làm lạnh. Trang trí bằng tinh dầu vỏ chanh vàng hoặc một quả ô liu. Ly rượu trong, lạnh buốt và rất mạnh.",
+  "ly": "martini",
+  "kieu": "khuay",
+  "cach_pha": "Khuấy (stir)",
+  "do_kho": "Trung bình",
+  "thoi_gian_phut": 5,
+  "ruou_nen": "Gin",
+  "nguyen_lieu": [
+    {"luong": "60 ml", "ten": "gin kiểu London Dry"},
+    {"luong": "10 ml", "ten": "vermouth khô (dry vermouth)"},
+    {"luong": "1 miếng", "ten": "vỏ chanh vàng, hoặc 1–3 quả ô liu xanh"},
+    {"luong": "Đầy ly khuấy", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Làm lạnh ly martini: để ly trong ngăn đá ít nhất 10 phút, hoặc cho đầy đá và nước vào ly trong lúc pha.",
+    "Cho gin và vermouth khô vào ly khuấy (không có thì dùng nửa dưới của bình lắc).",
+    "Thêm đá gần đầy, khuấy đều và nhẹ tay khoảng 20–30 giây, đến khi thành ly khuấy lạnh buốt.",
+    "Đổ bỏ đá trong ly martini, rồi lọc rượu vào ly qua dụng cụ lọc đá.",
+    "Bóp tinh dầu vỏ chanh vàng lên mặt ly rồi thả vỏ vào ly, hoặc xiên ô liu vào que và đặt trong ly."
+  ],
+  "meo": [
+    "**Mọi thứ phải lạnh.** Martini không có đá trong ly nên ấm lên rất nhanh. Ly lạnh, gin để sẵn trong tủ lạnh và khuấy đủ lâu là ba điều quan trọng nhất.",
+    "**Khuấy, đừng lắc.** Martini là cocktail toàn rượu, khuấy giúp rượu trong và mượt. Xem thêm: [khi nào lắc, khi nào khuấy](/kien-thuc/khi-nao-lac-khi-nao-khuay/).",
+    "**Vermouth là rượu vang, mở nắp rồi phải cất tủ lạnh** và nên dùng hết trong khoảng một tháng. Vermouth để lâu ở nhiệt độ phòng bị oxy hóa, làm ly Martini chua và nhạt.",
+    "**Vỏ chanh hay ô liu?** Vỏ chanh cho mùi thơm tươi, ô liu cho vị mặn nhẹ. Thích mặn hơn thì thêm chút nước ngâm ô liu, gọi là Dirty Martini."
+  ],
+  "bien_tau": [
+    {"ten": "Martini ướt (wet)", "mo_ta": "Tăng vermouth khô lên 20 ml (tỉ lệ khoảng 3:1). Vị mềm và thơm thảo mộc hơn, hợp với người mới uống Martini."},
+    {"ten": "Dirty Martini", "mo_ta": "Thêm 10 ml nước ngâm ô liu vào ly khuấy, trang trí bằng ô liu. Vị mặn nhẹ, hợp làm ly khai vị."},
+    {"ten": "Vodka Martini", "mo_ta": "Thay gin bằng vodka, giữ nguyên tỉ lệ. Vị trung tính và sạch hơn, ít mùi thảo mộc."}
+  ],
+  "nguon_goc": "Không ai biết chắc ai là người tạo ra Martini. Nhiều nhà nghiên cứu cho rằng nó phát triển từ cocktail Martinez (gin, vermouth ngọt, rượu mùi và bitters) có trong sách pha chế Mỹ cuối thế kỷ 19. Sang đầu thế kỷ 20, công thức chuyển dần sang gin với vermouth khô, lượng vermouth ngày càng ít, thành ly Dry Martini ngày nay.",
+  "faq": [
+    {"hoi": "Martini cocktail khác chai Martini Rosso, Martini Bianco thế nào?", "dap": "Martini Rosso, Martini Bianco là tên một nhãn vermouth. Còn Martini cocktail là ly gin pha với một chút vermouth khô. Bạn có thể dùng vermouth khô của nhãn Martini (Martini Extra Dry) để pha, nhưng không dùng Rosso hay Bianco."},
+    {"hoi": "Không có ly martini thì dùng ly gì?", "dap": "Ly coupe hoặc ly vang nhỏ đã làm lạnh đều được. Nên chọn ly có chân để tay không làm ấm rượu."},
+    {"hoi": "Martini có mạnh không?", "dap": "Rất mạnh. Một ly có 60 ml gin, chỉ pha thêm chút vermouth và nước đá tan. Hãy nhâm nhi chậm và đừng uống nhiều ly liền."}
+  ],
+  "tu_khoa": ["cách pha martini", "công thức dry martini", "martini gin", "cocktail martini"],
+  "ngay_dang": "2026-12-02",
+  "ngay_cap_nhat": "2026-12-02"
+}
