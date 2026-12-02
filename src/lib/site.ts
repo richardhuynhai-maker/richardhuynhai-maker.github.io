@@ -31,6 +31,12 @@ export const CONG_CU = [
     moTa: 'Nhập giá mua và lượng dùng, xem giá vốn mỗi ly, tỷ lệ giá vốn, lãi gộp và giá bán gợi ý. Có sẵn định lượng của mọi công thức trên website.',
     ngay: new Date('2026-12-02'),
   },
+  {
+    duongDan: '/cong-cu/danh-sach-mua/',
+    ten: 'Danh sách mua cho buổi tiệc',
+    moTa: 'Chọn nhiều công thức và số ly, cộng dồn nguyên liệu thành danh sách đi chợ. Điều chỉnh phần mua dư, tính số chai theo cỡ bạn nhập và chia sẻ lựa chọn bằng đường dẫn.',
+    ngay: new Date('2026-12-02'),
+  },
 ];
 
 export const KIEU = { lac: 'Lắc', khuay: 'Khuấy', dam: 'Dầm', rot: 'Rót thẳng', xay: 'Xay' } as const;

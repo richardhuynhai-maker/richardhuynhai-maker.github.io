@@ -718,6 +718,37 @@ a.card:hover .card-img { transform: scale(1.035); }
 .cost-link { display: block; width: fit-content; margin-top: 14px; font-size: .9rem; color: var(--accent); }
 @media (max-width: 600px) { .tool-box { padding: 18px 16px; } }
 
+/* Danh sách mua cho buổi tiệc (/cong-cu/danh-sach-mua/) */
+.mua, .mua .tool-box { min-width: 0; }
+.mua .tool-head { margin-top: 16px; }
+.mua-list { margin: 16px 0; padding: 0; list-style: none; }
+.mua-ct { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: end; padding: 16px 0; border-bottom: 1px dashed var(--line); }
+.mua-ct > .mua-ten { grid-column: 1 / -1; }
+.mua-ten { margin: 0; font-family: var(--font-body); font-size: 1rem; font-weight: 600; overflow-wrap: anywhere; }
+.mua-ct a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.mua-dem { display: grid; grid-template-columns: 40px minmax(50px, 80px) 40px; gap: 6px; align-items: end; }
+.mua-dem input { text-align: center; padding-left: 5px; padding-right: 5px; }
+.mua-buoc { min-height: 44px; border: 1px solid var(--line); border-radius: 8px; background: transparent; color: var(--ink); font: inherit; font-size: 1.25rem; cursor: pointer; }
+.mua .btn.small { min-height: 44px; font-size: .875rem; letter-spacing: .02em; text-transform: none; white-space: normal; }
+.mua .mua-xoa { padding: 10px; }
+.mua button:disabled { opacity: .45; cursor: default; }
+.mua-settings { grid-template-columns: minmax(0, 140px) minmax(0, 1fr); align-items: end; }
+.mua-total { margin: 14px 0; color: var(--accent); font-size: 1.3rem; font-weight: 600; }
+.mua-nl { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; padding: 16px 0; border-bottom: 1px dashed var(--line); overflow-wrap: anywhere; }
+.mua-luong { margin: 6px 0; font-variant-numeric: tabular-nums; }
+.mua-luong strong { color: var(--accent); }
+.mua-chai { max-width: 240px; }
+.mua-loi { color: #e07a5f; font-size: .875rem; }
+@media (min-width: 700px) {
+  .mua-ct { grid-template-columns: minmax(0, 1fr) auto auto; gap: 20px; }
+  .mua-ct > .mua-ten { grid-column: auto; align-self: center; }
+  .mua-ket-qua .mua-nl { grid-template-columns: minmax(0, 1fr) 210px; gap: 24px; }
+}
+@media (max-width: 420px) {
+  .mua-settings { grid-template-columns: minmax(0, 1fr); }
+  .mua-settings .f { max-width: 140px; }
+}
+
 /* Mức kiểm chứng trên trang công thức (src/lib/kiem-chung.ts) */
 .verify { margin: 0 0 14px; padding: 16px 20px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); }
 .verify-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 4px 16px; margin-bottom: 14px; }
