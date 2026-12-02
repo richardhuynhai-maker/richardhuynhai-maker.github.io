@@ -35,6 +35,10 @@ Tên gọi lấy từ hai động tác cơ bản nhất của nghề: **shake** 
 
 Ảnh trên các trang công thức là **ảnh minh họa tạo bằng AI** (ChatGPT) theo mô tả của chúng tôi, không phải ảnh chụp ly cocktail thật. Ảnh giúp bạn hình dung loại ly, màu sắc và cách trang trí; màu thực tế có thể khác tùy nguyên liệu. Chúng tôi không dùng ảnh của người khác. Khi có ảnh tự chụp, chúng tôi sẽ thay dần và ghi rõ.
 
+## Thống kê truy cập
+
+Để biết bài nào được đọc nhiều và nên viết thêm gì, website dùng **Cloudflare Web Analytics** để đếm lượt xem. Công cụ này **không dùng cookie** và không theo dõi bạn sang trang web khác. Chúng tôi chỉ xem số liệu tổng hợp, như số lượt xem từng trang, khách đến từ đâu và dùng loại thiết bị gì, không xem được bạn là ai.
+
 ## Uống có trách nhiệm
 
 Nội dung trên website dành cho người từ 18 tuổi trở lên. Hãy uống có chừng mực, đừng ép người khác uống, và **đã uống rượu bia thì không lái xe**. Nhiều công thức có bản không cồn để bạn lựa chọn.
