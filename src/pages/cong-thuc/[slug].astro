@@ -42,9 +42,10 @@ const duLieu: Record<string, unknown> = {
   author: toChuc(),
   publisher: toChuc(),
 };
-if (d.anh) duLieu.image = [`${URL_GOC}/anh/${d.anh}`];
+const anhDayDu = d.anh ? `${URL_GOC}/anh/${d.anh}` : undefined;
+if (anhDayDu) duLieu.image = [anhDayDu];
 ---
-<Goc tieuDe={d.tieu_de_seo ?? `Cách pha ${d.ten}: công thức chuẩn | ${TEN}`} moTa={d.mo_ta} loaiOg="article" muc="/cong-thuc/">
+<Goc tieuDe={d.tieu_de_seo ?? `Cách pha ${d.ten}: công thức chuẩn | ${TEN}`} moTa={d.mo_ta} loaiOg="article" muc="/cong-thuc/" anhOg={anhDayDu}>
   <JsonLd slot="head" data={duLieu} />
   <article>
     <header class="page-head">

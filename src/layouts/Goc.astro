@@ -10,8 +10,9 @@ interface Props {
   loaiOg?: string;
   muc?: string;
   lapChiMuc?: boolean;
+  anhOg?: string;
 }
-const { tieuDe, moTa, loaiOg = 'website', muc, lapChiMuc = true } = Astro.props;
+const { tieuDe, moTa, loaiOg = 'website', muc, lapChiMuc = true, anhOg } = Astro.props;
 const urlDayDu = URL_GOC + Astro.url.pathname;
 const kenh = mangXaHoi();
 ---
@@ -29,7 +30,10 @@ const kenh = mangXaHoi();
     <meta property="og:title" content={tieuDe} />
     <meta property="og:description" content={moTa} />
     <meta property="og:url" content={urlDayDu} />
-    <meta name="twitter:card" content="summary" />
+    {anhOg && <meta property="og:image" content={anhOg} />}
+    {anhOg && <meta property="og:image:width" content="1200" />}
+    {anhOg && <meta property="og:image:height" content="800" />}
+    <meta name="twitter:card" content={anhOg ? 'summary_large_image' : 'summary'} />
     <meta name="theme-color" content="#17302a" />
     <meta name="msvalidate.01" content="3552E770EF05A5E756C6E0F9DC4DE99F" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />

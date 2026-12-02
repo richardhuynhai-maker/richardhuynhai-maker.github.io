@@ -25,7 +25,13 @@ Lưu thay đổi bằng git rồi đẩy lên GitHub:
 Khoảng 1–2 phút sau website tự cập nhật. Xem tiến trình build ở tab **Actions** trên trang kho GitHub.
 
 ## Ảnh công thức
-Bỏ ảnh vào `public/anh/` rồi thêm `"anh": "ten-anh.jpg"` vào file công thức. Chỉ cần chụp tay và ly, không cần lộ mặt. Google cần ảnh thì mới hiện công thức dạng nổi bật.
+Mỗi công thức cần hai bản ảnh cùng tên, tỉ lệ 3:2:
+- `public/anh/ten-anh.jpg`: 1200×800, dùng ở trang công thức và khi chia sẻ link.
+- `public/anh/nho/ten-anh.jpg`: 600×400, dùng ở thẻ công thức cho trang tải nhanh.
+
+Sau đó thêm `"anh": "ten-anh.jpg"` vào file công thức. Google cần ảnh thì mới hiện công thức dạng nổi bật.
+
+Ảnh hiện tại được tạo bằng ChatGPT từ câu lệnh trong `PROMPT-ANH.md`, cùng một phong cách cho cả bộ. Ly mới nên tạo bằng câu lệnh cùng kiểu để đồng bộ, hoặc tự chụp tay và ly (không cần lộ mặt). Không dùng ảnh của người khác.
 
 ## Google và Bing
 Website đã được xác minh và đã gửi sitemap trên Google Search Console và Bing Webmaster Tools (ngày 01/12/2026).
