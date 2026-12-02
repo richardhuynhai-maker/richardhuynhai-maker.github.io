@@ -7,6 +7,7 @@ import HoiDap from '../../components/HoiDap.astro';
 import TheCongThuc from '../../components/TheCongThuc.astro';
 import { layCongThuc } from '../../lib/du-lieu';
 import { TRANG_KIEM_CHUNG, kiemChung } from '../../lib/kiem-chung';
+import { nhomRuouNen } from '../../lib/ruou-nen';
 import { TEN, TEN_LY, URL_GOC, fmt, ngayIso, ngayVn, toChuc, tron } from '../../lib/site';
 
 export async function getStaticPaths() {
@@ -22,6 +23,8 @@ const conLai = ds.filter((x) => x.id !== r.id);
 const khac = [...conLai.filter((x) => x.data.ruou_nen === d.ruou_nen), ...conLai.filter((x) => x.data.ruou_nen !== d.ruou_nen)].slice(0, 3);
 const loai = d.khong_con ? 'Mocktail' : 'Công thức cocktail';
 const kc = kiemChung(d);
+// Trang "cocktail theo rượu nền" của ly này, nếu loại rượu nền đó đủ công thức để có trang riêng.
+const trangNen = nhomRuouNen(ds).find((x) => x.goc === d.ruou_nen);
 const thongSo: [string, string][] = [
   ['Ly', TEN_LY[d.ly]],
   ['Cách pha', d.cach_pha],
@@ -62,7 +65,7 @@ if (trichDan.length) duLieu.citation = trichDan;
         <div class="wrap stage-body">
           <div>
             <DuongDan muc={duongDan} />
-            <p class="eyebrow">/ {loai} · {d.ruou_nen}</p>
+            <p class="eyebrow">/ {loai} · {trangNen ? <a href={trangNen.duongDan}>{d.ruou_nen}</a> : d.ruou_nen}</p>
             <h1 class="display">Cách pha {d.ten}</h1>
             <p class="kicker">{d.ten_phu}</p>
           </div>
@@ -78,7 +81,7 @@ if (trichDan.length) duLieu.citation = trichDan;
           <DuongDan muc={duongDan} />
           <div class="title-row">
             <Ly ly={d.ly} />
-            <div><p class="eyebrow">{loai} · {d.ruou_nen}</p><h1>Cách pha {d.ten}</h1></div>
+            <div><p class="eyebrow">{loai} · {trangNen ? <a href={trangNen.duongDan}>{d.ruou_nen}</a> : d.ruou_nen}</p><h1>Cách pha {d.ten}</h1></div>
           </div>
           <p class="subtitle">{d.ten_phu}</p>
         </div>
@@ -147,7 +150,10 @@ if (trichDan.length) duLieu.citation = trichDan;
   </article>
   <section class="section">
     <div class="wrap">
-      <div class="section-head"><h2>Có thể bạn cũng thích</h2><a href="/cong-thuc/">Xem tất cả →</a></div>
+      <div class="section-head">
+        <h2>Có thể bạn cũng thích</h2>
+        {trangNen ? <a href={trangNen.duongDan}>Tất cả {trangNen.ds.length} công thức {trangNen.tieuDe} →</a> : <a href="/cong-thuc/">Xem tất cả →</a>}
+      </div>
       <div class="grid">{khac.map((x) => <TheCongThuc r={x} />)}</div>
     </div>
   </section>

@@ -1,6 +1,7 @@
 // Sơ đồ website cho Google và Bing, tự cập nhật theo nội dung.
 import type { APIRoute } from 'astro';
 import { layCongThuc, layKienThuc, layTrang, moiNhat } from '../lib/du-lieu';
+import { nhomRuouNen } from '../lib/ruou-nen';
 import { CONG_CU, URL_GOC, ngayIso } from '../lib/site';
 
 export const GET: APIRoute = async () => {
@@ -10,6 +11,7 @@ export const GET: APIRoute = async () => {
   const ds: [string, Date][] = [
     ['/', moiNhat([...congThuc, ...kienThuc, ...trang])],
     ['/cong-thuc/', moiNhat(congThuc)],
+    ...nhomRuouNen(congThuc).map((n): [string, Date] => [n.duongDan, moiNhat(n.ds)]),
     ['/kien-thuc/', moiNhat(kienThuc)],
     ['/cong-cu/', new Date(Math.max(...CONG_CU.map((c) => c.ngay.getTime())))],
     ...CONG_CU.map((c): [string, Date] => [c.duongDan, c.ngay]),

@@ -4,9 +4,11 @@ import JsonLd from '../../components/JsonLd.astro';
 import DuongDan from '../../components/DuongDan.astro';
 import TheCongThuc from '../../components/TheCongThuc.astro';
 import { layCongThuc } from '../../lib/du-lieu';
+import { nhomRuouNen } from '../../lib/ruou-nen';
 import { KIEU, TEN, URL_GOC } from '../../lib/site';
 
 const ds = await layCongThuc();
+const trangNen = nhomRuouNen(ds);
 const ten = ds.slice(0, 4).map((r) => r.data.ten).join(', ');
 const duLieu = {
   '@context': 'https://schema.org',
@@ -32,6 +34,12 @@ const cachPha = (Object.entries(KIEU) as [string, string][]).filter(([k]) => ds.
       <p class="eyebrow">/ {ds.length} công thức</p>
       <h1 class="display">Công thức cocktail</h1>
       <p class="kicker">Định lượng theo ml · hướng dẫn từng bước · mẹo và biến tấu cho người mới</p>
+      <nav class="hub-nav hub-nav-dau" aria-label="Công thức theo rượu nền">
+        <p class="lbl">Theo rượu nền</p>
+        <ul>
+          {trangNen.map((x) => <li><a class="pill" href={x.duongDan}>{x.tieuDe.charAt(0).toUpperCase() + x.tieuDe.slice(1)} <span>({x.ds.length})</span></a></li>)}
+        </ul>
+      </nav>
     </div>
   </header>
   <section class="section" style="padding-top:28px">

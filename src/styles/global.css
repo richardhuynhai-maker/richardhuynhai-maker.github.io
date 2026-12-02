@@ -414,6 +414,29 @@ a.card:hover .card-img { transform: scale(1.035); }
 }
 .empty { margin: 0; padding: 32px; text-align: center; color: var(--muted); border: 1px dashed var(--line); border-radius: var(--radius); }
 
+/* Trang công thức theo rượu nền (/cong-thuc/ruou-nen/...) và hàng link tới các trang đó */
+.hub-nav ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.hub-nav a.pill { display: inline-block; color: var(--ink); text-decoration: none; }
+.hub-nav a.pill span { color: var(--muted); }
+.hub-nav a.pill:hover { border-color: var(--accent); }
+.hub-nav h2 { margin: 36px 0 14px; }
+.hub-nav-dau { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; margin-top: 22px; }
+.hub-nav-dau .lbl { margin: 0; font-size: .7rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--brass); }
+.hub-tom-tat { margin-top: 0; }
+.hub-intro { max-width: 760px; margin: 0 0 28px; color: var(--muted); }
+.bang-cuon { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+.bang-so-sanh { width: 100%; border-collapse: collapse; font-size: .92rem; }
+.bang-so-sanh th, .bang-so-sanh td { padding: 12px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.bang-so-sanh thead th { font-size: .7rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--brass); background: var(--surface); }
+.bang-so-sanh tbody tr:last-child > * { border-bottom: 0; }
+.bang-so-sanh tbody th { font-weight: 600; }
+.bang-so-sanh td { color: var(--muted); white-space: nowrap; }
+.eyebrow a { color: inherit; text-decoration: underline; text-decoration-color: rgba(205, 164, 104, .5); text-underline-offset: 3px; }
+@media (max-width: 600px) {
+  .bang-so-sanh th, .bang-so-sanh td { padding: 10px; }
+  .bang-so-sanh { font-size: .85rem; }
+}
+
 /* Trang bài viết và công thức */
 .page-head { padding: 40px 0 8px; }
 .crumbs { margin-bottom: 20px; font-size: .84rem; color: var(--muted); }

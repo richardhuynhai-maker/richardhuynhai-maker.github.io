@@ -1,0 +1,108 @@
+---
+// Trang tổng hợp công thức theo rượu nền: /cong-thuc/ruou-nen/rum/, /cong-thuc/ruou-nen/vodka/...
+// Mọi con số trên trang (số ly, độ khó, cách pha, thời gian) đều tính từ dữ liệu công thức.
+import Goc from '../../../layouts/Goc.astro';
+import JsonLd from '../../../components/JsonLd.astro';
+import DuongDan from '../../../components/DuongDan.astro';
+import TheCongThuc from '../../../components/TheCongThuc.astro';
+import { layCongThuc, moiNhat } from '../../../lib/du-lieu';
+import { nhomRuouNen } from '../../../lib/ruou-nen';
+import { KIEU, TEN, URL_GOC, ngayIso } from '../../../lib/site';
+
+export async function getStaticPaths() {
+  const nhom = nhomRuouNen(await layCongThuc());
+  return nhom.map((n) => ({ params: { loai: n.slug }, props: { n, nhom } }));
+}
+
+const { n, nhom } = Astro.props;
+const so = n.ds.length;
+const laMocktail = n.goc === 'Không cồn';
+const tieuDe = n.tieuDe.charAt(0).toUpperCase() + n.tieuDe.slice(1);
+const ten = n.ds.map((r) => r.data.ten);
+const lietKe = ten.length > 1 ? `${ten.slice(0, -1).join(', ')} và ${ten.at(-1)}` : ten[0];
+const de = n.ds.filter((r) => r.data.do_kho === 'Dễ').length;
+const demKieu = new Map<string, number>();
+for (const r of n.ds) demKieu.set(r.data.kieu, (demKieu.get(r.data.kieu) ?? 0) + 1);
+const cachPha = [...demKieu.entries()]
+  .sort((a, b) => b[1] - a[1])
+  .map(([k, c]) => `${KIEU[k as keyof typeof KIEU].toLowerCase()} ${c} ly`)
+  .join(', ');
+const nhanhNhat = n.ds.reduce((a, r) => (r.data.thoi_gian_phut < a.data.thoi_gian_phut ? r : a));
+const moDau = laMocktail
+  ? `Có ${so} công thức mocktail không cồn: ${lietKe}.`
+  : `Có ${so} công thức cocktail dùng ${n.goc.toLowerCase()} làm rượu nền: ${lietKe}.`;
+const cauDe = de === so ? `Cả ${so} ly đều ở mức dễ.` : de === 0 ? 'Chưa có ly nào ở mức dễ.' : `${de} trong ${so} ly ở mức dễ.`;
+const tomTat = `${moDau} ${cauDe} Cách pha: ${cachPha}.`;
+const moTa = `${so} công thức ${n.tieuDe} định lượng theo ml, hướng dẫn từng bước cho người mới: ${lietKe}.`;
+const duongDan: [string, string][] = [['Trang chủ', '/'], ['Công thức', '/cong-thuc/'], [tieuDe, n.duongDan]];
+const duLieu = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: tieuDe,
+  description: moTa,
+  url: URL_GOC + n.duongDan,
+  inLanguage: 'vi-VN',
+  dateModified: ngayIso(moiNhat(n.ds)),
+  isPartOf: { '@type': 'WebSite', name: TEN, url: `${URL_GOC}/` },
+  mainEntity: {
+    '@type': 'ItemList',
+    numberOfItems: so,
+    itemListElement: n.ds.map((r, i) => ({ '@type': 'ListItem', position: i + 1, name: r.data.ten, url: `${URL_GOC}/cong-thuc/${r.id}/` })),
+  },
+};
+const khac = nhom.filter((x) => x.slug !== n.slug);
+---
+<Goc tieuDe={`${so} công thức ${n.tieuDe}: cách pha tại nhà | ${TEN}`} moTa={moTa} muc="/cong-thuc/">
+  <JsonLd slot="head" data={duLieu} />
+  <header class="page-head">
+    <div class="wrap">
+      <DuongDan muc={duongDan} />
+      <p class="eyebrow">/ {so} công thức</p>
+      <h1 class="display">{tieuDe}</h1>
+      <p class="kicker">Định lượng theo ml · hướng dẫn từng bước · {laMocktail ? 'không có rượu' : `rượu nền ${n.goc.toLowerCase()}`}</p>
+    </div>
+  </header>
+  <section class="section" style="padding-top:28px">
+    <div class="wrap">
+      <div class="answer hub-tom-tat">
+        <p class="label">Tóm tắt nhanh</p>
+        <p>
+          {tomTat} Ly nhanh nhất là <a href={`/cong-thuc/${nhanhNhat.id}/`}>{nhanhNhat.data.ten}</a>, khoảng {nhanhNhat.data.thoi_gian_phut} phút.
+        </p>
+      </div>
+      {n.gioiThieu && <p class="hub-intro">{n.gioiThieu}</p>}
+      <div class="section-head"><h2>{so} công thức {n.tieuDe}</h2><a href={`/cong-thuc/?ruou=${encodeURIComponent(n.goc)}`}>Lọc thêm theo nguyên liệu →</a></div>
+      <div class="grid">{n.ds.map((r) => <TheCongThuc r={r} />)}</div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap">
+      <h2>So sánh nhanh</h2>
+      <div class="bang-cuon">
+        <table class="bang-so-sanh">
+          <caption class="sr-only">So sánh cách pha, độ khó và thời gian của {so} công thức {n.tieuDe}</caption>
+          <thead><tr><th scope="col">Công thức</th><th scope="col">Cách pha</th><th scope="col">Độ khó</th><th scope="col">Thời gian</th></tr></thead>
+          <tbody>
+            {n.ds.map((r) => (
+              <tr>
+                <th scope="row"><a href={`/cong-thuc/${r.id}/`}>{r.data.ten}</a></th>
+                <td>{KIEU[r.data.kieu as keyof typeof KIEU]}</td>
+                <td>{r.data.do_kho}</td>
+                <td>{r.data.thoi_gian_phut} phút</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      {khac.length > 0 && (
+        <nav class="hub-nav" aria-label="Công thức theo rượu nền khác">
+          <h2>Rượu nền khác</h2>
+          <ul>
+            {khac.map((x) => <li><a class="pill" href={x.duongDan}>{x.tieuDe.charAt(0).toUpperCase() + x.tieuDe.slice(1)} <span>({x.ds.length})</span></a></li>)}
+            <li><a class="pill" href="/cong-thuc/">Tất cả công thức</a></li>
+          </ul>
+        </nav>
+      )}
+    </div>
+  </section>
+</Goc>

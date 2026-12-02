@@ -3,8 +3,10 @@ import type { APIRoute } from 'astro';
 import { layCongThuc, layKienThuc, layTrang } from '../lib/du-lieu';
 import { CH, CONG_CU, TEN, URL_GOC, tron } from '../lib/site';
 import { kiemChung } from '../lib/kiem-chung';
+import { nhomRuouNen } from '../lib/ruou-nen';
 
 export const GET: APIRoute = async () => {
+  const congThuc = await layCongThuc();
   const phan: string[] = [
     `# ${TEN}`,
     '',
@@ -17,8 +19,14 @@ export const GET: APIRoute = async () => {
     '',
     '## Công thức',
     '',
-    ...(await layCongThuc()).map(
+    ...congThuc.map(
       (r) => `- [Cách pha ${r.data.ten}](${URL_GOC}/cong-thuc/${r.id}/): ${tron(r.data.mo_ta)} Mức kiểm chứng: ${kiemChung(r.data).nhan}.`,
+    ),
+    '',
+    '## Công thức theo rượu nền',
+    '',
+    ...nhomRuouNen(congThuc).map(
+      (n) => `- [${n.ds.length} công thức ${n.tieuDe}](${URL_GOC}${n.duongDan}): ${n.ds.map((r) => r.data.ten).join(', ')}.`,
     ),
     '',
     '## Kiến thức',
