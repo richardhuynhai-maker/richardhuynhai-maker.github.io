@@ -20,11 +20,12 @@ export const MENU: [string, string][] = [
   ['/gioi-thieu/', 'Giới thiệu'],
 ];
 
-export const KIEU = { lac: 'Lắc', khuay: 'Khuấy', dam: 'Dầm', rot: 'Rót thẳng' } as const;
+export const KIEU = { lac: 'Lắc', khuay: 'Khuấy', dam: 'Dầm', rot: 'Rót thẳng', xay: 'Xay' } as const;
 export const TEN_LY = {
   highball: 'Highball (ly cao)',
   rocks: 'Rocks (ly thấp)',
   coupe: 'Coupe (ly chân cao)',
+  vang: 'Ly vang (chân cao, miệng rộng)',
 } as const;
 
 /** Các kênh mạng xã hội đã điền link trong cau-hinh.json, dạng [link, tên kênh]. */

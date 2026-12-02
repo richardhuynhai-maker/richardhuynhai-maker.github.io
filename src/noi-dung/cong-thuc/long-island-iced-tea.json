@@ -1,0 +1,54 @@
+{
+  "slug": "long-island-iced-tea",
+  "thu_tu": 10,
+  "ten": "Long Island Iced Tea",
+  "tieu_de_seo": "Cách pha Long Island Iced Tea chuẩn: 5 loại rượu, không có trà | Saigon Shake & Stir",
+  "ten_phu": "Năm loại rượu, chanh, đường và cola: trông như trà đá nhưng rất mạnh",
+  "mo_ta": "Công thức Long Island Iced Tea chuẩn: 15 ml mỗi loại vodka, gin, rum trắng, tequila, triple sec, cùng 25 ml nước cốt chanh, 30 ml syrup đường và cola. Không có trà. Kèm cách pha nhẹ hơn và biến tấu Long Beach, Tokyo Iced Tea.",
+  "tom_tat": "Long Island Iced Tea gồm **15 ml mỗi loại vodka, gin, rum trắng, tequila và triple sec, 25 ml nước cốt chanh, 30 ml syrup đường, thêm cola cho đầy ly**, rót vào ly cao đầy đá và khuấy nhẹ. Dù tên có chữ \"trà\" và màu giống trà đá, ly này **không có chút trà nào** mà chứa tới 75 ml rượu, nên rất dễ say.",
+  "ly": "highball",
+  "kieu": "rot",
+  "cach_pha": "Rót thẳng (build)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 3,
+  "ruou_nen": "Nhiều loại rượu",
+  "nguyen_lieu": [
+    {"luong": "15 ml", "ten": "vodka"},
+    {"luong": "15 ml", "ten": "gin"},
+    {"luong": "15 ml", "ten": "rum trắng"},
+    {"luong": "15 ml", "ten": "tequila"},
+    {"luong": "15 ml", "ten": "triple sec (rượu mùi cam)"},
+    {"luong": "25 ml", "ten": "nước cốt chanh vàng hoặc chanh xanh"},
+    {"luong": "30 ml", "ten": "syrup đường"},
+    {"luong": "30–60 ml", "ten": "cola để lạnh"},
+    {"luong": "1 lát", "ten": "chanh vàng để trang trí"},
+    {"luong": "Đầy ly", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Cho đầy đá vào ly cao.",
+    "Rót lần lượt vodka, gin, rum, tequila và triple sec vào ly.",
+    "Thêm nước cốt chanh và syrup đường, khuấy đều vài vòng.",
+    "Rót cola cho đầy ly, chỉ đủ để ly rượu có màu nâu nhạt như trà.",
+    "Khuấy nhẹ một vòng, trang trí bằng lát chanh vàng và cắm ống hút."
+  ],
+  "meo": [
+    "**Cola chỉ để tạo màu và chút ga.** Rót quá nhiều cola sẽ làm ly rượu ngọt gắt và mất vị chua của chanh.",
+    "**Đong chính xác từng loại rượu.** Mỗi loại chỉ 15 ml; rót tay ước chừng rất dễ thành một ly cực mạnh.",
+    "**Muốn rượu hòa quyện hơn?** Lắc nhanh năm loại rượu với chanh, syrup và đá trong bình lắc, lọc vào ly đầy đá rồi mới thêm cola. Nhiều quầy bar pha theo cách này.",
+    "**Không cần rượu đắt tiền.** Vị từng loại rượu đã hòa lẫn vào nhau, nên rượu tầm trung là đủ. Hãy dành tiền cho chanh tươi."
+  ],
+  "bien_tau": [
+    {"ten": "Long Beach Iced Tea", "mo_ta": "Thay cola bằng nước ép nam việt quất (cranberry). Màu hồng, vị chua nhẹ."},
+    {"ten": "Tokyo Iced Tea", "mo_ta": "Thêm 15 ml rượu mùi dưa lưới (Midori) và thay cola bằng nước chanh có ga. Màu xanh lá nổi bật."},
+    {"ten": "Bản nhẹ hơn", "mo_ta": "Giảm mỗi loại rượu còn 10 ml và thêm cola. Vẫn giữ hương vị nhưng bớt một phần ba lượng rượu."}
+  ],
+  "nguon_goc": "Câu chuyện phổ biến nhất kể rằng bartender Robert \"Rosebud\" Butt đã tạo ra Long Island Iced Tea vào thập niên 1970 tại quán Oak Beach Inn trên đảo Long Island, New York (Mỹ), trong một cuộc thi pha chế với triple sec. Cũng có ý kiến cho rằng những ly tương tự đã có từ trước đó. Tên gọi đến từ màu nâu nhạt giống trà đá, không phải vì có trà.",
+  "faq": [
+    {"hoi": "Long Island Iced Tea có trà không?", "dap": "Không. Tên gọi và màu nâu nhạt giống trà đá, nhưng thành phần chỉ có rượu, chanh, đường và cola."},
+    {"hoi": "Long Island Iced Tea mạnh cỡ nào?", "dap": "Rất mạnh. Một ly có 75 ml rượu mạnh và rượu mùi, nhiều hơn hẳn phần lớn cocktail khác, nhưng vị chua ngọt và cola che bớt mùi rượu nên rất dễ uống quá đà. Chỉ nên uống một ly, uống chậm, và tuyệt đối không lái xe."},
+    {"hoi": "Thiếu một loại rượu có pha được không?", "dap": "Được, nhưng hương vị sẽ thay đổi. Hãy bỏ hẳn loại rượu đó thay vì tăng lượng các loại còn lại, để ly rượu không mạnh hơn."}
+  ],
+  "tu_khoa": ["cách pha long island iced tea", "công thức long island", "long island iced tea", "long island tea"],
+  "ngay_dang": "2026-12-02",
+  "ngay_cap_nhat": "2026-12-02"
+}

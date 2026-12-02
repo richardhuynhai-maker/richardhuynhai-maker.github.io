@@ -1,0 +1,49 @@
+{
+  "slug": "cosmopolitan",
+  "thu_tu": 14,
+  "ten": "Cosmopolitan",
+  "tieu_de_seo": "Cách pha Cosmopolitan chuẩn: vodka, nam việt quất và chanh | Saigon Shake & Stir",
+  "ten_phu": "Vodka, rượu mùi cam, nước ép nam việt quất và chanh, màu hồng nhạt",
+  "mo_ta": "Công thức Cosmopolitan chuẩn: 40 ml vodka, 15 ml Cointreau, 15 ml nước cốt chanh, 30 ml nước ép nam việt quất, lắc với đá, lọc vào ly coupe. Kèm mẹo chọn nước ép và các biến tấu.",
+  "tom_tat": "Cosmopolitan gồm **40 ml vodka, 15 ml Cointreau (rượu mùi cam), 15 ml nước cốt chanh và 30 ml nước ép nam việt quất (cranberry)**, lắc mạnh với đá rồi lọc vào ly coupe lạnh, trang trí vỏ cam. Vị chua ngọt cân bằng, màu hồng nhạt đẹp mắt.",
+  "ly": "coupe",
+  "kieu": "lac",
+  "cach_pha": "Lắc (shake)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Vodka",
+  "nguyen_lieu": [
+    {"luong": "40 ml", "ten": "vodka, tốt nhất là vodka hương chanh (citron)"},
+    {"luong": "15 ml", "ten": "Cointreau hoặc triple sec"},
+    {"luong": "15 ml", "ten": "nước cốt chanh xanh vắt tươi"},
+    {"luong": "30 ml", "ten": "nước ép nam việt quất (cranberry)"},
+    {"luong": "1 miếng", "ten": "vỏ cam để trang trí"},
+    {"luong": "Đầy bình", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Làm lạnh ly coupe: cho đá và nước vào ly vài phút, hoặc để ly trong ngăn đá.",
+    "Cho vodka, Cointreau, nước cốt chanh và nước ép nam việt quất vào bình lắc.",
+    "Thêm đá đến khoảng 2/3 bình, đậy chặt và lắc mạnh khoảng 10–15 giây.",
+    "Đổ bỏ đá trong ly, rồi lọc rượu vào ly qua thêm một lưới lọc nhỏ để không lẫn đá vụn.",
+    "Bóp tinh dầu vỏ cam lên mặt ly rồi cài vỏ lên miệng ly."
+  ],
+  "meo": [
+    "**Nước ép nam việt quất chỉ để tạo màu và chút chua.** Ly Cosmopolitan đúng điệu có màu hồng nhạt, không đỏ đậm. Rót quá tay sẽ thành ly nước trái cây.",
+    "**Đọc nhãn nước ép.** Nhiều loại nước ép nam việt quất ở siêu thị đã pha đường. Loại này vẫn dùng được, nhưng hãy nếm và giảm bớt nếu quá ngọt.",
+    "**Lọc hai lần** qua lưới lọc nhỏ giúp mặt ly sạch đá vụn và mịn hơn.",
+    "**Vodka hương chanh là công thức chuẩn,** nhưng vodka thường cũng ngon. Khi đó có thể thêm 5 ml nước cốt chanh để bù mùi chanh."
+  ],
+  "bien_tau": [
+    {"ten": "Cosmopolitan trắng", "mo_ta": "Thay nước ép nam việt quất đỏ bằng nước ép nam việt quất trắng hoặc nước ép nho trắng. Màu trong, vị nhẹ hơn."},
+    {"ten": "Cosmo dâu tằm", "mo_ta": "Thay nước ép nam việt quất bằng 20 ml siro dâu tằm Đà Lạt pha với 10 ml nước, giảm Cointreau còn 10 ml. Nếm và chỉnh lại chanh nếu quá ngọt. Màu tím đỏ, vị chua ngọt quen thuộc."}
+  ],
+  "nguon_goc": "Cosmopolitan được biết đến rộng rãi ở Mỹ từ thập niên 1980. Nhiều người nhận là người tạo ra công thức, trong đó bartender Cheryl Cook ở Miami và Toby Cecchini ở New York là hai cái tên hay được nhắc đến nhất. Ly cocktail màu hồng này nổi tiếng toàn cầu vào cuối thập niên 1990 nhờ bộ phim truyền hình Sex and the City.",
+  "faq": [
+    {"hoi": "Mua nước ép nam việt quất ở đâu?", "dap": "Nước ép nam việt quất (cranberry) thường có ở siêu thị lớn và cửa hàng thực phẩm nhập khẩu, đóng chai hoặc hộp giấy."},
+    {"hoi": "Không có Cointreau thì sao?", "dap": "Dùng triple sec hoặc loại rượu mùi cam khác. Nếu không có, thay bằng 10 ml syrup đường và nhớ bóp tinh dầu vỏ cam khi trang trí; vị sẽ ít mùi cam hơn."},
+    {"hoi": "Cosmopolitan có mạnh không?", "dap": "Khá mạnh. Một ly có 40 ml vodka và 15 ml rượu mùi cam. Vị chua ngọt dễ uống, hãy nhâm nhi chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha cosmopolitan", "công thức cosmopolitan", "cocktail vodka nam việt quất", "cosmo cocktail"],
+  "ngay_dang": "2026-12-02",
+  "ngay_cap_nhat": "2026-12-02"
+}

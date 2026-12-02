@@ -1,0 +1,49 @@
+{
+  "slug": "pina-colada",
+  "thu_tu": 11,
+  "ten": "Piña Colada",
+  "tieu_de_seo": "Cách pha Piña Colada: rum, dứa và nước cốt dừa | Saigon Shake & Stir",
+  "ten_phu": "Rum trắng, nước ép dứa và nước cốt dừa, xay mịn với đá",
+  "mo_ta": "Công thức Piña Colada: 50 ml rum trắng, 50 ml nước ép dứa, 30 ml kem dừa ngọt (hoặc nước cốt dừa thêm syrup), xay với đá. Kèm cách dùng nước cốt dừa Việt Nam, bản không cồn và biến tấu xoài.",
+  "tom_tat": "Piña Colada gồm **50 ml rum trắng, 50 ml nước ép dứa tươi và 30 ml kem dừa ngọt**, xay mịn với đá rồi rót vào ly cao, trang trí miếng dứa. Ở Việt Nam, bạn có thể dùng **nước cốt dừa cộng thêm 10–15 ml syrup đường** thay cho kem dừa ngọt. Vị béo, ngọt, thơm dứa và dừa.",
+  "ly": "highball",
+  "kieu": "xay",
+  "cach_pha": "Xay (blend)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 5,
+  "ruou_nen": "Rum",
+  "nguyen_lieu": [
+    {"luong": "50 ml", "ten": "rum trắng"},
+    {"luong": "50 ml", "ten": "nước ép dứa (thơm) tươi"},
+    {"luong": "30 ml", "ten": "kem dừa ngọt (cream of coconut), hoặc nước cốt dừa cộng 10–15 ml syrup đường"},
+    {"luong": "1 miếng", "ten": "dứa để trang trí"},
+    {"luong": "1 cốc", "ten": "đá viên (khoảng 150 g)"}
+  ],
+  "cac_buoc": [
+    "Cho rum, nước ép dứa và kem dừa (hoặc nước cốt dừa với syrup) vào máy xay sinh tố.",
+    "Thêm khoảng một cốc đá viên.",
+    "Xay ở tốc độ cao khoảng 15–20 giây, đến khi hỗn hợp mịn, sánh và không còn đá vụn to.",
+    "Nếm thử: nhạt thì thêm chút syrup, quá đặc thì thêm chút nước ép dứa rồi xay lại vài giây.",
+    "Rót vào ly cao, trang trí bằng miếng dứa và cắm ống hút."
+  ],
+  "meo": [
+    "**Kem dừa ngọt khác nước cốt dừa.** Công thức gốc dùng kem dừa đã có đường. Nước cốt dừa đóng hộp hay vắt tươi ở Việt Nam không ngọt, nên cần thêm syrup đường.",
+    "**Dứa tươi xay rồi lọc** cho nước ép thơm hơn nước ép đóng hộp. Dứa càng chín, ly rượu càng thơm và ít phải thêm đường.",
+    "**Để vài miếng dứa vào ngăn đá trước.** Dùng dứa đông lạnh thay một phần đá giúp ly rượu đặc và thơm hơn mà không bị nhạt.",
+    "**Không có máy xay?** Lắc mạnh tất cả nguyên liệu với đá khoảng 15 giây rồi lọc vào ly đầy đá viên. Vị gần giống, chỉ không mịn như xay."
+  ],
+  "bien_tau": [
+    {"ten": "Piña Colada không cồn", "mo_ta": "Bỏ rum, tăng nước ép dứa lên 90 ml. Thức uống mát cho cả nhà và cho người phải lái xe."},
+    {"ten": "Piña Colada xoài", "mo_ta": "Thêm khoảng 50 g xoài chín vào máy xay, giảm nước ép dứa còn 30 ml. Vị ngọt đậm, màu vàng đẹp."},
+    {"ten": "Phục vụ trong trái dừa", "mo_ta": "Dùng trái dừa tươi đã khoét miệng làm ly. Có thể thay 20 ml nước ép dứa bằng nước dừa tươi cho vị thanh hơn."}
+  ],
+  "nguon_goc": "Piña Colada đến từ Puerto Rico và là thức uống chính thức của vùng lãnh thổ này từ năm 1978. Có hai nơi cùng nhận là cha đẻ: khách sạn Caribe Hilton ở San Juan, với bartender Ramón \"Monchito\" Marrero vào năm 1954, và nhà hàng Barrachina, với bartender Ramón Portas Mingot vào năm 1963. Đến nay vẫn chưa có kết luận bên nào đúng. \"Piña colada\" trong tiếng Tây Ban Nha nghĩa là \"dứa đã lọc\".",
+  "faq": [
+    {"hoi": "Piña Colada có mạnh không?", "dap": "Vừa phải. Một ly có 50 ml rum, nhưng vị béo ngọt che gần hết mùi rượu nên rất dễ uống nhanh. Hãy uống chậm và có chừng mực."},
+    {"hoi": "Dùng nước cốt dừa đóng hộp được không?", "dap": "Được. Lắc hoặc khuấy đều hộp trước khi đong vì phần béo hay nổi lên trên, rồi thêm syrup đường cho đủ ngọt."},
+    {"hoi": "Có pha sẵn cho nhiều người được không?", "dap": "Được. Trộn trước rum, nước ép dứa và nước cốt dừa rồi để trong tủ lạnh. Khi phục vụ mới cho vào máy xay với đá, để ly rượu không bị tách lớp và nhạt."}
+  ],
+  "tu_khoa": ["cách pha piña colada", "pina colada", "cocktail dứa dừa", "công thức pina colada"],
+  "ngay_dang": "2026-12-02",
+  "ngay_cap_nhat": "2026-12-02"
+}

@@ -31,7 +31,7 @@ Khi lắc mạnh với đá, bạn làm được bốn việc cùng lúc:
 - **Pha loãng vừa đủ.** Nước đá tan ra là một phần của công thức, giúp rượu dịu và dễ uống hơn.
 - **Tạo bọt khí**, khiến ly cocktail nhẹ, hơi đục và có lớp bọt trên mặt.
 
-Ví dụ trên website: [Margarita](/cong-thuc/margarita/), [Daiquiri](/cong-thuc/daiquiri/), [Whiskey Sour](/cong-thuc/whiskey-sour/), [Espresso Martini cà phê phin](/cong-thuc/espresso-martini-ca-phe-phin/).
+Ví dụ trên website: [Margarita](/cong-thuc/margarita/), [Daiquiri](/cong-thuc/daiquiri/), [Cosmopolitan](/cong-thuc/cosmopolitan/), [Whiskey Sour](/cong-thuc/whiskey-sour/), [Espresso Martini cà phê phin](/cong-thuc/espresso-martini-ca-phe-phin/).
 
 ## Khuấy (stir) để làm gì?
 
@@ -56,7 +56,9 @@ Ví dụ: [Negroni](/cong-thuc/negroni/), [Old Fashioned](/cong-thuc/old-fashion
 
 Có những cocktail không lắc trong bình, cũng không khuấy trong ly riêng, mà pha thẳng trong ly uống. Cách này gọi là **build** (rót thẳng). [Mojito](/cong-thuc/mojito/) là ví dụ: dầm bạc hà, cho đá, rót rum và soda, rồi khuấy nhẹ ngay trong ly.
 
-Cocktail có nhiều nước có ga như [Gin Tonic](/cong-thuc/gin-tonic/) hay [Moscow Mule](/cong-thuc/moscow-mule/) cũng pha kiểu này. Lắc sẽ làm mất ga, nên chỉ rót vào ly đầy đá rồi khuấy nhẹ một hai vòng.
+Cocktail có nhiều nước có ga như [Gin Tonic](/cong-thuc/gin-tonic/), [Moscow Mule](/cong-thuc/moscow-mule/), [Cuba Libre](/cong-thuc/cuba-libre/) hay [Aperol Spritz](/cong-thuc/aperol-spritz/) cũng pha kiểu này. Lắc sẽ làm mất ga, nên chỉ rót vào ly đầy đá rồi khuấy nhẹ một hai vòng.
+
+Còn [Piña Colada](/cong-thuc/pina-colada/) thì không lắc cũng không khuấy mà **xay** cùng đá trong máy xay sinh tố, cho ly rượu mịn và sánh như sinh tố.
 
 ## Hai kiểu lắc nâng cao
 

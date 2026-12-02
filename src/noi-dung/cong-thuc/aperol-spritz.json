@@ -1,0 +1,49 @@
+{
+  "slug": "aperol-spritz",
+  "thu_tu": 12,
+  "ten": "Aperol Spritz",
+  "tieu_de_seo": "Cách pha Aperol Spritz chuẩn tỉ lệ 3-2-1 | Saigon Shake & Stir",
+  "ten_phu": "Vang sủi, Aperol và soda: thức uống khai vị màu cam của nước Ý",
+  "mo_ta": "Công thức Aperol Spritz tỉ lệ 3-2-1: 90 ml vang sủi prosecco, 60 ml Aperol, 30 ml soda, rót vào ly vang đầy đá, thêm lát cam. Kèm mẹo rót giữ bọt và biến tấu Campari Spritz, Hugo Spritz.",
+  "tom_tat": "Aperol Spritz pha theo **tỉ lệ 3-2-1: 90 ml vang sủi prosecco, 60 ml Aperol và khoảng 30 ml soda**, rót thẳng vào ly vang đầy đá, khuấy nhẹ và thêm một lát cam. Vị đắng nhẹ, ngọt mùi cam, sủi bọt và độ cồn thấp, rất hợp để uống vào buổi chiều.",
+  "ly": "vang",
+  "kieu": "rot",
+  "cach_pha": "Rót thẳng (build)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 2,
+  "ruou_nen": "Aperol",
+  "nguyen_lieu": [
+    {"luong": "90 ml", "ten": "vang sủi prosecco (hoặc vang sủi khô khác), để lạnh"},
+    {"luong": "60 ml", "ten": "Aperol"},
+    {"luong": "30 ml", "ten": "soda không đường, để lạnh"},
+    {"luong": "1 lát", "ten": "cam"},
+    {"luong": "Đầy ly", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Cho đầy đá vào ly vang chân cao miệng rộng.",
+    "Rót prosecco vào trước.",
+    "Rót Aperol lên trên. Aperol nặng hơn nên sẽ chìm xuống và tự hòa với vang.",
+    "Thêm soda cho gần đầy ly.",
+    "Khuấy nhẹ một vòng rồi thả lát cam vào ly."
+  ],
+  "meo": [
+    "**Rót prosecco trước, Aperol sau.** Thứ tự này giúp hai thứ hòa vào nhau mà không cần khuấy mạnh, giữ được nhiều bọt.",
+    "**Mọi thứ phải thật lạnh.** Để vang sủi và soda trong tủ lạnh ít nhất vài giờ. Đồ uống còn ấm rót vào đá sẽ mất ga rất nhanh.",
+    "**Chọn vang sủi khô (ghi brut hoặc extra dry trên nhãn).** Aperol đã ngọt sẵn, dùng vang sủi ngọt sẽ khiến ly rượu ngọt gắt.",
+    "**Chai vang sủi đã mở nên dùng hết trong ngày,** hoặc đậy bằng nắp chuyên dụng, để tủ lạnh và dùng trong 1–2 ngày."
+  ],
+  "bien_tau": [
+    {"ten": "Campari Spritz", "mo_ta": "Thay Aperol bằng Campari. Đậm và đắng hơn, màu đỏ sẫm."},
+    {"ten": "Hugo Spritz", "mo_ta": "Thay Aperol bằng 20–30 ml syrup hoa cơm cháy (elderflower), thêm vài lá bạc hà và một lát chanh. Ngọt nhẹ, thơm mùi hoa, rất mát."},
+    {"ten": "Spritz không cồn", "mo_ta": "Dùng rượu khai vị đắng không cồn (có bán ở cửa hàng nhập khẩu) với vang sủi không cồn và soda. Màu và vị gần giống, hợp cho người không uống rượu."}
+  ],
+  "nguon_goc": "Spritz bắt nguồn từ vùng Veneto, đông bắc nước Ý. Theo câu chuyện phổ biến, vào thế kỷ 19 binh lính Áo đóng quân ở đây thấy rượu vang địa phương quá mạnh nên pha thêm nước, gọi là \"spritzen\" (nghĩa là phun, xịt trong tiếng Đức). Aperol do anh em nhà Barbieri ở thành phố Padova tạo ra năm 1919, và Aperol Spritz trở nên phổ biến khắp thế giới từ những năm 2000.",
+  "faq": [
+    {"hoi": "Aperol khác Campari thế nào?", "dap": "Cả hai đều là rượu khai vị đắng của Ý. Aperol nhẹ hơn (khoảng 11% cồn), ngọt hơn và có màu cam. Campari mạnh hơn (khoảng 20–28% tùy nước bán), đắng hơn và có màu đỏ. Campari là thành phần chính của [Negroni](/cong-thuc/negroni/)."},
+    {"hoi": "Không có prosecco thì dùng gì?", "dap": "Dùng bất kỳ loại vang sủi khô nào, ví dụ cava. Champagne cũng được nhưng đắt, và vị tinh tế của nó sẽ bị Aperol che mất."},
+    {"hoi": "Aperol Spritz có nặng không?", "dap": "Khá nhẹ so với các cocktail khác, vì Aperol và vang sủi đều có độ cồn thấp, lại được pha thêm soda và đá. Dù vậy đây vẫn là đồ uống có cồn, hãy uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha aperol spritz", "aperol spritz", "spritz 3-2-1", "cocktail vang sủi"],
+  "ngay_dang": "2026-12-02",
+  "ngay_cap_nhat": "2026-12-02"
+}
