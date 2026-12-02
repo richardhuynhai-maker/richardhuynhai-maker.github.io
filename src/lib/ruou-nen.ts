@@ -12,14 +12,14 @@ export const TOI_THIEU = 3;
  * không ghi số liệu. Loại chưa có ở đây thì trang chỉ hiện phần tóm tắt tự tính từ dữ liệu công thức.
  */
 const GIOI_THIEU: Record<string, string> = {
-  Rum: 'Rum là rượu chưng cất từ mía, làm từ mật rỉ đường hoặc nước mía ép. Rum trắng có vị nhẹ, hợp với các ly chua ngọt nhiều chanh; rum vàng được ủ trong thùng gỗ nên vị đậm hơn.',
+  Rum: 'Rum là rượu chưng cất từ mía, làm từ mật rỉ đường hoặc nước mía ép. Rum có nhiều phong cách, từ nhẹ đến đậm vị; chỉ nhìn màu trắng hay vàng thì không biết được rượu ủ bao lâu hay vị thế nào, nên hãy chọn loại rum theo đúng công thức.',
   Vodka:
-    'Vodka là rượu chưng cất có vị trung tính, gần như không mùi, nên hương của nước ép, cà phê hay trái cây trong ly nổi rõ. Đây là rượu nền dễ làm quen cho người mới pha.',
-  Gin: 'Gin là rượu chưng cất có hương chủ đạo từ quả bách xù (juniper), thêm các loại thảo mộc và vỏ cam chanh. Gin hợp với nước tonic, chanh và vermouth.',
+    'Vodka không tạo hương có vị khá trung tính, nên hương của nước ép, cà phê hay trái cây trong ly nổi rõ. Một số công thức dùng vodka tạo hương, như hương chanh hay vani; xem phần nguyên liệu của từng ly.',
+  Gin: 'Gin là rượu chưng cất có hương chủ đạo từ quả bách xù (juniper), có thể kết hợp thêm thảo mộc, gia vị hoặc vỏ cam chanh tùy nhà làm. Gin hợp với nước tonic, chanh và vermouth.',
   Tequila:
     'Tequila là rượu chưng cất từ cây agave xanh, làm ở Mexico. Khi mua, nên chọn chai ghi "100% agave" trên nhãn.',
   Whiskey:
-    'Whiskey là rượu chưng cất từ ngũ cốc lên men, được ủ trong thùng gỗ. Các ly whiskey cổ điển thường có vị đậm và dùng ít nước ép.',
+    'Whiskey là rượu chưng cất từ ngũ cốc lên men, thường được ủ trong thùng gỗ. Các ly whiskey cổ điển thường có vị đậm và dùng ít nước ép.',
   'Không cồn':
     'Mocktail là đồ uống pha theo cách của cocktail nhưng không có rượu, dành cho người không uống rượu hoặc cần lái xe.',
 };
