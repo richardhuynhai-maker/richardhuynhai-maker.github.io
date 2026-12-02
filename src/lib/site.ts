@@ -16,8 +16,19 @@ export const URL_GOC = CH.dia_chi_web.replace(/\/+$/, '');
 export const MENU: [string, string][] = [
   ['/cong-thuc/', 'Công thức'],
   ['/kien-thuc/', 'Kiến thức'],
+  ['/cong-cu/', 'Công cụ'],
   ['/quan-bar/', 'Quán bar Sài Gòn'],
   ['/gioi-thieu/', 'Giới thiệu'],
+];
+
+/** Các công cụ miễn phí. Thêm công cụ mới: thêm một dòng ở đây và một trang trong src/pages/cong-cu/. */
+export const CONG_CU = [
+  {
+    duongDan: '/cong-cu/tinh-gia-von/',
+    ten: 'Tính giá vốn một ly đồ uống',
+    moTa: 'Nhập giá mua và lượng dùng, xem giá vốn mỗi ly, tỷ lệ giá vốn, lãi gộp và giá bán gợi ý. Có sẵn định lượng của mọi công thức trên website.',
+    ngay: new Date('2026-12-02'),
+  },
 ];
 
 export const KIEU = { lac: 'Lắc', khuay: 'Khuấy', dam: 'Dầm', rot: 'Rót thẳng', xay: 'Xay' } as const;

@@ -1,0 +1,385 @@
+---
+// Công cụ tính giá vốn một ly đồ uống. Mọi phép tính chạy trên trình duyệt, không gửi dữ liệu đi đâu.
+import Goc from '../../layouts/Goc.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import DuongDan from '../../components/DuongDan.astro';
+import HoiDap from '../../components/HoiDap.astro';
+import { layCongThuc } from '../../lib/du-lieu';
+import { CONG_CU, TEN, URL_GOC, toChuc, tron } from '../../lib/site';
+
+const cc = CONG_CU[0];
+
+/** Đọc lượng trong công thức: "45 ml" → 45 ml, "1/2 quả" → 0,5 cái, "Đầy ly" → chưa có số. */
+function phanTich(luong: string): { sl: number | null; dv: 'ml' | 'g' | 'cái' } {
+  const s = luong.replace(/,/g, '.');
+  const m = s.match(/(\d+(?:\.\d+)?)(?:\s*\/\s*(\d+))?/);
+  let sl: number | null = null;
+  if (m) sl = m[2] ? parseFloat(m[1]) / parseFloat(m[2]) : parseFloat(m[1]);
+  const dv = /\bml\b/i.test(s) ? 'ml' : /\d\s*g\b/i.test(s) ? 'g' : 'cái';
+  return { sl, dv };
+}
+
+const ds = (await layCongThuc())
+  .map((r) => ({
+    s: r.id,
+    t: r.data.ten,
+    n: r.data.nguyen_lieu
+      .map((x) => ({ t: tron(x.ten), ...phanTich(x.luong) }))
+      // Đá viên không đong được theo công thức: tính vào ô "Chi phí khác".
+      .filter((x) => !/^đá(\s|,|$)/i.test(x.t)),
+  }))
+  .sort((a, b) => a.t.localeCompare(b.t, 'vi'));
+const duLieuCt = JSON.stringify(ds).replace(/</g, '\\u003c');
+
+const faq = [
+  {
+    hoi: 'Giá vốn một ly là gì?',
+    dap: 'Là tổng tiền nguyên liệu và vật tư (đá, ly nhựa, ống hút) để làm ra một ly. Giá vốn chưa gồm nhân công, mặt bằng, điện nước hay thuế.',
+  },
+  {
+    hoi: 'Tỷ lệ giá vốn bao nhiêu là hợp lý?',
+    dap: 'Không có một con số đúng cho mọi quán. Tỷ lệ phù hợp phụ thuộc vào tiền mặt bằng, nhân công và giá bán mà khách của quán chấp nhận. Công cụ để sẵn 30% làm điểm bắt đầu; hãy tính ngược từ tổng chi phí cố định mỗi tháng của quán để đặt mục tiêu riêng.',
+  },
+  {
+    hoi: 'Hao hụt là gì, nên nhập bao nhiêu?',
+    dap: 'Là phần nguyên liệu mất đi mà không thành ly bán được: rót dư, đổ tràn, trái cây hỏng, pha hỏng phải làm lại. Nếu chưa đo, để 0 rồi theo dõi một tuần: so lượng nguyên liệu đã dùng với số ly bán ra, phần chênh lệch là hao hụt.',
+  },
+  {
+    hoi: 'Có nên tính đá, ly nhựa, ống hút không?',
+    dap: 'Có. Cộng các khoản này cho một ly rồi nhập vào ô **Chi phí khác mỗi ly**. Với quán bán mang đi, ly, nắp và túi có thể chiếm phần đáng kể trong giá vốn.',
+  },
+  {
+    hoi: 'Giá tôi nhập có bị gửi đi đâu không?',
+    dap: 'Không. Mọi phép tính chạy ngay trên máy của bạn. Giá mua chỉ được lưu trong trình duyệt này để lần sau điền sẵn, và bạn có thể xóa bằng nút **Xóa giá đã lưu**.',
+  },
+];
+
+const duLieu = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: cc.ten,
+  description: cc.moTa,
+  url: URL_GOC + cc.duongDan,
+  applicationCategory: 'BusinessApplication',
+  operatingSystem: 'Mọi trình duyệt',
+  inLanguage: 'vi-VN',
+  isAccessibleForFree: true,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'VND' },
+  publisher: toChuc(),
+};
+---
+<Goc
+  tieuDe={`Tính giá vốn một ly đồ uống: cocktail, cà phê, trà | ${TEN}`}
+  moTa="Công cụ miễn phí tính giá vốn một ly cocktail, mocktail, cà phê hay trà: nhập giá mua và lượng dùng, xem tỷ lệ giá vốn, lãi gộp và giá bán gợi ý. Có sẵn định lượng của 32 công thức."
+  muc="/cong-cu/"
+>
+  <JsonLd slot="head" data={duLieu} />
+  <header class="page-head">
+    <div class="wrap">
+      <DuongDan muc={[['Trang chủ', '/'], ['Công cụ', '/cong-cu/'], ['Tính giá vốn', cc.duongDan]]} />
+      <p class="eyebrow">/ Công cụ miễn phí</p>
+      <h1 class="display">Tính giá vốn một ly</h1>
+      <p class="kicker">Cho quầy bar, quán cà phê, quán trà và người pha tại nhà · chạy ngay trên máy bạn</p>
+    </div>
+  </header>
+
+  <section class="section" style="padding-top:24px">
+    <div class="wrap">
+      <noscript><p class="note">Công cụ cần bật JavaScript. Cách tính thủ công nằm ngay bên dưới.</p></noscript>
+      <form class="tool" data-gia-von hidden onsubmit="return false">
+        <div class="tool-box">
+          <div class="tool-head">
+            <label class="f f-chon" for="chon-ct">
+              <span>Bắt đầu từ công thức</span>
+              <select id="chon-ct">
+                <option value="">Tự nhập từ đầu</option>
+                {ds.map((x) => <option value={x.s}>{x.t}</option>)}
+              </select>
+            </label>
+            <p class="note" data-xem-ct hidden></p>
+          </div>
+          <h2 class="tool-h">Nguyên liệu cho 1 ly</h2>
+          <p class="note">Nhập giá mua cả chai, hộp hay túi, và lượng có trong đó. Ví dụ: chai 700 ml thì "Lượng trong gói" là 700. Ô để trống được bỏ qua.</p>
+          <div data-hang></div>
+          <div class="calc-actions">
+            <button type="button" class="btn ghost small" data-them>+ Thêm nguyên liệu</button>
+          </div>
+        </div>
+
+        <div class="tool-box">
+          <h2 class="tool-h">Giá bán và chi phí khác</h2>
+          <div class="calc-settings">
+            <label class="f"><span>Giá bán mỗi ly (đ)</span><input type="text" inputmode="numeric" data-o="gb" autocomplete="off" /></label>
+            <label class="f"><span>Tỷ lệ giá vốn mục tiêu (%)</span><input type="text" inputmode="decimal" data-o="muc" value="30" autocomplete="off" /></label>
+            <label class="f"><span>Chi phí khác mỗi ly (đ)</span><input type="text" inputmode="numeric" data-o="khac" placeholder="Đá, ly, ống hút…" autocomplete="off" /></label>
+            <label class="f"><span>Hao hụt (%)</span><input type="text" inputmode="decimal" data-o="hh" value="0" autocomplete="off" /></label>
+            <label class="f"><span>Số ly bán mỗi tháng</span><input type="text" inputmode="numeric" data-o="soly" placeholder="Không bắt buộc" autocomplete="off" /></label>
+          </div>
+        </div>
+
+        <div class="tool-box" aria-live="polite">
+          <h2 class="tool-h">Kết quả</h2>
+          <dl class="calc-out">
+            <div><dt>Nguyên liệu / ly</dt><dd data-kq="nl">—</dd></div>
+            <div class="big"><dt>Giá vốn / ly</dt><dd data-kq="tong">—</dd></div>
+            <div><dt>Tỷ lệ giá vốn</dt><dd data-kq="tyle">—</dd></div>
+            <div><dt>Lãi gộp / ly</dt><dd data-kq="lai">—</dd></div>
+            <div class="big"><dt>Giá bán gợi ý</dt><dd data-kq="goiy">—</dd></div>
+          </dl>
+          <p class="calc-warn" data-canh-bao hidden></p>
+          <dl class="calc-out calc-thang" data-thang hidden>
+            <div><dt>Doanh thu / tháng</dt><dd data-kq="dt">—</dd></div>
+            <div><dt>Giá vốn / tháng</dt><dd data-kq="gvt">—</dd></div>
+            <div><dt>Lãi gộp / tháng</dt><dd data-kq="lgt">—</dd></div>
+          </dl>
+          <p class="note">Lãi gộp chưa trừ nhân công, mặt bằng, điện nước, thuế và khấu hao, nên không phải lợi nhuận ròng. Giá bán gợi ý được làm tròn lên hàng nghìn đồng.</p>
+          <div class="calc-actions">
+            <button type="button" class="btn small" data-chep>Sao chép bảng giá vốn</button>
+            <button type="button" class="btn ghost small" data-xoa-kho>Xóa giá đã lưu</button>
+          </div>
+          <p class="note">Giá bạn nhập chỉ lưu trong trình duyệt này để lần sau điền sẵn. Không gửi đi đâu.</p>
+        </div>
+      </form>
+
+      <template id="mau-hang">
+        <div class="calc-row">
+          <label class="f f-ten"><span>Nguyên liệu</span><input type="text" data-k="ten" autocomplete="off" /></label>
+          <label class="f f-gia"><span>Giá mua (đ)</span><input type="text" inputmode="numeric" data-k="gia" autocomplete="off" /></label>
+          <label class="f f-goi"><span>Lượng trong gói</span><input type="text" inputmode="decimal" data-k="goi" autocomplete="off" /></label>
+          <label class="f f-dung"><span>Dùng mỗi ly</span><input type="text" inputmode="decimal" data-k="dung" autocomplete="off" /></label>
+          <label class="f f-dv"><span>Đơn vị</span><select data-k="dv"><option value="ml">ml</option><option value="g">g</option><option value="cái">cái, lát, giọt</option></select></label>
+          <div class="f f-tien"><span>Tiền mỗi ly</span><output data-tien>—</output></div>
+          <button type="button" class="xoa" data-xoa aria-label="Xóa nguyên liệu này">×</button>
+        </div>
+      </template>
+      <script type="application/json" id="du-lieu-ct" set:html={duLieuCt}></script>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:12px">
+    <div class="prose-wrap prose">
+      <h2>Cách tính giá vốn một ly</h2>
+      <p>Với mỗi nguyên liệu, lấy giá mua chia cho lượng có trong gói để ra giá của 1 ml (hoặc 1 g, 1 quả), rồi nhân với lượng dùng cho một ly:</p>
+      <p class="rule">Tiền mỗi ly = giá mua ÷ lượng trong gói × lượng dùng</p>
+      <p>Cộng tất cả nguyên liệu, cộng phần hao hụt, rồi cộng chi phí khác như đá, ly, ống hút. Đó là giá vốn một ly.</p>
+      <ul>
+        <li><strong>Tỷ lệ giá vốn</strong> = giá vốn ÷ giá bán × 100%.</li>
+        <li><strong>Lãi gộp mỗi ly</strong> = giá bán − giá vốn.</li>
+        <li><strong>Giá bán gợi ý</strong> = giá vốn ÷ tỷ lệ giá vốn mục tiêu.</li>
+      </ul>
+      <h2>Ví dụ</h2>
+      <p>Các con số dưới đây là <strong>giả định để minh họa</strong>, không phải giá thị trường. Một chai rượu nền 700 ml mua 350.000 đ, tức 500 đ mỗi ml. Một ly dùng 45 ml, vậy phần rượu nền tốn 22.500 đ. Làm tương tự cho từng nguyên liệu còn lại rồi cộng lại.</p>
+      <p>Nếu tổng giá vốn là 30.000 đ và quán muốn tỷ lệ giá vốn 30%, giá bán gợi ý là 30.000 ÷ 0,3 = 100.000 đ.</p>
+      <h2>Mẹo dùng cho quán</h2>
+      <ul>
+        <li>Mỗi khi giá nhập đổi, mở lại công cụ: giá cũ đã được điền sẵn, chỉ cần sửa ô giá mua.</li>
+        <li>Đong bằng jigger thay vì rót ước lượng. Rót dư 5 ml mỗi ly là con số nhỏ, nhưng nhân với vài trăm ly mỗi tháng thì không nhỏ.</li>
+        <li>Bấm "Sao chép bảng giá vốn" để dán vào sổ ghi chép hoặc gửi cho người cùng quản lý quán.</li>
+      </ul>
+      <p>Chưa có công thức? Xem <a href="/cong-thuc/">32 công thức cocktail và mocktail</a> có sẵn định lượng theo ml, hoặc bài <a href="/kien-thuc/cach-lam-syrup-duong/">cách làm syrup đường</a> để tính giá syrup tự nấu.</p>
+      <HoiDap ds={faq} />
+    </div>
+  </section>
+</Goc>
+
+<script>
+  const goc = document.querySelector('[data-gia-von]');
+  if (goc) {
+    const DS = JSON.parse(document.getElementById('du-lieu-ct').textContent);
+    const hang = goc.querySelector('[data-hang]');
+    const mau = document.getElementById('mau-hang');
+    const chon = goc.querySelector('#chon-ct');
+    const xemCt = goc.querySelector('[data-xem-ct]');
+    const canhBao = goc.querySelector('[data-canh-bao]');
+    const khoiThang = goc.querySelector('[data-thang]');
+    const o = (k) => goc.querySelector(`[data-o="${k}"]`);
+    const kq = (k) => goc.querySelector(`[data-kq="${k}"]`);
+
+    // Giá đã nhập được nhớ theo tên nguyên liệu, chỉ trong trình duyệt này.
+    const KHO = 'ssst-gia-von';
+    const docKho = () => {
+      try {
+        return JSON.parse(localStorage.getItem(KHO) || '{}');
+      } catch {
+        return {};
+      }
+    };
+    const ghiKho = () => {
+      try {
+        localStorage.setItem(KHO, JSON.stringify(kho));
+      } catch {}
+    };
+    let kho = docKho();
+
+    const khoa = (s) =>
+      s.split(/[,(]/)[0].normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[đĐ]/g, 'd').toLowerCase().trim();
+    const soTien = (s) => {
+      const d = String(s).replace(/[^\d]/g, '');
+      return d ? Number(d) : NaN;
+    };
+    const soLuong = (s) => {
+      let t = String(s).replace(/\s/g, '');
+      if (!t) return NaN;
+      if (/^\d{1,3}(\.\d{3})+$/.test(t)) t = t.replace(/\./g, '');
+      return Number(t.replace(',', '.'));
+    };
+    const vnd = (n) => `${Math.round(n).toLocaleString('vi-VN')} đ`;
+    const pt = (n) => `${(Math.round(n * 10) / 10).toLocaleString('vi-VN')}%`;
+    const soDep = (n) => (Number.isInteger(n) ? String(n) : String(Math.round(n * 100) / 100).replace('.', ','));
+    const ok = (n) => Number.isFinite(n) && n > 0;
+
+    const themHang = (d = {}) => {
+      const h = mau.content.firstElementChild.cloneNode(true);
+      const nho = d.ten ? kho[khoa(d.ten)] : null;
+      h.querySelector('[data-k="ten"]').value = d.ten ?? '';
+      h.querySelector('[data-k="dung"]').value = d.dung != null ? soDep(d.dung) : '';
+      h.querySelector('[data-k="dv"]').value = nho?.dv ?? d.dv ?? 'ml';
+      if (nho) {
+        h.querySelector('[data-k="gia"]').value = nho.g.toLocaleString('vi-VN');
+        h.querySelector('[data-k="goi"]').value = soDep(nho.p);
+      }
+      hang.append(h);
+      return h;
+    };
+
+    const napCongThuc = (slug) => {
+      hang.replaceChildren();
+      const ct = DS.find((x) => x.s === slug);
+      if (ct) {
+        ct.n.forEach((x) => themHang({ ten: x.t, dung: x.sl, dv: x.dv }));
+        xemCt.innerHTML = '';
+        const a = document.createElement('a');
+        a.href = `/cong-thuc/${ct.s}/`;
+        a.textContent = `Xem công thức ${ct.t} →`;
+        xemCt.append(a);
+        xemCt.hidden = false;
+      } else {
+        for (let i = 0; i < 3; i++) themHang();
+        xemCt.hidden = true;
+      }
+      const url = new URL(location.href);
+      if (ct) url.searchParams.set('ct', ct.s);
+      else url.searchParams.delete('ct');
+      history.replaceState(null, '', url.pathname + url.search);
+      tinh();
+    };
+
+    const docHang = () =>
+      [...hang.querySelectorAll('.calc-row')].map((h) => {
+        const v = (k) => h.querySelector(`[data-k="${k}"]`).value;
+        const d = { h, ten: v('ten').trim(), gia: soTien(v('gia')), goi: soLuong(v('goi')), dung: soLuong(v('dung')), dv: v('dv') };
+        d.tien = ok(d.gia) && ok(d.goi) && ok(d.dung) ? (d.gia / d.goi) * d.dung : NaN;
+        return d;
+      });
+
+    const tinh = () => {
+      const ds = docHang();
+      let nl = 0;
+      let thieu = 0;
+      for (const d of ds) {
+        d.h.querySelector('[data-tien]').textContent = Number.isFinite(d.tien) ? vnd(d.tien) : '—';
+        if (Number.isFinite(d.tien)) nl += d.tien;
+        else if (ok(d.dung)) thieu++;
+        if (d.ten && ok(d.gia) && ok(d.goi)) kho[khoa(d.ten)] = { g: d.gia, p: d.goi, dv: d.dv };
+      }
+      const hh = soLuong(o('hh').value) || 0;
+      const khac = soTien(o('khac').value) || 0;
+      const gb = soTien(o('gb').value);
+      const muc = soLuong(o('muc').value);
+      const soLy = soTien(o('soly').value);
+      const tong = nl * (1 + hh / 100) + khac;
+      kho._cai = { hh, khac, muc };
+      ghiKho();
+
+      kq('nl').textContent = nl > 0 ? vnd(nl) : '—';
+      kq('tong').textContent = tong > 0 ? vnd(tong) : '—';
+      kq('tyle').textContent = tong > 0 && ok(gb) ? pt((tong / gb) * 100) : '—';
+      kq('lai').textContent = tong > 0 && ok(gb) ? vnd(gb - tong) : '—';
+      kq('goiy').textContent = tong > 0 && ok(muc) && muc < 100 ? vnd(Math.ceil(tong / (muc / 100) / 1000) * 1000) : '—';
+
+      const loi = [];
+      if (thieu) loi.push(`Còn ${thieu} nguyên liệu chưa có giá mua hoặc lượng trong gói, nên giá vốn đang thấp hơn thực tế.`);
+      if (tong > 0 && ok(gb) && ok(muc) && (tong / gb) * 100 > muc) loi.push(`Tỷ lệ giá vốn đang cao hơn mục tiêu ${pt(muc)}.`);
+      canhBao.textContent = loi.join(' ');
+      canhBao.hidden = loi.length === 0;
+
+      const coThang = tong > 0 && ok(gb) && ok(soLy);
+      khoiThang.hidden = !coThang;
+      if (coThang) {
+        kq('dt').textContent = vnd(gb * soLy);
+        kq('gvt').textContent = vnd(tong * soLy);
+        kq('lgt').textContent = vnd((gb - tong) * soLy);
+      }
+    };
+
+    goc.addEventListener('input', (e) => {
+      if (e.target !== chon) tinh();
+    });
+    goc.addEventListener('change', (e) => {
+      if (e.target === chon) napCongThuc(chon.value);
+      else tinh();
+    });
+    // Ô giá tiền: thêm dấu chấm hàng nghìn khi rời ô.
+    goc.addEventListener('focusout', (e) => {
+      const t = e.target;
+      if (t.matches?.('[data-k="gia"], [data-o="gb"], [data-o="khac"], [data-o="soly"]')) {
+        const n = soTien(t.value);
+        if (Number.isFinite(n)) t.value = n.toLocaleString('vi-VN');
+      }
+    });
+    goc.addEventListener('click', (e) => {
+      const nutXoa = e.target.closest('[data-xoa]');
+      if (nutXoa) {
+        nutXoa.closest('.calc-row').remove();
+        tinh();
+      }
+      if (e.target.closest('[data-them]')) themHang().querySelector('input').focus();
+      if (e.target.closest('[data-xoa-kho]')) {
+        try {
+          localStorage.removeItem(KHO);
+        } catch {}
+        kho = {};
+        e.target.textContent = 'Đã xóa ✓';
+        setTimeout(() => (e.target.textContent = 'Xóa giá đã lưu'), 2000);
+      }
+    });
+
+    const nutChep = goc.querySelector('[data-chep]');
+    if (!navigator.clipboard) nutChep.hidden = true;
+    nutChep.addEventListener('click', async () => {
+      const ct = DS.find((x) => x.s === chon.value);
+      const dong = docHang()
+        .filter((d) => d.ten || Number.isFinite(d.tien))
+        .map((d) => `- ${d.ten || 'Nguyên liệu'}: ${ok(d.dung) ? soDep(d.dung) + ' ' + d.dv : '?'} → ${Number.isFinite(d.tien) ? vnd(d.tien) : 'chưa có giá'}`);
+      const vanBan = [
+        `Giá vốn 1 ly: ${ct ? ct.t : 'tự nhập'}`,
+        ...dong,
+        `Hao hụt: ${o('hh').value || 0}% · Chi phí khác: ${o('khac').value || 0} đ`,
+        `Giá vốn / ly: ${kq('tong').textContent}`,
+        `Giá bán: ${o('gb').value ? o('gb').value + ' đ' : '—'} · Tỷ lệ giá vốn: ${kq('tyle').textContent} · Lãi gộp: ${kq('lai').textContent}`,
+        `Giá bán gợi ý (mục tiêu ${o('muc').value}%): ${kq('goiy').textContent}`,
+        `Tính bằng: ${location.origin}${location.pathname}`,
+      ].join('\n');
+      const chu = nutChep.textContent;
+      try {
+        await navigator.clipboard.writeText(vanBan);
+        nutChep.textContent = 'Đã sao chép ✓';
+      } catch {
+        nutChep.textContent = 'Không sao chép được';
+      }
+      setTimeout(() => (nutChep.textContent = chu), 2200);
+    });
+
+    // Khôi phục cài đặt lần trước, rồi nạp công thức trên địa chỉ (?ct=...).
+    const cai = kho._cai;
+    if (cai) {
+      if (Number.isFinite(cai.hh)) o('hh').value = soDep(cai.hh);
+      if (cai.khac) o('khac').value = cai.khac.toLocaleString('vi-VN');
+      if (Number.isFinite(cai.muc)) o('muc').value = soDep(cai.muc);
+    }
+    const ctUrl = new URLSearchParams(location.search).get('ct') ?? '';
+    chon.value = DS.some((x) => x.s === ctUrl) ? ctUrl : '';
+    goc.hidden = false;
+    napCongThuc(chon.value);
+  }
+</script>

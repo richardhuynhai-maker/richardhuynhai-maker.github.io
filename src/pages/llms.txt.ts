@@ -1,7 +1,7 @@
 // llms.txt: bản tóm tắt website dành cho các trợ lý AI như ChatGPT, Gemini, Perplexity.
 import type { APIRoute } from 'astro';
 import { layCongThuc, layKienThuc, layTrang } from '../lib/du-lieu';
-import { CH, TEN, URL_GOC, tron } from '../lib/site';
+import { CH, CONG_CU, TEN, URL_GOC, tron } from '../lib/site';
 
 export const GET: APIRoute = async () => {
   const phan: string[] = [
@@ -20,6 +20,10 @@ export const GET: APIRoute = async () => {
     '## Kiến thức',
     '',
     ...(await layKienThuc()).map((b) => `- [${b.data.tieu_de}](${URL_GOC}/kien-thuc/${b.id}/): ${tron(b.data.mo_ta)}`),
+    '',
+    '## Công cụ',
+    '',
+    ...CONG_CU.map((c) => `- [${c.ten}](${URL_GOC}${c.duongDan}): ${c.moTa}`),
     '',
     '## Trang khác',
     '',

@@ -1,0 +1,58 @@
+---
+// Danh sách công cụ miễn phí cho người pha chế và chủ quán.
+import Goc from '../../layouts/Goc.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import DuongDan from '../../components/DuongDan.astro';
+import { CONG_CU, TEN, URL_GOC } from '../../lib/site';
+
+const ds = [
+  ...CONG_CU.map((c) => ({ ...c, nhan: 'Công cụ mới' })),
+  {
+    duongDan: '/cong-thuc/',
+    ten: 'Tìm công thức theo nguyên liệu',
+    moTa: 'Gõ tên rượu hay trái cây đang có trong nhà, hoặc lọc theo cách pha và độ khó, để xem pha được ly nào.',
+    nhan: 'Có trong trang Công thức',
+  },
+  {
+    duongDan: '/cong-thuc/mojito/#nguyen-lieu',
+    ten: 'Nhân định lượng theo số ly',
+    moTa: 'Mỗi trang công thức có nút + và − để tính lượng nguyên liệu cho 1 đến 20 ly, rồi sao chép danh sách đi chợ.',
+    nhan: 'Có trong mọi công thức',
+  },
+];
+
+const duLieu = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: 'Công cụ pha chế miễn phí',
+  itemListElement: ds.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.ten, url: URL_GOC + c.duongDan })),
+};
+---
+<Goc
+  tieuDe={`Công cụ pha chế miễn phí | ${TEN}`}
+  moTa="Công cụ miễn phí cho người pha chế và chủ quán: tính giá vốn một ly, tìm công thức theo nguyên liệu, nhân định lượng theo số ly."
+  muc="/cong-cu/"
+>
+  <JsonLd slot="head" data={duLieu} />
+  <header class="page-head">
+    <div class="wrap">
+      <DuongDan muc={[['Trang chủ', '/'], ['Công cụ', '/cong-cu/']]} />
+      <p class="eyebrow">/ Miễn phí, không cần đăng ký</p>
+      <h1 class="display">Công cụ pha chế</h1>
+      <p class="kicker">Cho người pha tại nhà và người đang mở quầy bar, quán cà phê, quán trà</p>
+    </div>
+  </header>
+  <section class="section" style="padding-top:24px">
+    <div class="wrap">
+      <div class="grid">
+        {ds.map((c) => (
+          <a class="card" href={c.duongDan}>
+            <p class="eyebrow">{c.nhan}</p>
+            <h2>{c.ten}</h2>
+            <p>{c.moTa}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</Goc>
