@@ -122,6 +122,7 @@ if (trichDan.length) duLieu.citation = trichDan;
         <p class="scale-note">Định lượng cho 1 ly.</p>
         <button type="button" class="btn ghost copy-btn" data-chep hidden>Sao chép danh sách nguyên liệu</button>
         <a class="cost-link" href={`/cong-cu/tinh-gia-von/?ct=${r.id}`}>Tính giá vốn ly này →</a>
+        <a class="cost-link" href={`/cong-cu/danh-sach-mua/?ct=${r.id}:1`} data-link-mua={r.id}>Lên danh sách mua cho tiệc →</a>
       </aside>
       <div class="recipe-body">
         <section><h2>Cách pha từng bước</h2><ol class="steps">{d.cac_buoc.map((s) => <li set:html={fmt(s)} />)}</ol></section>
@@ -170,6 +171,7 @@ if (trichDan.length) duLieu.citation = trichDan;
     const nutChep = khung.querySelector('[data-chep]');
     const luong = [...khung.querySelectorAll('.qty')];
     const laLac = khung.dataset.kieu === 'lac';
+    const linkMua = khung.querySelector('[data-link-mua]');
     let soLy = 1;
 
     // Từ 10 trở lên làm tròn tới 0,5 (22,5 ml vẫn giữ nguyên); dưới 10 giữ một chữ số thập phân.
@@ -199,6 +201,8 @@ if (trichDan.length) duLieu.citation = trichDan;
       nutTru.disabled = soLy <= 1;
       for (const o of luong) o.textContent = soLy === 1 ? o.dataset.goc : nhan(o.dataset.goc, soLy);
       for (const [nut, goc] of chuTrongTen) nut.data = soLy === 1 ? goc : goc.replace(SO_KEM_DON_VI, (m) => nhan(m, soLy));
+      // Link "Lên danh sách mua" mang theo số ly đang chọn.
+      if (linkMua) linkMua.href = `/cong-cu/danh-sach-mua/?ct=${linkMua.dataset.linkMua}:${soLy}`;
       ghiChu.textContent =
         soLy === 1
           ? 'Định lượng cho 1 ly.'
