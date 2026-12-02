@@ -1,0 +1,385 @@
+---
+// Mọi phép tính chạy trên trình duyệt; lựa chọn được lưu trong đường dẫn.
+import Goc from '../../layouts/Goc.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import DuongDan from '../../components/DuongDan.astro';
+import HoiDap from '../../components/HoiDap.astro';
+import { layCongThuc } from '../../lib/du-lieu';
+import { CONG_CU, TEN, URL_GOC, toChuc, tron } from '../../lib/site';
+import { phanTich, laDa } from '../../lib/danh-sach-mua.js';
+
+const cc = CONG_CU.find((x) => x.duongDan === '/cong-cu/danh-sach-mua/')!;
+const ds = (await layCongThuc())
+  .map((r) => ({
+    s: r.id,
+    t: r.data.ten,
+    n: r.data.nguyen_lieu
+      .map((x) => ({ t: tron(x.ten), luong: tron(x.luong), ...phanTich(x.luong) }))
+      .filter((x) => !laDa(x.t)),
+  }))
+  .sort((a, b) => a.t.localeCompare(b.t, 'vi'));
+
+const faq = [
+  {
+    hoi: 'Khoảng định lượng được tính thế nào?',
+    dap: 'Công cụ lấy số lớn của khoảng trong công thức để mua đủ, rồi nhân với số ly và phần trăm mua dư. Phân số được tính như số thập phân. Những lượng không có số nằm riêng ở mục **Theo công thức** để bạn tự chuẩn bị.',
+  },
+  {
+    hoi: 'Vì sao không tính đá?',
+    dap: 'Đá dùng để lắc, khuấy và để trong ly khác nhau theo từng cách pha, nên công cụ không cộng đá và không ước lượng lượng đá. Bạn chuẩn bị đá riêng.',
+  },
+  {
+    hoi: 'Vì sao nên mua dư?',
+    dap: 'Phần mua dư giúp bù đổ tràn và pha thử. Ô này để sẵn 10% và bạn có thể chỉnh từ 0 đến 100% theo nhu cầu. Phần trăm được áp dụng cho mọi lượng tính được; dòng chưa có số vẫn cần bạn tự cân nhắc.',
+  },
+  {
+    hoi: 'Chia sẻ danh sách thế nào?',
+    dap: 'Sau khi chọn công thức, nhập số ly và phần mua dư hợp lệ, sao chép đường dẫn trên thanh địa chỉ. Mở đường dẫn sẽ khôi phục các lựa chọn đó. Cỡ chai/hộp không nằm trong đường dẫn; muốn gửi cả số chai đã tính, dùng nút **Sao chép danh sách** nếu trình duyệt hỗ trợ.',
+  },
+];
+
+const duLieu = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: cc.ten,
+  description: cc.moTa,
+  url: URL_GOC + cc.duongDan,
+  applicationCategory: 'UtilitiesApplication',
+  operatingSystem: 'Mọi trình duyệt',
+  inLanguage: 'vi-VN',
+  isAccessibleForFree: true,
+  publisher: toChuc(),
+};
+---
+<Goc
+  tieuDe={`Danh sách mua cho buổi tiệc: cộng nguyên liệu theo số ly | ${TEN}`}
+  moTa={cc.moTa}
+  muc="/cong-cu/"
+>
+  <JsonLd slot="head" data={duLieu} />
+  <header class="page-head">
+    <div class="wrap">
+      <DuongDan muc={[['Trang chủ', '/'], ['Công cụ', '/cong-cu/'], ['Danh sách mua', cc.duongDan]]} />
+      <p class="eyebrow">/ Công cụ miễn phí</p>
+      <h1 class="display">Danh sách mua cho buổi tiệc</h1>
+      <p class="kicker">Chọn món, nhập số ly, gom nguyên liệu đi chợ · chạy ngay trên máy bạn</p>
+    </div>
+  </header>
+
+  <section class="section" style="padding-top:24px">
+    <div class="wrap">
+      <noscript><p class="note">Công cụ cần bật JavaScript. Bạn vẫn có thể làm theo phần Cách dùng bên dưới để tính thủ công.</p></noscript>
+      <form class="tool mua" data-danh-sach-mua hidden>
+        <div class="tool-box">
+          <h2 class="tool-h">Công thức cho buổi tiệc</h2>
+          <div class="tool-head">
+            <label class="f f-chon" for="mua-chon">
+              <span>Thêm công thức</span>
+              <select id="mua-chon">
+                <option value="">Chọn một công thức…</option>
+                {ds.map((x) => <option value={x.s}>{x.t}</option>)}
+              </select>
+            </label>
+          </div>
+          <p class="note" id="mua-so-ly-huong-dan">Mỗi công thức từ 1 đến 200 ly, nhập số nguyên. Chọn lại món đã có để chuyển tới ô số ly của món đó.</p>
+          <ul class="mua-list mua-chon" data-cong-thuc></ul>
+          <p class="note" data-chua-chon>Chưa chọn công thức nào.</p>
+          <div class="calc-settings mua-settings">
+            <label class="f" for="mua-du">
+              <span>Mua dư thêm (%)</span>
+              <input id="mua-du" type="text" inputmode="decimal" value="10" autocomplete="off" aria-describedby="mua-du-huong-dan mua-canh-bao" />
+            </label>
+            <p class="note" id="mua-du-huong-dan">Từ 0 đến 100%, để bù đổ tràn và pha thử. Áp dụng cho mọi lượng tính được.</p>
+          </div>
+        </div>
+
+        <div class="tool-box">
+          <h2 class="tool-h">Danh sách đi chợ</h2>
+          <p class="mua-total" data-tong aria-live="polite">Chọn công thức để bắt đầu.</p>
+          <p class="calc-warn" id="mua-canh-bao" data-canh-bao aria-live="polite" hidden></p>
+          <div data-ket-qua hidden>
+            <p class="note" data-du-ap-dung></p>
+            <ul class="mua-list mua-ket-qua" data-nguyen-lieu></ul>
+            <section data-theo-cong-thuc hidden>
+              <h3 class="tool-h">Theo công thức</h3>
+              <p class="note">Các lượng này không có số để cộng hoặc tính mua dư. Chuẩn bị riêng theo công thức và số ly đã chọn.</p>
+              <ul class="mua-list" data-khong-so></ul>
+            </section>
+            <p class="note">Đá chuẩn bị riêng, công cụ không tính đá.</p>
+            <p class="note">Lượng được làm tròn lên để không mua thiếu: ml tới bội số 5 nếu từ 100 ml, tới 0,5 ml nếu ít hơn; g và đơn vị đếm tới số nguyên. Số chai/hộp làm tròn lên từ lượng chưa làm tròn.</p>
+          </div>
+          <div class="calc-actions">
+            <button type="button" class="btn small" data-chep hidden disabled>Sao chép danh sách</button>
+          </div>
+          <p class="note">Chia sẻ lựa chọn bằng đường dẫn trên thanh địa chỉ. Đường dẫn lưu công thức, số ly và phần mua dư; cỡ chai/hộp chỉ giữ khi trang đang mở.</p>
+          <p class="calc-warn" data-loi-url hidden>Trình duyệt chưa cập nhật được đường dẫn. Bạn vẫn có thể sao chép danh sách.</p>
+        </div>
+      </form>
+
+      <template id="mua-mau-ct">
+        <li class="mua-ct">
+          <a class="mua-ten" data-link-ct></a>
+          <div class="mua-dem">
+            <button type="button" class="mua-buoc" data-giam>−</button>
+            <label class="f"><span>Số ly</span><input type="text" inputmode="numeric" autocomplete="off" data-so-ly aria-describedby="mua-so-ly-huong-dan mua-canh-bao" /></label>
+            <button type="button" class="mua-buoc" data-tang>+</button>
+          </div>
+          <button type="button" class="btn ghost small mua-xoa" data-xoa>Xóa</button>
+        </li>
+      </template>
+      <template id="mua-mau-nl">
+        <li class="mua-nl">
+          <div class="mua-chi-tiet">
+            <h3 class="mua-ten" data-ten></h3>
+            <p class="mua-luong"><strong data-luong></strong><span data-so-chai></span></p>
+            <p class="note" data-nguon></p>
+          </div>
+          <label class="f mua-chai" hidden>
+            <span>Cỡ chai/hộp (ml)</span>
+            <input type="text" inputmode="decimal" autocomplete="off" placeholder="Tùy chọn" data-co-chai />
+            <small class="mua-loi" data-loi-chai hidden>Nhập cỡ chai/hộp lớn hơn 0 và đủ lớn để tính được số chai.</small>
+          </label>
+        </li>
+      </template>
+      <script type="application/json" id="mua-du-lieu" set:html={JSON.stringify(ds).replace(/</g, '\\u003c')}></script>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:12px">
+    <div class="prose-wrap prose">
+      <h2>Cách dùng</h2>
+      <ol>
+        <li>Thêm các <a href="/cong-thuc/">công thức</a> muốn pha và nhập số ly cho từng món. Có thể chọn mocktail không cồn.</li>
+        <li>Chỉnh phần mua dư để bù đổ tràn và pha thử. Nếu tính tay, nhân định lượng một ly với số ly, cộng các dòng cùng tên gốc và đơn vị, rồi nhân với (1 + phần trăm mua dư ÷ 100).</li>
+        <li>Với nguyên liệu tính bằng ml, nhập cỡ chai/hộp nếu muốn biết cần mua bao nhiêu chai. Công cụ không tự chọn cỡ chai.</li>
+        <li>Xem thêm mục Theo công thức, chuẩn bị đá riêng, rồi sao chép danh sách hoặc chia sẻ đường dẫn.</li>
+      </ol>
+      <p>Tên gốc là phần trước dấu phẩy hoặc dấu mở ngoặc đầu tiên; khác cách gọi hoặc khác đơn vị thì để riêng. Danh sách theo thứ tự ml giảm dần, rồi g, đơn vị đếm và cuối cùng là các lượng chưa có số.</p>
+      <p class="note">Nội dung dành cho người từ 18 tuổi. Uống có trách nhiệm; đã uống rượu bia thì không lái xe. Bạn có thể chọn mocktail không cồn.</p>
+      <HoiDap ds={faq} />
+    </div>
+  </section>
+</Goc>
+
+<script>
+  import { congDon, docSo, hopLeSoLy, hopLeDu, lamTronLuong, soDep, soNhap, soChai, docThamSo, ghiThamSo } from '../../lib/danh-sach-mua.js';
+
+  const goc = document.querySelector('[data-danh-sach-mua]');
+  if (goc) {
+    const DS = JSON.parse(document.getElementById('mua-du-lieu').textContent);
+    const ctTheoSlug = new Map(DS.map((ct) => [ct.s, ct]));
+    const chon = goc.querySelector('#mua-chon');
+    const oDu = goc.querySelector('#mua-du');
+    const hangCt = goc.querySelector('[data-cong-thuc]');
+    const mauCt = document.getElementById('mua-mau-ct');
+    const mauNl = document.getElementById('mua-mau-nl');
+    const tong = goc.querySelector('[data-tong]');
+    const canhBao = goc.querySelector('[data-canh-bao]');
+    const khoiKetQua = goc.querySelector('[data-ket-qua]');
+    const hangNl = goc.querySelector('[data-nguyen-lieu]');
+    const khoiTheoCt = goc.querySelector('[data-theo-cong-thuc]');
+    const hangKhongSo = goc.querySelector('[data-khong-so]');
+    const nutChep = goc.querySelector('[data-chep]');
+    const cacHang = new Map();
+    // Chỉ nhớ cỡ chai trong phiên trang này; không lưu vào bộ nhớ trình duyệt.
+    const coChai = new Map();
+    const loiChai = new Set();
+    let ketQua = null;
+    let luaChon = [];
+    let du = 10;
+
+    const danhDau = (input, dung) => {
+      if (dung) input.removeAttribute('aria-invalid');
+      else input.setAttribute('aria-invalid', 'true');
+    };
+    const luongDep = (d) => `${soDep(lamTronLuong(d.tong, d.dv))} ${d.dv}`;
+    const tenNguon = (d) => [...new Set(d.nguon.map((n) => n.t))].join(', ');
+    const capNhatNutChep = () => { nutChep.disabled = !ketQua?.soLy || loiChai.size > 0; };
+    const demChai = (d) => {
+      const tho = coChai.get(d.id) || '';
+      return tho.trim() ? soChai(d.tong, docSo(tho)) : null;
+    };
+
+    const veKetQua = () => {
+      hangNl.replaceChildren();
+      hangKhongSo.replaceChildren();
+      loiChai.clear();
+      for (const [i, d] of ketQua.dong.entries()) {
+        const h = mauNl.content.firstElementChild.cloneNode(true);
+        h.querySelector('[data-ten]').textContent = d.ten;
+        h.querySelector('[data-luong]').textContent = luongDep(d);
+        h.querySelector('[data-nguon]').textContent = `Dùng cho: ${tenNguon(d)}`;
+        if (d.dv === 'ml') {
+          h.querySelector('.mua-chai').hidden = false;
+          const input = h.querySelector('[data-co-chai]');
+          const loi = h.querySelector('[data-loi-chai]');
+          input.value = coChai.get(d.id) || '';
+          input.setAttribute('aria-label', `Cỡ chai/hộp (ml) cho ${d.ten}`);
+          loi.id = `mua-loi-chai-${i}`;
+          input.setAttribute('aria-describedby', loi.id);
+          const capNhatChai = () => {
+            coChai.set(d.id, input.value);
+            const n = demChai(d);
+            const sai = input.value.trim() !== '' && n === null;
+            danhDau(input, !sai);
+            loi.hidden = !sai;
+            if (sai) loiChai.add(d.id);
+            else loiChai.delete(d.id);
+            h.querySelector('[data-so-chai]').textContent = n === null ? '' : ` · ${soDep(n)} chai/hộp`;
+            capNhatNutChep();
+          };
+          input.addEventListener('input', capNhatChai);
+          capNhatChai();
+        }
+        hangNl.append(h);
+      }
+      khoiTheoCt.hidden = ketQua.theoCongThuc.length === 0;
+      for (const d of ketQua.theoCongThuc) {
+        const h = document.createElement('li');
+        h.className = 'mua-nl';
+        const ten = document.createElement('strong');
+        ten.textContent = d.ten;
+        const nguon = document.createElement('p');
+        nguon.className = 'note';
+        nguon.textContent = d.nguon.map((n) => `${n.t}: ${n.luong}`).join('; ');
+        h.append(ten, nguon);
+        hangKhongSo.append(h);
+      }
+    };
+
+    const tinh = () => {
+      luaChon = [];
+      let saiSoLy = false;
+      for (const [s, h] of cacHang) {
+        const input = h.querySelector('[data-so-ly]');
+        const n = docSo(input.value);
+        const dung = hopLeSoLy(n);
+        danhDau(input, dung);
+        saiSoLy ||= !dung;
+        h.querySelector('[data-giam]').disabled = dung && n === 1;
+        h.querySelector('[data-tang]').disabled = dung && n === 200;
+        if (dung) luaChon.push({ s, soLy: n });
+      }
+      du = docSo(oDu.value);
+      const dungDu = hopLeDu(du);
+      danhDau(oDu, dungDu);
+      goc.querySelector('[data-chua-chon]').hidden = cacHang.size > 0;
+      const loi = [];
+      if (saiSoLy) loi.push('Số ly phải là số nguyên từ 1 đến 200.');
+      if (!dungDu) loi.push('Mua dư phải là số từ 0 đến 100; có thể dùng dấu phẩy thập phân.');
+      canhBao.hidden = loi.length === 0;
+      canhBao.textContent = loi.length ? `${loi.join(' ')} Sửa ô có viền đỏ để cập nhật danh sách và đường dẫn.` : '';
+      if (loi.length) {
+        ketQua = null;
+        tong.textContent = 'Chưa tính: cần sửa ô nhập.';
+        khoiKetQua.hidden = true;
+        capNhatNutChep();
+        return;
+      }
+      ketQua = congDon(DS, luaChon, du);
+      tong.textContent = ketQua.soLy
+        ? `Tổng số ly: ${soDep(ketQua.soLy)} · ${ketQua.dong.length + ketQua.theoCongThuc.length} nguyên liệu`
+        : 'Chọn công thức để bắt đầu.';
+      khoiKetQua.hidden = !ketQua.soLy;
+      goc.querySelector('[data-du-ap-dung]').textContent = `Đã gồm ${soNhap(du).replace('.', ',')}% mua dư cho mọi lượng tính được.`;
+      veKetQua();
+      capNhatNutChep();
+      const url = location.pathname + ghiThamSo(DS, luaChon, du, location.search) + location.hash;
+      try {
+        if (url !== location.pathname + location.search + location.hash) history.replaceState(history.state, '', url);
+        goc.querySelector('[data-loi-url]').hidden = true;
+      } catch {
+        goc.querySelector('[data-loi-url]').hidden = false;
+      }
+    };
+
+    const themCt = (s, soLy = 1, chuyenConTro = true) => {
+      const ct = ctTheoSlug.get(s);
+      if (!ct) return;
+      if (cacHang.has(s)) {
+        cacHang.get(s).querySelector('[data-so-ly]').focus();
+        return;
+      }
+      const h = mauCt.content.firstElementChild.cloneNode(true);
+      const a = h.querySelector('[data-link-ct]');
+      a.href = `/cong-thuc/${ct.s}/`;
+      a.textContent = ct.t;
+      const input = h.querySelector('[data-so-ly]');
+      input.value = String(soLy);
+      input.setAttribute('aria-label', `Số ly ${ct.t}`);
+      input.addEventListener('input', tinh);
+      for (const [nut, buoc, nhan] of [['[data-giam]', -1, 'Giảm'], ['[data-tang]', 1, 'Tăng']]) {
+        const b = h.querySelector(nut);
+        b.setAttribute('aria-label', `${nhan} số ly ${ct.t}`);
+        b.addEventListener('click', () => {
+          const n = docSo(input.value);
+          input.value = String(hopLeSoLy(n) ? Math.max(1, Math.min(200, n + buoc)) : 1);
+          tinh();
+        });
+      }
+      const xoa = h.querySelector('[data-xoa]');
+      xoa.setAttribute('aria-label', `Xóa ${ct.t} khỏi danh sách`);
+      xoa.addEventListener('click', () => {
+        cacHang.delete(s);
+        h.remove();
+        chon.focus();
+        tinh();
+      });
+      cacHang.set(s, h);
+      hangCt.append(h);
+      if (chuyenConTro) input.focus();
+    };
+
+    goc.addEventListener('submit', (e) => e.preventDefault());
+    chon.addEventListener('change', () => {
+      themCt(chon.value);
+      chon.value = '';
+      tinh();
+    });
+    oDu.addEventListener('input', tinh);
+
+    const chuChep = nutChep.textContent;
+    let henChep;
+    let lanChep = 0;
+    nutChep.hidden = typeof navigator.clipboard?.writeText !== 'function';
+    nutChep.addEventListener('click', async () => {
+      if (!ketQua?.soLy || loiChai.size) return;
+      const lan = ++lanChep;
+      clearTimeout(henChep);
+      const dong = [
+        'Danh sách mua cho buổi tiệc',
+        `Tổng số ly: ${soDep(ketQua.soLy)}`,
+        ...luaChon.map((x) => `${ctTheoSlug.get(x.s).t}: ${x.soLy} ly`),
+        `Đã gồm ${soNhap(du).replace('.', ',')}% mua dư để bù đổ tràn và pha thử.`,
+        ...ketQua.dong.map((d) => {
+          const n = demChai(d);
+          const chai = n === null ? '' : ` · ${soDep(n)} chai/hộp × ${soDep(docSo(coChai.get(d.id)))} ml`;
+          return `- ${d.ten}: ${luongDep(d)}${chai} (Dùng cho: ${tenNguon(d)})`;
+        }),
+      ];
+      if (ketQua.theoCongThuc.length) dong.push('Theo công thức (chưa tính được lượng và mua dư):',
+        ...ketQua.theoCongThuc.map((d) => `- ${d.ten}: ${d.nguon.map((n) => `${n.t}: ${n.luong}`).join('; ')}`));
+      dong.push('Đá chuẩn bị riêng, công cụ không tính đá.',
+        'Lượng đã làm tròn lên để không mua thiếu; số chai tính từ lượng chưa làm tròn.',
+        `Lựa chọn công thức: ${location.origin}${location.pathname}${ghiThamSo(DS, luaChon, du)}`,
+        'Đường dẫn không lưu cỡ chai/hộp.');
+      let nhan;
+      try {
+        await navigator.clipboard.writeText(dong.join('\n'));
+        nhan = 'Đã sao chép ✓';
+      } catch {
+        nhan = 'Không sao chép được';
+      }
+      // Chỉ lần bấm mới nhất được đổi nhãn/lịch trả nhãn, dù Promise về sai thứ tự.
+      if (lan !== lanChep) return;
+      nutChep.textContent = nhan;
+      henChep = setTimeout(() => { nutChep.textContent = chuChep; }, 2200);
+    });
+
+    const banDau = docThamSo(location.search, DS);
+    oDu.value = soNhap(banDau.du).replace('.', ',');
+    for (const x of banDau.chon) themCt(x.s, x.soLy, false);
+    tinh();
+    goc.hidden = false;
+  }
+</script>
