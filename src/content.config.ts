@@ -31,6 +31,17 @@ const congThuc = defineCollection({
     nguon_goc: z.string().optional(),
     so_voi_iba: z.string().optional(),
     nguon: z.array(z.object({ ten: z.string(), url: z.string().url().optional() })).default([]),
+    // Mức kiểm chứng (xem src/lib/kiem-chung.ts). Chỉ điền khi việc đó đã thật sự diễn ra.
+    kiem_chung: z
+      .object({
+        // Người viết đã tự pha đúng định lượng trên trang.
+        pha_thu: z.object({ ngay: z.coerce.date(), ghi_chu: z.string().optional() }).optional(),
+        // Một bartender đang làm nghề đã xem lại, và đồng ý để ghi tên công khai.
+        duyet: z
+          .object({ ten: z.string().min(2), vai_tro: z.string().min(2), ngay: z.coerce.date(), url: z.string().url().optional() })
+          .optional(),
+      })
+      .default({}),
     faq: hoiDap,
     tu_khoa: z.array(z.string()).default([]),
     anh: z.string().optional(),

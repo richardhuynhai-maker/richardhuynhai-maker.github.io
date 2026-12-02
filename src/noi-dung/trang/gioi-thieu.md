@@ -29,6 +29,7 @@ Tên gọi lấy từ hai động tác cơ bản nhất của nghề: **shake** 
 2. **Điều chỉnh cho người Việt, và nói rõ đã chỉnh gì.** Ví dụ: dùng syrup đường thay đường cát cho dễ tan, dùng húng lủi khi công thức cần bạc hà, dùng cà phê phin thay espresso. Mỗi trang công thức có mục **Đối chiếu và nguồn tham khảo**, ghi chỗ nào giống IBA, chỗ nào khác, kèm đường dẫn tới trang gốc.
 3. **Kiểm tra lại lịch sử.** Phần nguồn gốc chỉ ghi những gì có tài liệu; chỗ nào là giai thoại thì ghi là giai thoại.
 4. **Cập nhật khi có thông tin mới.** Ngày cập nhật ghi ở đầu mỗi bài.
+5. **Ghi rõ mức kiểm chứng.** Mỗi công thức cho biết đã được đối chiếu nguồn, pha thử hay bartender duyệt chưa. Bước nào chưa làm thì ghi là chưa. Xem [cách chúng tôi kiểm chứng công thức](/cach-kiem-chung/).
 
 ## Về hình ảnh
 

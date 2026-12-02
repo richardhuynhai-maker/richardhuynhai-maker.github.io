@@ -20,6 +20,15 @@ Một số trường không bắt buộc trong file công thức:
 - `"so_voi_iba"`: một đoạn ngắn so sánh công thức trên website với công thức chính thức của IBA (Hiệp hội Bartender Quốc tế), ghi rõ chỗ nào giữ nguyên, chỗ nào điều chỉnh. Ly không có trong danh sách IBA thì ghi rõ như vậy.
 - `"nguon"`: danh sách nguồn tham khảo, dạng `[{"ten": "IBA: Mojito", "url": "https://iba-world.com/iba-cocktail/mojito/"}]`. Sách không có link thì chỉ ghi `ten`.
 
+- `"kiem_chung"`: ghi lại việc kiểm chứng đã làm. Trang công thức tự hiện **Mức kiểm chứng** (xem `/cach-kiem-chung/`):
+  - Đối chiếu nguồn: tự có ✓ khi `"nguon"` có ít nhất một nguồn.
+  - Pha thử: chỉ thêm sau khi bạn đã tự pha đúng định lượng trên trang, ví dụ
+    `"kiem_chung": {"pha_thu": {"ngay": "2026-12-05", "ghi_chu": "Giảm syrup còn 15 ml cho đỡ ngọt."}}`
+    (`ghi_chu` không bắt buộc; nếu đã chỉnh định lượng thì sửa luôn nguyên liệu và `ngay_cap_nhat`).
+  - Bartender duyệt: chỉ thêm khi một bartender đang làm nghề đã xem lại **và đồng ý ghi tên công khai**:
+    `"duyet": {"ten": "Tên người duyệt", "vai_tro": "Bartender quán X", "ngay": "2026-12-10"}` (thêm `"url"` nếu họ muốn dẫn link).
+  - Không điền trước, không điền thay. Thẻ công thức sẽ hiện nhãn "✓ Đã pha thử" hoặc "✓ Bartender đã duyệt".
+
 Trang công thức tự có nút đổi số ly (định lượng nhân theo số ly) và nút sao chép danh sách nguyên liệu. Trang danh sách công thức có ô tìm theo nguyên liệu và nút lọc theo rượu nền, cách pha.
 
 ## Đăng thay đổi

@@ -6,6 +6,7 @@ import DuongDan from '../../components/DuongDan.astro';
 import HoiDap from '../../components/HoiDap.astro';
 import TheCongThuc from '../../components/TheCongThuc.astro';
 import { layCongThuc } from '../../lib/du-lieu';
+import { TRANG_KIEM_CHUNG, kiemChung } from '../../lib/kiem-chung';
 import { TEN, TEN_LY, URL_GOC, fmt, ngayIso, ngayVn, toChuc, tron } from '../../lib/site';
 
 export async function getStaticPaths() {
@@ -20,6 +21,7 @@ const p = `/cong-thuc/${r.id}/`;
 const conLai = ds.filter((x) => x.id !== r.id);
 const khac = [...conLai.filter((x) => x.data.ruou_nen === d.ruou_nen), ...conLai.filter((x) => x.data.ruou_nen !== d.ruou_nen)].slice(0, 3);
 const loai = d.khong_con ? 'Mocktail' : 'Công thức cocktail';
+const kc = kiemChung(d);
 const thongSo: [string, string][] = [
   ['Ly', TEN_LY[d.ly]],
   ['Cách pha', d.cach_pha],
@@ -85,6 +87,21 @@ if (trichDan.length) duLieu.citation = trichDan;
     <div class="wrap recipe-top">
       <dl class="specs">{thongSo.map(([k, v]) => <div class="spec"><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
       <div class="answer"><p class="label">Tóm tắt nhanh</p><p set:html={fmt(d.tom_tat)} /></div>
+      <section class="verify" aria-labelledby="muc-kiem-chung">
+        <div class="verify-head">
+          <h2 id="muc-kiem-chung"><span>Mức kiểm chứng</span> {kc.nhan}</h2>
+          <a href={TRANG_KIEM_CHUNG}>Các mức nghĩa là gì?</a>
+        </div>
+        <ol class="verify-steps">
+          {kc.buoc.map((b) => (
+            <li class:list={[{ xong: b.xong }]}>
+              <span class="dau" aria-hidden="true">{b.xong ? '✓' : ''}</span>
+              <span class="ten">{b.ten}<span class="sr-only">{b.xong ? ': đã có' : ': chưa có'}</span></span>
+              <span class="ct">{b.chiTiet}{b.xong && b.ten === 'Đối chiếu nguồn' && <> <a href="#doi-chieu">Xem đối chiếu ↓</a></>}</span>
+            </li>
+          ))}
+        </ol>
+      </section>
       {d.la_bien_tau && <p class="note">Đây là bản biến tấu của {TEN}, không phải công thức gốc. Công thức gốc nằm trong mục Biến tấu bên dưới.</p>}
       <p class="updated">Cập nhật ngày {ngayVn(d.ngay_cap_nhat)}</p>
     </div>
@@ -117,7 +134,7 @@ if (trichDan.length) duLieu.citation = trichDan;
         {d.nguon_goc && <section><h2>Nguồn gốc</h2><p set:html={fmt(d.nguon_goc)} /></section>}
         {(d.so_voi_iba || d.nguon.length > 0) && (
           <section>
-            <h2>Đối chiếu và nguồn tham khảo</h2>
+            <h2 id="doi-chieu">Đối chiếu và nguồn tham khảo</h2>
             {d.so_voi_iba && <p set:html={fmt(d.so_voi_iba)} />}
             {d.nguon.length > 0 && (
               <ul class="sources">{d.nguon.map((x) => <li>{x.url ? <a href={x.url} rel="noopener">{x.ten}</a> : x.ten}</li>)}</ul>

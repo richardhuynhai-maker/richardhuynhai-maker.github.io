@@ -682,3 +682,39 @@ a.card:hover .card-img { transform: scale(1.035); }
 .calc-warn { margin: 10px 0 14px; padding: 12px 16px; border-radius: 10px; border: 1px solid rgba(205, 164, 104, .55); background: rgba(205, 164, 104, .1); font-size: .92rem; }
 .cost-link { display: block; width: fit-content; margin-top: 14px; font-size: .9rem; color: var(--accent); }
 @media (max-width: 600px) { .tool-box { padding: 18px 16px; } }
+
+/* Mức kiểm chứng trên trang công thức (src/lib/kiem-chung.ts) */
+.verify { margin: 0 0 14px; padding: 16px 20px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); }
+.verify-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 4px 16px; margin-bottom: 14px; }
+.verify-head h2 { margin: 0; font-size: 1.15rem; }
+.verify-head h2 span {
+  display: block;
+  margin-bottom: 2px;
+  font-family: var(--font-body);
+  font-size: .68rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--brass);
+}
+.verify-head a, .verify-steps a { font-size: .88rem; color: var(--accent); }
+.verify-steps { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
+@media (min-width: 760px) { .verify-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; } }
+.verify-steps li { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 2px 10px; align-items: start; }
+.verify-steps .dau {
+  grid-row: span 2;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1px dashed var(--muted);
+  color: var(--accent-ink);
+  font-size: .8rem;
+  font-weight: 700;
+}
+.verify-steps .xong .dau { border: 0; background: var(--accent); }
+.verify-steps .ten { font-size: .95rem; font-weight: 600; }
+.verify-steps li:not(.xong) .ten { color: var(--muted); }
+.verify-steps .ct { font-size: .85rem; line-height: 1.5; color: var(--muted); }
+.chip.ok { border-color: rgba(205, 164, 104, .6); color: var(--accent); }

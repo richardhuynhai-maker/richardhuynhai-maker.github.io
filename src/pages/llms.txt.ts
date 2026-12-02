@@ -2,6 +2,7 @@
 import type { APIRoute } from 'astro';
 import { layCongThuc, layKienThuc, layTrang } from '../lib/du-lieu';
 import { CH, CONG_CU, TEN, URL_GOC, tron } from '../lib/site';
+import { kiemChung } from '../lib/kiem-chung';
 
 export const GET: APIRoute = async () => {
   const phan: string[] = [
@@ -11,11 +12,14 @@ export const GET: APIRoute = async () => {
     '',
     'Website tiếng Việt về pha chế cocktail tại nhà và quán bar cocktail ở Sài Gòn (TP. Hồ Chí Minh, Việt Nam). ' +
       'Định lượng ghi theo ml. Công thức gốc được đối chiếu với tài liệu pha chế uy tín như danh sách cocktail của ' +
-      'Hiệp hội Bartender Quốc tế (IBA); các bản biến tấu được ghi chú rõ.',
+      'Hiệp hội Bartender Quốc tế (IBA); các bản biến tấu được ghi chú rõ. Mỗi công thức ghi mức kiểm chứng ' +
+      `(đối chiếu nguồn, pha thử, bartender duyệt), giải thích tại ${URL_GOC}/cach-kiem-chung/.`,
     '',
     '## Công thức',
     '',
-    ...(await layCongThuc()).map((r) => `- [Cách pha ${r.data.ten}](${URL_GOC}/cong-thuc/${r.id}/): ${tron(r.data.mo_ta)}`),
+    ...(await layCongThuc()).map(
+      (r) => `- [Cách pha ${r.data.ten}](${URL_GOC}/cong-thuc/${r.id}/): ${tron(r.data.mo_ta)} Mức kiểm chứng: ${kiemChung(r.data).nhan}.`,
+    ),
     '',
     '## Kiến thức',
     '',
