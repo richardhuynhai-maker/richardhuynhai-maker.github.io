@@ -17,6 +17,8 @@ interface Props {
 const { tieuDe, moTa, loaiOg = 'website', muc, lapChiMuc = true, anhOg, phuDau = false } = Astro.props;
 const urlDayDu = URL_GOC + Astro.url.pathname;
 const kenh = mangXaHoi();
+// Thống kê Cloudflare Web Analytics: không dùng cookie, chỉ gắn khi đã điền mã hợp lệ trong cau-hinh.json.
+const maThongKe = /^[0-9a-f]{32}$/i.test(CH.cloudflare_analytics ?? '') ? CH.cloudflare_analytics : '';
 ---
 <!doctype html>
 <html lang="vi">
@@ -43,6 +45,9 @@ const kenh = mangXaHoi();
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:wght@600;700&display=swap" />
     <slot name="head" />
+    {maThongKe && (
+      <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: maThongKe })}></script>
+    )}
   </head>
   <body>
     <a class="skip" href="#noi-dung">Bỏ qua, đến nội dung chính</a>

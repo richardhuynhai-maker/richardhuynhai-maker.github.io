@@ -55,6 +55,14 @@ Chạy `python cong-cu/tao-bai-mang-xa-hoi.py` sau khi thêm hay sửa công th�
 ## Dự án cùng nhóm
 Chân trang và trang Giới thiệu có link sang Staygon (staygon.com), gắn UTM `utm_source=saigonshakestir`. Kế hoạch nối hai trang nằm trong thư mục Staygon, file `PHUONG-AN_he-sinh-thai-va-pheu_2026-12-02.md`.
 
+## Thống kê truy cập (Cloudflare Web Analytics)
+Miễn phí, không dùng cookie. Cách bật:
+1. Đăng nhập dash.cloudflare.com, mở **Analytics & Logs → Web Analytics → Add a site**.
+2. Nhập `richardhuynhai-maker.github.io`, chọn cách gắn bằng **JavaScript snippet** (không cần chuyển tên miền về Cloudflare).
+3. Trong đoạn mã Cloudflare đưa ra, chép chuỗi 32 ký tự sau `"token":`, dán vào `"cloudflare_analytics"` trong `src/cau-hinh.json`, rồi đăng thay đổi.
+
+Để trống thì website không gắn mã thống kê nào.
+
 ## Google và Bing
 Website đã được xác minh và đã gửi sitemap trên Google Search Console và Bing Webmaster Tools (ngày 01/12/2026).
 Bing quan trọng cho GEO vì ChatGPT tìm kiếm web dựa nhiều vào dữ liệu của Bing.

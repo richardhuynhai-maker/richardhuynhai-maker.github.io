@@ -8,6 +8,8 @@ export const CH = caiDat as {
   gioi_thieu_ngan: string;
   dia_chi_web: string;
   email: string;
+  /** Mã "site token" của Cloudflare Web Analytics (32 ký tự). Để trống thì không gắn thống kê. */
+  cloudflare_analytics?: string;
 } & Record<MangXaHoi, string>;
 
 export const TEN = CH.ten;

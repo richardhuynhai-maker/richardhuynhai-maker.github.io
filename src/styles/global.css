@@ -230,6 +230,17 @@ p { margin: 0 0 1em; }
   .stage-body { grid-template-columns: 1fr auto; padding-bottom: 56px; }
   .stage-side { align-items: flex-end; text-align: right; }
 }
+/* Trang công thức trên điện thoại: ảnh đầu trang thấp hơn để thông số và tóm tắt hiện sớm hơn. */
+@media (max-width: 859px) {
+  .stage-ct { min-height: clamp(460px, 62svh, 560px); }
+  .stage-ct .stage-body { gap: 16px; padding-top: 180px; padding-bottom: 24px; }
+  .stage-ct .crumbs { margin-bottom: 12px; }
+  .stage-ct .crumbs li[aria-current] { display: none; }
+  .stage-ct .display { font-size: clamp(1.55rem, 6.6vw, 2.2rem); }
+  .stage-ct .kicker { margin-top: 10px; }
+  .stage-ct .stage-side { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
+  .stage-ct .stage-side .btn { padding: 10px 16px; }
+}
 
 .quick-find { display: flex; flex-wrap: wrap; gap: 10px; max-width: 34em; margin-top: 26px; }
 .quick-find input { flex: 1 1 220px; }
