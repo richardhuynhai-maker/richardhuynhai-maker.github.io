@@ -42,4 +42,8 @@ Nội dung trên website dành cho người từ 18 tuổi trở lên. Hãy uố
 
 Sau này, một số bài có thể chứa liên kết tiếp thị (affiliate) tới dụng cụ hoặc nguyên liệu. Khi bạn mua qua các liên kết đó, chúng tôi có thể nhận một khoản hoa hồng nhỏ, còn bạn không phải trả thêm đồng nào. Các liên kết này sẽ được ghi chú rõ ràng và không ảnh hưởng đến nội dung đánh giá.
 
+## Dự án cùng nhóm
+
+Saigon Shake & Stir cùng nhóm với [Staygon](https://staygon.com/?utm_source=saigonshakestir&utm_medium=referral&utm_campaign=he-sinh-thai), trang so giá vé vui chơi, tour và kinh nghiệm du lịch trong nước. Staygon trả lời câu hỏi "đi đâu, mua vé gì"; Saigon Shake & Stir trả lời câu hỏi "uống gì, pha gì". Hai trang làm việc theo cùng nguyên tắc: ghi rõ nguồn, ghi rõ ngày kiểm hoặc ngày cập nhật, và nói rõ khi nào có liên kết tiếp thị.
+
 ## Liên hệ

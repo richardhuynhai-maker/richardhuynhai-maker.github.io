@@ -578,6 +578,8 @@ a.card:hover .card-img { transform: scale(1.035); }
 @media (min-width: 760px) { .footer-grid { grid-template-columns: 1.5fr 1fr 1fr; } }
 .footer-brand { margin: 0 0 12px; }
 .footer-grid p { color: var(--on-deep-soft); }
+.footer-grid .sister { font-size: .9rem; }
+.footer-grid .sister a { text-decoration: underline; text-underline-offset: 3px; }
 .footer-h { margin: 0 0 10px; font-family: var(--font-body); font-size: .74rem; letter-spacing: .16em; text-transform: uppercase; color: var(--brass); }
 .footer-list { margin: 0; padding: 0; list-style: none; }
 .footer-list li { margin-bottom: 6px; }

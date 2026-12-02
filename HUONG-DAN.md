@@ -40,6 +40,12 @@ Sau đó thêm `"anh": "ten-anh.jpg"` vào file công thức. Google cần ảnh
 
 Ảnh hiện tại được tạo bằng ChatGPT từ câu lệnh trong `PROMPT-ANH.md`, cùng một phong cách cho cả bộ. Trang công thức ghi rõ "Ảnh minh họa tạo bằng AI"; nếu sau này thay bằng ảnh tự chụp thì sửa dòng này trong `src/pages/cong-thuc/[slug].astro`. Ly mới nên tạo bằng câu lệnh cùng kiểu để đồng bộ, hoặc tự chụp tay và ly (không cần lộ mặt). Không dùng ảnh của người khác.
 
+## Bài nháp mạng xã hội
+Chạy `python cong-cu/tao-bai-mang-xa-hoi.py` sau khi thêm hay sửa công thức. Lệnh này tạo lại thư mục `mang-xa-hoi/`: mỗi công thức một bộ bài (kịch bản video 20 giây, carousel, caption, link có UTM) và lịch đăng 8 tuần. Thư mục này không lên website. Luật đăng bài ghi trong `mang-xa-hoi/README.md`; chỉ đăng khi chủ dự án đã duyệt.
+
+## Dự án cùng nhóm
+Chân trang và trang Giới thiệu có link sang Staygon (staygon.com), gắn UTM `utm_source=saigonshakestir`. Kế hoạch nối hai trang nằm trong thư mục Staygon, file `PHUONG-AN_he-sinh-thai-va-pheu_2026-12-02.md`.
+
 ## Google và Bing
 Website đã được xác minh và đã gửi sitemap trên Google Search Console và Bing Webmaster Tools (ngày 01/12/2026).
 Bing quan trọng cho GEO vì ChatGPT tìm kiếm web dựa nhiều vào dữ liệu của Bing.

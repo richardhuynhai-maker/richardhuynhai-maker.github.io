@@ -105,5 +105,12 @@ const cachPha = (Object.entries(KIEU) as [string, string][]).filter(([k]) => ds.
     });
     o.addEventListener('input', capNhat);
     capNhat();
+    // Trên điện thoại, hàng lọc cuộn ngang: kéo nút đang chọn vào tầm nhìn khi mở link có sẵn bộ lọc.
+    for (const hang of bo.querySelectorAll('.filters')) {
+      const b = hang.querySelector('.pill[aria-pressed="true"]');
+      if (b && b.dataset.gt && hang.scrollWidth > hang.clientWidth) {
+        hang.scrollLeft = b.offsetLeft - hang.offsetLeft - 24;
+      }
+    }
   }
 </script>
