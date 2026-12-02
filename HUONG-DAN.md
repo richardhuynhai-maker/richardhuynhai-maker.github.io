@@ -15,6 +15,13 @@ Muốn thêm công thức, chép một file trong `src/noi-dung/cong-thuc/`, đ�
 
 Trong nội dung, `**chữ**` là chữ đậm và `[chữ](/duong-dan/)` là liên kết.
 
+Một số trường không bắt buộc trong file công thức:
+- `"khong_con": true`: đồ uống không cồn (mocktail). Đặt `"ruou_nen": "Không cồn"` để hiện đúng ở bộ lọc.
+- `"so_voi_iba"`: một đoạn ngắn so sánh công thức trên website với công thức chính thức của IBA (Hiệp hội Bartender Quốc tế), ghi rõ chỗ nào giữ nguyên, chỗ nào điều chỉnh. Ly không có trong danh sách IBA thì ghi rõ như vậy.
+- `"nguon"`: danh sách nguồn tham khảo, dạng `[{"ten": "IBA: Mojito", "url": "https://iba-world.com/iba-cocktail/mojito/"}]`. Sách không có link thì chỉ ghi `ten`.
+
+Trang công thức tự có nút đổi số ly (định lượng nhân theo số ly) và nút sao chép danh sách nguyên liệu. Trang danh sách công thức có ô tìm theo nguyên liệu và nút lọc theo rượu nền, cách pha.
+
 ## Đăng thay đổi
 Lưu thay đổi bằng git rồi đẩy lên GitHub:
 
@@ -31,7 +38,7 @@ Mỗi công thức cần hai bản ảnh cùng tên, tỉ lệ 3:2:
 
 Sau đó thêm `"anh": "ten-anh.jpg"` vào file công thức. Google cần ảnh thì mới hiện công thức dạng nổi bật.
 
-Ảnh hiện tại được tạo bằng ChatGPT từ câu lệnh trong `PROMPT-ANH.md`, cùng một phong cách cho cả bộ. Ly mới nên tạo bằng câu lệnh cùng kiểu để đồng bộ, hoặc tự chụp tay và ly (không cần lộ mặt). Không dùng ảnh của người khác.
+Ảnh hiện tại được tạo bằng ChatGPT từ câu lệnh trong `PROMPT-ANH.md`, cùng một phong cách cho cả bộ. Trang công thức ghi rõ "Ảnh minh họa tạo bằng AI"; nếu sau này thay bằng ảnh tự chụp thì sửa dòng này trong `src/pages/cong-thuc/[slug].astro`. Ly mới nên tạo bằng câu lệnh cùng kiểu để đồng bộ, hoặc tự chụp tay và ly (không cần lộ mặt). Không dùng ảnh của người khác.
 
 ## Google và Bing
 Website đã được xác minh và đã gửi sitemap trên Google Search Console và Bing Webmaster Tools (ngày 01/12/2026).

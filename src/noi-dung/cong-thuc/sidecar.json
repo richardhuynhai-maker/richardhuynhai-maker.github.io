@@ -40,6 +40,10 @@
     {"ten": "Sidecar rượu nếp", "mo_ta": "Thay một nửa cognac bằng rượu nếp cái hoa vàng, thêm 5 ml syrup. Thơm mùi nếp rất Việt Nam."}
   ],
   "nguon_goc": "Sidecar xuất hiện khoảng cuối Thế chiến I, nhưng không rõ ra đời ở Paris hay London. Hai cuốn sách pha chế năm 1922 đã in công thức này, một trong số đó của Harry MacElhone, chủ Harry's New York Bar ở Paris. Câu chuyện về một sĩ quan hay đi xe mô tô có thùng bên cạnh (sidecar) đến quán thường được kể kèm, nhưng chưa được kiểm chứng.",
+  "so_voi_iba": "Định lượng giống công thức IBA: 50 ml cognac, 20 ml triple sec, 20 ml nước cốt chanh vàng. Viền đường không có trong bản IBA, nên ở đây để tùy chọn.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Sidecar", "url": "https://iba-world.com/iba-cocktail/sidecar/"}
+  ],
   "faq": [
     {"hoi": "Cognac và brandy khác nhau thế nào?", "dap": "Brandy là rượu chưng cất từ rượu vang hoặc nước trái cây lên men. Cognac là brandy làm từ nho ở vùng Cognac của Pháp, theo quy định riêng. Mọi cognac đều là brandy, nhưng không phải brandy nào cũng là cognac."},
     {"hoi": "Không có Cointreau thì sao?", "dap": "Dùng triple sec hoặc rượu mùi cam khác với cùng lượng. Nếu triple sec ngọt hơn, tăng chút nước cốt chanh."},

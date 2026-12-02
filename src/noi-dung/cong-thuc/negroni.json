@@ -39,6 +39,10 @@
     {"ten": "Negroni Sbagliato", "mo_ta": "Thay gin bằng rượu vang sủi (prosecco), rót thẳng vào ly có đá. Nhẹ và có bọt."}
   ],
   "nguon_goc": "Theo giai thoại được kể nhiều nhất, Negroni ra đời khoảng năm 1919 ở Florence (Ý), khi Bá tước Camillo Negroni nhờ người pha chế thay soda trong ly Americano bằng gin cho đậm hơn. Câu chuyện này chưa được kiểm chứng hoàn toàn, nhưng Negroni đã trở thành một trong những cocktail kinh điển nổi tiếng nhất.",
+  "so_voi_iba": "Định lượng giống hệt công thức IBA: 30 ml gin, 30 ml Campari, 30 ml vermouth đỏ ngọt. IBA trang trí bằng nửa lát cam, ở đây dùng vỏ cam; chọn cách nào cũng được.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Negroni", "url": "https://iba-world.com/iba-cocktail/negroni/"}
+  ],
   "faq": [
     {"hoi": "Negroni có đắng không?", "dap": "Có. Campari tạo nên vị đắng đặc trưng của Negroni. Nếu mới uống lần đầu, bạn có thể giảm Campari xuống 20 ml rồi tăng dần."},
     {"hoi": "Không có Campari thì thay bằng gì?", "dap": "Có thể dùng các loại rượu khai vị đắng màu đỏ khác (bitter aperitivo). Vị sẽ khác một chút, nhưng cấu trúc ly rượu vẫn giữ nguyên."},
@@ -46,5 +50,5 @@
   ],
   "tu_khoa": ["cách pha negroni", "công thức negroni", "cocktail gin campari", "negroni 1:1:1"],
   "ngay_dang": "2026-12-01",
-  "ngay_cap_nhat": "2026-12-01"
+  "ngay_cap_nhat": "2026-12-02"
 }

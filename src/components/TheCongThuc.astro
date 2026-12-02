@@ -1,21 +1,29 @@
 ---
 import type { CollectionEntry } from 'astro:content';
 import Ly from './Ly.astro';
-import { KIEU } from '../lib/site';
+import { KIEU, khongDau, tron } from '../lib/site';
 
 interface Props {
   r: CollectionEntry<'congThuc'>;
 }
 const { r } = Astro.props;
 const d = r.data;
+// Chữ dùng cho bộ tìm công thức: tên, mô tả ngắn, rượu nền và nguyên liệu, đã bỏ dấu.
+const tim = khongDau([d.ten, d.ten_phu, d.ruou_nen, ...d.nguyen_lieu.map((x) => tron(x.ten))].join(' '));
 ---
-<a class:list={['card', { 'has-img': d.anh }]} href={`/cong-thuc/${r.id}/`}>
+<a
+  class:list={['card', { 'has-img': d.anh }]}
+  href={`/cong-thuc/${r.id}/`}
+  data-ruou={d.ruou_nen}
+  data-kieu={d.kieu}
+  data-tim={tim}
+>
   {d.anh
-    ? <img class="card-img" src={`/anh/nho/${d.anh}`} srcset={`/anh/nho/${d.anh} 600w, /anh/${d.anh} 1200w`} sizes="(min-width: 1100px) 340px, (min-width: 600px) 45vw, 100vw" alt="" width="600" height="400" loading="lazy" decoding="async" />
+    ? <img class="card-img" src={`/anh/nho/${d.anh}`} srcset={`/anh/nho/${d.anh} 600w, /anh/${d.anh} 1200w`} sizes="(min-width: 1100px) 360px, (min-width: 600px) 45vw, 100vw" alt="" width="600" height="400" loading="lazy" decoding="async" />
     : <Ly ly={d.ly} />}
   <h3>{d.ten}</h3>
   <p>{d.ten_phu}</p>
   <div class="chips">
-    <span class="chip">{d.ruou_nen}</span><span class="chip">{KIEU[d.kieu]}</span><span class="chip">{d.do_kho}</span>
+    <span class:list={['chip', { soft: d.khong_con }]}>{d.ruou_nen}</span><span class="chip">{KIEU[d.kieu]}</span><span class="chip">{d.do_kho}</span>
   </div>
 </a>

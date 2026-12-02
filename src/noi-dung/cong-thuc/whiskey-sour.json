@@ -40,6 +40,10 @@
     {"ten": "Không dùng trứng", "mo_ta": "Bỏ lòng trắng trứng và bước lắc khô. Ly rượu sẽ trong, chua và nhẹ hơn, không có bọt."}
   ],
   "nguon_goc": "Dòng cocktail \"sour\" (rượu mạnh, vị chua và vị ngọt) là một trong những kiểu pha chế lâu đời nhất. Whiskey Sour đã có mặt trong cuốn sách pha chế nổi tiếng của bartender người Mỹ Jerry Thomas, xuất bản năm 1862.",
+  "so_voi_iba": "Rượu, chanh và syrup giống công thức IBA (45 ml, 25 ml, 20 ml). IBA chỉ ghi vài giọt lòng trắng trứng và để tùy chọn; ở đây dùng 20 ml để có lớp bọt dày. Không thích trứng thì bỏ.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Whiskey Sour", "url": "https://iba-world.com/iba-cocktail/whiskey-sour/"}
+  ],
   "faq": [
     {"hoi": "Có bắt buộc dùng lòng trắng trứng không?", "dap": "Không. Lòng trắng trứng chỉ tạo lớp bọt và kết cấu mượt hơn. Không dùng trứng thì ly rượu vẫn đúng là Whiskey Sour, chỉ là không có bọt."},
     {"hoi": "Uống trứng sống trong cocktail có an toàn không?", "dap": "Trứng sống luôn có một rủi ro nhỏ nhiễm khuẩn. Hãy dùng trứng tươi, vỏ sạch. Phụ nữ mang thai, trẻ nhỏ, người lớn tuổi hoặc có sức đề kháng yếu nên dùng aquafaba hoặc bỏ trứng."},
@@ -47,5 +51,5 @@
   ],
   "tu_khoa": ["cách pha whiskey sour", "công thức whiskey sour", "cocktail bourbon", "dry shake lòng trắng trứng"],
   "ngay_dang": "2026-12-01",
-  "ngay_cap_nhat": "2026-12-01"
+  "ngay_cap_nhat": "2026-12-02"
 }

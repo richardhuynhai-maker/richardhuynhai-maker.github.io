@@ -38,6 +38,10 @@
     {"ten": "Vodka Martini", "mo_ta": "Thay gin bằng vodka, giữ nguyên tỉ lệ. Vị trung tính và sạch hơn, ít mùi thảo mộc."}
   ],
   "nguon_goc": "Không ai biết chắc ai là người tạo ra Martini. Nhiều nhà nghiên cứu cho rằng nó phát triển từ cocktail Martinez (gin, vermouth ngọt, rượu mùi và bitters) có trong sách pha chế Mỹ cuối thế kỷ 19. Sang đầu thế kỷ 20, công thức chuyển dần sang gin với vermouth khô, lượng vermouth ngày càng ít, thành ly Dry Martini ngày nay.",
+  "so_voi_iba": "Giống công thức IBA: 60 ml gin, 10 ml vermouth khô, trang trí bằng tinh dầu vỏ chanh hoặc ô liu xanh.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Dry Martini", "url": "https://iba-world.com/iba-cocktail/dry-martini/"}
+  ],
   "faq": [
     {"hoi": "Martini cocktail khác chai Martini Rosso, Martini Bianco thế nào?", "dap": "Martini Rosso, Martini Bianco là tên một nhãn vermouth. Còn Martini cocktail là ly gin pha với một chút vermouth khô. Bạn có thể dùng vermouth khô của nhãn Martini (Martini Extra Dry) để pha, nhưng không dùng Rosso hay Bianco."},
     {"hoi": "Không có ly martini thì dùng ly gì?", "dap": "Ly coupe hoặc ly vang nhỏ đã làm lạnh đều được. Nên chọn ly có chân để tay không làm ấm rượu."},

@@ -1,6 +1,5 @@
 ---
 import Goc from '../layouts/Goc.astro';
-import Ly from '../components/Ly.astro';
 import JsonLd from '../components/JsonLd.astro';
 import TheCongThuc from '../components/TheCongThuc.astro';
 import TheBai from '../components/TheBai.astro';
@@ -19,28 +18,37 @@ const duLieuWeb = {
   publisher: toChuc(),
 };
 const duLieuToChuc = { '@context': 'https://schema.org', ...toChuc(), description: CH.gioi_thieu_ngan };
+// Ly cocktail nổi bật ở đầu trang chủ: Espresso Martini cà phê phin, công thức mang dấu ấn Việt Nam.
+const noiBat = congThuc.find((r) => r.id === 'espresso-martini-ca-phe-phin' && r.data.anh) ?? congThuc.find((r) => r.data.anh);
 ---
 <Goc
   tieuDe={`${TEN}: Học pha cocktail tại nhà, khám phá quầy bar Sài Gòn`}
   moTa="Công thức cocktail chuẩn định lượng theo ml, hướng dẫn pha chế dễ hiểu cho người mới và cẩm nang quán bar cocktail ở Sài Gòn."
   muc="/"
+  phuDau={Boolean(noiBat)}
 >
   <JsonLd slot="head" data={duLieuWeb} />
   <JsonLd slot="head" data={duLieuToChuc} />
 
-  <section class="hero">
-    <div class="wrap">
+  <section class="stage">
+    {noiBat && <img class="stage-img" src={`/anh/${noiBat.data.anh}`} alt={`Ly ${noiBat.data.ten}`} width="1200" height="800" fetchpriority="high" decoding="async" />}
+    <div class="wrap stage-body">
       <div>
-        <p class="eyebrow">{TEN}</p>
-        <h1>Học pha cocktail tại nhà, khám phá quầy bar Sài Gòn</h1>
-        <p class="lead">Công thức chuẩn, định lượng rõ ràng theo ml, giải thích dễ hiểu cho người mới. Không cần đồ nghề đắt tiền, chỉ cần vài thứ có sẵn trong bếp.</p>
-        <div class="btns">
-          <a class="btn" href="/cong-thuc/">Xem công thức</a>
-          <a class="btn ghost" href="/kien-thuc/khi-nao-lac-khi-nao-khuay/">Lắc hay khuấy?</a>
-          {CH.threads && <a class="btn ghost" href={CH.threads} rel="me noopener">Theo dõi trên Threads</a>}
-        </div>
+        <p class="eyebrow">/ {TEN}</p>
+        <h1 class="display">Học pha cocktail tại nhà, khám phá quầy bar Sài Gòn</h1>
+        <p class="kicker">Công thức chuẩn · định lượng theo ml · dễ hiểu cho người mới</p>
+        <form class="quick-find" action="/cong-thuc/" method="get" role="search">
+          <label class="sr-only" for="tim-nhanh">Tìm công thức theo tên hoặc nguyên liệu</label>
+          <input id="tim-nhanh" name="q" type="search" placeholder="Nhà bạn có gì? Chanh dây, cà phê, gin..." autocomplete="off" />
+          <button class="btn" type="submit">Tìm công thức</button>
+        </form>
       </div>
-      <div class="hero-art" aria-hidden="true"><Ly ly="highball" /><Ly ly="coupe" /><Ly ly="rocks" /></div>
+      <div class="stage-side">
+        <a class="btn ghost" href="/cong-thuc/">Xem tất cả công thức</a>
+        <a class="btn ghost" href="/kien-thuc/khi-nao-lac-khi-nao-khuay/">Lắc hay khuấy?</a>
+        {CH.threads && <a class="btn ghost" href={CH.threads} rel="me noopener">Theo dõi trên Threads</a>}
+        {noiBat && <p class="stage-note">Trong ảnh: <a href={`/cong-thuc/${noiBat.id}/`}>{noiBat.data.ten}</a> · Ảnh minh họa tạo bằng AI</p>}
+      </div>
     </div>
   </section>
 

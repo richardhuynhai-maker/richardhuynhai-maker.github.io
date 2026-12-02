@@ -37,10 +37,15 @@
   ],
   "bien_tau": [
     {"ten": "Vodka Collins", "mo_ta": "Thay gin bằng vodka. Vị trung tính hơn, gần như nước chanh có ga."},
-    {"ten": "Whiskey Collins", "mo_ta": "Thay gin bằng bourbon, giữ nguyên chanh, syrup và soda. Vị ấm và ngọt hơn. Một số nơi gọi bản này là John Collins."},
+    {"ten": "Whiskey Collins", "mo_ta": "Thay gin bằng bourbon, giữ nguyên chanh, syrup và soda. Vị ấm và ngọt hơn. Một số nơi gọi bản này là John Collins, nhưng IBA lại dùng tên John Collins cho bản pha bằng gin."},
     {"ten": "Collins tắc", "mo_ta": "Thay nước cốt chanh vàng bằng 25 ml nước cốt tắc (quất) và thêm 5 ml syrup. Thơm mùi vỏ tắc rất Việt Nam."}
   ],
   "nguon_goc": "Tên gọi Tom Collins có hai giả thuyết chính. Một là theo tên John Collins, bồi bàn trưởng ở quán Limmer's, London, thế kỷ 19. Hai là gắn với trò đùa \"Bạn đã gặp Tom Collins chưa?\" lan khắp New York năm 1874. Công thức Tom Collins có trong sách pha chế của Jerry Thomas năm 1876.",
+  "so_voi_iba": "IBA không có mục Tom Collins riêng mà xếp công thức gin, chanh vàng, đường và soda dưới tên John Collins: 45 ml gin, 30 ml nước cốt chanh vàng, 15 ml syrup đường, 60 ml soda. Ở đây dùng 25 ml chanh cho bớt chua; muốn đúng bản IBA thì dùng 30 ml.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): John Collins", "url": "https://iba-world.com/iba-cocktail/john-collins/"},
+    {"ten": "Jerry Thomas, Bar-Tender's Guide (bản 1876)"}
+  ],
   "faq": [
     {"hoi": "Tom Collins khác Gin Tonic thế nào?", "dap": "[Gin Tonic](/cong-thuc/gin-tonic/) chỉ có gin và nước tonic, vị đắng nhẹ. Tom Collins có nước cốt chanh và đường, pha với soda không đường, vị chua ngọt như nước chanh."},
     {"hoi": "Soda là loại nào?", "dap": "Soda không đường, không vị (nước có ga). Đừng dùng nước ngọt có ga vì sẽ quá ngọt."},

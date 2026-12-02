@@ -41,6 +41,10 @@
     {"ten": "Virgin Mojito (không cồn)", "mo_ta": "Bỏ rum, thêm soda cho đầy ly. Hợp với người không uống rượu và người phải lái xe."}
   ],
   "nguon_goc": "Mojito ra đời ở Cuba, quê hương của rum, và nổi tiếng nhất ở các quán bar tại thủ đô Havana. Ngày nay đây là một trong những cocktail được gọi nhiều nhất thế giới nhờ vị chua ngọt, mát lạnh, rất hợp với thời tiết nóng như Sài Gòn.",
+  "so_voi_iba": "Rum và nước cốt chanh giống công thức IBA (45 ml và 20 ml). IBA dùng 2 thìa cà phê đường mía trắng và 6 nhánh bạc hà; ở đây dùng 15 ml syrup đường cho dễ tan (vẫn ghi cách dùng đường thay thế) và lá húng lủi, loại bạc hà dễ mua nhất ở Việt Nam.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Mojito", "url": "https://iba-world.com/iba-cocktail/mojito/"}
+  ],
   "faq": [
     {"hoi": "Mojito có nặng không?", "dap": "Mojito thuộc nhóm cocktail nhẹ và dễ uống vì được pha loãng bằng soda và đá. Tuy vậy mỗi ly vẫn có khoảng 45 ml rum, nên hãy uống có chừng mực."},
     {"hoi": "Dùng chanh vàng thay chanh xanh được không?", "dap": "Được, nhưng vị sẽ khác. Công thức gốc dùng chanh xanh (lime) cho vị chua gắt và thơm hơn. Chanh vàng cho vị dịu và ít thơm hơn."},
@@ -49,5 +53,5 @@
   ],
   "tu_khoa": ["cách pha mojito", "công thức mojito", "mojito chanh bạc hà", "cocktail rum dễ làm"],
   "ngay_dang": "2026-12-01",
-  "ngay_cap_nhat": "2026-12-01"
+  "ngay_cap_nhat": "2026-12-02"
 }

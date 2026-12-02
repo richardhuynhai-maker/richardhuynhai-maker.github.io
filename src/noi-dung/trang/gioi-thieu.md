@@ -6,7 +6,7 @@ mo_ta: "Saigon Shake & Stir là website tiếng Việt về pha chế cocktail t
 tom_tat: "Saigon Shake & Stir là website tiếng Việt chia sẻ **công thức cocktail chuẩn, định lượng theo ml, giải thích dễ hiểu cho người mới**, cùng cẩm nang quán bar cocktail ở Sài Gòn."
 loai_schema: "AboutPage"
 hien_lien_he: true
-ngay_cap_nhat: 2026-12-01
+ngay_cap_nhat: 2026-12-02
 ---
 
 ## Chúng tôi là ai
@@ -22,6 +22,17 @@ Tên gọi lấy từ hai động tác cơ bản nhất của nghề: **shake** 
 - **Ghi định lượng theo ml** để dễ đong bằng dụng cụ phổ biến ở Việt Nam.
 - **Ghi rõ khi nào là giai thoại**, nếu nguồn gốc chưa được kiểm chứng.
 - **Thấy sai thì sửa.** Nếu bạn phát hiện thông tin chưa chính xác, hãy báo cho chúng tôi. Mỗi bài đều ghi ngày cập nhật.
+
+## Cách chúng tôi biên soạn một công thức
+
+1. **Bắt đầu từ công thức chuẩn.** Với cocktail có trong danh sách chính thức của IBA, chúng tôi lấy định lượng IBA làm gốc. Với cocktail không có trong danh sách IBA, chúng tôi ghi rõ điều đó.
+2. **Điều chỉnh cho người Việt, và nói rõ đã chỉnh gì.** Ví dụ: dùng syrup đường thay đường cát cho dễ tan, dùng húng lủi khi công thức cần bạc hà, dùng cà phê phin thay espresso. Mỗi trang công thức có mục **Đối chiếu và nguồn tham khảo**, ghi chỗ nào giống IBA, chỗ nào khác, kèm đường dẫn tới trang gốc.
+3. **Kiểm tra lại lịch sử.** Phần nguồn gốc chỉ ghi những gì có tài liệu; chỗ nào là giai thoại thì ghi là giai thoại.
+4. **Cập nhật khi có thông tin mới.** Ngày cập nhật ghi ở đầu mỗi bài.
+
+## Về hình ảnh
+
+Ảnh trên các trang công thức là **ảnh minh họa tạo bằng AI** (ChatGPT) theo mô tả của chúng tôi, không phải ảnh chụp ly cocktail thật. Ảnh giúp bạn hình dung loại ly, màu sắc và cách trang trí; màu thực tế có thể khác tùy nguyên liệu. Chúng tôi không dùng ảnh của người khác. Khi có ảnh tự chụp, chúng tôi sẽ thay dần và ghi rõ.
 
 ## Uống có trách nhiệm
 

@@ -11,8 +11,10 @@ interface Props {
   muc?: string;
   lapChiMuc?: boolean;
   anhOg?: string;
+  /** Đầu trang trong suốt, nằm đè lên ảnh lớn ở đầu trang. */
+  phuDau?: boolean;
 }
-const { tieuDe, moTa, loaiOg = 'website', muc, lapChiMuc = true, anhOg } = Astro.props;
+const { tieuDe, moTa, loaiOg = 'website', muc, lapChiMuc = true, anhOg, phuDau = false } = Astro.props;
 const urlDayDu = URL_GOC + Astro.url.pathname;
 const kenh = mangXaHoi();
 ---
@@ -34,7 +36,7 @@ const kenh = mangXaHoi();
     {anhOg && <meta property="og:image:width" content="1200" />}
     {anhOg && <meta property="og:image:height" content="800" />}
     <meta name="twitter:card" content={anhOg ? 'summary_large_image' : 'summary'} />
-    <meta name="theme-color" content="#17302a" />
+    <meta name="theme-color" content="#12100d" />
     <meta name="msvalidate.01" content="3552E770EF05A5E756C6E0F9DC4DE99F" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -44,7 +46,7 @@ const kenh = mangXaHoi();
   </head>
   <body>
     <a class="skip" href="#noi-dung">Bỏ qua, đến nội dung chính</a>
-    <header class="site-header">
+    <header class:list={['site-header', { overlay: phuDau }]}>
       <div class="wrap">
         <a class="brand" href="/"><Ly ly="coupe" lop="logo" /><span>{TEN}</span></a>
         <nav class="nav" aria-label="Menu chính">

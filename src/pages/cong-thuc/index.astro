@@ -4,7 +4,7 @@ import JsonLd from '../../components/JsonLd.astro';
 import DuongDan from '../../components/DuongDan.astro';
 import TheCongThuc from '../../components/TheCongThuc.astro';
 import { layCongThuc } from '../../lib/du-lieu';
-import { TEN, URL_GOC } from '../../lib/site';
+import { KIEU, TEN, URL_GOC } from '../../lib/site';
 
 const ds = await layCongThuc();
 const ten = ds.slice(0, 4).map((r) => r.data.ten).join(', ');
@@ -14,21 +14,96 @@ const duLieu = {
   name: 'Công thức cocktail',
   itemListElement: ds.map((r, i) => ({ '@type': 'ListItem', position: i + 1, url: `${URL_GOC}/cong-thuc/${r.id}/` })),
 };
+// Nút lọc theo rượu nền: loại nhiều công thức đứng trước.
+const dem = new Map<string, number>();
+for (const r of ds) dem.set(r.data.ruou_nen, (dem.get(r.data.ruou_nen) ?? 0) + 1);
+const ruouNen = [...dem.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'vi')).map(([k]) => k);
+const cachPha = (Object.entries(KIEU) as [string, string][]).filter(([k]) => ds.some((r) => r.data.kieu === k));
 ---
 <Goc
-  tieuDe={`Công thức cocktail | ${TEN}`}
-  moTa={`Công thức cocktail chuẩn, định lượng theo ml, hướng dẫn từng bước cho người mới: ${ten}.`}
+  tieuDe={`Công thức cocktail và mocktail | ${TEN}`}
+  moTa={`${ds.length} công thức cocktail và mocktail, định lượng theo ml, hướng dẫn từng bước cho người mới. Tìm theo nguyên liệu bạn có: ${ten}...`}
   muc="/cong-thuc/"
 >
   <JsonLd slot="head" data={duLieu} />
   <header class="page-head">
     <div class="wrap">
       <DuongDan muc={[['Trang chủ', '/'], ['Công thức', '/cong-thuc/']]} />
-      <h1>Công thức cocktail</h1>
-      <p class="subtitle">Định lượng theo ml, hướng dẫn từng bước, kèm mẹo và biến tấu cho người mới.</p>
+      <p class="eyebrow">/ {ds.length} công thức</p>
+      <h1 class="display">Công thức cocktail</h1>
+      <p class="kicker">Định lượng theo ml · hướng dẫn từng bước · mẹo và biến tấu cho người mới</p>
     </div>
   </header>
-  <section class="section" style="padding-top:24px">
-    <div class="wrap"><div class="grid">{ds.map((r) => <TheCongThuc r={r} />)}</div></div>
+  <section class="section" style="padding-top:28px">
+    <div class="wrap">
+      <form class="finder" action="/cong-thuc/" method="get" role="search" data-bo-tim hidden>
+        <label class="sr-only" for="tim">Tìm công thức theo tên hoặc nguyên liệu</label>
+        <input id="tim" name="q" type="search" placeholder="Nhà bạn có gì? Ví dụ: chanh dây, bạc hà, cà phê, gin" autocomplete="off" />
+        <div class="filters" role="group" aria-label="Lọc theo rượu nền">
+          <span class="lbl" aria-hidden="true">Rượu nền</span>
+          <button type="button" class="pill" data-nhom="ruou" data-gt="" aria-pressed="true">Tất cả</button>
+          {ruouNen.map((x) => <button type="button" class="pill" data-nhom="ruou" data-gt={x} aria-pressed="false">{x}</button>)}
+        </div>
+        <div class="filters" role="group" aria-label="Lọc theo cách pha">
+          <span class="lbl" aria-hidden="true">Cách pha</span>
+          <button type="button" class="pill" data-nhom="kieu" data-gt="" aria-pressed="true">Tất cả</button>
+          {cachPha.map(([k, t]) => <button type="button" class="pill" data-nhom="kieu" data-gt={k} aria-pressed="false">{t}</button>)}
+        </div>
+        <p class="finder-count" aria-live="polite" data-dem>{ds.length} công thức</p>
+      </form>
+      <div class="grid" data-luoi>{ds.map((r) => <TheCongThuc r={r} />)}</div>
+      <p class="empty" data-rong hidden>Chưa có công thức phù hợp. Thử bỏ bớt bộ lọc hoặc tìm bằng từ khác.</p>
+    </div>
   </section>
 </Goc>
+
+<script>
+  // Lọc công thức ngay trên trang. Không có JavaScript thì danh sách vẫn hiện đủ.
+  const bo = document.querySelector('[data-bo-tim]');
+  if (bo) {
+    const o = bo.querySelector('#tim');
+    const dem = bo.querySelector('[data-dem]');
+    const rong = document.querySelector('[data-rong]');
+    const the = [...document.querySelectorAll('[data-luoi] .card')];
+    const khongDau = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[đĐ]/g, 'd').toLowerCase();
+    const thamSo = new URLSearchParams(location.search);
+    const chon = { ruou: thamSo.get('ruou') ?? '', kieu: thamSo.get('kieu') ?? '' };
+    o.value = thamSo.get('q') ?? '';
+
+    const capNhat = () => {
+      const tu = khongDau(o.value).split(/\s+/).filter(Boolean);
+      let n = 0;
+      for (const c of the) {
+        const hop =
+          (!chon.ruou || c.dataset.ruou === chon.ruou) &&
+          (!chon.kieu || c.dataset.kieu === chon.kieu) &&
+          tu.every((w) => c.dataset.tim.includes(w));
+        c.hidden = !hop;
+        if (hop) n++;
+      }
+      for (const b of bo.querySelectorAll('.pill')) b.setAttribute('aria-pressed', String(chon[b.dataset.nhom] === b.dataset.gt));
+      dem.textContent = n === the.length ? `${n} công thức` : `Tìm thấy ${n} trên ${the.length} công thức`;
+      rong.hidden = n > 0;
+      const q = new URLSearchParams();
+      if (o.value.trim()) q.set('q', o.value.trim());
+      if (chon.ruou) q.set('ruou', chon.ruou);
+      if (chon.kieu) q.set('kieu', chon.kieu);
+      const chuoi = q.toString();
+      history.replaceState(null, '', chuoi ? `?${chuoi}` : location.pathname);
+    };
+
+    bo.hidden = false;
+    bo.addEventListener('click', (e) => {
+      const b = e.target.closest('.pill');
+      if (!b) return;
+      chon[b.dataset.nhom] = b.dataset.gt;
+      capNhat();
+    });
+    bo.addEventListener('submit', (e) => {
+      e.preventDefault();
+      capNhat();
+    });
+    o.addEventListener('input', capNhat);
+    capNhat();
+  }
+</script>

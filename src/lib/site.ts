@@ -50,7 +50,12 @@ export function tron(s: string): string {
   return s.replace(/\*\*(.+?)\*\*/g, '$1').replace(LIEN_KET, '$1');
 }
 
-export const ngayIso = (d: Date) => d.toISOString().slice(0, 10);
+/** Chữ thường, bỏ dấu tiếng Việt, dùng cho ô tìm công thức. */
+export function khongDau(s: string): string {
+  return s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[đĐ]/g, 'd').toLowerCase();
+}
+
+export const ngayIso =(d: Date) => d.toISOString().slice(0, 10);
 export const ngayVn = (d: Date) => `${d.getUTCDate()}/${d.getUTCMonth() + 1}/${d.getUTCFullYear()}`;
 
 export function toChuc() {
