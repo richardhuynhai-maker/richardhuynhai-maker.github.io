@@ -18,7 +18,7 @@ const congThuc = defineCollection({
     tom_tat: z.string(),
     la_bien_tau: z.boolean().default(false),
     ly: z.enum(['highball', 'rocks', 'coupe']),
-    kieu: z.enum(['lac', 'khuay', 'dam']),
+    kieu: z.enum(['lac', 'khuay', 'dam', 'rot']),
     cach_pha: z.string(),
     do_kho: z.string(),
     thoi_gian_phut: z.number(),

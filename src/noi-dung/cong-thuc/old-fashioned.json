@@ -1,0 +1,52 @@
+{
+  "slug": "old-fashioned",
+  "thu_tu": 7,
+  "ten": "Old Fashioned",
+  "tieu_de_seo": "Cách pha Old Fashioned: whiskey, đường, bitters và vỏ cam | Saigon Shake & Stir",
+  "ten_phu": "Whiskey, chút đường, vài giọt bitters và tinh dầu vỏ cam",
+  "mo_ta": "Công thức Old Fashioned: 60 ml bourbon hoặc rye, 1 viên đường hoặc 5–10 ml syrup, 2–3 giọt Angostura bitters, khuấy với đá, bóp tinh dầu vỏ cam. Kèm mẹo chọn whiskey và các biến tấu Rum Old Fashioned, Oaxaca Old Fashioned.",
+  "tom_tat": "Old Fashioned gồm **60 ml whiskey (bourbon hoặc rye), 1 viên đường hoặc 5–10 ml syrup đường và 2–3 giọt Angostura bitters**, khuấy với đá ngay trong ly rocks có viên đá lớn, rồi bóp tinh dầu vỏ cam lên mặt ly. Vị whiskey đậm, ngọt nhẹ, thơm vỏ cam và gia vị.",
+  "ly": "rocks",
+  "kieu": "khuay",
+  "cach_pha": "Khuấy (stir)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Whiskey",
+  "nguyen_lieu": [
+    {"luong": "60 ml", "ten": "whiskey bourbon hoặc rye"},
+    {"luong": "1 viên", "ten": "đường, hoặc 5–10 ml syrup đường"},
+    {"luong": "2–3 giọt", "ten": "Angostura bitters"},
+    {"luong": "1 thìa cà phê", "ten": "nước lọc (chỉ cần khi dùng viên đường)"},
+    {"luong": "1 miếng", "ten": "vỏ cam, cắt mỏng"},
+    {"luong": "1 viên", "ten": "đá lớn, hoặc vài viên đá thường"}
+  ],
+  "cac_buoc": [
+    "Cho viên đường vào đáy ly rocks, nhỏ bitters lên cho thấm, thêm 1 thìa cà phê nước.",
+    "Dùng chày dầm nghiền viên đường cho tan gần hết. Nếu dùng syrup thì bỏ qua bước này, chỉ cần rót syrup và bitters vào ly.",
+    "Cho viên đá lớn vào ly, rồi rót whiskey vào.",
+    "Khuấy nhẹ khoảng 20–30 giây cho rượu lạnh và hòa đều với đường.",
+    "Cầm miếng vỏ cam, mặt vỏ hướng xuống ly, bóp nhẹ để tinh dầu bắn lên mặt rượu. Chà vỏ quanh miệng ly rồi thả vào ly."
+  ],
+  "meo": [
+    "**Dùng syrup cho nhanh và đều.** Viên đường đúng kiểu cổ điển, nhưng syrup tan ngay và không để lại hạt đường dưới đáy ly.",
+    "**Đừng bỏ bitters.** Chỉ vài giọt nhưng Angostura tạo nên mùi quế, đinh hương đặc trưng của Old Fashioned. Một chai nhỏ dùng được rất lâu.",
+    "**Bourbon cho vị ngọt, tròn (vani, caramel); rye cho vị cay và khô hơn.** Dùng loại whiskey khác cũng được, nhưng hương vị sẽ khác.",
+    "**Cắt vỏ cam mỏng, tránh phần cùi trắng** vì cùi trắng có vị đắng.",
+    "**Khuấy, đừng lắc.** Old Fashioned chỉ có rượu nên khuấy để rượu trong và mượt. Xem [khi nào lắc, khi nào khuấy](/kien-thuc/khi-nao-lac-khi-nao-khuay/).",
+    "Thấy Old Fashioned quá mạnh? Thử [Whiskey Sour](/cong-thuc/whiskey-sour/): cũng dùng whiskey nhưng có chanh và đường nên dễ uống hơn."
+  ],
+  "bien_tau": [
+    {"ten": "Rum Old Fashioned", "mo_ta": "Thay whiskey bằng rum vàng hoặc rum ủ lâu năm (aged rum). Vị ngọt, thơm mùi đường nâu."},
+    {"ten": "Oaxaca Old Fashioned", "mo_ta": "Thay whiskey bằng 45 ml tequila reposado và 15 ml mezcal, dùng syrup mật agave thay syrup đường. Thơm mùi khói đặc trưng của mezcal."},
+    {"ten": "Old Fashioned đường thốt nốt", "mo_ta": "Thay syrup đường trắng bằng syrup đường thốt nốt (nấu đường thốt nốt với nước tỉ lệ 1:1). Vị caramel thơm, rất hợp với bourbon."}
+  ],
+  "nguon_goc": "Năm 1806, một tờ báo ở bang New York (Mỹ) định nghĩa \"cocktail\" là thức uống gồm rượu mạnh, đường, nước và bitters, đúng cấu trúc của Old Fashioned ngày nay. Đến cuối thế kỷ 19, khi quầy bar có thêm nhiều kiểu cocktail mới, khách muốn uống \"theo kiểu cũ\" (old-fashioned) thì gọi đúng công thức đơn giản này, và cái tên ra đời từ đó. Câu chuyện câu lạc bộ Pendennis ở Louisville tạo ra Old Fashioned được kể nhiều nhưng chưa được kiểm chứng.",
+  "faq": [
+    {"hoi": "Không có Angostura bitters thì sao?", "dap": "Bitters khó thay thế. Bạn vẫn pha được ly whiskey với đường và vỏ cam, nhưng sẽ thiếu mùi gia vị đặc trưng. Angostura thường có bán ở cửa hàng rượu nhập khẩu."},
+    {"hoi": "Có cần cherry không?", "dap": "Không bắt buộc. Nhiều nơi trang trí thêm một quả cherry ngâm rượu, nhưng tránh loại cherry đỏ ngâm siro quá ngọt vì sẽ làm ly rượu ngọt gắt."},
+    {"hoi": "Old Fashioned có mạnh không?", "dap": "Rất mạnh. Gần như cả ly là whiskey, chỉ được làm dịu bởi đường và đá tan. Hãy nhâm nhi thật chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha old fashioned", "công thức old fashioned", "cocktail whiskey", "old fashioned bourbon"],
+  "ngay_dang": "2026-12-02",
+  "ngay_cap_nhat": "2026-12-02"
+}

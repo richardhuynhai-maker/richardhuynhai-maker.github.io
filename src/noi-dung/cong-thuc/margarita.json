@@ -1,0 +1,52 @@
+{
+  "slug": "margarita",
+  "thu_tu": 5,
+  "ten": "Margarita",
+  "tieu_de_seo": "Cách pha Margarita chuẩn, viền muối đẹp | Saigon Shake & Stir",
+  "ten_phu": "Tequila, rượu cam và nước cốt chanh, viền muối trên miệng ly",
+  "mo_ta": "Công thức Margarita chuẩn: 50 ml tequila, 20 ml triple sec, 15 ml nước cốt chanh, lắc với đá, rót ra ly có viền muối. Kèm cách làm viền muối, mẹo chọn tequila và các biến tấu Tommy's, Frozen Margarita.",
+  "tom_tat": "Margarita gồm **50 ml tequila, 20 ml triple sec (rượu mùi cam) và 15 ml nước cốt chanh tươi**, lắc mạnh với đá rồi lọc vào ly coupe đã làm lạnh, viền muối nửa miệng ly. Vị chua, ngọt nhẹ, mằn mặn ở viền ly và thơm mùi agave của tequila.",
+  "ly": "coupe",
+  "kieu": "lac",
+  "cach_pha": "Lắc (shake)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 5,
+  "ruou_nen": "Tequila",
+  "nguyen_lieu": [
+    {"luong": "50 ml", "ten": "tequila, nên chọn loại ghi \"100% agave\" trên nhãn"},
+    {"luong": "20 ml", "ten": "triple sec hoặc Cointreau (rượu mùi cam)"},
+    {"luong": "15 ml", "ten": "nước cốt chanh xanh vắt tươi"},
+    {"luong": "1 lát", "ten": "chanh, để chà viền ly"},
+    {"luong": "1 thìa", "ten": "muối hạt nhỏ, để làm viền ly"},
+    {"luong": "Đầy bình", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Làm lạnh ly coupe: cho đá và nước vào ly vài phút, hoặc để ly trong ngăn đá.",
+    "Đổ bỏ đá trong ly. Chà lát chanh quanh **nửa vòng viền ngoài** miệng ly, rồi lăn phần viền đó qua đĩa muối. Gõ nhẹ ly cho rơi bớt muối thừa.",
+    "Cho tequila, triple sec và nước cốt chanh vào bình lắc, thêm đá đến khoảng 2/3 bình.",
+    "Đậy chặt và lắc thật mạnh khoảng 10–15 giây, đến khi thành bình lạnh buốt tay.",
+    "Lọc rượu vào ly đã làm viền muối. Cài thêm một lát chanh lên miệng ly nếu thích."
+  ],
+  "meo": [
+    "**Chỉ làm viền muối nửa ly.** Người uống có thể chọn uống phía có muối hoặc không, và ly rượu không bị mặn quá.",
+    "**Chỉ để muối dính ở mặt ngoài viền ly.** Muối rơi vào trong rượu sẽ làm cả ly Margarita bị mặn.",
+    "**Vắt chanh ngay trước khi pha.** Nước cốt chanh để lâu sẽ đắng và mất mùi thơm. Vắt nhẹ tay, đừng bóp mạnh phần vỏ.",
+    "**Chọn tequila ghi \"100% agave\" trên nhãn.** Loại này thơm và sạch vị hơn tequila pha (mixto). Tequila blanco (trắng) là lựa chọn phổ biến nhất cho Margarita.",
+    "Chưa quen lắc? Xem [khi nào lắc, khi nào khuấy](/kien-thuc/khi-nao-lac-khi-nao-khuay/) để biết lắc bao lâu và mạnh thế nào."
+  ],
+  "bien_tau": [
+    {"ten": "Tommy's Margarita", "mo_ta": "Bỏ triple sec, thay bằng khoảng 15 ml syrup mật agave. Vị agave rõ hơn, ít mùi cam. Công thức này nổi tiếng từ nhà hàng Tommy's ở San Francisco (Mỹ)."},
+    {"ten": "Frozen Margarita", "mo_ta": "Cho tất cả nguyên liệu vào máy xay cùng khoảng một cốc đá, xay mịn rồi rót ra ly. Đá xay làm vị nhạt đi, nên có thể thêm chút syrup đường."},
+    {"ten": "Margarita xoài", "mo_ta": "Thêm 30 ml xoài chín xay nhuyễn, giảm triple sec còn 15 ml, lắc như bình thường. Vị ngọt thơm, hợp với xoài cát Việt Nam."}
+  ],
+  "nguon_goc": "Có nhiều giai thoại về người đầu tiên pha Margarita, phần lớn kể về Mexico và miền nam nước Mỹ trong thập niên 1930–1940, nhưng chưa câu chuyện nào được kiểm chứng. Một giả thuyết được nhiều người tin là Margarita phát triển từ dòng cocktail \"Daisy\" (rượu mạnh, chanh và rượu mùi cam), vì \"margarita\" trong tiếng Tây Ban Nha nghĩa là hoa cúc (daisy).",
+  "faq": [
+    {"hoi": "Không có triple sec thì thay bằng gì?", "dap": "Dùng Cointreau hoặc Grand Marnier, đều là rượu mùi cam. Nếu không có loại rượu cam nào, hãy pha theo kiểu Tommy's: thay bằng khoảng 15 ml syrup mật agave hoặc syrup đường. Vị sẽ ít mùi cam hơn nhưng vẫn cân bằng."},
+    {"hoi": "Có bắt buộc làm viền muối không?", "dap": "Không bắt buộc. Muối làm vị chua ngọt nổi bật hơn, nhưng nếu không thích bạn có thể bỏ qua, hoặc chỉ làm viền nửa ly."},
+    {"hoi": "Dùng chanh ta (chanh có hạt) được không?", "dap": "Được. Hãy vắt nhẹ tay để nước cốt không bị đắng từ vỏ, rồi nếm thử và chỉnh lượng chanh cho vừa khẩu vị."},
+    {"hoi": "Margarita có mạnh không?", "dap": "Khá mạnh. Một ly có 70 ml rượu (tequila và rượu mùi cam), chỉ được làm dịu bởi chanh và phần đá tan khi lắc. Hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha margarita", "công thức margarita", "cocktail tequila", "margarita viền muối"],
+  "ngay_dang": "2026-12-02",
+  "ngay_cap_nhat": "2026-12-02"
+}

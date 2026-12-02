@@ -58,7 +58,7 @@ const duLieuToChuc = { '@context': 'https://schema.org', ...toChuc(), descriptio
   <section class="section alt">
     <div class="wrap">
       <div class="section-head"><h2>Công thức cocktail</h2><a href="/cong-thuc/">Xem tất cả →</a></div>
-      <div class="grid">{congThuc.map((r) => <TheCongThuc r={r} />)}</div>
+      <div class="grid">{congThuc.slice(0, 6).map((r) => <TheCongThuc r={r} />)}</div>
     </div>
   </section>
 

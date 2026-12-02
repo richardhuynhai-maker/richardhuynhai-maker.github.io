@@ -20,7 +20,7 @@ export const MENU: [string, string][] = [
   ['/gioi-thieu/', 'Giới thiệu'],
 ];
 
-export const KIEU = { lac: 'Lắc', khuay: 'Khuấy', dam: 'Dầm' } as const;
+export const KIEU = { lac: 'Lắc', khuay: 'Khuấy', dam: 'Dầm', rot: 'Rót thẳng' } as const;
 export const TEN_LY = {
   highball: 'Highball (ly cao)',
   rocks: 'Rocks (ly thấp)',

@@ -6,7 +6,7 @@ mo_ta: "Quy tắc đơn giản để biết cocktail nào cần lắc (shake), c
 tom_tat: "**Có nước trái cây, syrup đặc, sữa, kem hoặc trứng thì lắc. Chỉ có rượu thì khuấy.** Lắc mạnh khoảng 10–15 giây để trộn đều, làm lạnh và tạo bọt. Khuấy nhẹ khoảng 20–30 giây để rượu lạnh, trong và mượt."
 thoi_gian_doc: 6
 ngay_dang: 2026-12-01
-ngay_cap_nhat: 2026-12-01
+ngay_cap_nhat: 2026-12-02
 faq:
   - hoi: "Lắc cocktail bao lâu là đủ?"
     dap: "Khoảng 10–15 giây lắc thật mạnh. Dấu hiệu dễ nhận biết là thành bình lắc lạnh buốt và đọng sương bên ngoài."
@@ -31,13 +31,13 @@ Khi lắc mạnh với đá, bạn làm được bốn việc cùng lúc:
 - **Pha loãng vừa đủ.** Nước đá tan ra là một phần của công thức, giúp rượu dịu và dễ uống hơn.
 - **Tạo bọt khí**, khiến ly cocktail nhẹ, hơi đục và có lớp bọt trên mặt.
 
-Ví dụ trên website: [Whiskey Sour](/cong-thuc/whiskey-sour/), [Espresso Martini cà phê phin](/cong-thuc/espresso-martini-ca-phe-phin/).
+Ví dụ trên website: [Margarita](/cong-thuc/margarita/), [Daiquiri](/cong-thuc/daiquiri/), [Whiskey Sour](/cong-thuc/whiskey-sour/), [Espresso Martini cà phê phin](/cong-thuc/espresso-martini-ca-phe-phin/).
 
 ## Khuấy (stir) để làm gì?
 
 Rượu mạnh hòa với rượu mạnh rất dễ, nên không cần lắc. Khuấy với đá giúp rượu lạnh và loãng vừa phải mà **không tạo bọt khí**. Kết quả là ly rượu trong, mượt và có cảm giác đầm trong miệng.
 
-Ví dụ: [Negroni](/cong-thuc/negroni/), Old Fashioned, Manhattan, Martini.
+Ví dụ: [Negroni](/cong-thuc/negroni/), [Old Fashioned](/cong-thuc/old-fashioned/), Manhattan, Martini.
 
 ## So sánh nhanh
 
@@ -48,13 +48,15 @@ Ví dụ: [Negroni](/cong-thuc/negroni/), Old Fashioned, Manhattan, Martini.
     <tr><th scope="row">Thời gian</th><td data-label="Lắc">10–15 giây, thật mạnh</td><td data-label="Khuấy">20–30 giây, nhẹ tay</td></tr>
     <tr><th scope="row">Kết quả</th><td data-label="Lắc">Lạnh sâu, hơi đục, có bọt</td><td data-label="Khuấy">Lạnh, trong, mượt</td></tr>
     <tr><th scope="row">Dụng cụ</th><td data-label="Lắc">Bình lắc, dụng cụ lọc đá</td><td data-label="Khuấy">Ly khuấy, thìa khuấy dài</td></tr>
-    <tr><th scope="row">Ví dụ</th><td data-label="Lắc">Whiskey Sour, Daiquiri, Margarita</td><td data-label="Khuấy">Negroni, Old Fashioned, Martini</td></tr>
+    <tr><th scope="row">Ví dụ</th><td data-label="Lắc"><a href="/cong-thuc/whiskey-sour/">Whiskey Sour</a>, <a href="/cong-thuc/daiquiri/">Daiquiri</a>, <a href="/cong-thuc/margarita/">Margarita</a></td><td data-label="Khuấy"><a href="/cong-thuc/negroni/">Negroni</a>, <a href="/cong-thuc/old-fashioned/">Old Fashioned</a>, Martini</td></tr>
   </tbody>
 </table></div>
 
-## Còn Mojito thì sao?
+## Còn Mojito và Gin Tonic thì sao?
 
-Có những cocktail không lắc trong bình, cũng không khuấy trong ly riêng, mà pha thẳng trong ly uống. Cách này gọi là **build**. [Mojito](/cong-thuc/mojito/) là ví dụ: dầm bạc hà, cho đá, rót rum và soda, rồi khuấy nhẹ ngay trong ly.
+Có những cocktail không lắc trong bình, cũng không khuấy trong ly riêng, mà pha thẳng trong ly uống. Cách này gọi là **build** (rót thẳng). [Mojito](/cong-thuc/mojito/) là ví dụ: dầm bạc hà, cho đá, rót rum và soda, rồi khuấy nhẹ ngay trong ly.
+
+Cocktail có nhiều nước có ga như [Gin Tonic](/cong-thuc/gin-tonic/) hay [Moscow Mule](/cong-thuc/moscow-mule/) cũng pha kiểu này. Lắc sẽ làm mất ga, nên chỉ rót vào ly đầy đá rồi khuấy nhẹ một hai vòng.
 
 ## Hai kiểu lắc nâng cao
 
