@@ -99,7 +99,7 @@ const duLieu = {
             <p class="note" data-xem-ct hidden></p>
           </div>
           <h2 class="tool-h">Nguyên liệu cho 1 ly</h2>
-          <p class="note">Nhập giá mua cả chai, hộp hay túi, và lượng có trong đó. Ví dụ: chai 700 ml thì "Lượng trong gói" là 700. Ô để trống được bỏ qua.</p>
+          <p class="note">Nhập giá mua cả chai, hộp hay túi, và lượng có trong đó. Ví dụ: chai 700 ml thì "Lượng trong gói" là 700. Giá gõ 350000, 350.000 hay 350k đều được. Ô để trống được bỏ qua.</p>
           <div data-hang></div>
           <div class="calc-actions">
             <button type="button" class="btn ghost small" data-them>+ Thêm nguyên liệu</button>
@@ -197,9 +197,11 @@ const duLieu = {
 
     // Giá đã nhập được nhớ theo tên nguyên liệu, chỉ trong trình duyệt này.
     const KHO = 'ssst-gia-von';
+    const laDoiTuong = (v) => v !== null && typeof v === 'object' && !Array.isArray(v);
     const docKho = () => {
       try {
-        return JSON.parse(localStorage.getItem(KHO) || '{}');
+        const v = JSON.parse(localStorage.getItem(KHO) || '{}');
+        return laDoiTuong(v) ? v : {};
       } catch {
         return {};
       }
@@ -213,34 +215,78 @@ const duLieu = {
 
     const khoa = (s) =>
       s.split(/[,(]/)[0].normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[đĐ]/g, 'd').toLowerCase().trim();
-    const soTien = (s) => {
-      const d = String(s).replace(/[^\d]/g, '');
-      return d ? Number(d) : NaN;
-    };
-    const soLuong = (s) => {
-      let t = String(s).replace(/\s/g, '');
+    // Đọc số kiểu Việt Nam: "25.000", "1.000,5", "1,5", "25k", "1,2tr", "25.000 đ".
+    // Số âm, chữ hay định dạng lạ trả về NaN để báo cho người dùng, không đoán bừa.
+    const docSo = (s) => {
+      let t = String(s).toLowerCase().replace(/\s|vnđ|vnd|đ/g, '');
       if (!t) return NaN;
-      if (/^\d{1,3}(\.\d{3})+$/.test(t)) t = t.replace(/\./g, '');
-      return Number(t.replace(',', '.'));
+      let he = 1;
+      const m = t.match(/^(.*?)(k|nghìn|ngàn|tr|triệu)$/);
+      if (m) {
+        t = m[1];
+        he = m[2] === 'tr' || m[2] === 'triệu' ? 1e6 : 1e3;
+      }
+      if (/^\d{1,3}(\.\d{3})+(,\d+)?$/.test(t)) t = t.replace(/\./g, '').replace(',', '.');
+      else if (/^\d+(,\d+)?$/.test(t)) t = t.replace(',', '.');
+      else if (/^\d{1,3}(,\d{3}){2,}(\.\d+)?$/.test(t)) t = t.replace(/,/g, '');
+      else if (!/^\d+\.\d+$/.test(t)) return NaN;
+      const n = Number(t) * he;
+      return Number.isFinite(n) ? n : NaN;
     };
     // Khoảng trắng không ngắt dòng để chữ "đ" luôn đi cùng con số.
     const vnd = (n) => `${Math.round(n).toLocaleString('vi-VN')}\u00a0đ`;
     const pt = (n) => `${(Math.round(n * 10) / 10).toLocaleString('vi-VN')}%`;
     const soDep = (n) => (Number.isInteger(n) ? String(n) : String(Math.round(n * 100) / 100).replace('.', ','));
     const ok = (n) => Number.isFinite(n) && n > 0;
+    // Giá mua được phép bằng 0 (nguyên liệu có sẵn), nhưng ô trống thì vẫn là chưa có giá.
+    const okGia = (n) => Number.isFinite(n) && n >= 0;
+
+    // Giá đã lưu cho một nguyên liệu, chỉ khi bản ghi đúng cấu trúc.
+    const giaNho = (ten) => {
+      const x = ten ? kho[khoa(ten)] : null;
+      return laDoiTuong(x) && okGia(x.g) && ok(x.p) && typeof x.dv === 'string' ? x : null;
+    };
 
     const themHang = (d = {}) => {
       const h = mau.content.firstElementChild.cloneNode(true);
-      const nho = d.ten ? kho[khoa(d.ten)] : null;
+      const nho = giaNho(d.ten);
+      const dv = d.dv ?? 'ml';
       h.querySelector('[data-k="ten"]').value = d.ten ?? '';
       h.querySelector('[data-k="dung"]').value = d.dung != null ? soDep(d.dung) : '';
-      h.querySelector('[data-k="dv"]').value = nho?.dv ?? d.dv ?? 'ml';
-      if (nho) {
+      h.querySelector('[data-k="dv"]').value = dv;
+      // Chỉ điền giá đã lưu khi cùng đơn vị với định lượng công thức, để "40 ml" không thành "40 cái".
+      if (nho && nho.dv === dv) {
         h.querySelector('[data-k="gia"]').value = nho.g.toLocaleString('vi-VN');
         h.querySelector('[data-k="goi"]').value = soDep(nho.p);
       }
       hang.append(h);
       return h;
+    };
+
+    // Dòng tự nhập: gõ xong tên nguyên liệu đã từng lưu giá thì điền sẵn giá và lượng trong gói.
+    const dienGiaNho = (h) => {
+      const v = (k) => h.querySelector(`[data-k="${k}"]`);
+      const nho = giaNho(v('ten').value.trim());
+      if (!nho || v('gia').value.trim() || v('goi').value.trim()) return;
+      if (v('dung').value.trim() && v('dv').value !== nho.dv) return;
+      v('dv').value = nho.dv;
+      v('gia').value = nho.g.toLocaleString('vi-VN');
+      v('goi').value = soDep(nho.p);
+    };
+
+    // Ô đã nhập nhưng không đọc được số (hoặc số không hợp lệ) thì không tính, tô viền và đếm để cảnh báo.
+    // Ô đang gõ dở ("25.", "1,") chưa bị tô, đợi rời ô mới báo.
+    let oLoi = 0;
+    const docO = (input, hopLe = okGia) => {
+      const tho = input.value.trim();
+      const n = docSo(tho);
+      const sai = tho !== '' && !hopLe(n);
+      if (!sai) input.removeAttribute('aria-invalid');
+      else if (input !== document.activeElement) {
+        input.setAttribute('aria-invalid', 'true');
+        oLoi++;
+      }
+      return sai ? NaN : n;
     };
 
     const napCongThuc = (slug) => {
@@ -267,13 +313,14 @@ const duLieu = {
 
     const docHang = () =>
       [...hang.querySelectorAll('.calc-row')].map((h) => {
-        const v = (k) => h.querySelector(`[data-k="${k}"]`).value;
-        const d = { h, ten: v('ten').trim(), gia: soTien(v('gia')), goi: soLuong(v('goi')), dung: soLuong(v('dung')), dv: v('dv') };
-        d.tien = ok(d.gia) && ok(d.goi) && ok(d.dung) ? (d.gia / d.goi) * d.dung : NaN;
+        const x = (k) => h.querySelector(`[data-k="${k}"]`);
+        const d = { h, ten: x('ten').value.trim(), gia: docO(x('gia')), goi: docO(x('goi'), ok), dung: docO(x('dung')), dv: x('dv').value };
+        d.tien = okGia(d.gia) && ok(d.goi) && okGia(d.dung) ? (d.gia / d.goi) * d.dung : NaN;
         return d;
       });
 
-    const tinh = () => {
+    const tinh = (luu = true) => {
+      oLoi = 0;
       const ds = docHang();
       let nl = 0;
       let thieu = 0;
@@ -281,24 +328,28 @@ const duLieu = {
         d.h.querySelector('[data-tien]').textContent = Number.isFinite(d.tien) ? vnd(d.tien) : '—';
         if (Number.isFinite(d.tien)) nl += d.tien;
         else if (ok(d.dung)) thieu++;
-        if (d.ten && ok(d.gia) && ok(d.goi)) kho[khoa(d.ten)] = { g: d.gia, p: d.goi, dv: d.dv };
+        if (luu && d.ten && okGia(d.gia) && ok(d.goi)) kho[khoa(d.ten)] = { g: d.gia, p: d.goi, dv: d.dv };
       }
-      const hh = soLuong(o('hh').value) || 0;
-      const khac = soTien(o('khac').value) || 0;
-      const gb = soTien(o('gb').value);
-      const muc = soLuong(o('muc').value);
-      const soLy = soTien(o('soly').value);
+      const hh = docO(o('hh'), (n) => Number.isFinite(n) && n >= 0) || 0;
+      const khac = docO(o('khac')) || 0;
+      const gb = docO(o('gb'), ok);
+      const muc = docO(o('muc'), (n) => ok(n) && n < 100);
+      const soLy = docO(o('soly'), ok);
       const tong = nl * (1 + hh / 100) + khac;
-      kho._cai = { hh, khac, muc };
-      ghiKho();
+      if (luu) {
+        kho._cai = { hh, khac, muc };
+        ghiKho();
+      }
 
       kq('nl').textContent = nl > 0 ? vnd(nl) : '—';
       kq('tong').textContent = tong > 0 ? vnd(tong) : '—';
       kq('tyle').textContent = tong > 0 && ok(gb) ? pt((tong / gb) * 100) : '—';
       kq('lai').textContent = tong > 0 && ok(gb) ? vnd(gb - tong) : '—';
-      kq('goiy').textContent = tong > 0 && ok(muc) && muc < 100 ? vnd(Math.ceil(tong / (muc / 100) / 1000) * 1000) : '—';
+      // Làm tròn tới đồng trước, để sai số số thực (30000,000000004) không đẩy giá lên thêm 1.000 đ.
+      kq('goiy').textContent = tong > 0 && ok(muc) ? vnd(Math.ceil(Math.round(tong / (muc / 100)) / 1000) * 1000) : '—';
 
       const loi = [];
+      if (oLoi) loi.push(`Có ${oLoi} ô chưa đọc được số hoặc số không hợp lệ (ô có viền đỏ), nên chưa được tính. Hãy nhập dạng 25.000, 25k hoặc 1,5.`);
       if (thieu) loi.push(`Còn ${thieu} nguyên liệu chưa có giá mua hoặc lượng trong gói, nên giá vốn đang thấp hơn thực tế.`);
       if (tong > 0 && ok(gb) && ok(muc) && (tong / gb) * 100 > muc) loi.push(`Tỷ lệ giá vốn đang cao hơn mục tiêu ${pt(muc)}.`);
       canhBao.textContent = loi.join(' ');
@@ -317,17 +368,21 @@ const duLieu = {
       if (e.target !== chon) tinh();
     });
     goc.addEventListener('change', (e) => {
-      if (e.target === chon) napCongThuc(chon.value);
-      else tinh();
+      if (e.target === chon) return napCongThuc(chon.value);
+      if (e.target.matches('[data-k="ten"]')) dienGiaNho(e.target.closest('.calc-row'));
+      tinh();
     });
-    // Ô giá tiền: thêm dấu chấm hàng nghìn khi rời ô.
+    // Ô giá tiền: viết lại thành dạng có dấu chấm hàng nghìn khi rời ô (25k thành 25.000).
     goc.addEventListener('focusout', (e) => {
       const t = e.target;
       if (t.matches?.('[data-k="gia"], [data-o="gb"], [data-o="khac"], [data-o="soly"]')) {
-        const n = soTien(t.value);
+        const n = docSo(t.value);
         if (Number.isFinite(n)) t.value = n.toLocaleString('vi-VN');
       }
     });
+    const nutXoaKho = goc.querySelector('[data-xoa-kho]');
+    const chuXoaKho = nutXoaKho.textContent;
+    let henXoaKho;
     goc.addEventListener('click', (e) => {
       const nutXoa = e.target.closest('[data-xoa]');
       if (nutXoa) {
@@ -340,12 +395,18 @@ const duLieu = {
           localStorage.removeItem(KHO);
         } catch {}
         kho = {};
-        e.target.textContent = 'Đã xóa ✓';
-        setTimeout(() => (e.target.textContent = 'Xóa giá đã lưu'), 2000);
+        // Xóa luôn giá đang hiện trên màn hình, nếu không lần tính sau sẽ lưu lại chính các giá đó.
+        hang.querySelectorAll('[data-k="gia"], [data-k="goi"]').forEach((x) => (x.value = ''));
+        tinh(false);
+        nutXoaKho.textContent = 'Đã xóa ✓';
+        clearTimeout(henXoaKho);
+        henXoaKho = setTimeout(() => (nutXoaKho.textContent = chuXoaKho), 2000);
       }
     });
 
     const nutChep = goc.querySelector('[data-chep]');
+    const chuChep = nutChep.textContent;
+    let henChep;
     if (!navigator.clipboard) nutChep.hidden = true;
     nutChep.addEventListener('click', async () => {
       const ct = DS.find((x) => x.s === chon.value);
@@ -361,22 +422,22 @@ const duLieu = {
         `Giá bán gợi ý (mục tiêu ${o('muc').value}%): ${kq('goiy').textContent}`,
         `Tính bằng: ${location.origin}${location.pathname}`,
       ].join('\n');
-      const chu = nutChep.textContent;
       try {
         await navigator.clipboard.writeText(vanBan);
         nutChep.textContent = 'Đã sao chép ✓';
       } catch {
         nutChep.textContent = 'Không sao chép được';
       }
-      setTimeout(() => (nutChep.textContent = chu), 2200);
+      clearTimeout(henChep);
+      henChep = setTimeout(() => (nutChep.textContent = chuChep), 2200);
     });
 
-    // Khôi phục cài đặt lần trước, rồi nạp công thức trên địa chỉ (?ct=...).
+    // Khôi phục cài đặt lần trước (chỉ giá trị hợp lệ), rồi nạp công thức trên địa chỉ (?ct=...).
     const cai = kho._cai;
-    if (cai) {
-      if (Number.isFinite(cai.hh)) o('hh').value = soDep(cai.hh);
-      if (cai.khac) o('khac').value = cai.khac.toLocaleString('vi-VN');
-      if (Number.isFinite(cai.muc)) o('muc').value = soDep(cai.muc);
+    if (laDoiTuong(cai)) {
+      if (Number.isFinite(cai.hh) && cai.hh >= 0) o('hh').value = soDep(cai.hh);
+      if (ok(cai.khac)) o('khac').value = cai.khac.toLocaleString('vi-VN');
+      if (ok(cai.muc) && cai.muc < 100) o('muc').value = soDep(cai.muc);
     }
     const ctUrl = new URLSearchParams(location.search).get('ct') ?? '';
     chon.value = DS.some((x) => x.s === ctUrl) ? ctUrl : '';

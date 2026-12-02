@@ -166,7 +166,8 @@ if (trichDan.length) duLieu.citation = trichDan;
     const laLac = khung.dataset.kieu === 'lac';
     let soLy = 1;
 
-    const dinhDang = (v) => String(v >= 10 ? Math.round(v) : Math.round(v * 10) / 10).replace('.', ',');
+    // Từ 10 trở lên làm tròn tới 0,5 (22,5 ml vẫn giữ nguyên); dưới 10 giữ một chữ số thập phân.
+    const dinhDang = (v) => String(v >= 10 ? Math.round(v * 2) / 2 : Math.round(v * 10) / 10).replace('.', ',');
     const nhan = (s, n) =>
       s.replace(/(\d+(?:[.,]\d+)?)(?:\/(\d+))?/g, (_, a, b) => {
         let v = parseFloat(a.replace(',', '.'));
@@ -174,10 +175,24 @@ if (trichDan.length) duLieu.citation = trichDan;
         return dinhDang(v * n);
       });
 
+    // Lượng nằm trong tên nguyên liệu ("khoảng 2 quả", "hoặc 5–10 ml syrup", "thêm 1 nhánh") cũng phải nhân theo số ly.
+    // Chỉ nhân số đứng ngay trước đơn vị, nên "100% agave" hay "tỉ lệ 1:1" giữ nguyên.
+    const SO_KEM_DON_VI =
+      /\d+(?:[.,]\d+)?(?:\s?[–-]\s?\d+(?:[.,]\d+)?)?(?=\s?(?:ml|g|quả|thìa|miếng|nhánh|lá|lát|giọt|viên)(?![\p{L}]))/gu;
+    const chuTrongTen = [];
+    for (const ten of khung.querySelectorAll('.ten-nl')) {
+      const duyet = document.createTreeWalker(ten, NodeFilter.SHOW_TEXT);
+      while (duyet.nextNode()) {
+        const nut = duyet.currentNode;
+        if (/\d/.test(nut.data)) chuTrongTen.push([nut, nut.data]);
+      }
+    }
+
     const capNhat = () => {
       hien.textContent = `${soLy} ly`;
       nutTru.disabled = soLy <= 1;
       for (const o of luong) o.textContent = soLy === 1 ? o.dataset.goc : nhan(o.dataset.goc, soLy);
+      for (const [nut, goc] of chuTrongTen) nut.data = soLy === 1 ? goc : goc.replace(SO_KEM_DON_VI, (m) => nhan(m, soLy));
       ghiChu.textContent =
         soLy === 1
           ? 'Định lượng cho 1 ly.'
