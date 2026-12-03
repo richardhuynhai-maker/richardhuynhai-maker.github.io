@@ -6,7 +6,7 @@ mo_ta: "7 dụng cụ pha chế cocktail cơ bản, công dụng của từng m�
 tom_tat: "Người mới chỉ cần **bình lắc, cốc đong (jigger), dụng cụ lọc đá, thìa khuấy dài và chày dầm**. Món nào cũng có thể tạm thay bằng đồ trong bếp: hũ thủy tinh nắp vặn thay bình lắc, thìa canh (15 ml) thay cốc đong, đũa dài thay thìa khuấy. Nếu chỉ mua một món, hãy mua cốc đong để pha đúng định lượng."
 thoi_gian_doc: 5
 ngay_dang: 2026-12-01
-ngay_cap_nhat: 2026-12-01
+ngay_cap_nhat: 2026-12-03
 faq:
   - hoi: "Bình lắc Boston và bình lắc Cobbler khác nhau thế nào?"
     dap: "Bình Boston gồm hai cốc lồng vào nhau và cần dụng cụ lọc đá riêng; bartender chuyên nghiệp hay dùng vì lắc mạnh và dễ rửa. Bình Cobbler có ba phần, lưới lọc gắn sẵn ở nắp, tiện cho người mới nhưng nắp dễ bị kẹt khi lạnh."
@@ -61,3 +61,5 @@ Nếu chỉ có một loại ly, hãy chọn ly rocks vì nó dùng được cho
 | 1 dash (một lần vẩy chai bitters) | khoảng 1 ml |
 
 <p class="note">Thìa ở mỗi nhà to nhỏ khác nhau. Khi dùng thìa thay cốc đong, hãy đong thử bằng nước với một chai có vạch ml để biết thìa nhà bạn chứa được bao nhiêu.</p>
+
+Cần đổi số lẻ (3/4 oz, 1 1/2 oz) hoặc cả một công thức nước ngoài sang ml? Dùng công cụ [Quy đổi đơn vị pha chế](/cong-cu/quy-doi-don-vi/), có cả cách đổi theo quy ước 30 ml và theo định nghĩa chính xác.

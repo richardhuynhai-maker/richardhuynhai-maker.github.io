@@ -729,7 +729,7 @@ a.card:hover .card-img { transform: scale(1.035); }
 .mua-dem { display: grid; grid-template-columns: 40px minmax(50px, 80px) 40px; gap: 6px; align-items: end; }
 .mua-dem input { text-align: center; padding-left: 5px; padding-right: 5px; }
 .mua-buoc { min-height: 44px; border: 1px solid var(--line); border-radius: 8px; background: transparent; color: var(--ink); font: inherit; font-size: 1.25rem; cursor: pointer; }
-.mua .btn.small { min-height: 44px; font-size: .875rem; letter-spacing: .02em; text-transform: none; white-space: normal; }
+.mua .btn.small { min-height: 44px; }
 .mua .mua-xoa { padding: 10px; }
 .mua button:disabled { opacity: .45; cursor: default; }
 .mua-settings { grid-template-columns: minmax(0, 140px) minmax(0, 1fr); align-items: end; }
