@@ -1,7 +1,7 @@
 // Kiểm tra đầu ra tĩnh sau build, hoàn toàn không truy cập mạng.
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
-import { baoKetQua, docHtml, docSrcset, giaiMaEntity, laLienKetNgoai, lietKeTep } from './thu-vien-kiem-tra.mjs';
+import { GIOI_HAN, baoKetQua, docHtml, docSrcset, doDai, giaiMaEntity, laLienKetNgoai, lietKeTep, saiDoDai } from './thu-vien-kiem-tra.mjs';
 
 const thuMuc = path.resolve(process.argv[2] ?? 'dist');
 const loi = [];
@@ -87,6 +87,8 @@ function chay() {
     }
   }
 
+  const theoTieuDe = new Map();
+  const theoMoTa = new Map();
   for (const [tep, cacThe] of cacTrang) {
     const theTrang = cacThe.filter((the) => !the.trongMau);
     const theHtml = theTrang.filter((the) => the.ten === 'html');
@@ -97,6 +99,18 @@ function chay() {
     if (!tieuDe.length || tieuDe.some((the) => !giaiMaEntity(the.noiDung).trim())) baoLoi(tep, '<title> thiếu hoặc rỗng');
     const moTa = theTrang.filter((the) => the.ten === 'meta' && the.thuocTinh.name?.toLowerCase() === 'description');
     if (!moTa.length || moTa.some((the) => !the.thuocTinh.content?.trim())) baoLoi(tep, '<meta name="description"> thiếu hoặc content rỗng');
+    // Đoạn hiện trên Google: không quá dài để bị cắt, và mỗi trang một tiêu đề, một mô tả riêng.
+    if (tieuDe.length !== 1 || moTa.length !== 1) baoLoi(tep, `cần đúng 1 <title> và 1 meta description, tìm thấy ${tieuDe.length} và ${moTa.length}`);
+    for (const [loai, cacThe, gioiHan, nhom] of [
+      ['<title>', tieuDe.map((the) => giaiMaEntity(the.noiDung)), GIOI_HAN.tieuDe, theoTieuDe],
+      ['meta description', moTa.map((the) => the.thuocTinh.content ?? ''), GIOI_HAN.moTa, theoMoTa],
+    ]) for (const chu of cacThe) {
+      if (!chu.trim()) continue;
+      const sai = saiDoDai(chu, gioiHan);
+      if (sai) baoLoi(tep, `${loai} ${sai}: ${chu}`);
+      const khoa = chu.normalize('NFC').replace(/\s+/g, ' ').trim();
+      nhom.set(khoa, [...(nhom.get(khoa) ?? []), tep]);
+    }
     if (tep !== '404.html') {
       const canonical = theTrang.filter((the) => the.ten === 'link' && the.thuocTinh.rel?.toLowerCase().split(/\s+/).includes('canonical'));
       const canCo = urlGoc + duongDanTrang(tep);
@@ -116,6 +130,11 @@ function chay() {
       if (Object.hasOwn(tt, 'srcset')) for (const url of docSrcset(tt.srcset)) kiemTraLienKet(tep, 'srcset', url);
     }
   }
+
+  for (const [loai, nhom] of [['<title>', theoTieuDe], ['meta description', theoMoTa]]) {
+    for (const [chu, cacTep] of nhom) if (cacTep.length > 1) baoLoi(cacTep.join(', '), `trùng ${loai}: ${chu}`);
+  }
+  const soDoan = [...theoTieuDe.keys()].map(doDai);
 
   const trongSitemap = new Set();
   let soLoc = 0;
@@ -143,7 +162,7 @@ function chay() {
   for (const tep of cacTrang.keys()) {
     if (tep !== '404.html' && !trongSitemap.has(tep)) baoLoi(tep, 'trang không có trong sitemap.xml');
   }
-  baoKetQua(loi, `Đã kiểm tra ${cacTrang.size} trang HTML, ${cacTep.size} file và ${soLoc} loc trong sitemap (bỏ qua ${soBoQua} file HTML không có thẻ <html>): không có lỗi.`);
+  baoKetQua(loi, `Đã kiểm tra ${cacTrang.size} trang HTML, ${cacTep.size} file và ${soLoc} loc trong sitemap (bỏ qua ${soBoQua} file HTML không có thẻ <html>; tiêu đề dài nhất ${Math.max(0, ...soDoan)} ký tự): không có lỗi.`);
 }
 
 try { chay(); } catch (loiDoc) {

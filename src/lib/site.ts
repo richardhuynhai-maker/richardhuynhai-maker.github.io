@@ -34,7 +34,7 @@ export const CONG_CU = [
   {
     duongDan: '/cong-cu/danh-sach-mua/',
     ten: 'Danh sách mua cho buổi tiệc',
-    moTa: 'Chọn nhiều công thức và số ly, cộng dồn nguyên liệu thành danh sách đi chợ. Điều chỉnh phần mua dư, tính số chai theo cỡ bạn nhập và chia sẻ lựa chọn bằng đường dẫn.',
+    moTa: 'Chọn nhiều công thức và số ly, cộng dồn nguyên liệu thành danh sách đi chợ, thêm phần mua dư, tính số chai theo cỡ bạn nhập và chia sẻ bằng đường dẫn.',
     ngay: new Date('2026-12-02'),
   },
   {
@@ -83,6 +83,20 @@ export function fmt(s: string): string {
 /** Bỏ định dạng, dùng cho dữ liệu có cấu trúc và llms.txt. */
 export function tron(s: string): string {
   return s.replace(/\*\*(.+?)\*\*/g, '$1').replace(LIEN_KET, '$1');
+}
+
+/** Mô tả trang tối đa bao nhiêu ký tự trước khi Google cắt; khớp GIOI_HAN.moTa trong scripts/thu-vien-kiem-tra.mjs. */
+export const MO_TA_TOI_DA = 160;
+
+/** Nối tên kiểu "A, B và C". Nếu dài quá toiDa ký tự thì giữ các tên đầu và gói phần còn lại thành "và N món khác". */
+export function noiTenVua(ten: string[], toiDa: number): string {
+  for (let k = ten.length; k > 0; k--) {
+    const chuoi = k < ten.length
+      ? `${ten.slice(0, k).join(', ')} và ${ten.length - k} món khác`
+      : k > 1 ? `${ten.slice(0, -1).join(', ')} và ${ten.at(-1)}` : ten[0];
+    if ([...chuoi].length <= toiDa) return chuoi;
+  }
+  return `${ten.length} món`;
 }
 
 /** Chữ thường, bỏ dấu tiếng Việt, dùng cho ô tìm công thức. */

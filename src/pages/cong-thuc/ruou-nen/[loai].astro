@@ -7,7 +7,7 @@ import DuongDan from '../../../components/DuongDan.astro';
 import TheCongThuc from '../../../components/TheCongThuc.astro';
 import { layCongThuc, moiNhat } from '../../../lib/du-lieu';
 import { nhomRuouNen } from '../../../lib/ruou-nen';
-import { KIEU, TEN, URL_GOC, ngayIso } from '../../../lib/site';
+import { KIEU, MO_TA_TOI_DA, TEN, URL_GOC, ngayIso, noiTenVua } from '../../../lib/site';
 
 export async function getStaticPaths() {
   const nhom = nhomRuouNen(await layCongThuc());
@@ -33,7 +33,9 @@ const moDau = laMocktail
   : `Có ${so} công thức cocktail dùng ${n.goc.toLowerCase()} làm rượu nền: ${lietKe}.`;
 const cauDe = de === so ? `Cả ${so} ly đều ở mức dễ.` : de === 0 ? 'Chưa có ly nào ở mức dễ.' : `${de} trong ${so} ly ở mức dễ.`;
 const tomTat = `${moDau} ${cauDe} Cách pha: ${cachPha}.`;
-const moTa = `${so} công thức ${n.tieuDe} định lượng theo ml, hướng dẫn từng bước cho người mới: ${lietKe}.`;
+// Mô tả cho Google: liệt kê tên công thức tới khi đủ MO_TA_TOI_DA ký tự (trừ dấu chấm cuối).
+const dauMoTa = `${so} công thức ${n.tieuDe} định lượng theo ml, hướng dẫn từng bước cho người mới: `;
+const moTa = `${dauMoTa}${noiTenVua(ten, MO_TA_TOI_DA - [...dauMoTa].length - 1)}.`;
 const duongDan: [string, string][] = [['Trang chủ', '/'], ['Công thức', '/cong-thuc/'], [tieuDe, n.duongDan]];
 const duLieu = {
   '@context': 'https://schema.org',
@@ -52,7 +54,7 @@ const duLieu = {
 };
 const khac = nhom.filter((x) => x.slug !== n.slug);
 ---
-<Goc tieuDe={`${so} công thức ${n.tieuDe}: cách pha tại nhà | ${TEN}`} moTa={moTa} muc="/cong-thuc/">
+<Goc tieuDe={`Cách pha ${so} ${n.tieuDe} tại nhà | ${TEN}`} moTa={moTa} muc="/cong-thuc/">
   <JsonLd slot="head" data={duLieu} />
   <header class="page-head">
     <div class="wrap">

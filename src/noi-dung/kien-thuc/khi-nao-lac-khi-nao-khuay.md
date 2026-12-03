@@ -1,7 +1,7 @@
 ---
 thu_tu: 1
 tieu_de: "Khi nào lắc, khi nào khuấy? Quy tắc shake và stir cho người mới"
-tieu_de_seo: "Shake hay stir: khi nào lắc, khi nào khuấy cocktail? | Saigon Shake & Stir"
+tieu_de_seo: "Khi nào lắc, khi nào khuấy cocktail? | Saigon Shake & Stir"
 mo_ta: "Quy tắc đơn giản để biết cocktail nào cần lắc (shake), cocktail nào cần khuấy (stir), lắc và khuấy bao lâu, và những lỗi người mới hay mắc."
 tom_tat: "**Có nước trái cây, syrup đặc, sữa, kem hoặc trứng cần hòa đều thì lắc. Chỉ có rượu thì khuấy.** Lắc mạnh khoảng 10–15 giây để trộn đều, làm lạnh và tạo bọt. Khuấy nhẹ khoảng 20–30 giây để rượu lạnh, trong và mượt."
 thoi_gian_doc: 6

@@ -13,6 +13,11 @@ Không build trên máy này được, vì Smart App Control của Windows chặ
 
 Muốn thêm công thức, chép một file trong `src/noi-dung/cong-thuc/`, đổi tên file (tên file chính là đường dẫn, ví dụ `daiquiri.json` thành `/cong-thuc/daiquiri/`) rồi sửa nội dung. Astro sẽ báo lỗi rõ ràng nếu thiếu trường nào.
 
+Tiêu đề và mô tả hiện trên Google có giới hạn độ dài, quá thì Google cắt và thêm "…":
+- `tieu_de_seo`: tối đa 60 ký tự, tính cả đuôi " | Saigon Shake & Stir" (22 ký tự), nên phần trước đuôi chỉ còn khoảng 38 ký tự. Đặt từ khóa chính lên đầu, ví dụ "Cách pha Negroni chuẩn tỉ lệ 1:1:1 | Saigon Shake & Stir".
+- `mo_ta`: từ 50 đến 160 ký tự. Mỗi trang cần một tiêu đề và một mô tả riêng, không trùng trang nào khác.
+- Bước kiểm tra trong CI báo lỗi khi vượt giới hạn, kể cả với tiêu đề do trang tự dựng (trang rượu nền, công cụ). Giới hạn khai báo ở `GIOI_HAN` trong `scripts/thu-vien-kiem-tra.mjs`.
+
 Hai trường bắt buộc dùng danh sách cố định (khai báo trong `src/content.config.ts`):
 - `"ly"`: kiểu ly, một trong `highball`, `rocks`, `coupe`, `vang`, `martini`, `flute`. Trang công thức dẫn sang đúng mục trong bài Các loại ly cocktail.
 - `"nhom"`: nhóm cocktail, một trong `sour` (rượu, vị chua, vị ngọt), `highball` (rượu và nhiều nước pha), `khuay` (gần như toàn rượu), `trang_mieng` (có kem, dừa hoặc cà phê). Mocktail xếp theo khung của nó (hiện cả ba đều là `sour`). Trang công thức ghi tên nhóm ở đầu mục Biến tấu và dẫn sang bài 4 nhóm cocktail cơ bản, nơi công thức tự hiện trong danh sách của nhóm.
@@ -95,8 +100,8 @@ Mẹo: dán link một bài vào ChatGPT và nhờ nó tóm tắt, để kiểm 
 
 Mỗi lần đẩy lên GitHub, trước khi đăng web, GitHub Actions chạy hai bước kiểm tra. Có lỗi thì bản mới **không được đăng**, web vẫn giữ bản cũ; xem lỗi ở tab Actions của repo.
 
-- `npm run kiem-tra:nguon` (trước build): soát file trong `src/noi-dung/`: trường bắt buộc, kiểu dữ liệu, ngày hợp lệ, `kiem_chung` không có ngày ở tương lai, `thu_tu` không trùng, liên kết nội bộ trỏ tới trang có thật, dấu `**` chẵn.
-- `npm run kiem-tra:dist` (sau build): soát từng trang trong `dist/`: đúng 1 thẻ h1, có title, description và canonical, JSON-LD đọc được, ảnh có alt, link và `#mục` nội bộ không hỏng, sitemap khớp với các trang.
+- `npm run kiem-tra:nguon` (trước build): soát file trong `src/noi-dung/`: trường bắt buộc, kiểu dữ liệu, ngày hợp lệ, `kiem_chung` không có ngày ở tương lai, `thu_tu` không trùng, liên kết nội bộ trỏ tới trang có thật, dấu `**` chẵn, độ dài `tieu_de_seo` và `mo_ta`.
+- `npm run kiem-tra:dist` (sau build): soát từng trang trong `dist/`: đúng 1 thẻ h1, có title, description và canonical, title không quá 60 ký tự, description 50–160 ký tự, không trang nào trùng title hay description, JSON-LD đọc được, ảnh có alt, link và `#mục` nội bộ không hỏng, sitemap khớp với các trang.
 
 Thêm trường mới vào schema công thức (`src/content.config.ts`) thì thêm cả vào danh sách `batBuoc` hoặc `tuyChon` trong `scripts/kiem-tra-nguon.mjs`, nếu không bước kiểm tra sẽ báo "trường lạ".
 

@@ -1,7 +1,7 @@
 ---
 thu_tu: 3
 tieu_de: "Cách chúng tôi kiểm chứng công thức"
-tieu_de_seo: "Cách kiểm chứng công thức cocktail: 3 mức | Saigon Shake & Stir"
+tieu_de_seo: "Cách kiểm chứng công thức: 3 mức | Saigon Shake & Stir"
 mo_ta: "Mỗi công thức trên Saigon Shake & Stir ghi rõ đã được kiểm chứng đến đâu: đối chiếu nguồn, pha thử, bartender duyệt. Mức nào chưa làm thì ghi là chưa."
 tom_tat: "Mỗi công thức có một ô **Mức kiểm chứng** gồm 3 bước: **đối chiếu nguồn**, **pha thử** và **bartender duyệt**. Bước nào đã làm thì có dấu ✓ kèm chi tiết; bước nào chưa làm thì ghi rõ là chưa."
 loai_schema: "WebPage"

@@ -137,6 +137,21 @@ export function docSrcset(chuoi) {
   return ketQua;
 }
 
+/**
+ * Khoảng độ dài của đoạn hiện trên kết quả tìm kiếm: quá khoảng 60 ký tự tiêu đề
+ * hay 160 ký tự mô tả thì Google cắt và thêm dấu "…".
+ */
+export const GIOI_HAN = { tieuDe: [10, 60], moTa: [50, 160] };
+
+/** Độ dài tính theo ký tự Unicode (dạng NFC, gộp khoảng trắng), không theo đơn vị UTF-16. */
+export const doDai = (chuoi) => [...chuoi.normalize('NFC').replace(/\s+/g, ' ').trim()].length;
+
+/** Mô tả lỗi độ dài, hoặc chuỗi rỗng nếu chuỗi nằm trong khoảng [toiThieu, toiDa]. */
+export function saiDoDai(chuoi, [toiThieu, toiDa]) {
+  const n = doDai(chuoi);
+  return n > toiDa ? `dài ${n} ký tự, tối đa ${toiDa}` : n < toiThieu ? `chỉ ${n} ký tự, tối thiểu ${toiThieu}` : '';
+}
+
 export function laLienKetNgoai(url) {
   return /^(?:[a-z][a-z\d+.-]*:|\/\/)/i.test(url);
 }

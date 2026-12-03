@@ -9,7 +9,6 @@ import { KIEU, TEN, URL_GOC } from '../../lib/site';
 
 const ds = await layCongThuc();
 const trangNen = nhomRuouNen(ds);
-const ten = ds.slice(0, 4).map((r) => r.data.ten).join(', ');
 const duLieu = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
@@ -24,7 +23,7 @@ const cachPha = (Object.entries(KIEU) as [string, string][]).filter(([k]) => ds.
 ---
 <Goc
   tieuDe={`Công thức cocktail và mocktail | ${TEN}`}
-  moTa={`${ds.length} công thức cocktail và mocktail, định lượng theo ml, hướng dẫn từng bước cho người mới. Tìm theo nguyên liệu bạn có: ${ten}...`}
+  moTa={`${ds.length} công thức cocktail và mocktail định lượng theo ml, hướng dẫn từng bước cho người mới. Lọc theo rượu nền, cách pha hoặc tìm theo nguyên liệu bạn có.`}
   muc="/cong-thuc/"
 >
   <JsonLd slot="head" data={duLieu} />

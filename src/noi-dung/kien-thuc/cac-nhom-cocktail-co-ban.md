@@ -1,7 +1,7 @@
 ---
 thu_tu: 5
 tieu_de: "4 nhóm cocktail cơ bản: hiểu khung công thức để tự pha và biến tấu"
-tieu_de_seo: "4 nhóm cocktail cơ bản và cách biến tấu | Saigon Shake & Stir"
+tieu_de_seo: "4 nhóm cocktail cơ bản để tự biến tấu | Saigon Shake & Stir"
 mo_ta: "Sour, highball, rượu khuấy và kiểu tráng miệng: khung công thức của từng nhóm cocktail, ví dụ trên website, và cách tự biến tấu từ một công thức đã biết."
 tom_tat: "**Sour gồm rượu nền, vị chua và vị ngọt cân nhau. Highball là rượu kéo dài bằng nhiều nước pha như soda, tonic hay nước ép. Rượu khuấy gần như toàn rượu, khuấy với đá.** Nhóm thứ tư là các ly kiểu tráng miệng có kem, dừa hoặc cà phê. Mỗi công thức trên website thuộc một trong 4 nhóm này; mocktail được xếp theo vị chua ngọt nên nằm ở nhóm sour. Biết ly mình thích thuộc nhóm nào, bạn có thể đổi một nguyên liệu cùng vai trò rồi nếm và chỉnh lại."
 thoi_gian_doc: 6

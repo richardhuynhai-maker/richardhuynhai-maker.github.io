@@ -1,7 +1,7 @@
 ---
 thu_tu: 4
 tieu_de: "Các loại ly cocktail: 6 kiểu ly cơ bản và cách chọn ly cho từng món"
-tieu_de_seo: "6 loại ly cocktail cơ bản và cách chọn ly cho từng món | Saigon Shake & Stir"
+tieu_de_seo: "6 loại ly cocktail cơ bản và cách chọn | Saigon Shake & Stir"
 mo_ta: "Highball, rocks, coupe, martini, ly vang, flute: công dụng từng kiểu ly cocktail, món nào dùng ly nào, và ly nào dùng thay được khi nhà không đủ ly."
 tom_tat: "**Có đá và nhiều soda hoặc nước trái cây thường dùng ly cao (highball). Có đá nhưng ít nước pha thường dùng ly thấp (rocks). Lọc ra uống không đá thường dùng ly có chân (coupe hoặc martini)** để tay không làm ấm rượu. Nếu rót thêm vang nổ, như French 75 hay Mimosa, thì dùng ly flute. Không có đúng loại ly thì chọn ly có dáng gần nhất và vẫn pha theo cùng công thức."
 thoi_gian_doc: 5

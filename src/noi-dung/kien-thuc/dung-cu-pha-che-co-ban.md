@@ -1,7 +1,7 @@
 ---
 thu_tu: 2
 tieu_de: "Dụng cụ pha chế cơ bản cho người mới (và cách thay bằng đồ có sẵn trong nhà)"
-tieu_de_seo: "Dụng cụ pha chế cocktail cơ bản cho người mới | Saigon Shake & Stir"
+tieu_de_seo: "Dụng cụ pha chế cocktail cho người mới | Saigon Shake & Stir"
 mo_ta: "7 dụng cụ pha chế cocktail cơ bản, công dụng của từng món và cách thay bằng đồ có sẵn trong bếp. Kèm bảng quy đổi oz, ml, thìa."
 tom_tat: "Người mới chỉ cần **bình lắc, cốc đong (jigger), dụng cụ lọc đá, thìa khuấy dài và chày dầm**. Món nào cũng có thể tạm thay bằng đồ trong bếp: hũ thủy tinh nắp vặn thay bình lắc, thìa canh (15 ml) thay cốc đong, đũa dài thay thìa khuấy. Nếu chỉ mua một món, hãy mua cốc đong để pha đúng định lượng."
 thoi_gian_doc: 5
