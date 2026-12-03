@@ -15,7 +15,7 @@ Quay tay từ trên xuống hoặc ngang quầy, không lộ mặt. Không lời
 | 2–5 | Rót tequila trắng qua jigger | 45 ml tequila trắng |
 | 5–7 | Rót nước cam vắt tươi qua jigger | 90 ml nước cam vắt tươi |
 | 7–10 | Rót siro lựu qua jigger | 15 ml siro lựu |
-| 10–16 | Rót | Rót thẳng vào ly, khuấy nhẹ |
+| 10–16 | Rót | Rót thẳng (build), giữ lớp siro lựu |
 | 16–20 | Ly thành phẩm, trang trí | Công thức đầy đủ và mẹo: link ở bio |
 
 Hook thử A/B: (A) "Tequila Sunrise: 5 nguyên liệu, 3 phút" · (B) "Pha Tequila Sunrise chuẩn quầy bar ngay tại nhà"
@@ -53,11 +53,11 @@ Công thức đầy đủ ở link trong bio.
 #saigonshakestir #phachetainha #cocktail #tequila
 ```
 
-**Threads** (tối đa 500 ký tự; bản này 399 ký tự)
+**Threads** (tối đa 500 ký tự; bản này 407 ký tự)
 
 ```
 Pha Tequila Sunrise chuẩn quầy bar ngay tại nhà.
-45 ml tequila trắng, 90 ml nước cam vắt tươi, 15 ml siro lựu. Rót thẳng vào ly, khuấy nhẹ.
+45 ml tequila trắng, 90 ml nước cam vắt tươi, 15 ml siro lựu. Rót thẳng (build), giữ lớp siro lựu.
 Công thức đầy đủ: https://richardhuynhai-maker.github.io/cong-thuc/tequila-sunrise/?utm_source=threads&utm_medium=social&utm_campaign=cong-thuc&utm_content=tequila-sunrise
 18+ · Uống có trách nhiệm. Đã uống rượu bia thì không lái xe.
 Ảnh minh họa tạo bằng AI.

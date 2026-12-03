@@ -3,10 +3,10 @@ thu_tu: 1
 tieu_de: "Khi nào lắc, khi nào khuấy? Quy tắc shake và stir cho người mới"
 tieu_de_seo: "Shake hay stir: khi nào lắc, khi nào khuấy cocktail? | Saigon Shake & Stir"
 mo_ta: "Quy tắc đơn giản để biết cocktail nào cần lắc (shake), cocktail nào cần khuấy (stir), lắc và khuấy bao lâu, và những lỗi người mới hay mắc."
-tom_tat: "**Có nước trái cây, syrup đặc, sữa, kem hoặc trứng thì lắc. Chỉ có rượu thì khuấy.** Lắc mạnh khoảng 10–15 giây để trộn đều, làm lạnh và tạo bọt. Khuấy nhẹ khoảng 20–30 giây để rượu lạnh, trong và mượt."
+tom_tat: "**Có nước trái cây, syrup đặc, sữa, kem hoặc trứng cần hòa đều thì lắc. Chỉ có rượu thì khuấy.** Lắc mạnh khoảng 10–15 giây để trộn đều, làm lạnh và tạo bọt. Khuấy nhẹ khoảng 20–30 giây để rượu lạnh, trong và mượt."
 thoi_gian_doc: 6
 ngay_dang: 2026-12-01
-ngay_cap_nhat: 2026-12-03
+ngay_cap_nhat: 2026-12-04
 faq:
   - hoi: "Lắc cocktail bao lâu là đủ?"
     dap: "Khoảng 10–15 giây lắc thật mạnh. Dấu hiệu dễ nhận biết là thành bình lắc lạnh buốt và đọng sương bên ngoài."
@@ -18,9 +18,9 @@ faq:
     dap: "Dùng hũ thủy tinh có nắp vặn thật chặt, dung tích khoảng 500 ml trở lên. Khi lắc, giữ chặt nắp bằng một tay."
 ---
 
-<p class="rule">Có nước trái cây, syrup đặc, sữa, kem hoặc trứng thì <strong>lắc</strong>. Chỉ có rượu thì <strong>khuấy</strong>.</p>
+<p class="rule">Có nước trái cây, syrup đặc, sữa, kem hoặc trứng cần hòa đều thì <strong>lắc</strong>. Chỉ có rượu thì <strong>khuấy</strong>.</p>
 
-Đây là quy tắc gần như bartender nào cũng học đầu tiên, và cũng là lý do website này có tên Saigon Shake & Stir. Nhớ được câu trên, bạn sẽ biết cách xử lý phần lớn công thức cocktail, kể cả những công thức bạn chưa gặp bao giờ.
+Đây là quy tắc gần như bartender nào cũng học đầu tiên, và cũng là lý do website này có tên Saigon Shake & Stir. Nhớ được câu trên, bạn sẽ biết cách xử lý phần lớn công thức cocktail, kể cả những công thức bạn chưa gặp bao giờ. Vẫn có ngoại lệ: một số ly pha thẳng trong ly uống, như Mojito hay White Russian, xem phần build bên dưới.
 
 ## Lắc (shake) để làm gì?
 
@@ -44,7 +44,7 @@ Ví dụ: [Negroni](/cong-thuc/negroni/), [Old Fashioned](/cong-thuc/old-fashion
 <div class="table-wrap stack"><table>
   <thead><tr><th></th><th>Lắc (shake)</th><th>Khuấy (stir)</th></tr></thead>
   <tbody>
-    <tr><th scope="row">Dùng khi</th><td data-label="Lắc">Có nước trái cây, syrup đặc, sữa, kem, trứng</td><td data-label="Khuấy">Chỉ có rượu, vermouth, bitters</td></tr>
+    <tr><th scope="row">Dùng khi</th><td data-label="Lắc">Có nước trái cây, syrup đặc, sữa, kem, trứng cần hòa đều</td><td data-label="Khuấy">Chỉ có rượu, vermouth, bitters</td></tr>
     <tr><th scope="row">Thời gian</th><td data-label="Lắc">10–15 giây, thật mạnh</td><td data-label="Khuấy">20–30 giây, nhẹ tay</td></tr>
     <tr><th scope="row">Kết quả</th><td data-label="Lắc">Lạnh sâu, hơi đục, có bọt</td><td data-label="Khuấy">Lạnh, trong, mượt</td></tr>
     <tr><th scope="row">Dụng cụ</th><td data-label="Lắc">Bình lắc, dụng cụ lọc đá</td><td data-label="Khuấy">Ly khuấy, thìa khuấy dài</td></tr>
@@ -70,7 +70,7 @@ Còn [Piña Colada](/cong-thuc/pina-colada/) thì không lắc cũng không khu�
 1. **Lắc quá nhẹ.** Lắc hời hợt thì rượu không đủ lạnh và không có bọt. Hãy lắc mạnh, sao cho đá đập vào hai đầu bình.
 2. **Dùng quá ít đá.** Ít đá thì đá tan nhanh và ly rượu bị nhạt. Hãy cho đá gần đầy bình lắc hoặc ly khuấy.
 3. **Dùng đá đã tan một nửa.** Đá ướt làm rượu loãng nhanh. Lấy đá thẳng từ ngăn đá ngay trước khi pha.
-4. **Khuấy cocktail có nước chanh.** Nước chanh và syrup cần lực lắc mới hòa đều; nếu chỉ khuấy, ly rượu sẽ không đủ lạnh và thiếu độ nhẹ.
+4. **Khuấy món mà công thức ghi lắc.** Nước chanh và syrup cần lực lắc mới hòa đều; nếu chỉ khuấy, ly rượu sẽ không đủ lạnh và thiếu độ nhẹ. Món pha thẳng trong ly như Mojito thì cứ làm theo công thức.
 
 ## Còn câu "shaken, not stirred" của James Bond?
 

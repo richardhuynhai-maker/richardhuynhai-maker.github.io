@@ -47,7 +47,7 @@ cac_thuat_ngu:
       - ma: top
         tu: "Top (rót thêm lên trên)"
         vi_du: [tom-collins, french-75, mocktail-chanh-day]
-        dinh_nghia: "Rót thêm một nguyên liệu, thường là soda, tonic hay vang nổ, lên trên phần đã pha; công thức tiếng Anh hay ghi top with soda. Công thức ghi lượng cụ thể thì đong theo lượng đó, như 60 ml vang nổ trong French 75. Với soda, nhiều công thức chỉ ghi lượng khoảng và rót tới gần đầy ly, như Tom Collins. Phần này thường rót sau cùng, nhưng thứ tự rót làm theo từng công thức. Nước có ga thì không lắc trong bình, để ly còn ga."
+        dinh_nghia: "Rót thêm một nguyên liệu, thường là soda, tonic hay vang nổ, lên trên phần đã pha; công thức tiếng Anh hay ghi top with soda. Công thức ghi lượng cụ thể thì đong theo lượng đó, như 60 ml vang nổ trong French 75. Với soda, nhiều công thức ghi lượng ước chừng: lấy lượng đó làm mốc và rót theo hướng dẫn của món, như Tom Collins ghi khoảng 60 ml soda và rót tới gần đầy ly. Phần này thường rót sau cùng, nhưng thứ tự rót làm theo từng công thức. Nước có ga thì không lắc trong bình, để ly còn ga."
       - ma: layer
         tu: "Layer, float (tạo lớp)"
         vi_du: [tequila-sunrise, white-russian]
@@ -61,7 +61,7 @@ cac_thuat_ngu:
       - ma: straight-up
         tu: "Up, straight up (lọc ra ly không đá)"
         vi_du: [daiquiri, margarita, manhattan, dry-martini]
-        dinh_nghia: "Trong công thức cocktail, served up hay straight up thường có nghĩa là lắc hoặc khuấy với đá cho lạnh, rồi lọc vào ly không đá, thường là ly coupe hoặc ly martini. Nên làm lạnh ly trước, vì trong ly không còn đá giữ lạnh. Khi gọi một loại rượu ở quầy bar, straight up đôi khi được hiểu là neat, nên nói rõ muốn có đá hay không."
+        dinh_nghia: "Trong công thức cocktail, served up hay straight up thường có nghĩa là lắc hoặc khuấy với đá cho lạnh, rồi lọc vào ly không đá, thường là ly coupe hoặc ly martini. Nên làm lạnh ly trước, vì trong ly không còn đá giữ lạnh. Khi gọi một loại rượu ở quầy bar, straight up đôi khi được hiểu là neat, nên nói rõ muốn rượu được làm lạnh rồi lọc ra ly, hay rót nguyên từ chai."
       - ma: neat
         tu: "Neat (uống nguyên, không đá)"
         dinh_nghia: "Rượu rót thẳng từ chai ra ly, không đá, không làm lạnh, không pha thêm gì. Đây là cách uống một loại rượu chứ không phải cách pha cocktail, nhưng hay gặp trên menu quán bar. Rượu mạnh uống neat không được pha loãng, nên nhâm nhi từng ngụm nhỏ."
@@ -121,7 +121,7 @@ faq:
   - hoi: "On the rocks là gì?"
     dap: "On the rocks nghĩa là rượu hoặc cocktail được rót vào ly có đá, thường là ly rocks thấp. Rocks trong tiếng Anh là đá viên."
   - hoi: "Straight up và neat khác nhau thế nào?"
-    dap: "Trong công thức cocktail, straight up (hay up) thường là cocktail đã lắc hoặc khuấy với đá cho lạnh rồi lọc vào ly không đá. Neat là rượu rót thẳng từ chai ra ly, không đá, không làm lạnh và không pha thêm gì. Khi gọi rượu ở quầy bar, straight up đôi khi được hiểu là neat, nên nói rõ muốn có đá hay không."
+    dap: "Trong công thức cocktail, straight up (hay up) thường là cocktail đã lắc hoặc khuấy với đá cho lạnh rồi lọc vào ly không đá. Neat là rượu rót thẳng từ chai ra ly, không đá, không làm lạnh và không pha thêm gì. Khi gọi rượu ở quầy bar, straight up đôi khi được hiểu là neat, nên nói rõ muốn rượu được làm lạnh rồi lọc ra ly, hay rót nguyên từ chai."
   - hoi: "Double strain (lọc kép) là gì?"
     dap: "Là lọc cocktail qua dụng cụ lọc đá và thêm một rây lọc mịn cùng lúc, để giữ lại vụn đá, hạt hay bã trái cây cho mặt rượu mịn. Ở nhà có thể dùng rây lọc trà."
   - hoi: "Build trong pha chế là gì?"
@@ -148,7 +148,7 @@ Công thức cocktail, nhất là công thức tiếng Anh, hay dùng những t�
 - **Stir and strain:** khuấy với đá rồi lọc ra ly.
 - **Strain over fresh ice:** lọc vào ly có đá mới, không dùng lại đá trong bình.
 - **Serve up:** phục vụ trong ly không đá, thường là coupe hoặc ly martini.
-- **Top with soda:** rót soda lên trên; công thức ghi lượng thì đong theo lượng đó, không ghi thì rót tới gần đầy ly.
+- **Top with soda:** rót soda lên trên. Có định lượng cụ thể thì đong theo công thức; ghi khoảng thì lấy lượng đó làm mốc và rót theo hướng dẫn của món.
 - **Garnish with a lemon twist:** trang trí bằng vỏ chanh vàng, bóp cho tinh dầu bắn lên mặt ly.
 
 Định lượng theo oz thì đổi sang ml bằng công cụ [Quy đổi đơn vị pha chế](/cong-cu/quy-doi-don-vi/).
