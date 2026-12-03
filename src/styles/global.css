@@ -598,6 +598,8 @@ a.card:hover .card-img { transform: scale(1.035); }
 .vd-nhom .qty { font-weight: 600; color: var(--accent); }
 /* Dòng nhóm cocktail ở đầu mục Biến tấu trên trang công thức */
 .nhom-nen { margin: 0 0 14px; }
+/* Dòng dẫn sang giải thích nguyên liệu lạ, dưới danh sách nguyên liệu */
+.nl-giai-thich { margin: 10px 0 0; font-size: .92rem; color: var(--muted); }
 .rule {
   margin: 8px 0 24px;
   padding: 4px 0 4px 18px;

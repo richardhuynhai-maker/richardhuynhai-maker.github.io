@@ -17,6 +17,8 @@ Hai trường bắt buộc dùng danh sách cố định (khai báo trong `src/c
 - `"ly"`: kiểu ly, một trong `highball`, `rocks`, `coupe`, `vang`, `martini`, `flute`. Trang công thức dẫn sang đúng mục trong bài Các loại ly cocktail.
 - `"nhom"`: nhóm cocktail, một trong `sour` (rượu, vị chua, vị ngọt), `highball` (rượu và nhiều nước pha), `khuay` (gần như toàn rượu), `trang_mieng` (có kem, dừa hoặc cà phê). Mocktail xếp theo khung của nó (hiện cả ba đều là `sour`). Trang công thức ghi tên nhóm ở đầu mục Biến tấu và dẫn sang bài 4 nhóm cocktail cơ bản, nơi công thức tự hiện trong danh sách của nhóm.
 
+Bài `ruou-mui-va-nguyen-lieu-cocktail.md` giải thích nguyên liệu lạ (rượu mùi, vermouth, bitters...). Mỗi mục trong `cac_nguyen_lieu` có `khop`: các từ khóa tìm trong tên nguyên liệu của công thức (không phân biệt dấu, hoa thường). Công thức có nguyên liệu khớp sẽ tự hiện trong mục đó, và trang công thức có dòng "Chưa rõ nguyên liệu?" dẫn sang. Thêm công thức dùng nguyên liệu lạ mới thì thêm một mục hoặc thêm từ khóa; mục nào không khớp công thức nào thì build báo lỗi.
+
 Trong nội dung, `**chữ**` là chữ đậm và `[chữ](/duong-dan/)` là liên kết.
 
 Một số trường không bắt buộc trong file công thức:
