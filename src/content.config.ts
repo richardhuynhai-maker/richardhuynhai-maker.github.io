@@ -7,6 +7,8 @@ import { z } from 'astro/zod';
 const hoiDap = z.array(z.object({ hoi: z.string(), dap: z.string() })).default([]);
 // Kiểu ly: dùng chung cho công thức và bài Các loại ly (scripts/kiem-tra-nguon.mjs đọc danh sách này).
 const ly = z.enum(['highball', 'rocks', 'coupe', 'vang', 'martini', 'flute']);
+// Nhóm cocktail (khung công thức): dùng chung cho công thức và bài 4 nhóm cocktail cơ bản.
+const nhom = z.enum(['sour', 'highball', 'khuay', 'trang_mieng']);
 
 const congThuc = defineCollection({
   loader: glob({ pattern: '*.json', base: './src/noi-dung/cong-thuc' }),
@@ -21,6 +23,7 @@ const congThuc = defineCollection({
     la_bien_tau: z.boolean().default(false),
     khong_con: z.boolean().default(false),
     ly,
+    nhom,
     kieu: z.enum(['lac', 'khuay', 'dam', 'rot', 'xay']),
     cach_pha: z.string(),
     do_kho: z.string(),
@@ -63,6 +66,8 @@ const kienThuc = defineCollection({
     thoi_gian_doc: z.number(),
     // Chỉ bài Các loại ly dùng: mỗi mục một kiểu ly, trang tự liệt kê công thức dùng ly đó.
     cac_ly: z.array(z.object({ ly, mo_ta: z.string() })).optional(),
+    // Chỉ bài 4 nhóm cocktail dùng: mỗi mục một nhóm, vi_du là slug một công thức trong nhóm để hiện nguyên liệu mẫu.
+    cac_nhom: z.array(z.object({ nhom, mo_ta: z.string(), vi_du: z.string() })).optional(),
     faq: hoiDap,
     ngay_dang: z.coerce.date(),
     ngay_cap_nhat: z.coerce.date(),

@@ -16,7 +16,7 @@ const dungKieu = (giaTri, kieu) => kieu === 'mảng' ? Array.isArray(giaTri)
       : typeof giaTri === ({ chuỗi: 'string', boolean: 'boolean' })[kieu];
 
 const batBuoc = {
-  ten: 'chuỗi', ten_phu: 'chuỗi', mo_ta: 'chuỗi', tom_tat: 'chuỗi', ly: 'chuỗi', kieu: 'chuỗi',
+  ten: 'chuỗi', ten_phu: 'chuỗi', mo_ta: 'chuỗi', tom_tat: 'chuỗi', ly: 'chuỗi', nhom: 'chuỗi', kieu: 'chuỗi',
   cach_pha: 'chuỗi', do_kho: 'chuỗi', thoi_gian_phut: 'số', ruou_nen: 'chuỗi',
   nguyen_lieu: 'mảng', cac_buoc: 'mảng', ngay_dang: 'chuỗi', ngay_cap_nhat: 'chuỗi',
 };
@@ -115,8 +115,13 @@ function chay() {
   const ly = layEnum('ly');
   const nhanKieu = layNhan('KIEU');
   const tenLy = layNhan('TEN_LY');
+  const nhom = layEnum('nhom');
+  const tenNhom = layNhan('TEN_NHOM');
   if (kieu.size !== nhanKieu.size || [...kieu].some((ten) => !nhanKieu.has(ten))) {
     baoLoi(tepSite, `KIEU (${[...nhanKieu].join(', ')}) không khớp enum (${[...kieu].join(', ')})`);
+  }
+  if (nhom.size !== tenNhom.size || [...nhom].some((ten) => !tenNhom.has(ten))) {
+    baoLoi(tepSite, `TEN_NHOM (${[...tenNhom].join(', ')}) không khớp enum (${[...nhom].join(', ')})`);
   }
   for (const ten of ly) {
     if (!tenLy.has(ten)) baoLoi(tepSite, `ly ${ten} thiếu tên hiển thị trong TEN_LY`);
@@ -147,6 +152,7 @@ function chay() {
     }
     if (!kiemTraTruong(tep, duLieu, batBuoc, tuyChon)) continue;
     if (!ly.has(duLieu.ly)) baoLoi(tep, `ly không thuộc enum: ${JSON.stringify(duLieu.ly)}`);
+    if (!nhom.has(duLieu.nhom)) baoLoi(tep, `nhom không thuộc enum: ${JSON.stringify(duLieu.nhom)}`);
     if (!kieu.has(duLieu.kieu)) baoLoi(tep, `kieu không thuộc enum: ${JSON.stringify(duLieu.kieu)}`);
     if (Object.hasOwn(duLieu, 'slug') && duLieu.slug !== path.basename(tep, '.json')) {
       baoLoi(tep, `slug ${JSON.stringify(duLieu.slug)} khác tên file ${path.basename(tep, '.json')}`);
@@ -210,7 +216,7 @@ function chay() {
     kiemTraNoiDung(tep, noiDung, duongDan, cacTrang);
     if ((noiDung.match(/\*\*/g) ?? []).length % 2) baoLoi(tep, 'số dấu ** phải chẵn');
   }
-  baoKetQua(loi, `Đã kiểm tra ${congThuc.length + kienThuc.length + trang.length} file nội dung (${congThuc.length} công thức, ${kienThuc.length + trang.length} Markdown) và enum/nhãn/hình ly: không có lỗi.`);
+  baoKetQua(loi, `Đã kiểm tra ${congThuc.length + kienThuc.length + trang.length} file nội dung (${congThuc.length} công thức, ${kienThuc.length + trang.length} Markdown) và enum/nhãn/hình ly, nhóm cocktail: không có lỗi.`);
 }
 
 try { chay(); } catch (loiDoc) {

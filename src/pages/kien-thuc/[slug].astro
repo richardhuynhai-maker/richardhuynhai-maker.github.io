@@ -5,9 +5,10 @@ import JsonLd from '../../components/JsonLd.astro';
 import DuongDan from '../../components/DuongDan.astro';
 import HoiDap from '../../components/HoiDap.astro';
 import Ly from '../../components/Ly.astro';
+import DsCongThuc from '../../components/DsCongThuc.astro';
 import TheCongThuc from '../../components/TheCongThuc.astro';
 import { layCongThuc, layKienThuc } from '../../lib/du-lieu';
-import { TEN, TEN_LY, URL_GOC, fmt, ngayIso, ngayVn, toChuc, tron } from '../../lib/site';
+import { TEN, TEN_LY, TEN_NHOM, URL_GOC, fmt, ngayIso, ngayVn, toChuc, tron } from '../../lib/site';
 
 export async function getStaticPaths() {
   const ds = await layKienThuc();
@@ -24,6 +25,14 @@ const goiY = tatCa.slice(0, 3);
 const cacLy = d.cac_ly ?? [];
 if (new Set(cacLy.map((x) => x.ly)).size !== cacLy.length) throw new Error(`${b.id}: cac_ly có kiểu ly bị lặp`);
 const theoLy = (ly: string) => tatCa.filter((r) => r.data.ly === ly);
+// Bài 4 nhóm cocktail: mỗi nhóm một mục, kèm nguyên liệu của một công thức mẫu và các công thức cùng nhóm.
+const cacNhom = (d.cac_nhom ?? []).map((x) => {
+  const viDu = tatCa.find((r) => r.id === x.vi_du);
+  if (!viDu) throw new Error(`${b.id}: cac_nhom ${x.nhom} có vi_du "${x.vi_du}" không phải công thức nào`);
+  if (viDu.data.nhom !== x.nhom) throw new Error(`${b.id}: vi_du "${x.vi_du}" thuộc nhóm ${viDu.data.nhom}, không phải ${x.nhom}`);
+  return { ...x, viDu, ds: tatCa.filter((r) => r.data.nhom === x.nhom) };
+});
+if (new Set(cacNhom.map((x) => x.nhom)).size !== cacNhom.length) throw new Error(`${b.id}: cac_nhom có nhóm bị lặp`);
 const duLieu = {
   '@context': 'https://schema.org',
   '@type': 'Article',
@@ -55,27 +64,31 @@ const duLieu = {
       {cacLy.length > 0 && (
         <section class="cac-ly" aria-labelledby="muc-cac-ly">
           <h2 id="muc-cac-ly">Từng kiểu ly và công thức dùng ly đó</h2>
-          {cacLy.map((x) => {
-            const ds = theoLy(x.ly);
-            return (
-              <section class="ly-muc" aria-labelledby={`ly-${x.ly}`}>
-                <h3 id={`ly-${x.ly}`}><Ly ly={x.ly} />{TEN_LY[x.ly]}</h3>
-                <p set:html={fmt(x.mo_ta)} />
-                {ds.length > 0 ? (
-                  <>
-                    <p class="ly-nhan">Công thức trên website dùng ly này ({ds.length}):</p>
-                    <ul class="ly-ds">
-                      {ds.map((r) => (
-                        <li><a href={`/cong-thuc/${r.id}/`}>{r.data.ten}</a>{r.data.khong_con && <span class="ly-kc"> · không cồn</span>}</li>
-                      ))}
-                    </ul>
-                  </>
-                ) : (
-                  <p class="ly-nhan">Chưa có công thức nào trên website dùng ly này.</p>
-                )}
-              </section>
-            );
-          })}
+          {cacLy.map((x) => (
+            <section class="muc-the" aria-labelledby={`ly-${x.ly}`}>
+              <h3 id={`ly-${x.ly}`}><Ly ly={x.ly} />{TEN_LY[x.ly]}</h3>
+              <p set:html={fmt(x.mo_ta)} />
+              <DsCongThuc ds={theoLy(x.ly)} nhan="Công thức trên website dùng ly này" rong="Chưa có công thức nào trên website dùng ly này." />
+            </section>
+          ))}
+        </section>
+      )}
+      {cacNhom.length > 0 && (
+        <section class="cac-nhom" aria-labelledby="muc-cac-nhom">
+          <h2 id="muc-cac-nhom">Từng nhóm và công thức thuộc nhóm đó</h2>
+          {cacNhom.map((x) => (
+            <section class="muc-the" aria-labelledby={`nhom-${x.nhom}`}>
+              <h3 id={`nhom-${x.nhom}`}>{TEN_NHOM[x.nhom]}</h3>
+              <p set:html={fmt(x.mo_ta)} />
+              <div class="vd-nhom">
+                <p class="ds-nhan">Ví dụ gọn: <a href={`/cong-thuc/${x.viDu.id}/`}>{x.viDu.data.ten}</a>, định lượng cho 1 ly</p>
+                <ul>
+                  {x.viDu.data.nguyen_lieu.map((n) => <li><span class="qty">{n.luong}</span> <span set:html={fmt(n.ten)} /></li>)}
+                </ul>
+              </div>
+              <DsCongThuc ds={x.ds} nhan="Công thức trên website thuộc nhóm này" rong="Chưa có công thức nào trên website thuộc nhóm này." />
+            </section>
+          ))}
         </section>
       )}
       <HoiDap ds={d.faq} />

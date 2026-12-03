@@ -6,7 +6,7 @@ mo_ta: "Quy tắc đơn giản để biết cocktail nào cần lắc (shake), c
 tom_tat: "**Có nước trái cây, syrup đặc, sữa, kem hoặc trứng thì lắc. Chỉ có rượu thì khuấy.** Lắc mạnh khoảng 10–15 giây để trộn đều, làm lạnh và tạo bọt. Khuấy nhẹ khoảng 20–30 giây để rượu lạnh, trong và mượt."
 thoi_gian_doc: 6
 ngay_dang: 2026-12-01
-ngay_cap_nhat: 2026-12-02
+ngay_cap_nhat: 2026-12-03
 faq:
   - hoi: "Lắc cocktail bao lâu là đủ?"
     dap: "Khoảng 10–15 giây lắc thật mạnh. Dấu hiệu dễ nhận biết là thành bình lắc lạnh buốt và đọng sương bên ngoài."
@@ -75,5 +75,7 @@ Còn [Piña Colada](/cong-thuc/pina-colada/) thì không lắc cũng không khu�
 ## Còn câu "shaken, not stirred" của James Bond?
 
 [Martini](/cong-thuc/dry-martini/) là cocktail toàn rượu, nên theo quy tắc thì phải khuấy. Lắc một ly Martini làm rượu lạnh hơn nhưng đục và loãng hơn. Đó là sở thích riêng của nhân vật, không phải cách pha chuẩn. Dù vậy, nếu bạn thích uống kiểu đó thì cũng không có gì sai.
+
+Cách pha cũng gắn với nhóm của ly cocktail: ly sour thường lắc, ly gần như toàn rượu thì khuấy, còn highball rót thẳng vào ly. Xem khung công thức của từng nhóm trong bài [4 nhóm cocktail cơ bản](/kien-thuc/cac-nhom-cocktail-co-ban/).
 
 <div class="callout"><p><strong>Thử ngay:</strong> pha một ly <a href="/cong-thuc/negroni/">Negroni</a> (khuấy) và một ly <a href="/cong-thuc/whiskey-sour/">Whiskey Sour</a> (lắc) để cảm nhận hai kết cấu khác nhau thế nào.</p></div>

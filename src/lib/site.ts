@@ -56,6 +56,14 @@ export const TEN_LY = {
   martini: 'Ly martini (miệng chữ V)',
   flute: 'Ly flute (ly sâm panh cao)',
 } as const;
+/** Bài 4 nhóm cocktail cơ bản; mỗi nhóm có mục #nhom-<khóa>. */
+export const BAI_NHOM = '/kien-thuc/cac-nhom-cocktail-co-ban/';
+export const TEN_NHOM = {
+  sour: 'Sour (chua ngọt cân bằng)',
+  highball: 'Highball (rượu kéo dài bằng nước pha)',
+  khuay: 'Rượu khuấy (gần như toàn rượu)',
+  trang_mieng: 'Kiểu tráng miệng (kem, dừa, cà phê)',
+} as const;
 
 /** Các kênh mạng xã hội đã điền link trong cau-hinh.json, dạng [link, tên kênh]. */
 export function mangXaHoi(): [string, string][] {
