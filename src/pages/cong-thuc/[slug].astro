@@ -8,7 +8,7 @@ import TheCongThuc from '../../components/TheCongThuc.astro';
 import { layCongThuc } from '../../lib/du-lieu';
 import { TRANG_KIEM_CHUNG, kiemChung } from '../../lib/kiem-chung';
 import { nhomRuouNen } from '../../lib/ruou-nen';
-import { BAI_LY, TEN, TEN_LY, URL_GOC, fmt, ngayIso, ngayVn, toChuc, tron } from '../../lib/site';
+import { BAI_LY, BAI_NHOM, TEN, TEN_LY, TEN_NHOM, URL_GOC, fmt, ngayIso, ngayVn, toChuc, tron } from '../../lib/site';
 
 export async function getStaticPaths() {
   const ds = await layCongThuc();
@@ -130,12 +130,17 @@ if (trichDan.length) duLieu.citation = trichDan;
         {d.meo.length > 0 && (
           <section><h2>Mẹo để ly {d.ten} ngon hơn</h2><ul class="tips">{d.meo.map((s) => <li set:html={fmt(s)} />)}</ul></section>
         )}
-        {d.bien_tau.length > 0 && (
-          <section>
-            <h2>Biến tấu</h2>
+        <section>
+          <h2>Biến tấu</h2>
+          {/* Nhóm cocktail của ly này, dẫn sang đúng mục trong bài 4 nhóm cocktail cơ bản. */}
+          <p class="nhom-nen">
+            {d.ten} thuộc nhóm <a href={`${BAI_NHOM}#nhom-${d.nhom}`}>{TEN_NHOM[d.nhom]}</a>. Hiểu khung công thức của nhóm,
+            bạn sẽ dễ tự biến tấu hơn và biết cần nếm, chỉnh ở đâu.
+          </p>
+          {d.bien_tau.length > 0 && (
             <div class="variations">{d.bien_tau.map((x) => <div class="variation"><h3>{x.ten}</h3><p set:html={fmt(x.mo_ta)} /></div>)}</div>
-          </section>
-        )}
+          )}
+        </section>
         {d.nguon_goc && <section><h2>Nguồn gốc</h2><p set:html={fmt(d.nguon_goc)} /></section>}
         {(d.so_voi_iba || d.nguon.length > 0) && (
           <section>

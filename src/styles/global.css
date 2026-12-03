@@ -579,17 +579,25 @@ a.card:hover .card-img { transform: scale(1.035); }
 .prose ul, .prose ol { padding-left: 1.3em; }
 .prose li { margin-bottom: .45em; }
 
-/* Bài Các loại ly: mỗi kiểu ly một khối, kèm danh sách công thức */
-.ly-muc { margin: 22px 0; padding: 18px 20px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
-.ly-muc h3 { display: flex; align-items: center; gap: 12px; margin: 0 0 10px; }
-.ly-muc h3 .glass { flex: 0 0 40px; width: 40px; height: 40px; color: var(--accent); }
-.ly-muc p { margin: 0 0 10px; }
-.ly-nhan { font-size: .92rem; color: var(--muted); }
-.prose .ly-ds { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
-.prose .ly-ds li { margin: 0; }
-.ly-ds a { display: inline-block; padding: 5px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--bg); text-decoration: none; }
-.ly-ds a:hover { border-color: var(--brass); }
-.ly-kc { font-size: .85rem; color: var(--muted); }
+/* Bài Các loại ly, bài 4 nhóm cocktail: mỗi mục một khối, kèm danh sách công thức */
+.muc-the { margin: 22px 0; padding: 18px 20px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.muc-the h3 { display: flex; align-items: center; gap: 12px; margin: 0 0 10px; }
+.muc-the h3 .glass { flex: 0 0 40px; width: 40px; height: 40px; color: var(--accent); }
+.muc-the p { margin: 0 0 10px; }
+.ds-nhan { font-size: .92rem; color: var(--muted); }
+.prose .ds-ct { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.prose .ds-ct li { margin: 0; }
+.ds-ct a { display: inline-block; padding: 5px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--bg); text-decoration: none; }
+.ds-ct a:hover { border-color: var(--brass); }
+.ds-kc { font-size: .85rem; color: var(--muted); }
+/* Nguyên liệu của công thức mẫu trong mỗi nhóm */
+.vd-nhom { margin: 0 0 14px; padding: 12px 16px; border-left: 3px solid var(--accent); border-radius: 0 10px 10px 0; background: var(--bg); }
+.vd-nhom p { margin: 0 0 6px; }
+.prose .vd-nhom ul { margin: 0; padding: 0; list-style: none; }
+.prose .vd-nhom li { margin: 0 0 4px; font-size: .95rem; }
+.vd-nhom .qty { font-weight: 600; color: var(--accent); }
+/* Dòng nhóm cocktail ở đầu mục Biến tấu trên trang công thức */
+.nhom-nen { margin: 0 0 14px; }
 .rule {
   margin: 8px 0 24px;
   padding: 4px 0 4px 18px;

@@ -1,0 +1,25 @@
+---
+// Danh sách công thức dạng nút tròn, kèm số lượng. Dùng trong bài Các loại ly và bài 4 nhóm cocktail.
+import type { CollectionEntry } from 'astro:content';
+
+interface Props {
+  ds: CollectionEntry<'congThuc'>[];
+  /** Câu dẫn trước danh sách, ví dụ "Công thức trên website dùng ly này". */
+  nhan: string;
+  /** Câu hiện khi danh sách rỗng. */
+  rong: string;
+}
+const { ds, nhan, rong } = Astro.props;
+---
+{ds.length > 0 ? (
+  <>
+    <p class="ds-nhan">{nhan} ({ds.length}):</p>
+    <ul class="ds-ct">
+      {ds.map((r) => (
+        <li><a href={`/cong-thuc/${r.id}/`}>{r.data.ten}</a>{r.data.khong_con && <span class="ds-kc"> · không cồn</span>}</li>
+      ))}
+    </ul>
+  </>
+) : (
+  <p class="ds-nhan">{rong}</p>
+)}

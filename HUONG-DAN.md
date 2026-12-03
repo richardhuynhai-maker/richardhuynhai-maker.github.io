@@ -13,6 +13,10 @@ Không build trên máy này được, vì Smart App Control của Windows chặ
 
 Muốn thêm công thức, chép một file trong `src/noi-dung/cong-thuc/`, đổi tên file (tên file chính là đường dẫn, ví dụ `daiquiri.json` thành `/cong-thuc/daiquiri/`) rồi sửa nội dung. Astro sẽ báo lỗi rõ ràng nếu thiếu trường nào.
 
+Hai trường bắt buộc dùng danh sách cố định (khai báo trong `src/content.config.ts`):
+- `"ly"`: kiểu ly, một trong `highball`, `rocks`, `coupe`, `vang`, `martini`, `flute`. Trang công thức dẫn sang đúng mục trong bài Các loại ly cocktail.
+- `"nhom"`: nhóm cocktail, một trong `sour` (rượu, vị chua, vị ngọt), `highball` (rượu và nhiều nước pha), `khuay` (gần như toàn rượu), `trang_mieng` (có kem, dừa hoặc cà phê). Mocktail xếp theo khung của nó (hiện cả ba đều là `sour`). Trang công thức ghi tên nhóm ở đầu mục Biến tấu và dẫn sang bài 4 nhóm cocktail cơ bản, nơi công thức tự hiện trong danh sách của nhóm.
+
 Trong nội dung, `**chữ**` là chữ đậm và `[chữ](/duong-dan/)` là liên kết.
 
 Một số trường không bắt buộc trong file công thức:
