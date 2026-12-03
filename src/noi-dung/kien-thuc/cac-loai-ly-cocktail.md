@@ -11,13 +11,13 @@ cac_ly:
   - ly: highball
     mo_ta: "Ly cao, thành thẳng, đủ chỗ cho nhiều đá cùng soda, tonic, nước ngọt hoặc nước trái cây. Dáng cao và hẹp giúp đồ uống có ga lâu mất ga hơn so với ly miệng rộng. Ly **Collins** cao và hẹp hơn một chút, nhưng ở nhà dùng chung một loại là đủ. Hợp với cocktail **có đá và nhiều nước pha**, phần lớn rót thẳng vào ly."
   - ly: rocks
-    mo_ta: "Ly thấp, miệng rộng, **đáy dày và nặng**, còn gọi là ly old fashioned hoặc lowball. Đáy dày chịu được lực dầm, nên một số công thức dầm thẳng trong ly, như [Caipirinha](/cong-thuc/caipirinha/) và [Old Fashioned](/cong-thuc/old-fashioned/). Hợp với cocktail **uống với đá nhưng ít nước pha**: rượu khuấy trên một viên đá lớn, hoặc rượu lắc xong lọc lên đá."
+    mo_ta: "Ly thấp, miệng rộng, **đáy dày và nặng**, còn gọi là ly old fashioned hoặc lowball. Đáy dày chịu được lực dầm, nên một số công thức dầm thẳng trong ly, như [Caipirinha](/cong-thuc/caipirinha/) và [Old Fashioned](/cong-thuc/old-fashioned/). Hợp với cocktail **uống với đá nhưng ít nước pha**: rượu khuấy xong rót lên một viên đá lớn, hoặc rượu lắc xong lọc lên đá."
   - ly: coupe
     mo_ta: "Ly có chân, lòng ly nông và tròn, miệng rộng. Dùng cho cocktail **lắc hoặc khuấy với đá rồi lọc ra, uống không đá**. Cầm ở chân ly để hơi ấm của tay không làm rượu nhanh hết lạnh. Lòng ly tròn nên ít sóng sánh hơn ly martini, dễ bưng hơn. Nên làm lạnh ly trước khi rót."
   - ly: martini
     mo_ta: "Ly có chân, lòng ly hình chữ V, miệng rất rộng. Dùng giống ly coupe: cocktail lọc ra uống không đá, kinh điển nhất là [Dry Martini](/cong-thuc/dry-martini/). Ly này dễ sóng sánh và đổ khi cầm đi lại. Không có ly martini thì dùng ly coupe thay, vị không đổi."
   - ly: vang
-    mo_ta: "Ly có chân, lòng ly to, miệng rộng. Ngoài uống vang, ly này hợp với đồ uống **nhiều đá, có vang nổ hoặc soda**, kiểu spritz: lòng ly to đủ chứa đá và nước pha, nhìn cũng đẹp mắt."
+    mo_ta: "Ly có chân, lòng ly to, miệng rộng. Ngoài uống vang, ly này hợp với đồ uống **nhiều đá** kiểu spritz, thường có thêm vang nổ hoặc soda: lòng ly to đủ chứa đá và nước pha, nhìn cũng đẹp mắt."
   - ly: flute
     mo_ta: "Ly có chân, cao và hẹp, vốn dùng cho vang nổ (sâm panh, prosecco). Dáng hẹp làm mặt thoáng nhỏ nên ga thoát chậm hơn. Hợp với cocktail **có vang nổ và uống không đá**. Khi rót vang nổ, nghiêng ly và rót thật chậm để bọt không trào."
 faq:
