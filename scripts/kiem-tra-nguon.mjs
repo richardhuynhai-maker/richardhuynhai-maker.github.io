@@ -107,9 +107,12 @@ function chay() {
     return new Set([...cacKhop[0][1].matchAll(/['"]([^'"]+)['"]/g)].map((m) => m[1]));
   }
   function layNhan(ten) {
-    const khop = new RegExp(`\\b${ten}\\s*=\\s*\\{([^}]+)\\}`).exec(site);
-    if (!khop) throw new Error(`không đọc được ${ten} trong src/lib/site.ts`);
-    return new Set([...khop[1].matchAll(/(\w+)\s*:\s*['"]/g)].map((m) => m[1]));
+    // Chỉ nhận khai báo "export const TEN = {" ở đầu dòng, không nhận dòng chú thích; phải có đúng một khai báo.
+    const cacKhop = [...site.matchAll(new RegExp(`^[ \\t]*export[ \\t]+const[ \\t]+${ten}[ \\t]*=[ \\t]*\\{([^}]+)\\}`, 'gm'))];
+    if (cacKhop.length !== 1) {
+      throw new Error(`cần đúng một khai báo export const ${ten} trong src/lib/site.ts (thấy ${cacKhop.length})`);
+    }
+    return new Set([...cacKhop[0][1].matchAll(/(\w+)\s*:\s*['"]/g)].map((m) => m[1]));
   }
   const kieu = layEnum('kieu');
   const ly = layEnum('ly');
