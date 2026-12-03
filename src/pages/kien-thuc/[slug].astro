@@ -8,6 +8,7 @@ import Ly from '../../components/Ly.astro';
 import DsCongThuc from '../../components/DsCongThuc.astro';
 import TheCongThuc from '../../components/TheCongThuc.astro';
 import { layCongThuc, layKienThuc } from '../../lib/du-lieu';
+import { dungNguyenLieu } from '../../lib/nguyen-lieu';
 import { TEN, TEN_LY, TEN_NHOM, URL_GOC, fmt, ngayIso, ngayVn, toChuc, tron } from '../../lib/site';
 
 export async function getStaticPaths() {
@@ -33,6 +34,13 @@ const cacNhom = (d.cac_nhom ?? []).map((x) => {
   return { ...x, viDu, ds: tatCa.filter((r) => r.data.nhom === x.nhom) };
 });
 if (new Set(cacNhom.map((x) => x.nhom)).size !== cacNhom.length) throw new Error(`${b.id}: cac_nhom có nhóm bị lặp`);
+// Bài Rượu mùi và nguyên liệu lạ: mỗi nguyên liệu một mục, kèm các công thức có nguyên liệu khớp từ khóa.
+const cacNL = (d.cac_nguyen_lieu ?? []).map((x) => {
+  const ds = tatCa.filter((r) => dungNguyenLieu(r, x.khop));
+  if (ds.length === 0) throw new Error(`${b.id}: cac_nguyen_lieu ${x.ma} không khớp nguyên liệu của công thức nào (xem lại khop)`);
+  return { ...x, ds };
+});
+if (new Set(cacNL.map((x) => x.ma)).size !== cacNL.length) throw new Error(`${b.id}: cac_nguyen_lieu có ma bị lặp`);
 const duLieu = {
   '@context': 'https://schema.org',
   '@type': 'Article',
@@ -87,6 +95,18 @@ const duLieu = {
                 </ul>
               </div>
               <DsCongThuc ds={x.ds} nhan="Công thức trên website thuộc nhóm này" rong="Chưa có công thức nào trên website thuộc nhóm này." />
+            </section>
+          ))}
+        </section>
+      )}
+      {cacNL.length > 0 && (
+        <section class="cac-nl" aria-labelledby="muc-cac-nl">
+          <h2 id="muc-cac-nl">Từng nguyên liệu và các công thức có dùng</h2>
+          {cacNL.map((x) => (
+            <section class="muc-the" aria-labelledby={`nl-${x.ma}`}>
+              <h3 id={`nl-${x.ma}`}>{x.ten}</h3>
+              <p set:html={fmt(x.mo_ta)} />
+              <DsCongThuc ds={x.ds} nhan="Công thức dùng ít nhất một nguyên liệu trong mục này" rong="Chưa có công thức nào trên website dùng nguyên liệu trong mục này." />
             </section>
           ))}
         </section>

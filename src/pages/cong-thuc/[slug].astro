@@ -8,6 +8,7 @@ import TheCongThuc from '../../components/TheCongThuc.astro';
 import { layCongThuc } from '../../lib/du-lieu';
 import { TRANG_KIEM_CHUNG, kiemChung } from '../../lib/kiem-chung';
 import { nhomRuouNen } from '../../lib/ruou-nen';
+import { BAI_NGUYEN_LIEU, dungNguyenLieu, layMucNguyenLieu } from '../../lib/nguyen-lieu';
 import { BAI_LY, BAI_NHOM, TEN, TEN_LY, TEN_NHOM, URL_GOC, fmt, ngayIso, ngayVn, toChuc, tron } from '../../lib/site';
 
 export async function getStaticPaths() {
@@ -25,6 +26,8 @@ const loai = d.khong_con ? 'Mocktail' : 'Công thức cocktail';
 const kc = kiemChung(d);
 // Trang "cocktail theo rượu nền" của ly này, nếu loại rượu nền đó đủ công thức để có trang riêng.
 const trangNen = nhomRuouNen(ds).find((x) => x.goc === d.ruou_nen);
+// Nguyên liệu lạ của ly này có mục giải thích trong bài Rượu mùi và nguyên liệu lạ.
+const nlLa = (await layMucNguyenLieu()).filter((m) => dungNguyenLieu(r, m.khop));
 // Dòng Ly dẫn sang đúng mục của kiểu ly đó trong bài Các loại ly.
 const thongSo: [string, string, string?][] = [
   ['Ly', TEN_LY[d.ly], `${BAI_LY}#ly-${d.ly}`],
@@ -121,6 +124,12 @@ if (trichDan.length) duLieu.citation = trichDan;
         </div>
         <ul>{d.nguyen_lieu.map((x) => <li><span class="qty" data-goc={x.luong}>{x.luong}</span><span class="ten-nl" set:html={fmt(x.ten)} /></li>)}</ul>
         <p class="scale-note">Định lượng cho 1 ly.</p>
+        {nlLa.length > 0 && (
+          <p class="nl-giai-thich">
+            Chưa rõ nguyên liệu? Xem giải thích:{' '}
+            {nlLa.map((m, i) => <>{i > 0 && ', '}<a href={`${BAI_NGUYEN_LIEU}#nl-${m.ma}`}>{m.ten_ngan}</a></>)}.
+          </p>
+        )}
         <button type="button" class="btn ghost copy-btn" data-chep hidden>Sao chép danh sách nguyên liệu</button>
         <a class="cost-link" href={`/cong-cu/tinh-gia-von/?ct=${r.id}`}>Tính giá vốn ly này →</a>
         <a class="cost-link" href={`/cong-cu/danh-sach-mua/?ct=${r.id}:1`} data-link-mua={r.id}>Lên danh sách mua cho tiệc →</a>

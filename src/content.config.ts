@@ -68,6 +68,18 @@ const kienThuc = defineCollection({
     cac_ly: z.array(z.object({ ly, mo_ta: z.string() })).optional(),
     // Chỉ bài 4 nhóm cocktail dùng: mỗi mục một nhóm, vi_du là slug một công thức trong nhóm để hiện nguyên liệu mẫu.
     cac_nhom: z.array(z.object({ nhom, mo_ta: z.string(), vi_du: z.string() })).optional(),
+    // Chỉ bài Rượu mùi và nguyên liệu lạ dùng: khop là các từ khóa tìm trong tên nguyên liệu của công thức (so không dấu).
+    cac_nguyen_lieu: z
+      .array(
+        z.object({
+          ma: z.string().regex(/^[a-z0-9-]+$/),
+          ten: z.string(),
+          ten_ngan: z.string(),
+          khop: z.array(z.string().min(3)).min(1),
+          mo_ta: z.string(),
+        }),
+      )
+      .optional(),
     faq: hoiDap,
     ngay_dang: z.coerce.date(),
     ngay_cap_nhat: z.coerce.date(),
