@@ -285,14 +285,18 @@ const duLieu = {
     };
 
     // Ô đã nhập nhưng không đọc được số (hoặc số không hợp lệ) thì không tính, tô viền và đếm để cảnh báo.
-    // Ô đang gõ dở ("25.", "1,") chưa bị tô, đợi rời ô mới báo.
+    // Ô đang gõ dở ("25.", "1,") chưa bị tô, đợi rời ô mới báo (focusout bên dưới tính lại).
+    // Nhớ ô đang gõ bằng biến, không dựa vào document.activeElement vì lúc đổi focus giá trị này chưa ổn định.
+    let oDangGo = null;
+    // Chỉ đọc thông báo sau khi người dùng đã thao tác, không đọc lúc trang vừa mở.
+    let daThaoTac = false;
     let oLoi = 0;
     const docO = (input, hopLe = okGia) => {
       const tho = input.value.trim();
       const n = docSo(tho);
       const sai = tho !== '' && !hopLe(n);
       if (!sai) input.removeAttribute('aria-invalid');
-      else if (input !== document.activeElement) {
+      else if (input !== oDangGo) {
         input.setAttribute('aria-invalid', 'true');
         oLoi++;
       }
@@ -364,8 +368,7 @@ const duLieu = {
       if (tong > 0 && ok(gb) && ok(muc) && (tong / gb) * 100 > muc) loi.push(`Tỷ lệ giá vốn đang cao hơn mục tiêu ${pt(muc)}.`);
       datChu(canhBao, loi.join(' '));
       canhBao.hidden = loi.length === 0;
-      // Không báo lúc trang vừa mở; chỉ báo khi người dùng đang thao tác trong công cụ.
-      if (goc.contains(document.activeElement)) {
+      if (daThaoTac) {
         datChu(thongBao, tong > 0
           ? [`Giá vốn mỗi ly ${kq('tong').textContent}`, ok(gb) ? `tỷ lệ giá vốn ${kq('tyle').textContent}` : '', ok(muc) ? `giá bán gợi ý ${kq('goiy').textContent}` : '']
               .filter(Boolean)
@@ -384,9 +387,12 @@ const duLieu = {
     };
 
     goc.addEventListener('input', (e) => {
+      daThaoTac = true;
+      if (e.target.matches('input')) oDangGo = e.target;
       if (e.target !== chon) tinh();
     });
     goc.addEventListener('change', (e) => {
+      daThaoTac = true;
       if (e.target === chon) return napCongThuc(chon.value);
       if (e.target.matches('[data-k="ten"]')) dienGiaNho(e.target.closest('.calc-row'));
       tinh();
@@ -398,11 +404,17 @@ const duLieu = {
         const n = docSo(t.value);
         if (Number.isFinite(n)) t.value = n.toLocaleString('vi-VN');
       }
+      // Rời ô thì ô đó không còn là ô đang gõ: tính lại để tô đỏ và báo lỗi nếu có.
+      if (t.matches?.('input')) {
+        if (t === oDangGo) oDangGo = null;
+        tinh();
+      }
     });
     const nutXoaKho = goc.querySelector('[data-xoa-kho]');
     const chuXoaKho = nutXoaKho.textContent;
     let henXoaKho;
     goc.addEventListener('click', (e) => {
+      if (e.target.closest('button')) daThaoTac = true;
       const nutXoa = e.target.closest('[data-xoa]');
       if (nutXoa) {
         // Đưa con trỏ sang dòng kế bên (hoặc nút Thêm) để không mất vị trí khi dùng bàn phím.
