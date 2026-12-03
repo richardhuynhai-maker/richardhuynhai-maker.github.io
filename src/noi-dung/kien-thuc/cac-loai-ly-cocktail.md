@@ -3,7 +3,7 @@ thu_tu: 4
 tieu_de: "Các loại ly cocktail: 6 kiểu ly cơ bản và cách chọn ly cho từng món"
 tieu_de_seo: "6 loại ly cocktail cơ bản và cách chọn ly cho từng món | Saigon Shake & Stir"
 mo_ta: "Highball, rocks, coupe, martini, ly vang, flute: công dụng từng kiểu ly cocktail, món nào dùng ly nào, và ly nào dùng thay được khi nhà không đủ ly."
-tom_tat: "**Có đá và nhiều soda hoặc nước trái cây thường dùng ly cao (highball). Có đá nhưng ít nước pha thường dùng ly thấp (rocks). Uống không đá thì dùng ly có chân (coupe hoặc martini)** để tay không làm ấm rượu. Cocktail có vang nổ và không đá dùng ly flute. Không có đúng loại ly thì chọn ly có dáng gần nhất và vẫn pha theo cùng công thức."
+tom_tat: "**Có đá và nhiều soda hoặc nước trái cây thường dùng ly cao (highball). Có đá nhưng ít nước pha thường dùng ly thấp (rocks). Lọc ra uống không đá thường dùng ly có chân (coupe hoặc martini)** để tay không làm ấm rượu. Nếu rót thêm vang nổ, như French 75 hay Mimosa, thì dùng ly flute. Không có đúng loại ly thì chọn ly có dáng gần nhất và vẫn pha theo cùng công thức."
 thoi_gian_doc: 5
 ngay_dang: 2026-12-03
 ngay_cap_nhat: 2026-12-03
@@ -46,7 +46,7 @@ Bảng dưới là gợi ý thường gặp. Có món hợp với hai kiểu ly;
     <tr><th scope="row">Có đá, ít nước pha hoặc chỉ có rượu</th><td data-label="Chọn ly"><a href="#ly-rocks">Rocks (ly thấp)</a></td></tr>
     <tr><th scope="row">Lọc ra, uống không đá, không thêm vang nổ</th><td data-label="Chọn ly"><a href="#ly-coupe">Coupe</a> hoặc <a href="#ly-martini">ly martini</a></td></tr>
     <tr><th scope="row">Có vang nổ, không đá</th><td data-label="Chọn ly"><a href="#ly-flute">Flute</a></td></tr>
-    <tr><th scope="row">Nhiều đá kiểu spritz, hoặc muốn ly to cho đẹp mắt</th><td data-label="Chọn ly"><a href="#ly-vang">Ly vang</a></td></tr>
+    <tr><th scope="row">Spritz hoặc mocktail nhiều đá, muốn ly to cho đẹp mắt</th><td data-label="Chọn ly"><a href="#ly-vang">Ly vang</a></td></tr>
   </tbody>
 </table></div>
 
