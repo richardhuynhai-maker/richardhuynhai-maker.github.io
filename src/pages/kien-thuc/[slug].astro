@@ -101,12 +101,12 @@ const duLieu = {
       )}
       {cacNL.length > 0 && (
         <section class="cac-nl" aria-labelledby="muc-cac-nl">
-          <h2 id="muc-cac-nl">Từng nguyên liệu và công thức dùng nguyên liệu đó</h2>
+          <h2 id="muc-cac-nl">Từng nguyên liệu và các công thức có dùng</h2>
           {cacNL.map((x) => (
             <section class="muc-the" aria-labelledby={`nl-${x.ma}`}>
               <h3 id={`nl-${x.ma}`}>{x.ten}</h3>
               <p set:html={fmt(x.mo_ta)} />
-              <DsCongThuc ds={x.ds} nhan="Công thức trên website dùng nguyên liệu này" rong="Chưa có công thức nào trên website dùng nguyên liệu này." />
+              <DsCongThuc ds={x.ds} nhan="Công thức dùng ít nhất một nguyên liệu trong mục này" rong="Chưa có công thức nào trên website dùng nguyên liệu trong mục này." />
             </section>
           ))}
         </section>
