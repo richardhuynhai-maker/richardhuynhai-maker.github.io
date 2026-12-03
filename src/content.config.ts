@@ -102,6 +102,7 @@ const kienThuc = defineCollection({
             .min(1),
         }),
       )
+      .min(1)
       .optional(),
     faq: hoiDap,
     ngay_dang: z.coerce.date(),

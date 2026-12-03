@@ -9,6 +9,7 @@ import DsCongThuc from '../../components/DsCongThuc.astro';
 import TheCongThuc from '../../components/TheCongThuc.astro';
 import { layCongThuc, layKienThuc } from '../../lib/du-lieu';
 import { dungNguyenLieu } from '../../lib/nguyen-lieu';
+import { BAI_TN_ID } from '../../lib/thuat-ngu';
 import { TEN, TEN_LY, TEN_NHOM, URL_GOC, fmt, ngayIso, ngayVn, toChuc, tron } from '../../lib/site';
 
 export async function getStaticPaths() {
@@ -57,8 +58,9 @@ const cacTN = (d.cac_thuat_ngu ?? []).map((n) => ({
 }));
 const cacTu = cacTN.flatMap((n) => n.cac_tu);
 if (new Set(cacTu.map((t) => t.ma)).size !== cacTu.length) throw new Error(`${b.id}: cac_thuat_ngu có ma bị lặp`);
-if (cacTu.length > 0) {
+if (b.id === BAI_TN_ID || cacTu.length > 0) {
   // Mỗi cách pha đúng một thuật ngữ, để dòng "Cách pha" của mọi trang công thức đều có chỗ dẫn tới.
+  // Bài thuật ngữ luôn phải qua bước này, kể cả khi lỡ xóa hết cac_thuat_ngu.
   const kieuCo = cacTu.flatMap((t) => (t.kieu ? [t.kieu] : []));
   if (new Set(kieuCo).size !== kieuCo.length) throw new Error(`${b.id}: cac_thuat_ngu có kieu bị lặp`);
   for (const r of tatCa) {

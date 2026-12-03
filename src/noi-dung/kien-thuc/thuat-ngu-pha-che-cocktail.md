@@ -13,7 +13,7 @@ cac_thuat_ngu:
       - ma: shake
         tu: "Shake (lắc)"
         kieu: lac
-        dinh_nghia: "Cho nguyên liệu và đá vào bình lắc, đậy chặt rồi lắc mạnh, thường khoảng 10–15 giây. Lắc làm ly rượu lạnh nhanh, loãng vừa đủ, trộn đều nước cốt chanh và syrup với rượu, đồng thời tạo bọt. Dùng khi công thức có nước trái cây, syrup đặc, kem hoặc trứng. Xem thêm bài [Khi nào lắc, khi nào khuấy](/kien-thuc/khi-nao-lac-khi-nao-khuay/)."
+        dinh_nghia: "Cho phần nguyên liệu cần hòa đều cùng đá vào bình lắc, đậy chặt rồi lắc mạnh, thường khoảng 10–15 giây. Lắc làm đồ uống lạnh nhanh, loãng vừa đủ, trộn đều nước cốt chanh và syrup, đồng thời tạo bọt. Soda hay vang nổ thì để riêng, thêm sau theo công thức, như French 75 chỉ lắc gin, chanh và syrup. Cách này thường dùng khi có nước trái cây, syrup đặc, kem hoặc trứng, nhưng vẫn làm theo từng công thức: White Russian có kem mà rót thẳng cho kem nổi. Xem thêm bài [Khi nào lắc, khi nào khuấy](/kien-thuc/khi-nao-lac-khi-nao-khuay/)."
       - ma: stir
         tu: "Stir (khuấy)"
         kieu: khuay
@@ -21,7 +21,7 @@ cac_thuat_ngu:
       - ma: build
         tu: "Build (rót thẳng)"
         kieu: rot
-        dinh_nghia: "Rót lần lượt từng nguyên liệu vào chính ly uống, thường là ly đã có đá, không cần bình lắc hay ly khuấy. Phần lớn chỉ cần khuấy nhẹ một hai vòng; ly có nhiều nước có ga như Gin Tonic pha kiểu này vì lắc sẽ làm mất ga. Có ly rót thẳng mà không khuấy để giữ lớp màu, như Tequila Sunrise."
+        dinh_nghia: "Rót lần lượt từng nguyên liệu vào chính ly uống, thường là ly đã có đá, không cần bình lắc hay ly khuấy. Phần lớn chỉ cần khuấy nhẹ một hai vòng; ly có nhiều nước có ga như Gin Tonic pha kiểu này vì lắc sẽ làm mất ga. Ly có lớp màu thì làm đúng thứ tự trong công thức: với Tequila Sunrise, khuấy nhẹ tequila và nước cam trước, rồi rót siro lựu sát thành ly và không khuấy nữa để giữ lớp màu."
       - ma: muddle
         tu: "Muddle (dầm)"
         kieu: dam
@@ -39,15 +39,15 @@ cac_thuat_ngu:
       - ma: strain
         tu: "Strain (lọc)"
         vi_du: [daiquiri, negroni, tom-collins]
-        dinh_nghia: "Rót cocktail từ bình lắc hoặc ly khuấy ra ly qua dụng cụ lọc đá (strainer), giữ lại đá đã dùng. Đá này đã tan một phần, cho vào ly sẽ làm rượu nhạt nhanh; ly cần đá thì cho đá mới vào ly uống."
+        dinh_nghia: "Rót cocktail từ bình lắc hoặc ly khuấy ra ly qua dụng cụ lọc đá (strainer), giữ lại đá đã dùng để pha trong bình. Ly cần đá thì cho đá mới vào ly uống; công thức tiếng Anh ghi strain over fresh ice."
       - ma: double-strain
         tu: "Double strain (lọc kép)"
         vi_du: [cosmopolitan, espresso-martini-ca-phe-phin, lychee-martini-vai, martini-chanh-day, sidecar]
         dinh_nghia: "Lọc qua dụng cụ lọc đá và thêm một rây lọc mịn cùng lúc, để giữ lại vụn đá, hạt hay bã trái cây. Hay dùng cho ly lắc rồi uống không đá, giúp mặt rượu mịn và sạch. Không có rây pha chế thì dùng rây lọc trà."
       - ma: top
-        tu: "Top (rót thêm cho đầy)"
+        tu: "Top (rót thêm lên trên)"
         vi_du: [tom-collins, french-75, mocktail-chanh-day]
-        dinh_nghia: "Rót thêm một nguyên liệu, thường là soda, tonic hay vang nổ, lên trên phần đã pha cho gần đầy ly. Công thức tiếng Anh hay ghi top with soda. Phần này thường rót sau cùng, nhưng thứ tự rót cụ thể làm theo từng công thức. Nước có ga thì không lắc trong bình, để ly còn ga."
+        dinh_nghia: "Rót thêm một nguyên liệu, thường là soda, tonic hay vang nổ, lên trên phần đã pha; công thức tiếng Anh hay ghi top with soda. Công thức ghi lượng cụ thể thì đong theo lượng đó, như 60 ml vang nổ trong French 75. Với soda, nhiều công thức chỉ ghi lượng khoảng và rót tới gần đầy ly, như Tom Collins. Phần này thường rót sau cùng, nhưng thứ tự rót làm theo từng công thức. Nước có ga thì không lắc trong bình, để ly còn ga."
       - ma: layer
         tu: "Layer, float (tạo lớp)"
         vi_du: [tequila-sunrise, white-russian]
@@ -59,11 +59,11 @@ cac_thuat_ngu:
         vi_du: [negroni, old-fashioned, white-russian]
         dinh_nghia: "Rượu hoặc cocktail rót vào ly có đá, thường là ly rocks thấp; rocks trong tiếng Anh là đá viên. Đá to tan chậm, nên ly ít bị nhạt khi nhâm nhi lâu."
       - ma: straight-up
-        tu: "Straight up, up (không đá)"
+        tu: "Up, straight up (lọc ra ly không đá)"
         vi_du: [daiquiri, margarita, manhattan, dry-martini]
-        dinh_nghia: "Cocktail được lắc hoặc khuấy với đá cho lạnh, rồi lọc vào ly không đá, thường là ly coupe hoặc ly martini. Nên làm lạnh ly trước, vì trong ly không còn đá giữ lạnh. Đừng nhầm với neat."
+        dinh_nghia: "Trong công thức cocktail, served up hay straight up thường có nghĩa là lắc hoặc khuấy với đá cho lạnh, rồi lọc vào ly không đá, thường là ly coupe hoặc ly martini. Nên làm lạnh ly trước, vì trong ly không còn đá giữ lạnh. Khi gọi một loại rượu ở quầy bar, straight up đôi khi được hiểu là neat, nên nói rõ muốn có đá hay không."
       - ma: neat
-        tu: "Neat (nguyên chất)"
+        tu: "Neat (uống nguyên, không đá)"
         dinh_nghia: "Rượu rót thẳng từ chai ra ly, không đá, không làm lạnh, không pha thêm gì. Đây là cách uống một loại rượu chứ không phải cách pha cocktail, nhưng hay gặp trên menu quán bar. Rượu mạnh uống neat không được pha loãng, nên nhâm nhi từng ngụm nhỏ."
       - ma: twist
         tu: "Twist (vỏ cam, vỏ chanh)"
@@ -71,7 +71,7 @@ cac_thuat_ngu:
         dinh_nghia: "Miếng vỏ cam hoặc vỏ chanh cắt mỏng, bóp hoặc xoắn trên mặt ly cho tinh dầu bắn lên mặt rượu, rồi thả vào ly hoặc cài lên miệng ly. Tinh dầu cho mùi thơm ngay khi đưa ly lên miệng. Cắt mỏng, tránh phần cùi trắng vì cùi có vị đắng."
       - ma: rim
         tu: "Rim (viền ly)"
-        vi_du: [margarita, sidecar, paloma]
+        vi_du: [margarita, sidecar]
         dinh_nghia: "Lớp muối hoặc đường bám quanh miệng ly. Chà lát chanh quanh mép ngoài miệng ly rồi lăn qua đĩa muối hoặc đường. Nên chỉ làm nửa vòng để người uống tự chọn, và chỉ để muối dính mặt ngoài để không rơi vào rượu."
       - ma: garnish
         tu: "Garnish (trang trí)"
@@ -84,7 +84,7 @@ cac_thuat_ngu:
         dinh_nghia: "Cốc đong pha chế, thường bằng kim loại và có hai đầu với hai dung tích khác nhau, dùng để đong rượu và nguyên liệu theo ml. Không có jigger thì dùng thìa canh (khoảng 15 ml) hoặc thìa cà phê (khoảng 5 ml), xem bài [Dụng cụ pha chế cơ bản](/kien-thuc/dung-cu-pha-che-co-ban/)."
       - ma: oz
         tu: "Oz (ounce)"
-        dinh_nghia: "Đơn vị đo hay gặp trong công thức tiếng Anh. Trong pha chế thường quy ước 1 oz là 30 ml (chính xác là khoảng 29,6 ml). Đổi số lẻ như 3/4 oz hay cả một công thức bằng công cụ [Quy đổi đơn vị pha chế](/cong-cu/quy-doi-don-vi/)."
+        dinh_nghia: "Đơn vị đo hay gặp trong công thức tiếng Anh. Công thức Mỹ dùng ounce chất lỏng Mỹ (US fl oz), khoảng 29,6 ml, trong pha chế thường làm tròn thành 30 ml; ounce Anh nhỏ hơn một chút, khoảng 28,4 ml. Đổi số lẻ như 3/4 oz hay cả một công thức bằng công cụ [Quy đổi đơn vị pha chế](/cong-cu/quy-doi-don-vi/)."
       - ma: part
         tu: "Part (phần)"
         vi_du: [negroni]
@@ -94,7 +94,7 @@ cac_thuat_ngu:
         dinh_nghia: "Một lần vẩy chai bitters, khoảng 1 ml. Mỗi chai có miệng rót khác nhau nên dash chỉ là lượng ước chừng. Công thức trên website ghi bitters theo số giọt cho dễ làm ở nhà."
       - ma: bar-spoon
         tu: "Bar spoon (thìa khuấy)"
-        dinh_nghia: "Thìa cán dài dùng để khuấy cocktail trong ly khuấy hoặc ly cao. Khi được dùng làm đơn vị đo, 1 bar spoon khoảng 5 ml."
+        dinh_nghia: "Thìa cán dài dùng để khuấy cocktail trong ly khuấy hoặc ly cao. Khi được dùng làm đơn vị đo, 1 bar spoon khoảng 5 ml, tùy cỡ thìa."
   - nhom: "Nguyên liệu và kiểu đồ uống"
     cac_tu:
       - ma: base-spirit
@@ -102,7 +102,7 @@ cac_thuat_ngu:
         dinh_nghia: "Loại rượu mạnh chính của ly cocktail, như gin trong Gin Tonic hay rum trong Mojito. Trang [Công thức](/cong-thuc/) có nút lọc theo rượu nền."
       - ma: simple-syrup
         tu: "Simple syrup (syrup đường)"
-        dinh_nghia: "Đường hòa tan trong nước theo tỉ lệ 1:1, dùng tạo vị ngọt vì đường cát khó tan trong rượu lạnh. **Rich syrup** là syrup đặc 2:1, ngọt hơn nên dùng ít hơn. Cách làm trong bài [Cách làm syrup đường](/kien-thuc/cach-lam-syrup-duong/)."
+        dinh_nghia: "Đường hòa tan trong nước theo tỉ lệ 1:1 tính theo khối lượng, ví dụ 100 g đường với 100 ml nước, dùng tạo vị ngọt vì đường cát khó tan trong rượu lạnh. **Rich syrup** là syrup đặc 2:1 (200 g đường với 100 ml nước), ngọt hơn nên dùng ít hơn. Cách làm trong bài [Cách làm syrup đường](/kien-thuc/cach-lam-syrup-duong/)."
       - ma: liqueur
         tu: "Liqueur (rượu mùi)"
         dinh_nghia: "Rượu đã thêm đường và hương liệu, như triple sec vị cam hay rượu mùi cà phê. Rượu mùi ngọt nên dễ uống, nhưng vẫn là rượu. Xem bài [Rượu mùi và nguyên liệu lạ](/kien-thuc/ruou-mui-va-nguyen-lieu-cocktail/)."
@@ -117,18 +117,18 @@ cac_thuat_ngu:
         dinh_nghia: "Vừa là tên một kiểu ly cao thành thẳng, vừa là tên kiểu cocktail rượu kéo dài bằng nhiều nước pha như soda, tonic hay cola, thường đựng trong chính loại ly này. Xem [ly highball](/kien-thuc/cac-loai-ly-cocktail/#ly-highball) và [nhóm highball](/kien-thuc/cac-nhom-cocktail-co-ban/#nhom-highball)."
 faq:
   - hoi: "Shake và stir khác nhau thế nào?"
-    dap: "Shake là lắc mạnh với đá trong bình lắc, làm ly rượu lạnh nhanh, hơi đục và có bọt; dùng khi có nước trái cây, syrup đặc, kem hoặc trứng. Stir là khuấy nhẹ với đá, cho ly rượu trong và mượt; dùng cho cocktail gần như toàn rượu như Negroni hay Manhattan."
+    dap: "Shake là lắc mạnh với đá trong bình lắc, làm đồ uống lạnh nhanh, hơi đục và có bọt; thường dùng khi có nước trái cây, syrup đặc, kem hoặc trứng cần hòa đều. Stir là khuấy nhẹ với đá, cho ly rượu trong và mượt; dùng cho cocktail gần như toàn rượu như Negroni hay Manhattan."
   - hoi: "On the rocks là gì?"
     dap: "On the rocks nghĩa là rượu hoặc cocktail được rót vào ly có đá, thường là ly rocks thấp. Rocks trong tiếng Anh là đá viên."
   - hoi: "Straight up và neat khác nhau thế nào?"
-    dap: "Straight up (hay up) là cocktail đã lắc hoặc khuấy với đá cho lạnh rồi lọc vào ly không đá. Neat là rượu rót thẳng từ chai ra ly, không đá, không làm lạnh và không pha thêm gì."
+    dap: "Trong công thức cocktail, straight up (hay up) thường là cocktail đã lắc hoặc khuấy với đá cho lạnh rồi lọc vào ly không đá. Neat là rượu rót thẳng từ chai ra ly, không đá, không làm lạnh và không pha thêm gì. Khi gọi rượu ở quầy bar, straight up đôi khi được hiểu là neat, nên nói rõ muốn có đá hay không."
   - hoi: "Double strain (lọc kép) là gì?"
     dap: "Là lọc cocktail qua dụng cụ lọc đá và thêm một rây lọc mịn cùng lúc, để giữ lại vụn đá, hạt hay bã trái cây cho mặt rượu mịn. Ở nhà có thể dùng rây lọc trà."
   - hoi: "Build trong pha chế là gì?"
     dap: "Build (rót thẳng) là rót lần lượt các nguyên liệu vào chính ly uống, thường là ly đã có đá, rồi khuấy nhẹ nếu cần, không dùng bình lắc. Gin Tonic, Cuba Libre và Moscow Mule đều pha kiểu này."
 ---
 
-Công thức cocktail, nhất là công thức tiếng Anh, hay dùng những từ như shake, stir, build, double strain hay on the rocks. Bài này giải thích từng từ bằng tiếng Việt, kèm công thức trên website có dùng để bạn xem cách làm thật. Dòng **Cách pha** ở đầu mỗi trang công thức cũng dẫn thẳng tới thuật ngữ tương ứng trong bài.
+Công thức cocktail, nhất là công thức tiếng Anh, hay dùng những từ như shake, stir, build, double strain hay on the rocks. Khi đang xem một công thức trên website, bấm vào dòng **Cách pha** ở đầu trang để tới đúng thuật ngữ trong bài này.
 
 ## Ba cách phục vụ hay bị nhầm
 
@@ -136,7 +136,7 @@ Công thức cocktail, nhất là công thức tiếng Anh, hay dùng những t�
   <thead><tr><th></th><th>On the rocks</th><th>Straight up (up)</th><th>Neat</th></tr></thead>
   <tbody>
     <tr><th scope="row">Đá trong ly</th><td data-label="On the rocks">Có</td><td data-label="Straight up">Không</td><td data-label="Neat">Không</td></tr>
-    <tr><th scope="row">Làm lạnh</th><td data-label="On the rocks">Nhờ đá trong ly</td><td data-label="Straight up">Lắc hoặc khuấy với đá rồi lọc ra</td><td data-label="Neat">Không làm lạnh</td></tr>
+    <tr><th scope="row">Làm lạnh</th><td data-label="On the rocks">Có thể khuấy hoặc lắc lạnh trước; đá trong ly giữ lạnh tiếp</td><td data-label="Straight up">Lắc hoặc khuấy với đá rồi lọc ra</td><td data-label="Neat">Không làm lạnh</td></tr>
     <tr><th scope="row">Ly thường dùng</th><td data-label="On the rocks">Ly rocks</td><td data-label="Straight up">Coupe, ly martini</td><td data-label="Neat">Ly rocks hoặc ly nhỏ để thưởng rượu</td></tr>
     <tr><th scope="row">Ví dụ</th><td data-label="On the rocks"><a href="/cong-thuc/negroni/">Negroni</a>, <a href="/cong-thuc/old-fashioned/">Old Fashioned</a></td><td data-label="Straight up"><a href="/cong-thuc/daiquiri/">Daiquiri</a>, <a href="/cong-thuc/manhattan/">Manhattan</a></td><td data-label="Neat">Một ly whiskey rót thẳng từ chai</td></tr>
   </tbody>
@@ -148,7 +148,7 @@ Công thức cocktail, nhất là công thức tiếng Anh, hay dùng những t�
 - **Stir and strain:** khuấy với đá rồi lọc ra ly.
 - **Strain over fresh ice:** lọc vào ly có đá mới, không dùng lại đá trong bình.
 - **Serve up:** phục vụ trong ly không đá, thường là coupe hoặc ly martini.
-- **Top with soda:** rót soda lên trên cho gần đầy ly.
+- **Top with soda:** rót soda lên trên; công thức ghi lượng thì đong theo lượng đó, không ghi thì rót tới gần đầy ly.
 - **Garnish with a lemon twist:** trang trí bằng vỏ chanh vàng, bóp cho tinh dầu bắn lên mặt ly.
 
 Định lượng theo oz thì đổi sang ml bằng công cụ [Quy đổi đơn vị pha chế](/cong-cu/quy-doi-don-vi/).

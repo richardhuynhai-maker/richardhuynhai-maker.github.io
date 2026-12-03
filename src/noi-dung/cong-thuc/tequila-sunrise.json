@@ -10,7 +10,7 @@
   "ly": "highball",
   "nhom": "highball",
   "kieu": "rot",
-  "cach_pha": "Rót thẳng (build), không khuấy",
+  "cach_pha": "Rót thẳng (build), giữ lớp siro lựu",
   "do_kho": "Dễ",
   "thoi_gian_phut": 3,
   "ruou_nen": "Tequila",
@@ -50,5 +50,5 @@
   ],
   "tu_khoa": ["cách pha tequila sunrise", "công thức tequila sunrise", "cocktail tequila nước cam", "cocktail bình minh"],
   "ngay_dang": "2026-12-02",
-  "ngay_cap_nhat": "2026-12-02"
+  "ngay_cap_nhat": "2026-12-04"
 }
