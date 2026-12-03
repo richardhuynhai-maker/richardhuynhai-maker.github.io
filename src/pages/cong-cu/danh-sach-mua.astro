@@ -96,8 +96,9 @@ const duLieu = {
         <div class="tool-box">
           <h2 class="tool-h">Danh sách đi chợ</h2>
           <p class="mua-total" data-tong aria-live="polite">Chọn công thức để bắt đầu.</p>
-          <p class="calc-warn" id="mua-canh-bao" data-canh-bao aria-live="polite" hidden></p>
+          <p class="calc-warn" id="mua-canh-bao" data-canh-bao hidden></p>
           <p class="sr-only" data-thong-bao aria-live="polite"></p>
+          <p class="sr-only" data-thong-bao-loi aria-live="polite"></p>
           <div data-ket-qua hidden>
             <p class="note" data-du-ap-dung></p>
             <ul class="mua-list mua-ket-qua" data-nguyen-lieu></ul>
@@ -178,6 +179,12 @@ const duLieu = {
     const canhBao = goc.querySelector('[data-canh-bao]');
     // Báo ngắn khi người dùng đổi cỡ chai, vì số chai không nằm trong vùng thông báo.
     const thongBao = goc.querySelector('[data-thong-bao]');
+    // Khối cảnh báo hiện/ẩn bằng hidden nên không dùng làm vùng thông báo; lỗi được đọc qua dòng ẩn luôn có mặt này.
+    const thongBaoLoi = goc.querySelector('[data-thong-bao-loi]');
+    // Chỉ đổi chữ khi nội dung khác, để trình đọc màn hình không đọc lặp cùng một câu.
+    const datChu = (el, chu) => {
+      if (el.textContent !== chu) el.textContent = chu;
+    };
     const khoiKetQua = goc.querySelector('[data-ket-qua]');
     const hangNl = goc.querySelector('[data-nguyen-lieu]');
     const khoiTheoCt = goc.querySelector('[data-theo-cong-thuc]');
@@ -230,7 +237,7 @@ const duLieu = {
             else loiChai.delete(d.id);
             h.querySelector('[data-so-chai]').textContent = n === null ? '' : ` · ${soDep(n)} chai/hộp`;
             if (boiNguoiDung) {
-              thongBao.textContent = sai ? `${d.ten}: cỡ chai/hộp chưa hợp lệ.` : n === null ? '' : `${d.ten}: cần ${soDep(n)} chai/hộp.`;
+              datChu(thongBao, sai ? `${d.ten}: cỡ chai/hộp chưa hợp lệ.` : n === null ? '' : `${d.ten}: cần ${soDep(n)} chai/hộp.`);
             }
             capNhatNutChep();
           };
@@ -274,18 +281,20 @@ const duLieu = {
       if (saiSoLy) loi.push('Số ly phải là số nguyên từ 1 đến 200.');
       if (!dungDu) loi.push('Mua dư phải là số từ 0 đến 100; có thể dùng dấu phẩy thập phân.');
       canhBao.hidden = loi.length === 0;
-      canhBao.textContent = loi.length ? `${loi.join(' ')} Sửa ô có viền đỏ để cập nhật danh sách và đường dẫn.` : '';
+      const chuLoi = loi.length ? `${loi.join(' ')} Sửa ô có viền đỏ để cập nhật danh sách và đường dẫn.` : '';
+      datChu(canhBao, chuLoi);
+      datChu(thongBaoLoi, chuLoi);
       if (loi.length) {
         ketQua = null;
-        tong.textContent = 'Chưa tính: cần sửa ô nhập.';
+        datChu(tong, 'Chưa tính: cần sửa ô nhập.');
         khoiKetQua.hidden = true;
         capNhatNutChep();
         return;
       }
       ketQua = congDon(DS, luaChon, du);
-      tong.textContent = ketQua.soLy
+      datChu(tong, ketQua.soLy
         ? `Tổng số ly: ${soDep(ketQua.soLy)} · ${ketQua.dong.length + ketQua.theoCongThuc.length} nguyên liệu · mua dư ${soNhap(du).replace('.', ',')}%`
-        : 'Chọn công thức để bắt đầu.';
+        : 'Chọn công thức để bắt đầu.');
       khoiKetQua.hidden = !ketQua.soLy;
       goc.querySelector('[data-du-ap-dung]').textContent = `Đã gồm ${soNhap(du).replace('.', ',')}% mua dư cho mọi lượng tính được.`;
       veKetQua();

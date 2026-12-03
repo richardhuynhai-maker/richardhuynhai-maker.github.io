@@ -120,6 +120,7 @@ const duLieu = {
         <div class="tool-box">
           <h2 class="tool-h">Kết quả</h2>
           <p class="sr-only" data-thong-bao aria-live="polite"></p>
+          <p class="sr-only" data-thong-bao-loi aria-live="polite"></p>
           <dl class="calc-out">
             <div><dt>Nguyên liệu / ly</dt><dd data-kq="nl">—</dd></div>
             <div class="big"><dt>Giá vốn / ly</dt><dd data-kq="tong">—</dd></div>
@@ -127,7 +128,7 @@ const duLieu = {
             <div><dt>Lãi gộp / ly</dt><dd data-kq="lai">—</dd></div>
             <div class="big"><dt>Giá bán gợi ý</dt><dd data-kq="goiy">—</dd></div>
           </dl>
-          <p class="calc-warn" data-canh-bao aria-live="polite" hidden></p>
+          <p class="calc-warn" data-canh-bao hidden></p>
           <dl class="calc-out calc-thang" data-thang hidden>
             <div><dt>Doanh thu / tháng</dt><dd data-kq="dt">—</dd></div>
             <div><dt>Giá vốn / tháng</dt><dd data-kq="gvt">—</dd></div>
@@ -192,8 +193,14 @@ const duLieu = {
     const chon = goc.querySelector('#chon-ct');
     const xemCt = goc.querySelector('[data-xem-ct]');
     const canhBao = goc.querySelector('[data-canh-bao]');
-    // Chỉ dòng tóm tắt ngắn này được đọc lại khi kết quả đổi, không đọc cả khung kết quả.
+    // Trình đọc màn hình chỉ đọc hai dòng ẩn này (tóm tắt, cảnh báo), không đọc cả khung kết quả.
+    // Hai dòng luôn có mặt trong trang, nên không bị bỏ qua như khối cảnh báo đang ẩn rồi mới hiện.
     const thongBao = goc.querySelector('[data-thong-bao]');
+    const thongBaoLoi = goc.querySelector('[data-thong-bao-loi]');
+    // Chỉ đổi chữ khi nội dung khác, để trình đọc màn hình không đọc lặp cùng một câu.
+    const datChu = (el, chu) => {
+      if (el.textContent !== chu) el.textContent = chu;
+    };
     const khoiThang = goc.querySelector('[data-thang]');
     const o = (k) => goc.querySelector(`[data-o="${k}"]`);
     const kq = (k) => goc.querySelector(`[data-kq="${k}"]`);
@@ -355,15 +362,16 @@ const duLieu = {
       if (oLoi) loi.push(`Có ${oLoi} ô chưa đọc được số hoặc số không hợp lệ (ô có viền đỏ), nên chưa được tính. Hãy nhập dạng 25.000, 25k hoặc 1,5.`);
       if (thieu) loi.push(`Còn ${thieu} nguyên liệu chưa có giá mua hoặc lượng trong gói, nên giá vốn đang thấp hơn thực tế.`);
       if (tong > 0 && ok(gb) && ok(muc) && (tong / gb) * 100 > muc) loi.push(`Tỷ lệ giá vốn đang cao hơn mục tiêu ${pt(muc)}.`);
-      canhBao.textContent = loi.join(' ');
+      datChu(canhBao, loi.join(' '));
       canhBao.hidden = loi.length === 0;
       // Không báo lúc trang vừa mở; chỉ báo khi người dùng đang thao tác trong công cụ.
       if (goc.contains(document.activeElement)) {
-        thongBao.textContent = tong > 0
+        datChu(thongBao, tong > 0
           ? [`Giá vốn mỗi ly ${kq('tong').textContent}`, ok(gb) ? `tỷ lệ giá vốn ${kq('tyle').textContent}` : '', ok(muc) ? `giá bán gợi ý ${kq('goiy').textContent}` : '']
               .filter(Boolean)
               .join(', ') + '.'
-          : 'Chưa tính được giá vốn.';
+          : 'Chưa tính được giá vốn.');
+        datChu(thongBaoLoi, loi.join(' '));
       }
 
       const coThang = tong > 0 && ok(gb) && ok(soLy);
