@@ -15,7 +15,7 @@ Quay tay từ trên xuống hoặc ngang quầy, không lộ mặt. Không lời
 | 2–5 | Rót vodka qua jigger | 50 ml vodka |
 | 5–7 | Rót rượu mùi cà phê qua jigger | 20 ml rượu mùi cà phê |
 | 7–10 | Rót kem tươi để lạnh qua jigger | Khoảng 30 ml kem tươi để lạnh |
-| 10–16 | Rót | Rót thẳng vào ly, khuấy nhẹ |
+| 10–16 | Rót | Rót thẳng vào ly, kem nổi trên mặt |
 | 16–20 | Ly thành phẩm, trang trí | Công thức đầy đủ và mẹo: link ở bio |
 
 Hook thử A/B: (A) "White Russian: 4 nguyên liệu, 3 phút" · (B) "Pha White Russian chuẩn quầy bar ngay tại nhà"
@@ -52,11 +52,11 @@ Công thức đầy đủ ở link trong bio.
 #saigonshakestir #phachetainha #cocktail #vodka
 ```
 
-**Threads** (tối đa 500 ký tự; bản này 398 ký tự)
+**Threads** (tối đa 500 ký tự; bản này 405 ký tự)
 
 ```
 Pha White Russian chuẩn quầy bar ngay tại nhà.
-50 ml vodka, 20 ml rượu mùi cà phê, Khoảng 30 ml kem tươi để lạnh. Rót thẳng vào ly, khuấy nhẹ.
+50 ml vodka, 20 ml rượu mùi cà phê, Khoảng 30 ml kem tươi để lạnh. Rót thẳng vào ly, kem nổi trên mặt.
 Công thức đầy đủ: https://richardhuynhai-maker.github.io/cong-thuc/white-russian/?utm_source=threads&utm_medium=social&utm_campaign=cong-thuc&utm_content=white-russian
 18+ · Uống có trách nhiệm. Đã uống rượu bia thì không lái xe.
 Ảnh minh họa tạo bằng AI.

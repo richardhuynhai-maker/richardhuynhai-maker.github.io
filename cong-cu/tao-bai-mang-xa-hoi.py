@@ -74,6 +74,14 @@ def ten_ngan(s):
     return bo_ngoac(s).split(',')[0].strip()
 
 
+def cau_cach_pha(d):
+    """Câu ngắn về cách pha. Ly rót thẳng mà nhãn cach_pha có ghi chú thêm sau dấu phẩy (ví dụ Tequila Sunrise
+    "giữ lớp siro lựu", White Russian "kem nổi trên mặt") dùng chính nhãn đó, vì câu chung "khuấy nhẹ" sẽ dạy sai."""
+    if d['kieu'] == 'rot' and ',' in d['cach_pha']:
+        return ngan(tron(d['cach_pha']).rstrip('.'), 60)
+    return THAO_TAC.get(d['kieu'], ('', 'Pha theo công thức'))[1]
+
+
 def buoc_thao_tac(d):
     """Câu đầu của bước thao tác chính, ưu tiên bước bắt đầu bằng động từ (Lắc…, Khuấy…)."""
     tu = TU_KHOA_THAO_TAC.get(d['kieu'])
@@ -82,7 +90,7 @@ def buoc_thao_tac(d):
         chon = next((c for c in cau if c.lower().startswith(tu)), None)
         if chon:
             return ngan(chon.rstrip('.'), 60)
-    return THAO_TAC.get(d['kieu'], ('', 'Pha theo công thức'))[1]
+    return cau_cach_pha(d)
 
 
 def soan(d, base):
@@ -102,7 +110,7 @@ def soan(d, base):
     nhan_tuoi = '' if khong_con else '\n18+ · Uống có trách nhiệm. Đã uống rượu bia thì không lái xe.'
     anh = f'public/anh/{d["anh"]}' if d.get('anh') else '(chưa có ảnh)'
     nl_ngan = ', '.join(f'{tron(x["luong"])} {ten_ngan(x["ten"])}' for x in nl_chinh)
-    cap_threads = (f'{hook_b}.\n{nl_ngan}. {THAO_TAC.get(d["kieu"], ("", ""))[1]}.\n'
+    cap_threads = (f'{hook_b}.\n{nl_ngan}. {cau_cach_pha(d)}.\n'
                    f'Công thức đầy đủ: {link(base, slug, "threads")}{nhan_tuoi}\nẢnh minh họa tạo bằng AI.')
     if len(cap_threads) > 500:
         cap_threads = (f'{hook_b}.\nCông thức đầy đủ: {link(base, slug, "threads")}{nhan_tuoi}\n'

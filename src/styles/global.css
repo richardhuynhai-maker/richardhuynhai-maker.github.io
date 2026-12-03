@@ -600,6 +600,14 @@ a.card:hover .card-img { transform: scale(1.035); }
 .nhom-nen { margin: 0 0 14px; }
 /* Dòng dẫn sang giải thích nguyên liệu lạ, dưới danh sách nguyên liệu */
 .nl-giai-thich { margin: 10px 0 0; font-size: .92rem; color: var(--muted); }
+/* Bài Thuật ngữ pha chế: mỗi từ một khối (dt là tên từ, dd là định nghĩa) */
+.tu-dien dl { margin: 0; }
+.tu-muc { margin: 14px 0; padding: 14px 18px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.tu-muc dt { font-family: var(--font-head); font-size: 1.12rem; font-weight: 600; line-height: 1.3; color: var(--ink); }
+.tu-muc dd { margin: 6px 0 0; }
+.tu-muc dd p { margin: 0 0 8px; }
+.tu-muc dd > :last-child { margin-bottom: 0; }
+.tn-vd { font-size: .92rem; color: var(--muted); }
 .rule {
   margin: 8px 0 24px;
   padding: 4px 0 4px 18px;

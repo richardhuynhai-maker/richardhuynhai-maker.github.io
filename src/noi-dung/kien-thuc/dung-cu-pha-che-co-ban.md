@@ -62,4 +62,6 @@ Nếu chỉ mua một loại ly, hãy chọn theo món bạn hay pha: hay pha Gi
 
 <p class="note">Thìa ở mỗi nhà to nhỏ khác nhau. Khi dùng thìa thay cốc đong, hãy đong thử bằng nước với một chai có vạch ml để biết thìa nhà bạn chứa được bao nhiêu.</p>
 
+Gặp từ lạ như jigger, dash hay part trong công thức? Xem bài [Thuật ngữ pha chế cocktail](/kien-thuc/thuat-ngu-pha-che-cocktail/).
+
 Cần đổi số lẻ (3/4 oz, 1 1/2 oz) hoặc cả một công thức nước ngoài sang ml? Dùng công cụ [Quy đổi đơn vị pha chế](/cong-cu/quy-doi-don-vi/), có cả cách đổi theo quy ước 30 ml và theo định nghĩa chính xác.

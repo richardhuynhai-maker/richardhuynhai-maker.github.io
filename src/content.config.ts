@@ -9,6 +9,8 @@ const hoiDap = z.array(z.object({ hoi: z.string(), dap: z.string() })).default([
 const ly = z.enum(['highball', 'rocks', 'coupe', 'vang', 'martini', 'flute']);
 // Nhóm cocktail (khung công thức): dùng chung cho công thức và bài 4 nhóm cocktail cơ bản.
 const nhom = z.enum(['sour', 'highball', 'khuay', 'trang_mieng']);
+// Cách pha: dùng chung cho công thức và bài Thuật ngữ pha chế (nhãn hiển thị là KIEU trong src/lib/site.ts).
+const kieu = z.enum(['lac', 'khuay', 'dam', 'rot', 'xay']);
 
 const congThuc = defineCollection({
   loader: glob({ pattern: '*.json', base: './src/noi-dung/cong-thuc' }),
@@ -24,7 +26,7 @@ const congThuc = defineCollection({
     khong_con: z.boolean().default(false),
     ly,
     nhom,
-    kieu: z.enum(['lac', 'khuay', 'dam', 'rot', 'xay']),
+    kieu,
     cach_pha: z.string(),
     do_kho: z.string(),
     thoi_gian_phut: z.number(),
@@ -79,6 +81,28 @@ const kienThuc = defineCollection({
           mo_ta: z.string(),
         }),
       )
+      .optional(),
+    // Chỉ bài Thuật ngữ pha chế dùng: mỗi nhóm một mục h2, mỗi từ một mục #tu-<ma>.
+    // Từ có kieu tự liệt kê công thức pha theo cách đó, và dòng "Cách pha" của trang công thức dẫn sang từ này.
+    // vi_du là slug các công thức minh họa (không cần đủ hết).
+    cac_thuat_ngu: z
+      .array(
+        z.object({
+          nhom: z.string(),
+          cac_tu: z
+            .array(
+              z.object({
+                ma: z.string().regex(/^[a-z0-9-]+$/),
+                tu: z.string(),
+                kieu: kieu.optional(),
+                vi_du: z.array(z.string()).default([]),
+                dinh_nghia: z.string(),
+              }),
+            )
+            .min(1),
+        }),
+      )
+      .min(1)
       .optional(),
     faq: hoiDap,
     ngay_dang: z.coerce.date(),
