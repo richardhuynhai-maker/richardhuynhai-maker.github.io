@@ -46,6 +46,8 @@ export const CONG_CU = [
 ];
 
 export const KIEU = { lac: 'Lắc', khuay: 'Khuấy', dam: 'Dầm', rot: 'Rót thẳng', xay: 'Xay' } as const;
+/** Bài giải thích các kiểu ly; mỗi kiểu có mục #ly-<khóa>. */
+export const BAI_LY = '/kien-thuc/cac-loai-ly-cocktail/';
 export const TEN_LY = {
   highball: 'Highball (ly cao)',
   rocks: 'Rocks (ly thấp)',

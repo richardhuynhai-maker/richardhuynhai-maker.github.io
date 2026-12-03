@@ -99,7 +99,7 @@ function chay() {
   const site = doc(tepSite);
   const hinhLy = doc(tepLy);
   function layEnum(ten) {
-    const khop = new RegExp(`\\b${ten}:\\s*z\\.enum\\(\\[([^\\]]+)\\]\\)`).exec(schema);
+    const khop = new RegExp(`\\b${ten}\\s*[:=]\\s*z\\.enum\\(\\[([^\\]]+)\\]\\)`).exec(schema);
     if (!khop) throw new Error(`không đọc được enum ${ten} trong src/content.config.ts`);
     return new Set([...khop[1].matchAll(/['"]([^'"]+)['"]/g)].map((m) => m[1]));
   }
