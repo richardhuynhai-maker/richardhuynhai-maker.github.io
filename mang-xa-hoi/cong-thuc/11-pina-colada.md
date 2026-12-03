@@ -36,7 +36,7 @@ Hook thử A/B: (A) "Piña Colada: 5 nguyên liệu, 5 phút" · (B) "Pha Piña 
    4. Nếm thử: nhạt thì thêm chút syrup, quá đặc thì thêm chút nước ép dứa rồi xay lại vài giây.
    5. Rót vào ly cao, trang trí bằng miếng dứa và cắm ống hút.
 4. **Mẹo:**
-   - Kem dừa ngọt khác nước cốt dừa. Công thức gốc dùng kem dừa đã có đường. Nước cốt dừa đóng hộp hay vắt tươi ở Việt Nam…
+   - Kem dừa ngọt khác nước cốt dừa. Công thức gốc dùng kem dừa đã có đường. Nước cốt dừa đóng hộp hay vắt tươi thường không…
    - Dứa tươi xay rồi lọc cho nước ép thơm hơn nước ép đóng hộp. Dứa càng chín, ly rượu càng thơm và ít phải thêm đường.
 5. **Biến tấu: Piña Colada không cồn.** Bỏ rum, tăng nước ép dứa lên 90 ml. Thức uống mát cho cả nhà và cho người phải lái xe.
 6. **Cuối:** "Công thức đầy đủ, tính cho nhiều ly và sao chép danh sách nguyên liệu: link ở bio." Logo Saigon Shake & Stir. Dòng nhỏ: "Ảnh minh họa tạo bằng AI".

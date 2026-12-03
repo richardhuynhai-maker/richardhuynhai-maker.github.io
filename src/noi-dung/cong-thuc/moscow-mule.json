@@ -40,7 +40,7 @@
     {"ten": "Mexican Mule", "mo_ta": "Thay vodka bằng tequila. Thơm mùi agave, hợp với nhiều chanh."},
     {"ten": "Kentucky Mule", "mo_ta": "Thay vodka bằng whiskey bourbon. Vị ấm và ngọt hơn."},
     {"ten": "London Mule", "mo_ta": "Thay vodka bằng gin. Thơm mùi thảo mộc."},
-    {"ten": "Mule không cồn", "mo_ta": "Bỏ vodka, tăng nước cốt chanh lên 20 ml và thêm vài lá bạc hà dầm nhẹ. Mát và vui cho người không uống rượu hoặc phải lái xe."}
+    {"ten": "Mule không cồn", "mo_ta": "Bỏ vodka và dùng bia gừng ghi rõ không cồn trên nhãn, hoặc pha gừng tươi với syrup và soda như mẹo ở trên. Tăng nước cốt chanh lên 20 ml và thêm vài lá bạc hà dầm nhẹ. Mát và vui cho người không uống rượu hoặc phải lái xe."}
   ],
   "nguon_goc": "Dù tên có chữ Moscow, đồ uống này ra đời ở Los Angeles (Mỹ) vào khoảng năm 1941. Theo câu chuyện được kể nhiều nhất, John G. Martin, người đang cố bán vodka Smirnoff khi đó còn xa lạ với người Mỹ, đã cùng chủ quán Cock 'n' Bull, người muốn bán bia gừng của quán, kết hợp hai thứ này lại. Chiếc cốc đồng sau đó trở thành hình ảnh nhận diện của Moscow Mule.",
   "so_voi_iba": "Giống công thức IBA: 45 ml vodka, 120 ml bia gừng, 10 ml nước cốt chanh. Ở đây cho phép tăng chanh lên 15 ml nếu thích chua hơn. IBA chỉ trang trí bằng lát chanh; bạc hà là tùy thích.",
@@ -49,10 +49,10 @@
   ],
   "faq": [
     {"hoi": "Moscow Mule có phải đồ uống của Nga không?", "dap": "Không. Dù tên có chữ Moscow, đồ uống này ra đời ở Mỹ. Chữ Moscow gợi đến vodka, loại rượu gắn liền với nước Nga."},
-    {"hoi": "Bia gừng có cồn không?", "dap": "Phần lớn bia gừng bán trên thị trường là nước ngọt có ga không cồn hoặc có nồng độ cồn rất thấp. Hãy đọc nhãn để chắc chắn."},
+    {"hoi": "Bia gừng có cồn không?", "dap": "Phần lớn bia gừng bán trên thị trường là nước ngọt có ga không cồn hoặc có nồng độ cồn rất thấp. Cũng có loại có cồn, nên hãy đọc nhãn, nhất là khi pha bản không cồn."},
     {"hoi": "Moscow Mule có mạnh không?", "dap": "Nhẹ hơn nhiều cocktail khác vì được pha loãng với bia gừng, nhưng vẫn có 45 ml vodka. Vị ngọt cay dễ uống nên càng cần uống chậm và có chừng mực."}
   ],
   "tu_khoa": ["cách pha moscow mule", "công thức moscow mule", "cocktail vodka gừng", "moscow mule ginger beer"],
   "ngay_dang": "2026-12-02",
-  "ngay_cap_nhat": "2026-12-02"
+  "ngay_cap_nhat": "2026-12-04"
 }

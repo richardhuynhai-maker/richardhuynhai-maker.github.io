@@ -17,7 +17,7 @@ cac_nguyen_lieu:
     ten: "Vermouth: khô và đỏ ngọt"
     ten_ngan: "vermouth"
     khop: ["vermouth"]
-    mo_ta: "Rượu vang được pha thêm rượu mạnh và ướp thảo mộc, gia vị. Hai kiểu hay gặp: **vermouth khô** (dry vermouth, màu trắng, ít ngọt) dùng trong Dry Martini, và **vermouth đỏ ngọt** (sweet vermouth, còn gọi là rosso) dùng trong Manhattan và Negroni. Martini là tên một nhãn vermouth, không phải cocktail Martini: Martini Rosso là vermouth đỏ ngọt, Martini Bianco là vermouth trắng ngọt, Martini Extra Dry là vermouth khô. Dry Martini chỉ dùng vermouth khô. **Vì gốc là rượu vang, mở nắp rồi phải cất tủ lạnh** và nên dùng trong khoảng một tháng; để lâu ở nhiệt độ phòng, vermouth mất mùi và chua đi."
+    mo_ta: "Rượu vang được pha thêm rượu mạnh và ướp thảo mộc, gia vị. Hai kiểu hay gặp: **vermouth khô** (dry vermouth, màu trắng, ít ngọt) dùng trong Dry Martini, và **vermouth đỏ ngọt** (sweet vermouth, còn gọi là rosso) dùng trong Manhattan và Negroni. Martini là tên một nhãn vermouth, không phải cocktail Martini: Martini Rosso là vermouth đỏ ngọt, Martini Bianco là vermouth trắng ngọt, Martini Extra Dry là vermouth khô. Muốn pha Dry Martini bằng vermouth nhãn Martini thì chọn Martini Extra Dry. **Vì gốc là rượu vang, mở nắp rồi phải cất tủ lạnh** và nên dùng trong khoảng một tháng; để lâu ở nhiệt độ phòng, vermouth mất mùi và chua đi."
   - ma: campari-aperol
     ten: "Campari và Aperol: rượu khai vị đắng"
     ten_ngan: "Campari, Aperol"
@@ -27,12 +27,12 @@ cac_nguyen_lieu:
     ten: "Bitters: Angostura"
     ten_ngan: "bitters"
     khop: ["bitters"]
-    mo_ta: "Chiết xuất thảo mộc và gia vị rất đậm đặc, chỉ dùng **vài giọt** mỗi ly để thêm mùi và cân vị. **Angostura** là loại phổ biến, có mùi quế, đinh hương; cả ba công thức trên website đều dùng loại này. Angostura bitters có cồn, nhưng mỗi ly chỉ dùng vài giọt nên một chai nhỏ dùng được rất lâu. Bitters khó thay thế: không có thì vẫn pha được, nhưng ly rượu sẽ thiếu mùi gia vị đặc trưng."
+    mo_ta: "Chiết xuất thảo mộc và gia vị rất đậm đặc, chỉ dùng **vài giọt** mỗi ly để thêm mùi và cân vị. **Angostura** là loại phổ biến, có mùi quế, đinh hương. Old Fashioned và Manhattan trên website dùng Angostura; với Whiskey Sour, vài giọt Angostura chỉ để trang trí và không bắt buộc. Angostura bitters có cồn, nhưng mỗi ly chỉ dùng vài giọt nên một chai nhỏ dùng được rất lâu. Bitters khó thay thế: không có thì vẫn pha được, nhưng ly rượu sẽ thiếu mùi gia vị đặc trưng."
   - ma: ruou-mui-ca-phe
     ten: "Rượu mùi cà phê"
     ten_ngan: "rượu mùi cà phê"
     khop: ["rượu mùi cà phê", "coffee liqueur"]
-    mo_ta: "Rượu mùi vị cà phê, ngọt và đậm, tạo vị ngọt và hương cà phê cho White Russian và Espresso Martini; rượu nền của cả hai ly là vodka. Không có loại này, công thức Espresso Martini trên website có cách thay bằng syrup đường nâu và thêm cà phê; ly sẽ thiếu vị ngọt béo của rượu mùi."
+    mo_ta: "Loại rượu mùi này tạo vị ngọt và hương cà phê cho White Russian và Espresso Martini; rượu nền của cả hai ly là vodka. Không có loại này, công thức Espresso Martini trên website có cách thay bằng syrup đường nâu và thêm cà phê; ly sẽ thiếu vị ngọt béo của rượu mùi."
   - ma: ruou-mui-trai-cay
     ten: "Rượu mùi trái cây: đào, vải, chanh dây"
     ten_ngan: "rượu mùi trái cây"
@@ -52,23 +52,23 @@ cac_nguyen_lieu:
     ten: "Kem dừa ngọt (cream of coconut)"
     ten_ngan: "kem dừa"
     khop: ["kem dừa", "cream of coconut"]
-    mo_ta: "Kem dừa đã có đường, sánh và ngọt, dùng trong Piña Colada. **Kem dừa ngọt khác nước cốt dừa**: nước cốt dừa đóng hộp hay vắt tươi thường không thêm đường. Nếu dùng nước cốt dừa thay thì thêm syrup đường, nếm rồi chỉnh cho đủ ngọt, và lắc đều hộp trước khi đong vì phần béo hay nổi lên trên."
+    mo_ta: "Kem dừa đã có đường, sánh và ngọt, dùng trong Piña Colada. **Kem dừa ngọt khác nước cốt dừa**: nước cốt dừa đóng hộp hay vắt tươi thường không thêm đường. Nếu dùng nước cốt dừa thay thì nếm trước, rồi thêm syrup đường từng ít một (công thức gợi ý 10–15 ml), và lắc đều hộp trước khi đong vì phần béo hay nổi lên trên."
   - ma: nuoc-co-ga
     ten: "Nước có ga: soda, tonic, bia gừng"
     ten_ngan: "soda, tonic, bia gừng"
     khop: ["soda", "tonic", "bia gừng", "ginger beer"]
-    mo_ta: "Nước có ga dùng để kéo dài ly. **Soda không đường** chỉ có ga, không vị. **Tonic** có quinine nên hơi đắng, và mỗi hãng ngọt, đắng khác nhau, nên nếm trước khi rót. **Bia gừng** (ginger beer) dùng pha chế thường là nước ngọt có ga vị gừng cay, không phải bia; phần lớn loại bán sẵn không cồn hoặc có rất ít cồn, nhưng cũng có loại có cồn, nên đọc nhãn, nhất là khi pha bản không cồn. **Soda chanh, soda bưởi** trong công thức là nước ngọt có ga vị chanh, vị bưởi. Dùng chai lạnh, mới mở để ly còn ga. Không có bia gừng hay soda bưởi, công thức Moscow Mule và Paloma đều ghi cách pha thay: gừng tươi dầm hoặc nước bưởi vắt, thêm syrup đường rồi rót soda."
+    mo_ta: "Nước có ga dùng để kéo dài ly. **Soda không đường** chỉ có ga, không vị. **Tonic** có quinine nên hơi đắng, và mỗi hãng ngọt, đắng khác nhau, nên nếm trước khi rót. **Bia gừng** (ginger beer) dùng pha chế thường là nước ngọt có ga vị gừng cay, không phải bia; phần lớn loại bán sẵn không cồn hoặc có rất ít cồn, nhưng cũng có loại có cồn, nên đọc nhãn, nhất là khi pha bản không cồn. **Soda chanh, soda bưởi** trong công thức là nước ngọt có ga vị chanh, vị bưởi. Dùng chai lạnh, mới mở để ly còn ga. Không có bia gừng thì công thức Moscow Mule ghi cách dầm gừng tươi với syrup đường rồi rót soda. Không có soda bưởi thì công thức Paloma dùng nước bưởi vắt, syrup đường, soda không đường và tăng nước cốt chanh lên 15 ml."
 faq:
   - hoi: "Rượu mùi là gì?"
     dap: "Rượu mùi (liqueur) là rượu đã được thêm đường và hương liệu như vỏ cam, cà phê, trái cây hay thảo mộc. Rượu mùi ngọt hơn rượu mạnh, và trong cocktail thường chỉ dùng khoảng 15–30 ml mỗi ly để tạo vị ngọt và mùi riêng."
   - hoi: "Triple sec và Cointreau khác nhau thế nào?"
-    dap: "Triple sec là một dòng rượu mùi cam, thường trong suốt. Cointreau là một nhãn triple sec nổi tiếng. Trong công thức, hai loại dùng thay cho nhau với cùng lượng; nếm lại vì mỗi chai ngọt một khác."
+    dap: "Triple sec là một dòng rượu mùi cam, thường trong suốt. Cointreau là một nhãn triple sec nổi tiếng. Có thể thay Cointreau bằng một triple sec khác với cùng lượng, rồi nếm lại vì mỗi chai ngọt một khác."
   - hoi: "Bitters có phải là rượu không?"
     dap: "Angostura bitters, loại dùng trong các công thức trên website, có cồn. Đây là chiết xuất thảo mộc rất đậm đặc, chỉ dùng vài giọt mỗi ly để thêm mùi, nên lượng cồn thêm vào ly rất nhỏ. Cũng có loại bitters không cồn; xem nhãn nếu cần."
   - hoi: "Bia gừng có cồn không?"
     dap: "Phần lớn bia gừng (ginger beer) bán sẵn là nước ngọt có ga không cồn hoặc có nồng độ cồn rất thấp, dù tên có chữ bia. Cũng có loại có cồn, nên hãy đọc nhãn, nhất là khi pha bản không cồn."
   - hoi: "Kem dừa và nước cốt dừa có giống nhau không?"
-    dap: "Không. Kem dừa ngọt (cream of coconut) đã có đường và sánh. Nước cốt dừa thường không thêm đường, nên khi dùng thay trong Piña Colada cần thêm syrup đường, nếm rồi chỉnh."
+    dap: "Không. Kem dừa ngọt (cream of coconut) đã có đường và sánh. Nước cốt dừa thường không thêm đường, nên khi dùng thay trong Piña Colada, nếm trước rồi thêm syrup đường từng ít một; công thức gợi ý khoảng 10–15 ml."
 ---
 
 Công thức cocktail hay có vài cái tên lạ: triple sec, vermouth, bitters, orgeat. Phần lớn là **rượu mùi** hoặc **nguyên liệu phụ**. Có thứ chỉ cần vài giọt như bitters, có thứ chiếm phần lớn ly như tonic trong Gin Tonic, nhưng thứ nào cũng góp phần quyết định mùi vị. Bài này giải thích từng loại cho người mới, kèm danh sách công thức trên website dùng loại đó.
