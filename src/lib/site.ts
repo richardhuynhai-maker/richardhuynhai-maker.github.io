@@ -37,6 +37,12 @@ export const CONG_CU = [
     moTa: 'Chọn nhiều công thức và số ly, cộng dồn nguyên liệu thành danh sách đi chợ. Điều chỉnh phần mua dư, tính số chai theo cỡ bạn nhập và chia sẻ lựa chọn bằng đường dẫn.',
     ngay: new Date('2026-12-02'),
   },
+  {
+    duongDan: '/cong-cu/quy-doi-don-vi/',
+    ten: 'Quy đổi đơn vị pha chế: oz, ml, thìa',
+    moTa: 'Đổi oz, ml, cl, lít, thìa và cup theo quy ước pha chế hoặc định nghĩa chính xác. Dán cả công thức để đổi sang ml, kèm bảng tra nhanh oz Mỹ.',
+    ngay: new Date('2026-12-03'),
+  },
 ];
 
 export const KIEU = { lac: 'Lắc', khuay: 'Khuấy', dam: 'Dầm', rot: 'Rót thẳng', xay: 'Xay' } as const;

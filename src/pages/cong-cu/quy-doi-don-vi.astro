@@ -1,0 +1,293 @@
+---
+import Goc from '../../layouts/Goc.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import DuongDan from '../../components/DuongDan.astro';
+import HoiDap from '../../components/HoiDap.astro';
+import { CONG_CU, TEN, URL_GOC, toChuc } from '../../lib/site';
+import { DON_VI, bangTraNhanh, soDep } from '../../lib/quy-doi.js';
+
+const cc = CONG_CU.find((x) => x.duongDan === '/cong-cu/quy-doi-don-vi/')!;
+const bang = bangTraNhanh();
+const mau = [
+  '2 oz gin',
+  '3/4 oz fresh lime juice',
+  '1 1/2 oz rum',
+  '1 tsp sugar',
+  '1 tbsp honey',
+  '2 dashes Angostura bitters',
+  'Top with soda',
+].join('\n');
+const faq = [
+  {
+    hoi: '1 oz bằng bao nhiêu ml?',
+    dap: 'Nếu là đơn vị thể tích Mỹ (US fluid ounce), 1 oz = 29,5735295625 ml, hiển thị khoảng 29,6 ml. Chế độ Quy ước pha chế dùng 1 oz = 30 ml. Oz Anh có định nghĩa riêng: 28,4130625 ml.',
+  },
+  {
+    hoi: 'Vì sao công thức hay ghi 1 oz = 30 ml?',
+    dap: 'Đây là cách làm tròn thường gặp trong công thức để đong theo ml. Chế độ Quy ước pha chế khớp bảng trong bài [Dụng cụ pha chế](/kien-thuc/dung-cu-pha-che-co-ban/): 1 oz = 30 ml, thìa cà phê = 5 ml và thìa canh = 15 ml; cup được quy ước là 240 ml.',
+  },
+  {
+    hoi: 'Oz Mỹ khác oz Anh thế nào?',
+    dap: 'Oz Mỹ là 1/128 gallon Mỹ, bằng 29,5735295625 ml. Oz Anh (imperial fluid ounce) là 1/160 gallon Anh 4,54609 l, bằng 28,4130625 ml. Công cụ luôn dùng định nghĩa chính xác cho oz Anh, kể cả trong chế độ Quy ước pha chế.',
+  },
+  {
+    hoi: 'Có đổi dash và bar spoon sang ml được không?',
+    dap: 'Công cụ giữ nguyên dash và bar spoon vì đây không phải đơn vị chuẩn, mỗi nơi một khác; xem bài [Dụng cụ pha chế](/kien-thuc/dung-cu-pha-che-co-ban/).',
+  },
+];
+const duLieu = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: cc.ten,
+  description: cc.moTa,
+  url: URL_GOC + cc.duongDan,
+  applicationCategory: 'UtilitiesApplication',
+  operatingSystem: 'Mọi trình duyệt',
+  inLanguage: 'vi-VN',
+  isAccessibleForFree: true,
+  publisher: toChuc(),
+};
+---
+<Goc tieuDe={`${cc.ten} | ${TEN}`} moTa={cc.moTa} muc="/cong-cu/">
+  <JsonLd slot="head" data={duLieu} />
+  <header class="page-head">
+    <div class="wrap">
+      <DuongDan muc={[['Trang chủ', '/'], ['Công cụ', '/cong-cu/'], ['Quy đổi đơn vị', cc.duongDan]]} />
+      <p class="eyebrow">/ Công cụ miễn phí</p>
+      <h1 class="display">Quy đổi đơn vị pha chế: oz, ml, thìa</h1>
+      <p class="kicker">Đổi một lượng hoặc cả công thức · chọn quy ước pha chế hay định nghĩa chính xác</p>
+    </div>
+  </header>
+
+  <section class="section" style="padding-top:24px">
+    <div class="wrap">
+      <noscript><p class="note">Bật JavaScript để đổi lượng và công thức. Bảng tra nhanh, Cách dùng và câu hỏi thường gặp bên dưới vẫn đọc được.</p></noscript>
+      <form class="tool quy-doi" data-quy-doi hidden>
+        <section class="tool-box" aria-labelledby="qd-mot-luong">
+          <h2 class="tool-h" id="qd-mot-luong">Đổi một lượng</h2>
+          <div class="qd-fields">
+            <label class="f" for="qd-luong">
+              <span>Số lượng</span>
+              <input id="qd-luong" type="text" value="1" autocomplete="off" spellcheck="false" aria-describedby="qd-huong-dan-so qd-canh-bao" />
+            </label>
+            <label class="f" for="qd-don-vi">
+              <span>Đơn vị gốc</span>
+              <select id="qd-don-vi">
+                {DON_VI.map((dv) => <option value={dv.ma} selected={dv.ma === 'oz-us'}>{dv.ten}</option>)}
+              </select>
+            </label>
+            <label class="f" for="qd-che-do">
+              <span>Chế độ cho cả hai phần</span>
+              <select id="qd-che-do" aria-describedby="qd-quy-uoc qd-chinh-xac qd-oz-anh">
+                <option value="quy-uoc" selected>Quy ước pha chế</option>
+                <option value="chinh-xac">Chính xác</option>
+              </select>
+            </label>
+          </div>
+          <p class="note" id="qd-huong-dan-so">Nhập số không âm: 1,5 hoặc 1.5; 3/4; 1 1/2; ½, ¼, ¾ hoặc 1½. Dấu chấm nhóm nghìn: 1.000 = 1000; nhóm đầu không bắt đầu bằng 0, nên 0.750 = 0,75.</p>
+          <p class="note" id="qd-quy-uoc">Quy ước pha chế: 1 oz = 30 ml, thìa cà phê = 5 ml, thìa canh = 15 ml, cup = 240 ml. Đây là cách làm tròn thường gặp trong công thức, khớp bảng trong bài <a href="/kien-thuc/dung-cu-pha-che-co-ban/">Dụng cụ pha chế</a>.</p>
+          <p class="note" id="qd-chinh-xac" hidden>Chính xác: oz Mỹ = 29,5735295625 ml; thìa cà phê Mỹ = 1/6 oz Mỹ; thìa canh Mỹ = 1/2 oz Mỹ; cup Mỹ = 8 oz Mỹ.</p>
+          <p class="note" id="qd-oz-anh">Oz Anh luôn bằng 28,4130625 ml theo định nghĩa chính xác, không áp dụng quy ước 30 ml.</p>
+          <p class="qd-summary" data-tom-tat aria-live="polite" aria-atomic="true"></p>
+          <p class="calc-warn" id="qd-canh-bao" data-canh-bao hidden></p>
+          <dl class="qd-values" data-ket-qua hidden>
+            {DON_VI.map((dv) => <div><dt>{dv.ten}</dt><dd data-don-vi={dv.ma}></dd></div>)}
+          </dl>
+          <p class="note">Kết quả hiển thị làm tròn: ml tới một chữ số thập phân, các đơn vị khác tới hai chữ số; bỏ số 0 thừa. 1 cl = 10 ml; 1 l = 1000 ml.</p>
+        </section>
+
+        <section class="tool-box" aria-labelledby="qd-ca-cong-thuc">
+          <h2 class="tool-h" id="qd-ca-cong-thuc">Đổi cả công thức sang ml</h2>
+          <p class="note" id="qd-huong-dan-ct">Mỗi dòng bắt đầu bằng lượng và đơn vị: oz, ounce(s), fl oz, tsp, teaspoon(s), tbsp, tablespoon(s), cup(s), cl hoặc ml. Chấp nhận viết tắt có dấu chấm: oz., tsp., tbsp., fl. oz, fl.oz. Dấu chấm hoặc phẩy chỉ là dấu thập phân: 0.750 = 0,75; không dùng nhóm nghìn, dòng như 1.000,5 oz được giữ nguyên. Oz được hiểu là oz Mỹ; thìa và cup dùng định nghĩa Mỹ khi chọn Chính xác. Khoảng như 1-2 oz sẽ đổi cả hai đầu.</p>
+          <div class="qd-recipe">
+            <label class="f" for="qd-cong-thuc">
+              <span>Công thức tiếng Anh</span>
+              <textarea id="qd-cong-thuc" rows="9" spellcheck="false" aria-describedby="qd-huong-dan-ct">{mau}</textarea>
+            </label>
+            <div class="qd-recipe-result">
+              <h3 class="tool-h">Kết quả công thức</h3>
+              <p class="note" data-che-do-ct></p>
+              <ul class="qd-lines" data-dong></ul>
+              <p class="note" data-trong hidden>Dán công thức để bắt đầu.</p>
+            </div>
+          </div>
+          <p class="note">Dòng không nhận diện được giữ nguyên và có nhãn “giữ nguyên”. Công cụ không đổi dash hay bar spoon vì đây không phải đơn vị chuẩn, mỗi nơi một khác; xem bài <a href="/kien-thuc/dung-cu-pha-che-co-ban/">Dụng cụ pha chế</a>.</p>
+          <div class="calc-actions">
+            <button class="btn small" type="button" data-chep disabled>Sao chép kết quả</button>
+          </div>
+          <p class="sr-only" data-thong-bao aria-live="polite"></p>
+          <p class="note" data-chep-tay hidden>Trình duyệt chưa hỗ trợ sao chép tự động. Chọn văn bản trong ô bên dưới để sao chép thủ công.</p>
+          <label class="f qd-manual" data-chep-thu-cong hidden for="qd-van-ban">
+            <span>Văn bản kết quả để sao chép</span>
+            <textarea id="qd-van-ban" readonly rows="7" spellcheck="false"></textarea>
+          </label>
+        </section>
+      </form>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:12px">
+    <div class="prose-wrap prose">
+      <h2>Bảng tra nhanh oz → ml</h2>
+      <p>Hai cách đổi oz Mỹ, tính từ cùng hệ số với công cụ. Cột Chính xác hiển thị ml đã làm tròn tới một chữ số thập phân.</p>
+      <div class="table-wrap qd-table">
+        <table>
+          <caption class="sr-only">Quy đổi oz Mỹ sang ml theo quy ước pha chế và định nghĩa chính xác</caption>
+          <thead><tr><th scope="col">Oz Mỹ</th><th scope="col">Quy ước pha chế (ml)</th><th scope="col">Chính xác (oz Mỹ → ml)</th></tr></thead>
+          <tbody>
+            {bang.map((d) => <tr><th scope="row">{d.oz}</th><td>{soDep(d.quyUoc)}</td><td>{soDep(d.chinhXac)}</td></tr>)}
+          </tbody>
+        </table>
+      </div>
+      <h2>Cách dùng</h2>
+      <ol>
+        <li>Chọn Quy ước pha chế hoặc Chính xác. Chế độ này áp dụng cho cả hai phần; oz Anh luôn theo định nghĩa chính xác.</li>
+        <li>Nhập một lượng và chọn đơn vị gốc để xem các đơn vị tương đương, hoặc dán công thức tiếng Anh, mỗi dòng một nguyên liệu.</li>
+        <li>Kiểm tra các dòng “giữ nguyên”, rồi bấm Sao chép kết quả. Bản sao giữ phần chữ của từng dòng và không kèm nhãn đánh dấu.</li>
+      </ol>
+      <p class="note">Nội dung dành cho người từ 18 tuổi. Uống có trách nhiệm; đã uống rượu bia thì không lái xe. Bạn có thể chọn mocktail không cồn.</p>
+      <HoiDap ds={faq} />
+    </div>
+  </section>
+</Goc>
+
+<script>
+  import { DON_VI, docSo, doiLuong, doiCongThuc, soDep } from '../../lib/quy-doi.js';
+
+  const goc = document.querySelector<HTMLFormElement>('[data-quy-doi]');
+  if (goc) {
+    const oLuong = goc.querySelector<HTMLInputElement>('#qd-luong')!;
+    const donVi = goc.querySelector<HTMLSelectElement>('#qd-don-vi')!;
+    const cheDo = goc.querySelector<HTMLSelectElement>('#qd-che-do')!;
+    const congThuc = goc.querySelector<HTMLTextAreaElement>('#qd-cong-thuc')!;
+    const tomTat = goc.querySelector<HTMLElement>('[data-tom-tat]')!;
+    const thongBao = goc.querySelector<HTMLElement>('[data-thong-bao]')!;
+    const canhBao = goc.querySelector<HTMLElement>('[data-canh-bao]')!;
+    const ketQua = goc.querySelector<HTMLElement>('[data-ket-qua]')!;
+    const cacDong = goc.querySelector<HTMLElement>('[data-dong]')!;
+    const nutChep = goc.querySelector<HTMLButtonElement>('[data-chep]')!;
+    const chepTay = goc.querySelector<HTMLElement>('[data-chep-tay]')!;
+    const khoiChep = goc.querySelector<HTMLElement>('[data-chep-thu-cong]')!;
+    const vanBan = goc.querySelector<HTMLTextAreaElement>('#qd-van-ban')!;
+    const coClipboard = typeof navigator.clipboard?.writeText === 'function';
+    const chuChep = nutChep.textContent;
+    let henChep: ReturnType<typeof setTimeout>;
+    let lanChep = 0;
+    let dangChep = false;
+    let coCongThuc = false;
+
+    const datChu = (el: HTMLElement, chu: string) => {
+      if (el.textContent !== chu) el.textContent = chu;
+    };
+    const layCheDo = () => cheDo.value === 'chinh-xac' ? 'chinh-xac' : 'quy-uoc';
+    const tenCheDo = () => layCheDo() === 'quy-uoc' ? 'quy ước pha chế' : 'định nghĩa chính xác';
+    const hienChepTay = () => { chepTay.hidden = false; khoiChep.hidden = false; };
+    const capNhatNut = () => { nutChep.disabled = !coClipboard || !coCongThuc || dangChep; };
+    const traNhanChep = () => {
+      lanChep++;
+      clearTimeout(henChep);
+      dangChep = false;
+      nutChep.textContent = chuChep;
+      capNhatNut();
+    };
+
+    const tinhLuong = () => {
+      const n = docSo(oLuong.value);
+      const ds = DON_VI.map((dv) => ({ ma: dv.ma, so: doiLuong(n, donVi.value, dv.ma, layCheDo()) }));
+      const dung = Number.isFinite(n) && ds.every((dv) => Number.isFinite(dv.so));
+      if (dung) oLuong.removeAttribute('aria-invalid');
+      else oLuong.setAttribute('aria-invalid', 'true');
+      canhBao.hidden = dung;
+      canhBao.textContent = dung ? '' : Number.isFinite(n)
+        ? 'Lượng quá lớn để quy đổi. Giảm số lượng trong ô có viền đỏ.'
+        : 'Nhập số không âm hoặc phân số hợp lệ, ví dụ 1,5; 3/4; 1 1/2; ½. Không để trống hoặc dùng mẫu số 0.';
+      ketQua.hidden = !dung;
+      if (!dung) return false;
+      for (const dv of ds) {
+        ketQua.querySelector<HTMLElement>(`[data-don-vi="${dv.ma}"]`)!.textContent = soDep(dv.so, dv.ma);
+      }
+      return true;
+    };
+
+    const thongBaoLuong = () => {
+      if (!tinhLuong()) { datChu(tomTat, 'Chưa đổi lượng: cần sửa ô nhập.'); return; }
+      const ten = DON_VI.find((dv) => dv.ma === donVi.value)!.ten;
+      const theo = donVi.value === 'oz-uk' ? 'định nghĩa oz Anh' : tenCheDo();
+      datChu(tomTat, `${oLuong.value.trim()} ${ten} ≈ ${soDep(doiLuong(docSo(oLuong.value), donVi.value, 'ml', layCheDo()))} ml theo ${theo}.`);
+    };
+
+    const tinhCongThuc = () => {
+      const dong = doiCongThuc(congThuc.value, layCheDo());
+      vanBan.value = dong.map((d) => d.ketQua).join('\n');
+      const coChu = dong.filter((d) => d.goc.trim());
+      coCongThuc = coChu.length > 0;
+      cacDong.replaceChildren();
+      for (const d of coChu) {
+        const hang = document.createElement('li');
+        const chu = document.createElement('span');
+        chu.textContent = d.ketQua;
+        hang.append(chu);
+        if (!d.daDoi) {
+          const nhan = document.createElement('small');
+          nhan.className = 'qd-unchanged';
+          nhan.textContent = 'giữ nguyên';
+          hang.append(nhan);
+        }
+        cacDong.append(hang);
+      }
+      goc.querySelector<HTMLElement>('[data-trong]')!.hidden = coCongThuc;
+      goc.querySelector<HTMLElement>('[data-che-do-ct]')!.textContent = `Đổi sang ml theo ${tenCheDo()}.`;
+      capNhatNut();
+      const daDoi = coChu.filter((d) => d.daDoi).length;
+      return `${daDoi} dòng đã đổi, ${coChu.length - daDoi} dòng giữ nguyên theo ${tenCheDo()}.`;
+    };
+
+    const capNhatCheDo = () => {
+      traNhanChep();
+      goc.querySelector<HTMLElement>('#qd-quy-uoc')!.hidden = layCheDo() !== 'quy-uoc';
+      goc.querySelector<HTMLElement>('#qd-chinh-xac')!.hidden = layCheDo() !== 'chinh-xac';
+      const tomTatCongThuc = tinhCongThuc();
+      thongBaoLuong();
+      datChu(thongBao, coCongThuc ? tomTatCongThuc : '');
+    };
+
+    goc.addEventListener('submit', (e) => e.preventDefault());
+    oLuong.addEventListener('input', thongBaoLuong);
+    donVi.addEventListener('change', thongBaoLuong);
+    cheDo.addEventListener('change', capNhatCheDo);
+    congThuc.addEventListener('input', () => {
+      traNhanChep();
+      datChu(thongBao, tinhCongThuc());
+    });
+    nutChep.addEventListener('click', async () => {
+      if (!coCongThuc || dangChep) return;
+      const lan = ++lanChep;
+      clearTimeout(henChep);
+      dangChep = true;
+      capNhatNut();
+      // Xóa trước để lần sao chép sau vẫn được đọc, dù câu báo giống lần trước.
+      datChu(thongBao, '');
+      let nhan;
+      try {
+        await navigator.clipboard.writeText(vanBan.value);
+        nhan = 'Đã sao chép ✓';
+      } catch {
+        nhan = 'Không sao chép được';
+        // Bỏ qua phản hồi cũ nếu người dùng đã sửa công thức hoặc đổi chế độ.
+        if (lan === lanChep) {
+          hienChepTay();
+          chepTay.textContent = 'Không sao chép tự động được. Chọn văn bản trong ô bên dưới để sao chép thủ công.';
+        }
+      }
+      if (lan !== lanChep) return;
+      dangChep = false;
+      capNhatNut();
+      nutChep.textContent = nhan;
+      datChu(thongBao, nhan);
+      henChep = setTimeout(() => { nutChep.textContent = chuChep; }, 2200);
+    });
+    if (!coClipboard) hienChepTay();
+    capNhatCheDo();
+    goc.hidden = false;
+  }
+</script>
