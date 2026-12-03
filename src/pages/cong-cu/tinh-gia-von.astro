@@ -117,8 +117,9 @@ const duLieu = {
           </div>
         </div>
 
-        <div class="tool-box" aria-live="polite">
+        <div class="tool-box">
           <h2 class="tool-h">Kết quả</h2>
+          <p class="sr-only" data-thong-bao aria-live="polite"></p>
           <dl class="calc-out">
             <div><dt>Nguyên liệu / ly</dt><dd data-kq="nl">—</dd></div>
             <div class="big"><dt>Giá vốn / ly</dt><dd data-kq="tong">—</dd></div>
@@ -126,7 +127,7 @@ const duLieu = {
             <div><dt>Lãi gộp / ly</dt><dd data-kq="lai">—</dd></div>
             <div class="big"><dt>Giá bán gợi ý</dt><dd data-kq="goiy">—</dd></div>
           </dl>
-          <p class="calc-warn" data-canh-bao hidden></p>
+          <p class="calc-warn" data-canh-bao aria-live="polite" hidden></p>
           <dl class="calc-out calc-thang" data-thang hidden>
             <div><dt>Doanh thu / tháng</dt><dd data-kq="dt">—</dd></div>
             <div><dt>Giá vốn / tháng</dt><dd data-kq="gvt">—</dd></div>
@@ -191,6 +192,8 @@ const duLieu = {
     const chon = goc.querySelector('#chon-ct');
     const xemCt = goc.querySelector('[data-xem-ct]');
     const canhBao = goc.querySelector('[data-canh-bao]');
+    // Chỉ dòng tóm tắt ngắn này được đọc lại khi kết quả đổi, không đọc cả khung kết quả.
+    const thongBao = goc.querySelector('[data-thong-bao]');
     const khoiThang = goc.querySelector('[data-thang]');
     const o = (k) => goc.querySelector(`[data-o="${k}"]`);
     const kq = (k) => goc.querySelector(`[data-kq="${k}"]`);
@@ -354,6 +357,14 @@ const duLieu = {
       if (tong > 0 && ok(gb) && ok(muc) && (tong / gb) * 100 > muc) loi.push(`Tỷ lệ giá vốn đang cao hơn mục tiêu ${pt(muc)}.`);
       canhBao.textContent = loi.join(' ');
       canhBao.hidden = loi.length === 0;
+      // Không báo lúc trang vừa mở; chỉ báo khi người dùng đang thao tác trong công cụ.
+      if (goc.contains(document.activeElement)) {
+        thongBao.textContent = tong > 0
+          ? [`Giá vốn mỗi ly ${kq('tong').textContent}`, ok(gb) ? `tỷ lệ giá vốn ${kq('tyle').textContent}` : '', ok(muc) ? `giá bán gợi ý ${kq('goiy').textContent}` : '']
+              .filter(Boolean)
+              .join(', ') + '.'
+          : 'Chưa tính được giá vốn.';
+      }
 
       const coThang = tong > 0 && ok(gb) && ok(soLy);
       khoiThang.hidden = !coThang;
@@ -386,7 +397,11 @@ const duLieu = {
     goc.addEventListener('click', (e) => {
       const nutXoa = e.target.closest('[data-xoa]');
       if (nutXoa) {
-        nutXoa.closest('.calc-row').remove();
+        // Đưa con trỏ sang dòng kế bên (hoặc nút Thêm) để không mất vị trí khi dùng bàn phím.
+        const dong = nutXoa.closest('.calc-row');
+        const ke = dong.nextElementSibling || dong.previousElementSibling;
+        dong.remove();
+        (ke?.querySelector('input') || goc.querySelector('[data-them]')).focus();
         tinh();
       }
       if (e.target.closest('[data-them]')) themHang().querySelector('input').focus();
