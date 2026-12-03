@@ -8,7 +8,7 @@ import TheCongThuc from '../../components/TheCongThuc.astro';
 import { layCongThuc } from '../../lib/du-lieu';
 import { TRANG_KIEM_CHUNG, kiemChung } from '../../lib/kiem-chung';
 import { nhomRuouNen } from '../../lib/ruou-nen';
-import { TEN, TEN_LY, URL_GOC, fmt, ngayIso, ngayVn, toChuc, tron } from '../../lib/site';
+import { BAI_LY, TEN, TEN_LY, URL_GOC, fmt, ngayIso, ngayVn, toChuc, tron } from '../../lib/site';
 
 export async function getStaticPaths() {
   const ds = await layCongThuc();
@@ -25,8 +25,9 @@ const loai = d.khong_con ? 'Mocktail' : 'Công thức cocktail';
 const kc = kiemChung(d);
 // Trang "cocktail theo rượu nền" của ly này, nếu loại rượu nền đó đủ công thức để có trang riêng.
 const trangNen = nhomRuouNen(ds).find((x) => x.goc === d.ruou_nen);
-const thongSo: [string, string][] = [
-  ['Ly', TEN_LY[d.ly]],
+// Dòng Ly dẫn sang đúng mục của kiểu ly đó trong bài Các loại ly.
+const thongSo: [string, string, string?][] = [
+  ['Ly', TEN_LY[d.ly], `${BAI_LY}#ly-${d.ly}`],
   ['Cách pha', d.cach_pha],
   ['Thời gian', `${d.thoi_gian_phut} phút`],
   ['Độ khó', d.do_kho],
@@ -88,7 +89,7 @@ if (trichDan.length) duLieu.citation = trichDan;
       </header>
     )}
     <div class="wrap recipe-top">
-      <dl class="specs">{thongSo.map(([k, v]) => <div class="spec"><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+      <dl class="specs">{thongSo.map(([k, v, lk]) => <div class="spec"><dt>{k}</dt><dd>{lk ? <a href={lk}>{v}</a> : v}</dd></div>)}</dl>
       <div class="answer"><p class="label">Tóm tắt nhanh</p><p set:html={fmt(d.tom_tat)} /></div>
       <section class="verify" aria-labelledby="muc-kiem-chung">
         <div class="verify-head">

@@ -4,9 +4,10 @@ import Goc from '../../layouts/Goc.astro';
 import JsonLd from '../../components/JsonLd.astro';
 import DuongDan from '../../components/DuongDan.astro';
 import HoiDap from '../../components/HoiDap.astro';
+import Ly from '../../components/Ly.astro';
 import TheCongThuc from '../../components/TheCongThuc.astro';
 import { layCongThuc, layKienThuc } from '../../lib/du-lieu';
-import { TEN, URL_GOC, fmt, ngayIso, ngayVn, toChuc, tron } from '../../lib/site';
+import { TEN, TEN_LY, URL_GOC, fmt, ngayIso, ngayVn, toChuc, tron } from '../../lib/site';
 
 export async function getStaticPaths() {
   const ds = await layKienThuc();
@@ -17,7 +18,12 @@ const { b } = Astro.props;
 const d = b.data;
 const p = `/kien-thuc/${b.id}/`;
 const { Content } = await render(b);
-const goiY = (await layCongThuc()).slice(0, 3);
+const tatCa = await layCongThuc();
+const goiY = tatCa.slice(0, 3);
+// Bài Các loại ly: mỗi kiểu ly một mục, kèm các công thức trên website đang dùng ly đó.
+const cacLy = d.cac_ly ?? [];
+if (new Set(cacLy.map((x) => x.ly)).size !== cacLy.length) throw new Error(`${b.id}: cac_ly có kiểu ly bị lặp`);
+const theoLy = (ly: string) => tatCa.filter((r) => r.data.ly === ly);
 const duLieu = {
   '@context': 'https://schema.org',
   '@type': 'Article',
@@ -46,6 +52,32 @@ const duLieu = {
     </header>
     <div class="prose-wrap prose">
       <Content />
+      {cacLy.length > 0 && (
+        <section class="cac-ly" aria-labelledby="muc-cac-ly">
+          <h2 id="muc-cac-ly">Từng kiểu ly và công thức dùng ly đó</h2>
+          {cacLy.map((x) => {
+            const ds = theoLy(x.ly);
+            return (
+              <section class="ly-muc" aria-labelledby={`ly-${x.ly}`}>
+                <h3 id={`ly-${x.ly}`}><Ly ly={x.ly} />{TEN_LY[x.ly]}</h3>
+                <p set:html={fmt(x.mo_ta)} />
+                {ds.length > 0 ? (
+                  <>
+                    <p class="ly-nhan">Công thức trên website dùng ly này ({ds.length}):</p>
+                    <ul class="ly-ds">
+                      {ds.map((r) => (
+                        <li><a href={`/cong-thuc/${r.id}/`}>{r.data.ten}</a>{r.data.khong_con && <span class="ly-kc"> · không cồn</span>}</li>
+                      ))}
+                    </ul>
+                  </>
+                ) : (
+                  <p class="ly-nhan">Chưa có công thức nào trên website dùng ly này.</p>
+                )}
+              </section>
+            );
+          })}
+        </section>
+      )}
       <HoiDap ds={d.faq} />
     </div>
   </article>

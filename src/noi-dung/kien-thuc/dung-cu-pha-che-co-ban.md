@@ -39,7 +39,7 @@ Bạn không cần bỏ tiền mua cả bộ đồ nghề mới bắt đầu h�
 - **Ly rocks (ly thấp, đáy dày):** cho cocktail uống với đá, như [Negroni](/cong-thuc/negroni/) và [Whiskey Sour](/cong-thuc/whiskey-sour/).
 - **Ly coupe (ly chân cao, miệng rộng):** cho cocktail lắc xong uống không đá, như [Espresso Martini](/cong-thuc/espresso-martini-ca-phe-phin/).
 
-Nếu chỉ có một loại ly, hãy chọn ly rocks vì nó dùng được cho nhiều công thức nhất.
+Nếu chỉ mua một loại ly, hãy chọn theo món bạn hay pha: hay pha Gin Tonic, Mojito thì chọn highball; thích Negroni, Old Fashioned thì chọn rocks. Đủ 6 kiểu ly và công thức hợp với từng kiểu có trong bài [Các loại ly cocktail](/kien-thuc/cac-loai-ly-cocktail/).
 
 ## Có tiền rồi thì mua gì trước?
 
