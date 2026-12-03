@@ -94,12 +94,17 @@ function kiemTraDoanTimKiem(tep, cacTruong) {
   }
 }
 
-// Chỉ đọc hai trường viết trong ngoặc kép ở frontmatter; dạng YAML khác để kiem-tra-dist bắt.
-function layDoanTimKiem(vanBan) {
+// Đọc tieu_de_seo và mo_ta trong frontmatter. Hai trường này phải viết trên một dòng, trong ngoặc kép,
+// để bước này đo được ngay; dạng YAML khác (không nháy, nháy đơn, nhiều dòng) bị báo lỗi thay vì bỏ qua.
+function layDoanTimKiem(tep, vanBan) {
   const khoi = vanBan.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1] ?? '';
   const ketQua = {};
-  for (const khop of khoi.matchAll(/^(tieu_de_seo|mo_ta):[ \t]*"((?:[^"\\\r\n]|\\.)*)"[ \t]*$/gm)) {
-    try { ketQua[khop[1]] = JSON.parse(`"${khop[2]}"`); } catch { /* chuỗi thoát kiểu YAML lạ */ }
+  for (const [, truong, phanSau] of khoi.matchAll(/^(tieu_de_seo|mo_ta):(.*)$/gm)) {
+    const khop = phanSau.match(/^[ \t]*"((?:[^"\\\r\n]|\\.)*)"[ \t]*\r?$/);
+    let giaTri;
+    try { giaTri = khop && JSON.parse(`"${khop[1]}"`); } catch { giaTri = undefined; }
+    if (typeof giaTri === 'string') ketQua[truong] = giaTri;
+    else baoLoi(tep, `${truong} cần viết trên một dòng trong ngoặc kép, ví dụ ${truong}: "…"`);
   }
   return ketQua;
 }
@@ -237,7 +242,7 @@ function chay() {
     const noiDung = doc(tep);
     const duongDan = `${kienThuc.includes(tep) ? '/kien-thuc' : ''}/${path.basename(tep, '.md')}/`;
     kiemTraNoiDung(tep, noiDung, duongDan, cacTrang);
-    kiemTraDoanTimKiem(tep, layDoanTimKiem(noiDung));
+    kiemTraDoanTimKiem(tep, layDoanTimKiem(tep, noiDung));
     if ((noiDung.match(/\*\*/g) ?? []).length % 2) baoLoi(tep, 'số dấu ** phải chẵn');
   }
   baoKetQua(loi, `Đã kiểm tra ${congThuc.length + kienThuc.length + trang.length} file nội dung (${congThuc.length} công thức, ${kienThuc.length + trang.length} Markdown) và enum/nhãn/hình ly, nhóm cocktail: không có lỗi.`);

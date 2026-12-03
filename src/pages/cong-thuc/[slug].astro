@@ -63,7 +63,7 @@ if (anhDayDu) duLieu.image = [anhDayDu];
 const trichDan = d.nguon.map((x) => x.url ?? x.ten);
 if (trichDan.length) duLieu.citation = trichDan;
 ---
-<Goc tieuDe={d.tieu_de_seo ?? `Cách pha ${d.ten}: công thức chuẩn | ${TEN}`} moTa={d.mo_ta} loaiOg="article" muc="/cong-thuc/" anhOg={anhDayDu} phuDau={Boolean(d.anh)}>
+<Goc tieuDe={d.tieu_de_seo ?? `Cách pha ${d.ten} | ${TEN}`} moTa={d.mo_ta} loaiOg="article" muc="/cong-thuc/" anhOg={anhDayDu} phuDau={Boolean(d.anh)}>
   <JsonLd slot="head" data={duLieu} />
   <article>
     {d.anh ? (

@@ -13,10 +13,11 @@ Không build trên máy này được, vì Smart App Control của Windows chặ
 
 Muốn thêm công thức, chép một file trong `src/noi-dung/cong-thuc/`, đổi tên file (tên file chính là đường dẫn, ví dụ `daiquiri.json` thành `/cong-thuc/daiquiri/`) rồi sửa nội dung. Astro sẽ báo lỗi rõ ràng nếu thiếu trường nào.
 
-Tiêu đề và mô tả hiện trên Google có giới hạn độ dài, quá thì Google cắt và thêm "…":
-- `tieu_de_seo`: tối đa 60 ký tự, tính cả đuôi " | Saigon Shake & Stir" (22 ký tự), nên phần trước đuôi chỉ còn khoảng 38 ký tự. Đặt từ khóa chính lên đầu, ví dụ "Cách pha Negroni chuẩn tỉ lệ 1:1:1 | Saigon Shake & Stir".
+Tiêu đề và mô tả trang có ngưỡng độ dài của dự án, để Google ít cắt đoạn hiện trên kết quả tìm kiếm. Google đo theo độ rộng hiển thị và có thể tự viết lại đoạn trích, nên ngưỡng chỉ giảm nguy cơ bị cắt chứ không bảo đảm.
+- `tieu_de_seo`: từ 10 đến 60 ký tự, tính cả đuôi " | Saigon Shake & Stir" (22 ký tự), nên phần trước đuôi chỉ còn khoảng 38 ký tự. Đặt từ khóa chính lên đầu, ví dụ "Cách pha Negroni chuẩn tỉ lệ 1:1:1 | Saigon Shake & Stir".
 - `mo_ta`: từ 50 đến 160 ký tự. Mỗi trang cần một tiêu đề và một mô tả riêng, không trùng trang nào khác.
-- Bước kiểm tra trong CI báo lỗi khi vượt giới hạn, kể cả với tiêu đề do trang tự dựng (trang rượu nền, công cụ). Giới hạn khai báo ở `GIOI_HAN` trong `scripts/thu-vien-kiem-tra.mjs`.
+- Trong file Markdown, viết hai trường này trên một dòng, trong ngoặc kép: `mo_ta: "…"`.
+- CI báo lỗi khi vượt ngưỡng, kể cả với tiêu đề do trang tự dựng (trang rượu nền, công cụ). Ngưỡng khai báo một lần ở `src/gioi-han-seo.json`, dùng chung cho trang web và bước kiểm tra.
 
 Hai trường bắt buộc dùng danh sách cố định (khai báo trong `src/content.config.ts`):
 - `"ly"`: kiểu ly, một trong `highball`, `rocks`, `coupe`, `vang`, `martini`, `flute`. Trang công thức dẫn sang đúng mục trong bài Các loại ly cocktail.

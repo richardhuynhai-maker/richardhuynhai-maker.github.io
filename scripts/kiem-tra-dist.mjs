@@ -36,6 +36,8 @@ function chay() {
     if (!cacThe.some((the) => the.ten === 'html' && !the.trongMau)) { soBoQua++; continue; }
     cacTrang.set(tep, cacThe);
   }
+  // File HTML không có <html> (ví dụ file xác minh Search Console) được bỏ qua, nhưng trang 404 phải là trang đầy đủ.
+  if (!cacTrang.has('404.html')) baoLoi('404.html', 'thiếu trang 404 đầy đủ (có thẻ <html>)');
 
   function timTep(duongDan) {
     // URL dùng dấu / cả trên Windows; từ chối NUL và đường dẫn vượt thư mục gốc.
@@ -95,16 +97,20 @@ function chay() {
     if (theHtml.some((the) => the.thuocTinh.lang !== 'vi')) baoLoi(tep, '<html> phải có lang="vi"');
     const soH1 = theTrang.filter((the) => the.ten === 'h1').length;
     if (soH1 !== 1) baoLoi(tep, `cần đúng 1 thẻ <h1>, tìm thấy ${soH1}`);
-    const tieuDe = theTrang.filter((the) => the.ten === 'title');
+    // Chỉ title và meta description trong <head> là của trang; <title> trong SVG ở thân trang thì bỏ qua.
+    const cuoiHead = doc(tep).search(/<\/head\s*>/i);
+    if (cuoiHead < 0) baoLoi(tep, 'thiếu thẻ đóng </head>');
+    const theHead = theTrang.filter((the) => cuoiHead < 0 || the.viTri < cuoiHead);
+    const tieuDe = theHead.filter((the) => the.ten === 'title');
     if (!tieuDe.length || tieuDe.some((the) => !giaiMaEntity(the.noiDung).trim())) baoLoi(tep, '<title> thiếu hoặc rỗng');
-    const moTa = theTrang.filter((the) => the.ten === 'meta' && the.thuocTinh.name?.toLowerCase() === 'description');
+    const moTa = theHead.filter((the) => the.ten === 'meta' && the.thuocTinh.name?.toLowerCase() === 'description');
     if (!moTa.length || moTa.some((the) => !the.thuocTinh.content?.trim())) baoLoi(tep, '<meta name="description"> thiếu hoặc content rỗng');
-    // Đoạn hiện trên Google: không quá dài để bị cắt, và mỗi trang một tiêu đề, một mô tả riêng.
-    if (tieuDe.length !== 1 || moTa.length !== 1) baoLoi(tep, `cần đúng 1 <title> và 1 meta description, tìm thấy ${tieuDe.length} và ${moTa.length}`);
-    for (const [loai, cacThe, gioiHan, nhom] of [
+    // Đoạn hiện trên Google: trong ngưỡng độ dài GIOI_HAN, và mỗi trang một tiêu đề, một mô tả riêng.
+    if (tieuDe.length !== 1 || moTa.length !== 1) baoLoi(tep, `cần đúng 1 <title> và 1 meta description trong <head>, tìm thấy ${tieuDe.length} và ${moTa.length}`);
+    for (const [loai, cacChu, gioiHan, nhom] of [
       ['<title>', tieuDe.map((the) => giaiMaEntity(the.noiDung)), GIOI_HAN.tieuDe, theoTieuDe],
       ['meta description', moTa.map((the) => the.thuocTinh.content ?? ''), GIOI_HAN.moTa, theoMoTa],
-    ]) for (const chu of cacThe) {
+    ]) for (const chu of cacChu) {
       if (!chu.trim()) continue;
       const sai = saiDoDai(chu, gioiHan);
       if (sai) baoLoi(tep, `${loai} ${sai}: ${chu}`);

@@ -1,5 +1,5 @@
 // Các hàm dùng chung, chỉ dựa vào thư viện có sẵn của Node.
-import { readdirSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 
 export function lietKeTep(thuMuc) {
@@ -138,10 +138,12 @@ export function docSrcset(chuoi) {
 }
 
 /**
- * Khoảng độ dài của đoạn hiện trên kết quả tìm kiếm: quá khoảng 60 ký tự tiêu đề
- * hay 160 ký tự mô tả thì Google cắt và thêm dấu "…".
+ * Khoảng độ dài [tối thiểu, tối đa] của title và meta description: ngưỡng biên tập của dự án để Google ít cắt
+ * đoạn hiện trên kết quả tìm kiếm (Google đo theo độ rộng hiển thị và có thể tự viết lại đoạn trích).
+ * Khai báo một lần ở src/gioi-han-seo.json, src/lib/site.ts cũng đọc file này.
  */
-export const GIOI_HAN = { tieuDe: [10, 60], moTa: [50, 160] };
+const gioiHanSeo = JSON.parse(readFileSync(new URL('../src/gioi-han-seo.json', import.meta.url), 'utf8'));
+export const GIOI_HAN = { tieuDe: gioiHanSeo.tieu_de, moTa: gioiHanSeo.mo_ta };
 
 /** Độ dài tính theo ký tự Unicode (dạng NFC, gộp khoảng trắng), không theo đơn vị UTF-16. */
 export const doDai = (chuoi) => [...chuoi.normalize('NFC').replace(/\s+/g, ' ').trim()].length;

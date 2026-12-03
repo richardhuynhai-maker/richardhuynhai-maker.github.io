@@ -2,7 +2,7 @@
 thu_tu: 1
 tieu_de: "Cẩm nang quán bar cocktail Sài Gòn"
 tieu_de_seo: "Cẩm nang quán bar cocktail Sài Gòn | Saigon Shake & Stir"
-mo_ta: "Cẩm nang quán bar cocktail ở Sài Gòn: speakeasy, rooftop, quán giá mềm cho người mới, quán có cocktail không cồn. Quán nào cũng được kiểm tra trước khi đăng."
+mo_ta: "Cẩm nang quán bar cocktail Sài Gòn đang xây dựng: speakeasy, rooftop, quán giá mềm, quán có cocktail không cồn. Quán nào cũng được kiểm tra trước khi đăng."
 tom_tat: "Cẩm nang đang được xây dựng. Saigon Shake & Stir chỉ đăng một quán sau khi đã tự kiểm tra thông tin như địa chỉ, giờ mở cửa và mức giá, và **không nhận tiền để viết đánh giá tốt**."
 loai_schema: "CollectionPage"
 hien_lien_he: true
