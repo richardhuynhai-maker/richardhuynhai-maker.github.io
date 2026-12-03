@@ -99,9 +99,12 @@ function chay() {
   const site = doc(tepSite);
   const hinhLy = doc(tepLy);
   function layEnum(ten) {
-    const khop = new RegExp(`\\b${ten}\\s*[:=]\\s*z\\.enum\\(\\[([^\\]]+)\\]\\)`).exec(schema);
-    if (!khop) throw new Error(`không đọc được enum ${ten} trong src/content.config.ts`);
-    return new Set([...khop[1].matchAll(/['"]([^'"]+)['"]/g)].map((m) => m[1]));
+    // Chỉ nhận khai báo ở đầu dòng ("ten: z.enum([...])" hoặc "const ten = z.enum([...])"), không nhận dòng chú thích.
+    const cacKhop = [...schema.matchAll(new RegExp(`^[ \\t]*(?:const[ \\t]+)?${ten}[ \\t]*[:=][ \\t]*z\\.enum\\(\\[([^\\]]+)\\]\\)`, 'gm'))];
+    if (cacKhop.length !== 1) {
+      throw new Error(`cần đúng một khai báo enum ${ten} trong src/content.config.ts (thấy ${cacKhop.length})`);
+    }
+    return new Set([...cacKhop[0][1].matchAll(/['"]([^'"]+)['"]/g)].map((m) => m[1]));
   }
   function layNhan(ten) {
     const khop = new RegExp(`\\b${ten}\\s*=\\s*\\{([^}]+)\\}`).exec(site);
