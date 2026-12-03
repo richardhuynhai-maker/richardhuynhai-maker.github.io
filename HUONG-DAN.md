@@ -25,6 +25,12 @@ Bài `ruou-mui-va-nguyen-lieu-cocktail.md` giải thích nguyên liệu lạ (r�
 
 Công thức có nguyên liệu khớp sẽ tự hiện trong mục đó, và trang công thức có dòng "Chưa rõ nguyên liệu?" dẫn sang. Thêm công thức dùng nguyên liệu lạ mới thì thêm một mục hoặc thêm từ khóa; mục nào không khớp công thức nào thì build báo lỗi.
 
+Bài `thuat-ngu-pha-che-cocktail.md` giải thích thuật ngữ pha chế. Trường `cac_thuat_ngu` chia theo nhóm (`nhom` là tiêu đề nhóm, `cac_tu` là các từ). Mỗi từ có:
+- `ma`: mã từ, chỉ chữ thường không dấu, số và gạch ngang. Mã phải khác nhau và nên giữ cố định, vì link `#tu-<ma>` trỏ vào đây.
+- `tu`: tên từ hiện trên trang. `dinh_nghia`: đoạn giải thích.
+- `kieu` (không bắt buộc): một trong các cách pha của trường `"kieu"` trong công thức (`lac`, `khuay`, `dam`, `rot`, `xay`). Từ có `kieu` tự liệt kê mọi công thức pha theo cách đó, và dòng "Cách pha" trên trang công thức dẫn sang từ này. Mỗi cách pha phải có đúng một từ, thiếu thì build báo lỗi.
+- `vi_du` (không bắt buộc): danh sách tên file công thức (không có `.json`) để minh họa, ví dụ `[whiskey-sour]`. Tên sai thì build báo lỗi.
+
 Trong nội dung, `**chữ**` là chữ đậm và `[chữ](/duong-dan/)` là liên kết.
 
 Một số trường không bắt buộc trong file công thức:

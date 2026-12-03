@@ -41,6 +41,46 @@ const cacNL = (d.cac_nguyen_lieu ?? []).map((x) => {
   return { ...x, ds };
 });
 if (new Set(cacNL.map((x) => x.ma)).size !== cacNL.length) throw new Error(`${b.id}: cac_nguyen_lieu có ma bị lặp`);
+// Bài Thuật ngữ pha chế: mỗi nhóm một mục; từ có kieu liệt kê công thức pha theo cách đó, từ có vi_du dẫn tới công thức minh họa.
+const cacTN = (d.cac_thuat_ngu ?? []).map((n) => ({
+  ...n,
+  cac_tu: n.cac_tu.map((t) => {
+    const ds = t.kieu ? tatCa.filter((r) => r.data.kieu === t.kieu) : [];
+    if (t.kieu && ds.length === 0) throw new Error(`${b.id}: thuật ngữ ${t.ma} có kieu "${t.kieu}" nhưng không công thức nào pha theo cách này`);
+    const viDu = t.vi_du.map((s) => {
+      const r = tatCa.find((x) => x.id === s);
+      if (!r) throw new Error(`${b.id}: thuật ngữ ${t.ma} có vi_du "${s}" không phải công thức nào`);
+      return r;
+    });
+    return { ...t, ds, viDu };
+  }),
+}));
+const cacTu = cacTN.flatMap((n) => n.cac_tu);
+if (new Set(cacTu.map((t) => t.ma)).size !== cacTu.length) throw new Error(`${b.id}: cac_thuat_ngu có ma bị lặp`);
+if (cacTu.length > 0) {
+  // Mỗi cách pha đúng một thuật ngữ, để dòng "Cách pha" của mọi trang công thức đều có chỗ dẫn tới.
+  const kieuCo = cacTu.flatMap((t) => (t.kieu ? [t.kieu] : []));
+  if (new Set(kieuCo).size !== kieuCo.length) throw new Error(`${b.id}: cac_thuat_ngu có kieu bị lặp`);
+  for (const r of tatCa) {
+    if (!kieuCo.includes(r.data.kieu)) throw new Error(`${b.id}: chưa có thuật ngữ cho cách pha "${r.data.kieu}" (công thức ${r.id})`);
+  }
+}
+const boTu = cacTu.length > 0 && {
+  '@context': 'https://schema.org',
+  '@type': 'DefinedTermSet',
+  '@id': `${URL_GOC}${p}#thuat-ngu`,
+  name: d.tieu_de,
+  url: URL_GOC + p,
+  inLanguage: 'vi-VN',
+  hasDefinedTerm: cacTu.map((t) => ({
+    '@type': 'DefinedTerm',
+    '@id': `${URL_GOC}${p}#tu-${t.ma}`,
+    name: t.tu,
+    description: tron(t.dinh_nghia),
+    url: `${URL_GOC}${p}#tu-${t.ma}`,
+    inDefinedTermSet: { '@id': `${URL_GOC}${p}#thuat-ngu` },
+  })),
+};
 const duLieu = {
   '@context': 'https://schema.org',
   '@type': 'Article',
@@ -57,6 +97,7 @@ const duLieu = {
 ---
 <Goc tieuDe={d.tieu_de_seo ?? `${d.tieu_de} | ${TEN}`} moTa={d.mo_ta} loaiOg="article" muc="/kien-thuc/">
   <JsonLd slot="head" data={duLieu} />
+  {boTu && <JsonLd slot="head" data={boTu} />}
   <article>
     <header class="page-head">
       <div class="prose-wrap">
@@ -111,6 +152,28 @@ const duLieu = {
           ))}
         </section>
       )}
+      {cacTN.map((n, i) => (
+        <section class="tu-dien" aria-labelledby={`nhom-tn-${i + 1}`}>
+          <h2 id={`nhom-tn-${i + 1}`}>{n.nhom}</h2>
+          <dl>
+            {n.cac_tu.map((t) => (
+              <div class="tu-muc">
+                <dt id={`tu-${t.ma}`}>{t.tu}</dt>
+                <dd>
+                  <p set:html={fmt(t.dinh_nghia)} />
+                  {t.ds.length > 0 && <DsCongThuc ds={t.ds} nhan="Công thức trên website pha theo cách này" rong="" />}
+                  {t.viDu.length > 0 && (
+                    <p class="tn-vd">
+                      Ví dụ trên website:{' '}
+                      {t.viDu.map((r, j) => <>{j > 0 && ', '}<a href={`/cong-thuc/${r.id}/`}>{r.data.ten}</a></>)}.
+                    </p>
+                  )}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      ))}
       <HoiDap ds={d.faq} />
     </div>
   </article>

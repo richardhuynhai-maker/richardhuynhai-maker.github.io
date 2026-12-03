@@ -9,6 +9,7 @@ import { layCongThuc } from '../../lib/du-lieu';
 import { TRANG_KIEM_CHUNG, kiemChung } from '../../lib/kiem-chung';
 import { nhomRuouNen } from '../../lib/ruou-nen';
 import { BAI_NGUYEN_LIEU, dungNguyenLieu, layMucNguyenLieu } from '../../lib/nguyen-lieu';
+import { BAI_THUAT_NGU, layTuTheoKieu } from '../../lib/thuat-ngu';
 import { BAI_LY, BAI_NHOM, TEN, TEN_LY, TEN_NHOM, URL_GOC, fmt, ngayIso, ngayVn, toChuc, tron } from '../../lib/site';
 
 export async function getStaticPaths() {
@@ -28,10 +29,12 @@ const kc = kiemChung(d);
 const trangNen = nhomRuouNen(ds).find((x) => x.goc === d.ruou_nen);
 // Nguyên liệu lạ của ly này có mục giải thích trong bài Rượu mùi và nguyên liệu lạ.
 const nlLa = (await layMucNguyenLieu()).filter((m) => dungNguyenLieu(r, m.khop));
-// Dòng Ly dẫn sang đúng mục của kiểu ly đó trong bài Các loại ly.
+// Cách pha của ly này có mục giải thích trong bài Thuật ngữ pha chế (không có bài thì không dẫn).
+const maCachPha = (await layTuTheoKieu()).get(d.kieu);
+// Dòng Ly dẫn sang đúng mục của kiểu ly đó trong bài Các loại ly; dòng Cách pha dẫn sang thuật ngữ tương ứng.
 const thongSo: [string, string, string?][] = [
   ['Ly', TEN_LY[d.ly], `${BAI_LY}#ly-${d.ly}`],
-  ['Cách pha', d.cach_pha],
+  ['Cách pha', d.cach_pha, maCachPha && `${BAI_THUAT_NGU}#tu-${maCachPha}`],
   ['Thời gian', `${d.thoi_gian_phut} phút`],
   ['Độ khó', d.do_kho],
 ];

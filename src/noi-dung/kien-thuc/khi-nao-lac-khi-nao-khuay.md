@@ -76,6 +76,8 @@ Còn [Piña Colada](/cong-thuc/pina-colada/) thì không lắc cũng không khu�
 
 [Martini](/cong-thuc/dry-martini/) là cocktail toàn rượu, nên theo quy tắc thì phải khuấy. Lắc một ly Martini làm rượu lạnh hơn nhưng đục và loãng hơn. Đó là sở thích riêng của nhân vật, không phải cách pha chuẩn. Dù vậy, nếu bạn thích uống kiểu đó thì cũng không có gì sai.
 
+Gặp từ lạ khác như double strain, top hay straight up trong công thức? Xem bài [Thuật ngữ pha chế cocktail](/kien-thuc/thuat-ngu-pha-che-cocktail/).
+
 Cách pha cũng gắn với nhóm của ly cocktail: ly sour thường lắc, ly gần như toàn rượu thì khuấy, còn highball rót thẳng vào ly. Xem khung công thức của từng nhóm trong bài [4 nhóm cocktail cơ bản](/kien-thuc/cac-nhom-cocktail-co-ban/).
 
 <div class="callout"><p><strong>Thử ngay:</strong> pha một ly <a href="/cong-thuc/negroni/">Negroni</a> (khuấy) và một ly <a href="/cong-thuc/whiskey-sour/">Whiskey Sour</a> (lắc) để cảm nhận hai kết cấu khác nhau thế nào.</p></div>
