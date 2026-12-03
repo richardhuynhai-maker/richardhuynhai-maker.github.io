@@ -3,7 +3,7 @@ thu_tu: 5
 tieu_de: "4 nhóm cocktail cơ bản: hiểu khung công thức để tự pha và biến tấu"
 tieu_de_seo: "4 nhóm cocktail cơ bản và cách biến tấu | Saigon Shake & Stir"
 mo_ta: "Sour, highball, rượu khuấy và kiểu tráng miệng: khung công thức của từng nhóm cocktail, ví dụ trên website, và cách tự biến tấu từ một công thức đã biết."
-tom_tat: "**Sour gồm rượu nền, vị chua và vị ngọt cân nhau. Highball là rượu kéo dài bằng nhiều nước pha như soda, tonic hay nước ép. Rượu khuấy gần như toàn rượu, khuấy với đá.** Nhóm thứ tư là các ly kiểu tráng miệng có kem, dừa hoặc cà phê. Mỗi công thức trên website thuộc một trong 4 nhóm này. Biết ly mình thích thuộc nhóm nào, bạn có thể đổi một nguyên liệu cùng vai trò rồi nếm và chỉnh lại."
+tom_tat: "**Sour gồm rượu nền, vị chua và vị ngọt cân nhau. Highball là rượu kéo dài bằng nhiều nước pha như soda, tonic hay nước ép. Rượu khuấy gần như toàn rượu, khuấy với đá.** Nhóm thứ tư là các ly kiểu tráng miệng có kem, dừa hoặc cà phê. Mỗi công thức trên website thuộc một trong 4 nhóm này; mocktail được xếp theo vị chua ngọt nên nằm ở nhóm sour. Biết ly mình thích thuộc nhóm nào, bạn có thể đổi một nguyên liệu cùng vai trò rồi nếm và chỉnh lại."
 thoi_gian_doc: 6
 ngay_dang: 2026-12-03
 ngay_cap_nhat: 2026-12-03
@@ -47,7 +47,7 @@ Bạn không cần học thuộc từng công thức. Mỗi nhóm dưới đây 
   </tbody>
 </table></div>
 
-Có ly nằm giữa hai nhóm. [French 75](/cong-thuc/french-75/) là một ly sour rót thêm vang nổ; [Blue Lagoon](/cong-thuc/blue-lagoon/) là highball có thêm chút chanh và rượu mùi. [Aperol Spritz](/cong-thuc/aperol-spritz/) và [Mimosa](/cong-thuc/mimosa/) được xếp vào highball vì cùng cách pha thẳng trong ly với nhiều thức uống pha, dù vang nổ trong hai ly này cũng là rượu. Website xếp mỗi ly vào nhóm gần nhất với cách ly đó được cân vị, và ghi tên nhóm ở đầu mục Biến tấu trong từng công thức.
+Có ly nằm giữa hai nhóm. [French 75](/cong-thuc/french-75/) là một ly sour rót thêm vang nổ; [Blue Lagoon](/cong-thuc/blue-lagoon/) là highball có thêm chút chanh và rượu mùi. [Aperol Spritz](/cong-thuc/aperol-spritz/) và [Mimosa](/cong-thuc/mimosa/) được xếp vào highball vì đều pha thẳng trong ly: Mimosa pha vang nổ với nước cam theo tỉ lệ 1:1, còn Aperol Spritz pha Aperol với prosecco và soda. Website xếp mỗi ly vào nhóm gần nhất với cách ly đó được cân vị, và ghi tên nhóm ở đầu mục Biến tấu trong từng công thức.
 
 ## Tự biến tấu từ khung có sẵn
 
@@ -56,8 +56,8 @@ Khi đã biết khung, biến tấu là đổi một nguyên liệu bằng một
 - **Đổi rượu nền.** [Moscow Mule](/cong-thuc/moscow-mule/) đổi vodka sang tequila, bourbon hay gin là ra các biến tấu Mule ghi ngay trong công thức đó. Mỗi loại rượu có độ ngọt và mùi khác nhau, nên luôn nếm lại.
 - **Đổi vị chua hoặc vị ngọt.** Chanh xanh đổi sang chanh vàng hoặc tắc; syrup đường đổi sang syrup mật ong hay syrup gừng trong bài [Cách làm syrup đường](/kien-thuc/cach-lam-syrup-duong/). Mỗi loại syrup ngọt một khác: syrup đặc 2:1 chỉ dùng khoảng 2/3 lượng syrup 1:1, các loại khác thì bắt đầu với lượng cũ hoặc ít hơn, nếm rồi mới thêm.
 - **Đổi nước pha.** Với highball, giữ nguyên rượu và đổi nước pha: tonic, soda, bia gừng hay nước ép mỗi loại cho một ly khác hẳn. Nước pha đã có đường thì thường không cần thêm syrup.
-- **Chuyển sang nhóm khác.** Bớt rượu, thêm nước pha là ly chuyển sang highball: biến tấu Americano trong công thức [Negroni](/cong-thuc/negroni/) bỏ gin và thêm soda, nên nhẹ hơn nhiều.
+- **Chuyển sang nhóm khác.** Biến tấu Americano trong công thức [Negroni](/cong-thuc/negroni/) bỏ gin và thêm soda cho đầy ly highball, nên từ một ly rượu khuấy thành một ly highball nhẹ hơn nhiều.
 
-Với ly sour, nếm phần nền trước khi rót soda hay vang nổ: nhúng ống hút vào bình lắc để nếm. Chua quá thì thêm khoảng 5 ml syrup, ngọt quá thì thêm khoảng 5 ml chanh, rồi lắc lại vài giây. Khi biến tấu, **giữ lượng rượu bằng công thức gốc**; muốn ly nhẹ hơn thì giảm rượu và thêm nước pha, đừng làm ngược lại.
+Với ly sour, nếm và chỉnh phần nền trước khi thêm soda hay vang nổ: nhúng ống hút vào để nếm. Chua quá thì thêm khoảng 5 ml syrup, ngọt quá thì thêm khoảng 5 ml chanh. Món dùng bình lắc thì lắc lại vài giây; món pha thẳng trong ly như Mojito thì khuấy nhẹ ngay trong ly. Khi biến tấu, **giữ lượng rượu bằng công thức gốc**; muốn ly nhẹ hơn thì giảm rượu và thêm nước pha, đừng làm ngược lại.
 
 Muốn biết khi nào nên lắc với đá, khi nào nên khuấy và khi nào pha thẳng trong ly, xem bài [Khi nào lắc, khi nào khuấy?](/kien-thuc/khi-nao-lac-khi-nao-khuay/). Chọn ly cho từng món có trong bài [Các loại ly cocktail](/kien-thuc/cac-loai-ly-cocktail/).
