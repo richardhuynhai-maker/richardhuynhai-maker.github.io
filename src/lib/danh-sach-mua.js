@@ -11,7 +11,7 @@
  * @param {string} ten
  */
 export function tenGoc(ten) {
-  return ten.split(/[,(]/)[0].trim().replace(/\s+/g, ' ').replace(/\s+để lạnh$/iu, '');
+  return ten.normalize('NFC').split(/[,(]/)[0].trim().replace(/\s+/g, ' ').replace(/\s+để lạnh$/iu, '');
 }
 
 /** Khóa gộp tên, không suy đoán các tên đồng nghĩa. @param {string} ten */
@@ -118,12 +118,16 @@ export function congDon(ds, chon, du = 10) {
 
 /**
  * Làm tròn LÊN khi hiển thị để không mua thiếu: ml tới bội số 5 (từ 100 ml) hoặc 0,5; g và đơn vị đếm tới số nguyên.
- * Triệt sai số số thực trước (100 × 1,1 = 110,00000000000001 phải ra 110, không ra 115).
+ * Chỉ coi là tròn khi lệch trong phạm vi sai số số thực (100 × 1,1 = 110,00000000000001 phải ra 110, không ra 115);
+ * còn lại luôn làm tròn lên, kể cả số rất lớn.
  * @param {number} n @param {string} dv
  */
 export function lamTronLuong(n, dv) {
   const buoc = dv === 'ml' ? (n >= 100 ? 5 : 0.5) : 1;
-  return Number((Math.ceil(Number((n / buoc).toPrecision(12))) * buoc).toFixed(2));
+  const q = n / buoc;
+  const gan = Math.round(q);
+  const k = Math.abs(q - gan) <= 8 * Number.EPSILON * Math.max(1, Math.abs(q)) ? gan : Math.ceil(q);
+  return Number((k * buoc).toFixed(2));
 }
 
 /** @param {number} n */

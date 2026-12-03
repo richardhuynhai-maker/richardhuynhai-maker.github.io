@@ -97,6 +97,7 @@ const duLieu = {
           <h2 class="tool-h">Danh sách đi chợ</h2>
           <p class="mua-total" data-tong aria-live="polite">Chọn công thức để bắt đầu.</p>
           <p class="calc-warn" id="mua-canh-bao" data-canh-bao aria-live="polite" hidden></p>
+          <p class="sr-only" data-thong-bao aria-live="polite"></p>
           <div data-ket-qua hidden>
             <p class="note" data-du-ap-dung></p>
             <ul class="mua-list mua-ket-qua" data-nguyen-lieu></ul>
@@ -154,7 +155,7 @@ const duLieu = {
         <li>Với nguyên liệu tính bằng ml, nhập cỡ chai/hộp nếu muốn biết cần mua bao nhiêu chai. Công cụ không tự chọn cỡ chai.</li>
         <li>Xem thêm mục Theo công thức, chuẩn bị đá riêng, rồi sao chép danh sách hoặc chia sẻ đường dẫn.</li>
       </ol>
-      <p>Tên gốc là phần trước dấu phẩy hoặc dấu mở ngoặc đầu tiên; khác cách gọi hoặc khác đơn vị thì để riêng. Danh sách theo thứ tự ml giảm dần, rồi g, đơn vị đếm và cuối cùng là các lượng chưa có số.</p>
+      <p>Tên gốc là phần trước dấu phẩy hoặc dấu mở ngoặc đầu tiên; khác cách gọi hoặc khác đơn vị thì để riêng. Riêng cụm “để lạnh” ở cuối tên được bỏ khi gộp, vì đó là cách bảo quản chứ không phải nguyên liệu khác. Danh sách theo thứ tự ml giảm dần, rồi g, đơn vị đếm và cuối cùng là các lượng chưa có số.</p>
       <p class="note">Nội dung dành cho người từ 18 tuổi. Uống có trách nhiệm; đã uống rượu bia thì không lái xe. Bạn có thể chọn mocktail không cồn.</p>
       <HoiDap ds={faq} />
     </div>
@@ -175,6 +176,8 @@ const duLieu = {
     const mauNl = document.getElementById('mua-mau-nl');
     const tong = goc.querySelector('[data-tong]');
     const canhBao = goc.querySelector('[data-canh-bao]');
+    // Báo ngắn khi người dùng đổi cỡ chai, vì số chai không nằm trong vùng thông báo.
+    const thongBao = goc.querySelector('[data-thong-bao]');
     const khoiKetQua = goc.querySelector('[data-ket-qua]');
     const hangNl = goc.querySelector('[data-nguyen-lieu]');
     const khoiTheoCt = goc.querySelector('[data-theo-cong-thuc]');
@@ -217,7 +220,7 @@ const duLieu = {
           input.setAttribute('aria-label', `Cỡ chai/hộp (ml) cho ${d.ten}`);
           loi.id = `mua-loi-chai-${i}`;
           input.setAttribute('aria-describedby', loi.id);
-          const capNhatChai = () => {
+          const capNhatChai = (boiNguoiDung) => {
             coChai.set(d.id, input.value);
             const n = demChai(d);
             const sai = input.value.trim() !== '' && n === null;
@@ -226,10 +229,13 @@ const duLieu = {
             if (sai) loiChai.add(d.id);
             else loiChai.delete(d.id);
             h.querySelector('[data-so-chai]').textContent = n === null ? '' : ` · ${soDep(n)} chai/hộp`;
+            if (boiNguoiDung) {
+              thongBao.textContent = sai ? `${d.ten}: cỡ chai/hộp chưa hợp lệ.` : n === null ? '' : `${d.ten}: cần ${soDep(n)} chai/hộp.`;
+            }
             capNhatNutChep();
           };
-          input.addEventListener('input', capNhatChai);
-          capNhatChai();
+          input.addEventListener('input', () => capNhatChai(true));
+          capNhatChai(false);
         }
         hangNl.append(h);
       }
@@ -278,7 +284,7 @@ const duLieu = {
       }
       ketQua = congDon(DS, luaChon, du);
       tong.textContent = ketQua.soLy
-        ? `Tổng số ly: ${soDep(ketQua.soLy)} · ${ketQua.dong.length + ketQua.theoCongThuc.length} nguyên liệu`
+        ? `Tổng số ly: ${soDep(ketQua.soLy)} · ${ketQua.dong.length + ketQua.theoCongThuc.length} nguyên liệu · mua dư ${soNhap(du).replace('.', ',')}%`
         : 'Chọn công thức để bắt đầu.';
       khoiKetQua.hidden = !ketQua.soLy;
       goc.querySelector('[data-du-ap-dung]').textContent = `Đã gồm ${soNhap(du).replace('.', ',')}% mua dư cho mọi lượng tính được.`;
