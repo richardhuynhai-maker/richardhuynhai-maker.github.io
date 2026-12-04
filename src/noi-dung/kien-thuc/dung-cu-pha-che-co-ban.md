@@ -44,7 +44,7 @@ Nếu chỉ mua một loại ly, hãy chọn theo món bạn hay pha: hay pha Gi
 ## Có tiền rồi thì mua gì trước?
 
 1. **Cốc đong (jigger):** rẻ nhất nhưng quan trọng nhất. Pha đúng định lượng là cách nhanh nhất để ly cocktail ngon và lần nào cũng giống nhau.
-2. **Bình lắc:** lắc mạnh hơn và làm lạnh nhanh hơn hũ thủy tinh.
+2. **Bình lắc:** lắc mạnh hơn và làm lạnh nhanh hơn hũ thủy tinh. Chưa có bình lắc thì bắt đầu với [các cocktail không cần bình lắc](/cong-thuc/khong-can-binh-lac/).
 3. **Dụng cụ lọc đá và rây lọc mịn:** giúp ly cocktail sạch, không lợn cợn.
 4. **Thìa khuấy dài và chày dầm:** mua sau cùng, vì đồ thay thế trong nhà dùng khá ổn.
 

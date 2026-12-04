@@ -5,10 +5,12 @@ import DuongDan from '../../components/DuongDan.astro';
 import TheCongThuc from '../../components/TheCongThuc.astro';
 import { layCongThuc } from '../../lib/du-lieu';
 import { nhomRuouNen } from '../../lib/ruou-nen';
+import { TRANG_KHONG_BINH_LAC, khongCanBinhLac } from '../../lib/khong-binh-lac';
 import { KIEU, TEN, URL_GOC } from '../../lib/site';
 
 const ds = await layCongThuc();
 const trangNen = nhomRuouNen(ds);
+const soKhongBinhLac = khongCanBinhLac(ds).length;
 const duLieu = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
@@ -39,6 +41,12 @@ const cachPha = (Object.entries(KIEU) as [string, string][]).filter(([k]) => ds.
           {trangNen.map((x) => <li><a class="pill" href={x.duongDan}>{x.tieuDe.charAt(0).toUpperCase() + x.tieuDe.slice(1)} <span>({x.ds.length})</span></a></li>)}
         </ul>
       </nav>
+      {soKhongBinhLac > 0 && (
+        <nav class="hub-nav hub-nav-dau" aria-label="Công thức theo dụng cụ">
+          <p class="lbl">Theo dụng cụ</p>
+          <ul><li><a class="pill" href={TRANG_KHONG_BINH_LAC}>Không cần bình lắc <span>({soKhongBinhLac})</span></a></li></ul>
+        </nav>
+      )}
     </div>
   </header>
   <section class="section" style="padding-top:28px">

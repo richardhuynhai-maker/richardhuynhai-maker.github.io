@@ -4,6 +4,7 @@ import { layCongThuc, layKienThuc, layTrang } from '../lib/du-lieu';
 import { CH, CONG_CU, TEN, URL_GOC, tron } from '../lib/site';
 import { kiemChung } from '../lib/kiem-chung';
 import { nhomRuouNen } from '../lib/ruou-nen';
+import { TRANG_KHONG_BINH_LAC, khongCanBinhLac } from '../lib/khong-binh-lac';
 
 export const GET: APIRoute = async () => {
   const congThuc = await layCongThuc();
@@ -28,6 +29,10 @@ export const GET: APIRoute = async () => {
     ...nhomRuouNen(congThuc).map(
       (n) => `- [${n.ds.length} công thức ${n.tieuDe}](${URL_GOC}${n.duongDan}): ${n.ds.map((r) => r.data.ten).join(', ')}.`,
     ),
+    '',
+    '## Công thức theo dụng cụ',
+    '',
+    `- [${khongCanBinhLac(congThuc).length} cocktail không cần bình lắc](${URL_GOC}${TRANG_KHONG_BINH_LAC}): pha thẳng trong ly uống (rót thẳng hoặc dầm), gồm ${khongCanBinhLac(congThuc).map((r) => r.data.ten).join(', ')}.`,
     '',
     '## Kiến thức',
     '',
