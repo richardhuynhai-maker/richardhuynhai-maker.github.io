@@ -1,0 +1,332 @@
+---
+// Công cụ "Pha được gì với chai đang có": người dùng đánh dấu chai rượu có trong nhà, trang xếp công thức thành
+// pha được ngay / pha được với cách thay / chỉ thiếu một chai / không cần rượu. Dữ liệu lấy từ trường chai,
+// chai_tuy_chon, chai_thay của công thức (đối chiếu với nguyên liệu và Mẹo bằng scripts/kiem-tra-nguon.mjs)
+// và tên chai trong src/chai-ruou.json.
+import Goc from '../../layouts/Goc.astro';
+import JsonLd from '../../components/JsonLd.astro';
+import DuongDan from '../../components/DuongDan.astro';
+import HoiDap from '../../components/HoiDap.astro';
+import { layCongThuc } from '../../lib/du-lieu';
+import { CONG_CU, TEN, URL_GOC, toChuc } from '../../lib/site';
+import { BAI_NGUYEN_LIEU } from '../../lib/nguyen-lieu';
+import { KHONG_CAN_CHAI } from '../../lib/tu-ruou.js';
+import dsChai from '../../chai-ruou.json';
+
+const cc = CONG_CU.find((x) => x.duongDan === '/cong-cu/tu-ruou/')!;
+const congThuc = (await layCongThuc()).sort((a, b) => a.data.ten.localeCompare(b.data.ten, 'vi'));
+const ds = congThuc.map((r) => ({
+  s: r.id,
+  t: r.data.ten,
+  chai: r.data.chai,
+  tuy: r.data.chai_tuy_chon,
+  thay: r.data.chai_thay as Record<string, string[]>,
+}));
+const tenChai: Record<string, string> = Object.fromEntries(dsChai.chai.map((c) => [c.ma, c.ten]));
+// Chỉ hiện chai có trong ít nhất một công thức (kể cả làm chai thay), theo nhóm và thứ tự của src/chai-ruou.json.
+const soMon = new Map<string, number>();
+for (const ct of ds) for (const ma of [...ct.chai, ...ct.tuy]) soMon.set(ma, (soMon.get(ma) ?? 0) + 1);
+const dungLamThay = new Set(ds.flatMap((ct) => Object.values(ct.thay).flat()));
+const cacNhom = dsChai.nhom
+  .map((n) => ({ ...n, chai: dsChai.chai.filter((c) => c.nhom === n.ma && (soMon.has(c.ma) || dungLamThay.has(c.ma))) }))
+  .filter((n) => n.chai.length > 0);
+const thuTuChai = cacNhom.flatMap((n) => n.chai.map((c) => c.ma));
+const soKhongCon = ds.filter((ct) => !ct.chai.length).length;
+const tenDs = (cacMa: string[]) => cacMa.map((ma) => tenChai[ma]).join(', ');
+const moTaThay = (thay: Record<string, string[]>) => Object.entries(thay).map(([ma, cac]) => {
+  const chai = cac.filter((x) => x !== KHONG_CAN_CHAI).map((x) => tenChai[x]);
+  const phan = [...(chai.length ? [`thay bằng ${chai.join(' hoặc ')}`] : []), ...(cac.includes(KHONG_CAN_CHAI) ? ['có cách pha không cần chai này'] : [])];
+  return `${tenChai[ma]}: ${phan.join('; ')}`;
+}).join('. ');
+
+const faq = [
+  {
+    hoi: 'Công cụ có tính nước ép, siro và nước có ga không?',
+    dap: 'Không. Công cụ chỉ xét chai rượu, kể cả rượu mùi, vermouth, vang nổ và bitters. Chanh, nước ép, siro, soda, tonic, bia gừng và đá xem trong danh sách nguyên liệu của từng công thức.',
+  },
+  {
+    hoi: '“Không bắt buộc” nghĩa là gì?',
+    dap: 'Đó là chai mà chính công thức ghi “không bắt buộc” hoặc “tùy chọn”, như rượu mùi vải trong Lychee Martini. Không có chai đó vẫn pha được theo công thức; công cụ không tính các chai này khi xét món nào pha được.',
+  },
+  {
+    hoi: '“Pha được với cách thay” khác “Pha được ngay” thế nào?',
+    dap: '“Pha được ngay” là bạn có đủ mọi chai công thức ghi. “Pha được với cách thay” là bạn thiếu đúng một chai, nhưng phần Mẹo hoặc Hỏi đáp của chính công thức có cách thay, như dùng rum vàng thay rum đen hay syrup thay rượu mùi cà phê. Ly pha theo cách thay sẽ khác bản gốc một chút; mở công thức để xem cách làm.',
+  },
+  {
+    hoi: 'Vì sao rum tách thành rum trắng, rum vàng và rum đen?',
+    dap: 'Vì công thức ghi loại rum cụ thể và màu, vị của ly phụ thuộc vào loại rum. Dark ’n’ Stormy dùng rum đen để lớp trên sẫm màu rõ nhất; dùng rum vàng vẫn được nhưng lớp màu nhạt hơn. Mojito và Daiquiri dùng rum trắng. Cách thay công thức cho phép nằm ở mục Pha được với cách thay.',
+  },
+  {
+    hoi: 'Lựa chọn của tôi được lưu ở đâu?',
+    dap: 'Phép tính chạy ngay trên trình duyệt của bạn. Lựa chọn được lưu trong bộ nhớ trình duyệt trên máy bạn, và trong đường dẫn trên thanh địa chỉ (dạng ?co=…) để chia sẻ hoặc lưu dấu trang. Khi mở hay chia sẻ đường dẫn đó, danh sách chai nằm trong địa chỉ trang, nên được gửi tới máy chủ như mọi địa chỉ web khác. Bấm **Bỏ chọn hết** để xóa lựa chọn đã lưu trên máy.',
+  },
+];
+
+const duLieu = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: cc.ten,
+  description: cc.moTa,
+  url: URL_GOC + cc.duongDan,
+  applicationCategory: 'UtilitiesApplication',
+  operatingSystem: 'Mọi trình duyệt',
+  inLanguage: 'vi-VN',
+  isAccessibleForFree: true,
+  publisher: toChuc(),
+};
+---
+<Goc
+  tieuDe={`Pha được gì với chai rượu đang có? | ${TEN}`}
+  moTa={cc.moTa}
+  muc="/cong-cu/"
+>
+  <JsonLd slot="head" data={duLieu} />
+  <header class="page-head">
+    <div class="wrap">
+      <DuongDan muc={[['Trang chủ', '/'], ['Công cụ', '/cong-cu/'], ['Tủ rượu', cc.duongDan]]} />
+      <p class="eyebrow">/ Công cụ miễn phí</p>
+      <h1 class="display">Pha được gì với chai đang có?</h1>
+      <p class="kicker">Đánh dấu chai rượu trong nhà, xem ngay món pha được · chạy ngay trên máy bạn</p>
+    </div>
+  </header>
+
+  <section class="section" style="padding-top:24px">
+    <div class="wrap">
+      <noscript><p class="note">Công cụ cần bật JavaScript. Bạn vẫn có thể dò bảng Chai cần cho từng công thức bên dưới.</p></noscript>
+      <form class="tool tu-ruou" data-tu-ruou hidden>
+        <div class="tool-box">
+          <h2 class="tool-h">Tủ rượu nhà bạn</h2>
+          <p class="note">Chọn mọi chai đang có. Chỉ tính chai rượu; nước ép, siro, nước có ga và đá xem trong từng công thức.</p>
+          {cacNhom.map((n) => (
+            <fieldset class="tr-nhom">
+              <legend>{n.ten}</legend>
+              <div class="tr-chai">
+                {n.chai.map((c) => (
+                  <label class="tr-o">
+                    <input type="checkbox" value={c.ma} data-chai />
+                    <span>{c.ten}{soMon.has(c.ma) && <small> · {soMon.get(c.ma)} món</small>}</span>
+                  </label>
+                ))}
+              </div>
+            </fieldset>
+          ))}
+          <div class="calc-actions">
+            <button type="button" class="btn ghost small" data-bo-chon disabled>Bỏ chọn hết</button>
+          </div>
+          <p class="note">Lựa chọn được lưu trong trình duyệt trên máy bạn và trong đường dẫn để chia sẻ.</p>
+          <p class="calc-warn" data-loi-url hidden>Trình duyệt chưa cập nhật được đường dẫn. Công cụ vẫn chạy bình thường.</p>
+        </div>
+
+        <div class="tool-box">
+          <h2 class="tool-h">Món pha được</h2>
+          <p class="mua-total" data-tong>Chọn chai đang có để bắt đầu.</p>
+          <p class="sr-only" data-thong-bao aria-live="polite"></p>
+          <section data-khoi-duoc hidden>
+            <h3 class="tool-h tr-h">Pha được ngay</h3>
+            <ul class="mua-list" data-duoc></ul>
+          </section>
+          <section data-khoi-thay hidden>
+            <h3 class="tool-h tr-h">Pha được với cách thay</h3>
+            <p class="note">Thiếu một chai, nhưng Mẹo hoặc Hỏi đáp của chính công thức có cách thay. Ly sẽ khác bản gốc một chút; mở công thức để xem cách làm.</p>
+            <ul class="mua-list" data-thay></ul>
+          </section>
+          <section data-khoi-thieu hidden>
+            <h3 class="tool-h tr-h">Chỉ thiếu một chai</h3>
+            <p class="note">Theo công thức gốc: món cần từ hai chai trở lên, bạn đã có các chai còn lại.</p>
+            <ul class="mua-list" data-thieu></ul>
+          </section>
+          <section>
+            <h3 class="tool-h tr-h">Không cần rượu</h3>
+            <p class="note">{soKhongCon} mocktail pha được mà không cần chai nào.</p>
+            <ul class="tr-ds" data-khong-con></ul>
+          </section>
+        </div>
+      </form>
+      <script type="application/json" id="tu-ruou-du-lieu" set:html={JSON.stringify({ ds, tenChai, thuTuChai }).replace(/</g, '\\u003c')}></script>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:12px">
+    <div class="prose-wrap prose">
+      <h2>Cách dùng</h2>
+      <ol>
+        <li>Đánh dấu các chai đang có trong nhà. Rượu mùi cam gồm triple sec, Cointreau và orange curaçao; vang nổ gồm prosecco, cava và champagne.</li>
+        <li>Xem mục <strong>Pha được ngay</strong>, bấm tên món để mở công thức và kiểm tra các nguyên liệu còn lại như chanh, siro, nước có ga.</li>
+        <li>Mục <strong>Pha được với cách thay</strong> gồm các món thiếu một chai nhưng chính công thức có cách thay. Mục <strong>Chỉ thiếu một chai</strong> gom các món còn thiếu đúng một chai theo công thức gốc, nhóm nhiều món nhất đứng đầu.</li>
+      </ol>
+      <p>Chưa rõ một chai là gì, như vermouth hay bitters, xem bài <a href={BAI_NGUYEN_LIEU}>Rượu mùi và nguyên liệu lạ trong cocktail</a>.</p>
+
+      <h2>Chai cần cho từng công thức</h2>
+      <p>Bảng dưới liệt kê chai rượu của {ds.length} công thức trên website, gồm {soKhongCon} mocktail không cần chai nào.</p>
+      <div class="table-wrap stack">
+        <table>
+          <thead><tr><th scope="col">Công thức</th><th scope="col">Chai bắt buộc</th><th scope="col">Không bắt buộc</th><th scope="col">Cách thay trong công thức</th></tr></thead>
+          <tbody>
+            {ds.map((ct) => (
+              <tr>
+                <th scope="row"><a href={`/cong-thuc/${ct.s}/`}>{ct.t}</a></th>
+                <td data-label="Chai bắt buộc">{ct.chai.length ? tenDs(ct.chai) : 'Không cần rượu'}</td>
+                <td data-label="Không bắt buộc">{ct.tuy.length ? tenDs(ct.tuy) : '—'}</td>
+                <td data-label="Cách thay">{Object.keys(ct.thay).length ? moTaThay(ct.thay) : '—'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Nội dung dành cho người từ 18 tuổi. Uống có trách nhiệm; đã uống rượu bia thì không lái xe. Bạn có thể chọn mocktail không cồn.</p>
+      <HoiDap ds={faq} />
+    </div>
+  </section>
+</Goc>
+
+<script>
+  import { KHONG_CAN_CHAI, docThamSo, ghiThamSo, phanLoai } from '../../lib/tu-ruou.js';
+  import type { CongThucChai } from '../../lib/tu-ruou.js';
+
+  const goc = document.querySelector<HTMLFormElement>('[data-tu-ruou]');
+  const nguon = document.getElementById('tu-ruou-du-lieu');
+  if (goc && nguon) {
+    const { ds, tenChai, thuTuChai } = JSON.parse(nguon.textContent ?? '{}') as {
+      ds: CongThucChai[];
+      tenChai: Record<string, string>;
+      thuTuChai: string[];
+    };
+    const KHOA = 'ssst-tu-ruou';
+    const chon = <T extends HTMLElement>(sel: string) => goc.querySelector<T>(sel)!;
+    const oChai = [...goc.querySelectorAll<HTMLInputElement>('[data-chai]')];
+    const nutBo = chon<HTMLButtonElement>('[data-bo-chon]');
+    const tong = chon<HTMLElement>('[data-tong]');
+    const thongBao = chon<HTMLElement>('[data-thong-bao]');
+    const loiUrl = chon<HTMLElement>('[data-loi-url]');
+    const khoiDuoc = chon<HTMLElement>('[data-khoi-duoc]');
+    const khoiThay = chon<HTMLElement>('[data-khoi-thay]');
+    const khoiThieu = chon<HTMLElement>('[data-khoi-thieu]');
+    const dsDuoc = chon<HTMLElement>('[data-duoc]');
+    const dsThay = chon<HTMLElement>('[data-thay]');
+    const dsThieu = chon<HTMLElement>('[data-thieu]');
+    const dsKhongCon = chon<HTMLElement>('[data-khong-con]');
+    const tenDs = (cacMa: string[], noi = ', ') => cacMa.map((ma) => tenChai[ma]).join(noi);
+    // Chỉ đổi chữ khi nội dung khác, để trình đọc màn hình không đọc lặp cùng một câu.
+    const datChu = (el: HTMLElement, chu: string) => {
+      if (el.textContent !== chu) el.textContent = chu;
+    };
+    const linkCt = (ct: CongThucChai) => {
+      const a = document.createElement('a');
+      a.href = `/cong-thuc/${ct.s}/`;
+      a.textContent = ct.t;
+      return a;
+    };
+    const mucMon = (ct: CongThucChai, chiTiet: string) => {
+      const li = document.createElement('li');
+      li.className = 'mua-nl';
+      const ten = document.createElement('h4');
+      ten.className = 'mua-ten';
+      ten.append(linkCt(ct));
+      const p = document.createElement('p');
+      p.className = 'note';
+      p.textContent = chiTiet;
+      li.append(ten, p);
+      return li;
+    };
+    // Chỉ thông báo cho trình đọc màn hình sau khi người dùng chọn/bỏ chọn.
+    let daThaoTac = false;
+    // Tủ rỗng vẫn ghi "co=" vào đường dẫn khi người dùng đã thao tác hoặc mở từ đường dẫn có co=, để người mở không bị nạp tủ cũ.
+    let giuRong = false;
+
+    const ve = () => {
+      const coMang = oChai.filter((o) => o.checked).map((o) => o.value);
+      const co = new Set(coMang);
+      const kq = phanLoai(ds, co, thuTuChai);
+      nutBo.disabled = coMang.length === 0;
+
+      dsDuoc.replaceChildren(...kq.duoc.map((ct) => {
+        const tuy = ct.tuy.filter((ma) => !co.has(ma));
+        const coTuy = ct.tuy.filter((ma) => co.has(ma));
+        return mucMon(ct, [`Dùng: ${tenDs([...ct.chai, ...coTuy])}`, tuy.length ? `Không bắt buộc: ${tenDs(tuy)}` : '']
+          .filter(Boolean).join(' · '));
+      }));
+      dsThay.replaceChildren(...kq.thay.map((x) => {
+        const chai = x.bang.filter((b) => b !== KHONG_CAN_CHAI);
+        const cach = [
+          ...(chai.length ? [`dùng ${tenDs(chai, ' hoặc ')} thay ${tenChai[x.ma]}`] : []),
+          ...(x.bang.includes(KHONG_CAN_CHAI) ? [`công thức có cách pha không cần ${tenChai[x.ma]}`] : []),
+        ];
+        return mucMon(x.ct, `Thiếu ${tenChai[x.ma]}: ${cach.join(', hoặc ')}.`);
+      }));
+      dsThieu.replaceChildren(...kq.thieuMot.map((nhom) => {
+        const li = document.createElement('li');
+        li.className = 'mua-nl';
+        const ten = document.createElement('h4');
+        ten.className = 'mua-ten';
+        ten.textContent = `Thiếu ${tenChai[nhom.ma]}`;
+        const cacMon = document.createElement('ul');
+        cacMon.className = 'tr-ds';
+        cacMon.append(...nhom.ds.map((ct) => {
+          const muc = document.createElement('li');
+          muc.append(linkCt(ct));
+          return muc;
+        }));
+        li.append(ten, cacMon);
+        return li;
+      }));
+      khoiDuoc.hidden = kq.duoc.length === 0;
+      khoiThay.hidden = kq.thay.length === 0;
+      const soThieu = kq.thieuMot.reduce((n, x) => n + x.ds.length, 0);
+      khoiThieu.hidden = soThieu === 0;
+
+      const chu = coMang.length === 0
+        ? 'Chọn chai đang có để bắt đầu.'
+        : `Đã chọn ${coMang.length} chai · pha được ngay ${kq.duoc.length} món · với cách thay ${kq.thay.length} món · thiếu một chai ${soThieu} món`;
+      datChu(tong, chu);
+      if (daThaoTac) datChu(thongBao, chu);
+
+      try {
+        if (coMang.length) localStorage.setItem(KHOA, coMang.join(','));
+        else localStorage.removeItem(KHOA);
+      } catch { /* Trình duyệt chặn bộ nhớ: vẫn dùng được, chỉ không nhớ lựa chọn. */ }
+      const url = location.pathname + ghiThamSo(coMang, location.search, giuRong) + location.hash;
+      try {
+        if (url !== location.pathname + location.search + location.hash) history.replaceState(history.state, '', url);
+        loiUrl.hidden = true;
+      } catch {
+        loiUrl.hidden = false;
+      }
+    };
+
+    dsKhongCon.replaceChildren(...ds.filter((ct) => !ct.chai.length).map((ct) => {
+      const li = document.createElement('li');
+      li.append(linkCt(ct));
+      return li;
+    }));
+
+    goc.addEventListener('submit', (e) => e.preventDefault());
+    const thaoTac = () => {
+      daThaoTac = true;
+      giuRong = true;
+      ve();
+    };
+    for (const o of oChai) o.addEventListener('change', thaoTac);
+    nutBo.addEventListener('click', () => {
+      for (const o of oChai) o.checked = false;
+      thaoTac();
+      oChai[0]?.focus();
+    });
+
+    // Đường dẫn có ?co= thì theo đường dẫn (kể cả "co=" rỗng); không có thì dùng lựa chọn đã nhớ trên máy.
+    const cacMa = oChai.map((o) => o.value);
+    let banDau = docThamSo(location.search, cacMa);
+    if (banDau === null) {
+      try {
+        banDau = docThamSo(`?co=${encodeURIComponent(localStorage.getItem(KHOA) ?? '')}`, cacMa);
+      } catch {
+        banDau = [];
+      }
+    } else {
+      giuRong = true;
+    }
+    const daChon = new Set(banDau ?? []);
+    for (const o of oChai) o.checked = daChon.has(o.value);
+    ve();
+    goc.hidden = false;
+  }
+</script>

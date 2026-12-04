@@ -14,6 +14,7 @@
   "do_kho": "Dễ",
   "thoi_gian_phut": 4,
   "ruou_nen": "Gin",
+  "chai": ["gin"],
   "nguyen_lieu": [
     {"luong": "52,5 ml", "ten": "dry gin"},
     {"luong": "22,5 ml", "ten": "nước cốt chanh vàng vắt tươi"},

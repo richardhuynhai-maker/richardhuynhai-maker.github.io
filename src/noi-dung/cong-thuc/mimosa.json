@@ -15,6 +15,7 @@
   "do_kho": "Dễ",
   "thoi_gian_phut": 2,
   "ruou_nen": "Vang nổ",
+  "chai": ["vang_no"],
   "nguyen_lieu": [
     {"luong": "75 ml", "ten": "nước cam vắt tươi, đã lọc tép, để lạnh"},
     {"luong": "75 ml", "ten": "vang nổ để lạnh (prosecco, cava hoặc champagne)"},

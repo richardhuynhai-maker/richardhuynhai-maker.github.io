@@ -15,6 +15,7 @@
   "do_kho": "Dễ",
   "thoi_gian_phut": 2,
   "ruou_nen": "Gin",
+  "chai": ["gin"],
   "nguyen_lieu": [
     {"luong": "50 ml", "ten": "gin (kiểu London Dry là dễ dùng nhất)"},
     {"luong": "100–150 ml", "ten": "nước tonic để lạnh"},

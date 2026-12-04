@@ -784,6 +784,28 @@ a.card:hover .card-img { transform: scale(1.035); }
   .mua-settings .f { max-width: 140px; }
 }
 
+/* Pha được gì với chai đang có (/cong-cu/tu-ruou/) */
+.tu-ruou, .tu-ruou .tool-box { min-width: 0; }
+.tr-nhom { margin: 18px 0 0; padding: 0; border: 0; min-width: 0; }
+.tr-nhom legend { margin-bottom: 8px; padding: 0; font-weight: 600; color: var(--muted); font-size: .9rem; letter-spacing: .02em; }
+.tr-chai { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+.tr-o { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); cursor: pointer; overflow-wrap: anywhere; }
+.tr-o:hover { border-color: var(--muted); }
+.tr-o input { flex: 0 0 auto; width: 20px; height: 20px; margin: 0; accent-color: var(--accent); }
+.tr-o small { color: var(--muted); }
+.tr-o:has(input:checked) { border-color: var(--accent); background: rgba(205, 164, 104, .1); }
+.tr-o input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.tu-ruou .btn.small { min-height: 44px; }
+.tu-ruou button:disabled { opacity: .45; cursor: default; }
+.tr-h { margin-top: 22px; font-size: 1.12rem; }
+.tu-ruou .mua-ten a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.tr-ds { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 0; padding: 0; list-style: none; }
+.tr-ds li { margin: 0; }
+.tr-ds a { display: inline-block; padding: 8px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--bg); text-decoration: none; }
+.tr-ds a:hover { border-color: var(--brass); }
+@media (min-width: 600px) { .tr-chai { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 960px) { .tr-chai { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
 /* Quy đổi đơn vị pha chế (/cong-cu/quy-doi-don-vi/) */
 .quy-doi, .quy-doi .tool-box, .qd-recipe-result { min-width: 0; }
 .qd-fields { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; margin: 18px 0 14px; }

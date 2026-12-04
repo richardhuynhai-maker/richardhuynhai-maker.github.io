@@ -15,6 +15,8 @@
   "do_kho": "Dễ",
   "thoi_gian_phut": 2,
   "ruou_nen": "Rum",
+  "chai": ["rum_trang"],
+  "chai_thay": {"rum_trang": ["rum_vang", "rum_den"]},
   "nguyen_lieu": [
     {"luong": "50 ml", "ten": "rum trắng"},
     {"luong": "10 ml", "ten": "nước cốt chanh xanh vắt tươi"},
@@ -32,7 +34,7 @@
   "meo": [
     "**Đừng bỏ chanh.** Không có chanh, đây chỉ là Rum Coke. Chút chua của chanh cân bằng vị ngọt của cola.",
     "**Cola phải lạnh và mới mở.** Cola mất ga thì ly rượu sẽ ngọt lừ và nặng nề.",
-    "**Rum trắng cho vị nhẹ; rum vàng hoặc rum đậm cho vị caramel, mùi gỗ rõ hơn.** Cả hai đều ngon, tùy khẩu vị.",
+    "**Rum trắng cho vị nhẹ; rum vàng hoặc rum đen cho vị caramel, mùi gỗ rõ hơn.** Cả hai đều ngon, tùy khẩu vị.",
     "Cách rót giống [Gin Tonic](/cong-thuc/gin-tonic/): nhiều đá, rót nhẹ tay, khuấy ít để giữ ga."
   ],
   "bien_tau": [
@@ -52,5 +54,5 @@
   ],
   "tu_khoa": ["cách pha cuba libre", "rum coca", "cuba libre", "cocktail rum cola"],
   "ngay_dang": "2026-12-02",
-  "ngay_cap_nhat": "2026-12-02"
+  "ngay_cap_nhat": "2026-12-04"
 }

@@ -15,6 +15,7 @@
   "do_kho": "Dễ",
   "thoi_gian_phut": 3,
   "ruou_nen": "Gin",
+  "chai": ["gin", "campari", "vermouth_do"],
   "nguyen_lieu": [
     {"luong": "30 ml", "ten": "gin"},
     {"luong": "30 ml", "ten": "Campari"},

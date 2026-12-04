@@ -15,6 +15,7 @@
   "do_kho": "Dễ",
   "thoi_gian_phut": 2,
   "ruou_nen": "Vodka",
+  "chai": ["vodka"],
   "nguyen_lieu": [
     {"luong": "45 ml", "ten": "vodka"},
     {"luong": "10–15 ml", "ten": "nước cốt chanh xanh vắt tươi"},

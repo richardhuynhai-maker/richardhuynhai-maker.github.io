@@ -15,6 +15,7 @@
   "do_kho": "Dễ",
   "thoi_gian_phut": 3,
   "ruou_nen": "Tequila",
+  "chai": ["tequila"],
   "nguyen_lieu": [
     {"luong": "50 ml", "ten": "tequila trắng (blanco), loại 100% agave"},
     {"luong": "5 ml", "ten": "nước cốt chanh xanh vắt tươi"},

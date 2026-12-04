@@ -15,6 +15,8 @@
   "do_kho": "Dễ",
   "thoi_gian_phut": 5,
   "ruou_nen": "Tequila",
+  "chai": ["tequila", "triple_sec"],
+  "chai_thay": {"triple_sec": ["khong_can_chai"]},
   "nguyen_lieu": [
     {"luong": "50 ml", "ten": "tequila, nên chọn loại ghi \"100% agave\" trên nhãn"},
     {"luong": "20 ml", "ten": "triple sec hoặc Cointreau (rượu mùi cam)"},

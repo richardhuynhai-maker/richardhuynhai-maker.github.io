@@ -16,6 +16,7 @@
   "do_kho": "Dễ",
   "thoi_gian_phut": 5,
   "ruou_nen": "Rum",
+  "chai": ["rum_trang"],
   "nguyen_lieu": [
     {"luong": "50 ml", "ten": "rum trắng"},
     {"luong": "50 ml", "ten": "nước ép dứa (thơm) tươi"},
