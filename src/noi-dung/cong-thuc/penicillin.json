@@ -14,7 +14,8 @@
   "do_kho": "Trung bình",
   "thoi_gian_phut": 6,
   "ruou_nen": "Whiskey",
-  "chai": ["scotch"],
+  "chai": ["scotch", "scotch_islay"],
+  "chai_thay": {"scotch": ["whiskey"], "scotch_islay": ["khong_can_chai"]},
   "trang_tri": ["gia_vi"],
   "nguyen_lieu": [
     {"luong": "2–3 lát", "ten": "gừng tươi cỡ đồng xu"},

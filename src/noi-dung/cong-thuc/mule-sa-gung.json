@@ -15,6 +15,7 @@
   "thoi_gian_phut": 4,
   "ruou_nen": "Vodka",
   "chai": ["vodka"],
+  "chai_thay": {"vodka": ["gin", "rum_vang"]},
   "trang_tri": ["lat_cam_chanh"],
   "nguyen_lieu": [
     {"luong": "45 ml", "ten": "vodka"},

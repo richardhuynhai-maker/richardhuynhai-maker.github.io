@@ -16,6 +16,7 @@
   "thoi_gian_phut": 5,
   "ruou_nen": "Brandy",
   "chai": ["brandy", "triple_sec"],
+  "chai_thay": {"triple_sec": ["blue_curacao"]},
   "trang_tri": ["vien_ly", "vo_cam_chanh"],
   "nguyen_lieu": [
     {"luong": "50 ml", "ten": "cognac hoặc brandy"},
@@ -50,7 +51,7 @@
   ],
   "faq": [
     {"hoi": "Cognac và brandy khác nhau thế nào?", "dap": "Brandy là rượu chưng cất từ rượu vang hoặc nước trái cây lên men. Cognac là brandy làm từ nho ở vùng Cognac của Pháp, theo quy định riêng. Mọi cognac đều là brandy, nhưng không phải brandy nào cũng là cognac."},
-    {"hoi": "Không có Cointreau thì sao?", "dap": "Dùng triple sec hoặc rượu mùi cam khác với cùng lượng. Nếu triple sec ngọt hơn, tăng chút nước cốt chanh."},
+    {"hoi": "Không có Cointreau thì sao?", "dap": "Dùng triple sec hoặc rượu mùi cam khác với cùng lượng. Nếu triple sec ngọt hơn, tăng chút nước cốt chanh. Blue curaçao cũng là rượu mùi cam, nhưng ly sẽ chuyển màu xanh lục."},
     {"hoi": "Sidecar có mạnh không?", "dap": "Khá mạnh. Một ly có 50 ml cognac và 20 ml rượu mùi cam. Hãy nhâm nhi chậm."}
   ],
   "tu_khoa": ["cách pha sidecar", "công thức sidecar", "cocktail cognac", "cocktail brandy"],

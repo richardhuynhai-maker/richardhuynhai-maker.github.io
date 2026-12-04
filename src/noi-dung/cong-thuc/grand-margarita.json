@@ -14,7 +14,8 @@
   "do_kho": "Dễ",
   "thoi_gian_phut": 5,
   "ruou_nen": "Tequila",
-  "chai": ["tequila", "triple_sec"],
+  "chai": ["tequila", "grand_marnier"],
+  "chai_thay": {"grand_marnier": ["triple_sec"]},
   "trang_tri": ["vien_ly", "lat_cam_chanh"],
   "nguyen_lieu": [
     {"luong": "45 ml", "ten": "tequila, chọn loại ghi \"100% agave\" trên nhãn"},

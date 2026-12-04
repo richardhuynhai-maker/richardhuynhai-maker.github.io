@@ -16,6 +16,7 @@
   "ruou_nen": "Cachaça",
   "chai": ["cachaca","vermouth_do","cynar"],
   "chai_tuy_chon": ["bitters"],
+  "chai_thay": {"cynar": ["khong_can_chai"]},
   "trang_tri": ["vo_cam_chanh"],
   "nguyen_lieu": [
     {"luong":"60 ml","ten":"cachaça"},

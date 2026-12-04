@@ -15,6 +15,7 @@
   "thoi_gian_phut": 5,
   "ruou_nen": "Rum",
   "chai": ["rum_vang", "bitters", "vang_no"],
+  "chai_thay": {"rum_vang": ["rum_trang"]},
   "trang_tri": ["bac_ha"],
   "nguyen_lieu": [
     {"luong": "6–8 lá", "ten": "bạc hà (húng lủi)"},

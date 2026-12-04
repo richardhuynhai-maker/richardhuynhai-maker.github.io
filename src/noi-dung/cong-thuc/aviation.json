@@ -15,6 +15,7 @@
   "thoi_gian_phut": 4,
   "ruou_nen": "Gin",
   "chai": ["gin","maraschino","creme_de_violette"],
+  "chai_thay": {"creme_de_violette": ["khong_can_chai"]},
   "trang_tri": ["cherry_o_liu"],
   "nguyen_lieu": [
     {"luong":"45 ml","ten":"gin"},

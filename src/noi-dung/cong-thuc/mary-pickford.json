@@ -15,6 +15,7 @@
   "thoi_gian_phut": 4,
   "ruou_nen": "Rum",
   "chai": ["rum_trang", "maraschino"],
+  "chai_thay": {"maraschino": ["khong_can_chai"]},
   "trang_tri": [],
   "nguyen_lieu": [
     {"luong": "45 ml", "ten": "rum trắng"},

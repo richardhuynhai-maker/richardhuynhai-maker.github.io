@@ -15,6 +15,7 @@
   "thoi_gian_phut": 3,
   "ruou_nen": "Gin",
   "chai": ["gin","vodka","lillet"],
+  "chai_thay": {"lillet": ["vermouth_kho"]},
   "trang_tri": ["vo_cam_chanh"],
   "nguyen_lieu": [
     {"luong":"45 ml","ten":"gin"},

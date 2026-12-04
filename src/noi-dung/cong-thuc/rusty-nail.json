@@ -16,6 +16,7 @@
   "thoi_gian_phut": 2,
   "ruou_nen": "Whiskey",
   "chai": ["scotch", "drambuie"],
+  "chai_thay": {"scotch": ["whiskey"]},
   "trang_tri": ["vo_cam_chanh"],
   "nguyen_lieu": [
     {"luong": "45 ml", "ten": "scotch whisky"},

@@ -15,7 +15,7 @@
   "thoi_gian_phut": 3,
   "ruou_nen": "Vang nổ",
   "chai": ["vang_no", "brandy", "bitters"],
-  "chai_tuy_chon": ["triple_sec"],
+  "chai_tuy_chon": ["grand_marnier"],
   "trang_tri": ["vo_cam_chanh", "cherry_o_liu"],
   "nguyen_lieu": [
     {"luong": "1 viên", "ten": "đường viên (đường cục)"},

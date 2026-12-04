@@ -15,7 +15,7 @@
   "thoi_gian_phut": 4,
   "ruou_nen": "Gin",
   "chai": ["gin", "vermouth_do", "maraschino", "bitters_cam"],
-  "chai_thay": {"bitters_cam": ["bitters"]},
+  "chai_thay": {"bitters_cam": ["bitters"], "maraschino": ["khong_can_chai"]},
   "trang_tri": ["vo_cam_chanh"],
   "nguyen_lieu": [
     {"luong": "45 ml", "ten": "gin kiểu London dry"},

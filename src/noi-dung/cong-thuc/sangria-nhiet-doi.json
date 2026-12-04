@@ -15,6 +15,7 @@
   "thoi_gian_phut": 10,
   "ruou_nen": "Vang",
   "chai": ["vang_do", "brandy"],
+  "chai_thay": {"brandy": ["khong_can_chai", "triple_sec"]},
   "trang_tri": ["trai_cay", "lat_cam_chanh"],
   "nguyen_lieu": [
     {"luong": "120 ml", "ten": "vang đỏ nhẹ, ít chát"},

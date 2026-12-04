@@ -16,6 +16,7 @@
   "thoi_gian_phut": 5,
   "ruou_nen": "Gin",
   "chai": ["gin","ruou_mui_cherry","triple_sec","benedictine","bitters"],
+  "chai_thay": {"benedictine": ["khong_can_chai"]},
   "trang_tri": ["trai_cay","cherry_o_liu"],
   "nguyen_lieu": [
     {"luong":"30 ml","ten":"gin"},

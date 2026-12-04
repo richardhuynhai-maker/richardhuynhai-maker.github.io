@@ -2,7 +2,7 @@
   "nhom": [
     { "ma": "ruou_nen", "ten": "Rượu nền" },
     { "ma": "ruou_mui", "ten": "Rượu mùi" },
-    { "ma": "khai_vi", "ten": "Vermouth, rượu khai vị và vang nổ" },
+    { "ma": "khai_vi", "ten": "Vermouth, rượu khai vị và rượu vang" },
     { "ma": "khac", "ten": "Khác" }
   ],
   "chai": [
@@ -16,12 +16,14 @@
     { "ma": "cachaca", "ten": "Cachaça", "nhom": "ruou_nen", "khop": ["cachaça", "rượu mía"] },
     { "ma": "brandy", "ten": "Cognac hoặc brandy", "nhom": "ruou_nen", "khop": ["cognac", "brandy"] },
     { "ma": "scotch", "ten": "Scotch whisky", "nhom": "ruou_nen", "khop": ["scotch", "scotch whisky"] },
+    { "ma": "scotch_islay", "ten": "Scotch Islay có mùi khói", "nhom": "ruou_nen", "khop": ["scotch whisky mạch nha đơn vùng Islay", "scotch Islay"] },
     { "ma": "whiskey_ireland", "ten": "Irish whiskey", "nhom": "ruou_nen", "khop": ["Irish whiskey", "whiskey Ireland"] },
     { "ma": "pisco", "ten": "Pisco", "nhom": "ruou_nen", "khop": ["pisco"] },
     { "ma": "mezcal", "ten": "Mezcal", "nhom": "ruou_nen", "khop": ["mezcal"] },
     { "ma": "grappa", "ten": "Grappa", "nhom": "ruou_nen", "khop": ["grappa"] },
     { "ma": "calvados", "ten": "Calvados (brandy táo)", "nhom": "ruou_nen", "khop": ["calvados", "brandy táo"] },
-    { "ma": "triple_sec", "ten": "Rượu mùi cam (triple sec, Cointreau)", "nhom": "ruou_mui", "khop": ["triple sec", "Cointreau", "Grand Marnier", "orange curaçao", "rượu mùi cam"] },
+    { "ma": "triple_sec", "ten": "Rượu mùi cam (triple sec, Cointreau)", "nhom": "ruou_mui", "khop": ["triple sec", "Cointreau", "orange curaçao", "rượu mùi cam"] },
+    { "ma": "grand_marnier", "ten": "Grand Marnier", "nhom": "ruou_mui", "khop": ["Grand Marnier"] },
     { "ma": "blue_curacao", "ten": "Blue curaçao", "nhom": "ruou_mui", "khop": ["blue curaçao", "rượu mùi vỏ cam màu xanh"] },
     { "ma": "ruou_mui_ca_phe", "ten": "Rượu mùi cà phê", "nhom": "ruou_mui", "khop": ["rượu mùi cà phê", "coffee liqueur"] },
     { "ma": "ruou_mui_dao", "ten": "Rượu mùi đào (peach schnapps)", "nhom": "ruou_mui", "khop": ["rượu mùi đào", "peach schnapps"] },
@@ -72,7 +74,7 @@
     "Gin": ["gin"],
     "Rum": ["rum_trang", "rum_vang", "rum_den"],
     "Tequila": ["tequila"],
-    "Whiskey": ["whiskey", "scotch", "whiskey_ireland"],
+    "Whiskey": ["whiskey", "scotch", "scotch_islay", "whiskey_ireland"],
     "Cachaça": ["cachaca"],
     "Brandy": ["brandy"],
     "Campari": ["campari"],

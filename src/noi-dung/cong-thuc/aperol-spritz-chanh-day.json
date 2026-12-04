@@ -15,6 +15,7 @@
   "thoi_gian_phut": 3,
   "ruou_nen": "Aperol",
   "chai": ["aperol", "vang_no"],
+  "chai_thay": {"aperol": ["campari"]},
   "trang_tri": ["trai_cay"],
   "nguyen_lieu": [
     {"luong": "45 ml", "ten": "Aperol"},

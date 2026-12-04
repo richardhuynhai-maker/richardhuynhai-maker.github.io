@@ -17,6 +17,7 @@
   "thoi_gian_phut": 4,
   "ruou_nen": "Whiskey",
   "chai": ["whiskey", "bitters"],
+  "chai_thay": {"bitters": ["khong_can_chai"]},
   "trang_tri": ["vo_cam_chanh"],
   "nguyen_lieu": [
     {"luong": "60 ml", "ten": "whiskey bourbon hoặc rye"},
@@ -35,7 +36,7 @@
   ],
   "meo": [
     "**Dùng syrup cho nhanh và đều.** Viên đường đúng kiểu cổ điển, nhưng syrup tan ngay và không để lại hạt đường dưới đáy ly.",
-    "**Đừng bỏ bitters.** Chỉ vài giọt nhưng Angostura tạo nên mùi quế, đinh hương đặc trưng của Old Fashioned. Một chai nhỏ dùng được rất lâu.",
+    "**Nên có bitters.** Chỉ vài giọt nhưng Angostura tạo nên mùi quế, đinh hương đặc trưng của Old Fashioned; bỏ đi vẫn pha được nhưng ly sẽ mất mùi gia vị. Một chai nhỏ dùng được rất lâu.",
     "**Bourbon cho vị ngọt, tròn (vani, caramel); rye cho vị cay và khô hơn.** Dùng loại whiskey khác cũng được, nhưng hương vị sẽ khác.",
     "**Cắt vỏ cam mỏng, tránh phần cùi trắng** vì cùi trắng có vị đắng.",
     "**Khuấy, đừng lắc.** Old Fashioned chỉ có rượu nên khuấy để rượu trong và mượt. Xem [khi nào lắc, khi nào khuấy](/kien-thuc/khi-nao-lac-khi-nao-khuay/).",
