@@ -20,7 +20,7 @@ cac_loai_da:
     mo_ta: "Đá được xay cùng các nguyên liệu khác trong máy xay sinh tố đến khi mịn. Lúc này đá là một nguyên liệu, nên hãy đong đúng lượng trong công thức: ít đá thì đồ uống lỏng, nhiều đá thì đặc và nhạt vị."
 faq:
   - hoi: "Vì sao cocktail của tôi bị nhạt?"
-    dap: "Thường do lắc hoặc khuấy quá lâu, dùng đá đã tan ướt, hoặc ly uống có quá ít đá nên đá tan nhanh. Dùng đá lấy thẳng từ ngăn đá, cho đá theo đúng mức trong công thức, và lắc hoặc khuấy đúng thời gian công thức ghi: món lắc thường khoảng 10–15 giây, món khuấy cho lạnh thường khoảng 20–30 giây. Ly có ga, nếu công thức dặn đảo, chỉ đảo nhẹ một hai vòng, không khuấy lâu; món tạo lớp thì không khuấy."
+    dap: "Thường do lắc hoặc khuấy quá lâu, hoặc dùng đá đã tan ướt. Dùng đá lấy thẳng từ ngăn đá, cho đá theo đúng mức trong công thức, và lắc hoặc khuấy đúng thời gian công thức ghi: món lắc thường khoảng 10–15 giây, món khuấy cho lạnh thường khoảng 20–30 giây. Ly có ga, nếu công thức dặn đảo, chỉ đảo nhẹ một hai vòng, không khuấy lâu; món tạo lớp thì không khuấy."
   - hoi: "Có dùng lại đá trong bình lắc để cho vào ly không?"
     dap: "Không nên. Đá trong bình đã vỡ vụn và tan một phần, cho vào ly sẽ làm đồ uống loãng nhanh. Lọc rượu ra rồi bỏ đá đó, dùng đá mới cho ly uống."
   - hoi: "Không có khuôn đá viên lớn thì sao?"
@@ -31,7 +31,7 @@ faq:
     dap: "Đá dùng cho cả việc lắc, khuấy lẫn để trong ly, nên cần nhiều hơn bạn nghĩ. Chuẩn bị dư, giữ trong thùng giữ nhiệt có nắp, dùng xẻng hoặc kẹp gắp đá sạch, và để riêng đá dùng cho đồ uống với đá dùng để ướp lạnh chai. Công cụ [Lên danh sách mua cho tiệc](/cong-cu/danh-sach-mua/) không tính đá, nên bạn chuẩn bị đá riêng."
 ---
 
-Đá là nguyên liệu có mặt trong gần như mọi ly cocktail, nhưng hay bị xem nhẹ nhất. Cùng một công thức, dùng ít hay đủ đá, đá khô hay đã tan ướt, dùng lại hay dùng mới đều làm ly cocktail khác đi. Bài này giải thích đá làm gì trong ly, món nào dùng loại đá nào, và cách chuẩn bị đá sạch khi pha tại nhà.
+Đá là nguyên liệu có mặt trong gần như mọi ly cocktail, nhưng hay bị xem nhẹ nhất. Cùng một công thức, dùng ít hay đủ đá, đá viên ráo bề mặt hay đã tan ướt, dùng lại hay dùng mới đều làm ly cocktail khác đi. Bài này giải thích đá làm gì trong ly, món nào dùng loại đá nào, và cách chuẩn bị đá sạch khi pha tại nhà.
 
 ## Đá làm hai việc: làm lạnh và pha loãng
 
