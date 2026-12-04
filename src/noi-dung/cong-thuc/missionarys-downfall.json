@@ -1,0 +1,57 @@
+{
+  "slug": "missionarys-downfall",
+  "thu_tu": 127,
+  "ten": "Missionary's Downfall",
+  "tieu_de_seo": "Cách pha Missionary's Downfall | Saigon Shake & Stir",
+  "ten_phu": "Rum trắng, peach brandy, chanh, mật ong, bạc hà và dứa xay với đá vụn, xanh mát như sinh tố dứa bạc hà",
+  "mo_ta": "Công thức Missionary's Downfall: xay 30 ml rum trắng, 15 ml peach brandy, 15 ml chanh xanh, 30 ml syrup mật ong, 10 lá bạc hà, 3–4 miếng dứa với đá vụn.",
+  "tom_tat": "Missionary's Downfall gồm **30 ml rum trắng, 15 ml peach brandy, 15 ml nước cốt chanh xanh, 30 ml syrup mật ong, 10 lá bạc hà và 3–4 miếng dứa**, xay với khoảng nửa cốc đá vụn rồi rót vào ly vang lớn, trang trí nhánh bạc hà và lát dứa. Ly xanh nhạt, mát lạnh, chua ngọt mùi dứa và bạc hà.",
+  "ly": "vang",
+  "nhom": "trang_mieng",
+  "kieu": "xay",
+  "da": "xay",
+  "cach_pha": "Xay (blend)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 5,
+  "ruou_nen": "Rum",
+  "chai": ["rum_trang","peach_brandy"],
+  "trang_tri": ["bac_ha","trai_cay"],
+  "chai_thay": {"peach_brandy":["ruou_mui_dao"]},
+  "nguyen_lieu": [
+    {"luong":"30 ml","ten":"rum trắng"},
+    {"luong":"15 ml","ten":"peach brandy (rượu mùi đào nền brandy)"},
+    {"luong":"15 ml","ten":"nước cốt chanh xanh vắt tươi"},
+    {"luong":"30 ml","ten":"syrup mật ong (mật ong và nước tỉ lệ 1:1)"},
+    {"luong":"10","ten":"lá bạc hà"},
+    {"luong":"3–4","ten":"miếng dứa"},
+    {"luong":"1 nhánh","ten":"bạc hà và 1 lát dứa để trang trí"},
+    {"luong":"Nửa cốc (khoảng 75 g)","ten":"đá vụn"}
+  ],
+  "cac_buoc": [
+    "Cho rum, peach brandy, nước cốt chanh, syrup mật ong, lá bạc hà, dứa và đá vụn vào máy xay.",
+    "Xay đến khi mịn và lá bạc hà nhỏ li ti, khoảng 15–20 giây.",
+    "Rót vào ly vang lớn.",
+    "Cắm nhánh bạc hà và cài lát dứa lên miệng ly."
+  ],
+  "meo": [
+    "**Không có peach brandy** thì dùng rượu mùi đào (peach schnapps); ly sẽ ngọt hơn một chút, giảm syrup mật ong còn 20 ml.",
+    "**Dứa chín thơm** cho ly ngọt tự nhiên; dứa chua thì tăng syrup.",
+    "**Xay đủ lâu** để bạc hà nát mịn, không còn lá to vướng ống hút."
+  ],
+  "bien_tau": [
+    {"ten":"Missionary's Downfall không cồn","mo_ta":"Bỏ rum và peach brandy, thêm 45 ml nước dứa. Ly giống sinh tố dứa bạc hà."}
+  ],
+  "nguon_goc": "Theo các tài liệu thường được dẫn, ly này do Donn Beach (Don the Beachcomber) tạo ra ở Hollywood vào khoảng thập niên 1940.",
+  "so_voi_iba": "Giống công thức IBA: 30 ml rum trắng, 15 ml peach brandy, 15 ml chanh xanh, 30 ml mật ong pha, 10 lá bạc hà và 3–4 miếng dứa, xay với nửa cốc đá vụn, rót vào ly coppa lớn; ở đây dùng ly vang lớn. Trang trí nhánh bạc hà và lát dứa.",
+  "nguon": [
+    {"ten":"IBA (Hiệp hội Bartender Quốc tế): Missionary's Downfall","url":"https://iba-world.com/iba-cocktail/missionarys-downfall/"}
+  ],
+  "faq": [
+    {"hoi":"Peach brandy khác rượu mùi đào thế nào?","dap":"Peach brandy trong cocktail thường là rượu mùi đào nền brandy, đậm và ít ngọt hơn peach schnapps. Hai loại thay nhau được, chỉ cần chỉnh lại độ ngọt."},
+    {"hoi":"Không có máy xay thì sao?","dap":"Dầm nát bạc hà và dứa trong bình lắc, thêm các thứ còn lại và đá, lắc mạnh rồi lọc vào ly đầy đá vụn. Ly sẽ không mịn như bản xay."},
+    {"hoi":"Missionary's Downfall có mạnh không?","dap":"Vừa phải: 30 ml rum và 15 ml rượu mùi, xay với trái cây và đá. Vị như sinh tố nên rất dễ uống; hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["missionary's downfall","cocktail rum dứa bạc hà","cocktail xay","cocktail tiki"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

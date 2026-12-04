@@ -1,0 +1,58 @@
+{
+  "slug": "three-dots-and-a-dash",
+  "thu_tu": 126,
+  "ten": "Three Dots and a Dash",
+  "tieu_de_seo": "Cách pha Three Dots and a Dash | Saigon Shake & Stir",
+  "ten_phu": "Rum Martinique, rum vàng, falernum, allspice dram, chanh, cam và mật ong xay nhanh với đá vụn, ba quả cherry và một miếng dứa",
+  "mo_ta": "Công thức Three Dots and a Dash: rum Martinique, rum vàng, falernum, allspice dram, chanh xanh, nước cam, syrup mật ong, bitters, xay nhanh với đá vụn.",
+  "tom_tat": "Three Dots and a Dash gồm **45 ml rum Martinique (rhum agricole), 15 ml rum vàng, 7,5 ml falernum, 7,5 ml allspice dram, 15 ml nước cốt chanh xanh, 15 ml nước cam, 15 ml syrup mật ong và 2 dash Angostura**, xay nhanh với đá vụn rồi rót vào ly, thêm đá vụn. Trang trí ba quả cherry và một miếng dứa dài, như ba chấm và một gạch.",
+  "ly": "highball",
+  "nhom": "highball",
+  "kieu": "xay",
+  "da": "xay",
+  "cach_pha": "Xay nhanh (flash blend)",
+  "do_kho": "Trung bình",
+  "thoi_gian_phut": 6,
+  "ruou_nen": "Rum",
+  "chai": ["rum_vang","falernum","allspice_dram","bitters"],
+  "trang_tri": ["cherry_o_liu","trai_cay"],
+  "nguyen_lieu": [
+    {"luong":"45 ml","ten":"rum Martinique (rhum agricole, chưng cất từ nước mía)"},
+    {"luong":"15 ml","ten":"rum vàng pha trộn (blended aged rum)"},
+    {"luong":"7,5 ml","ten":"falernum"},
+    {"luong":"7,5 ml","ten":"allspice dram (rượu mùi tiêu Jamaica)"},
+    {"luong":"15 ml","ten":"nước cốt chanh xanh vắt tươi"},
+    {"luong":"15 ml","ten":"nước cam vắt tươi"},
+    {"luong":"15 ml","ten":"syrup mật ong (mật ong và nước tỉ lệ 1:1)"},
+    {"luong":"2 dash","ten":"Angostura bitters"},
+    {"luong":"3 quả","ten":"cherry ngâm siro và 1 miếng dứa dài để trang trí"},
+    {"luong":"Khoảng 340 g","ten":"đá vụn, thêm để đổ đầy ly"}
+  ],
+  "cac_buoc": [
+    "Cho tất cả nguyên liệu trừ đồ trang trí vào máy xay cùng khoảng 340 g đá vụn.",
+    "Bấm xay nhanh vài giây cho hòa và lạnh.",
+    "Rót vào ly, thêm đá vụn cho đầy.",
+    "Xiên ba quả cherry và miếng dứa vào que, đặt ngang miệng ly."
+  ],
+  "meo": [
+    "**Rhum agricole** chưng cất từ nước mía ép tươi nên thơm cỏ và trái cây hơn rum từ mật rỉ.",
+    "**Syrup mật ong**: khuấy mật ong với nước ấm tỉ lệ 1:1 cho dễ hòa vào đồ uống lạnh.",
+    "**Không có máy xay** thì lắc với đá rồi rót cả đá vào ly đầy đá vụn."
+  ],
+  "bien_tau": [
+    {"ten":"Zombie","mo_ta":"Một ly tiki khác dùng ba loại rum và falernum, mạnh hơn nhiều. Xem [Zombie](/cong-thuc/zombie/)."}
+  ],
+  "nguon_goc": "Theo các tài liệu thường được dẫn, ly này do Donn Beach (Don the Beachcomber) tạo ra vào thập niên 1940; tên là chữ V trong mã Morse (ba chấm, một gạch), ý chỉ chiến thắng, và cách trang trí mô phỏng ký hiệu đó.",
+  "so_voi_iba": "Giống công thức IBA: 45 ml rhum agricole Martinique, 15 ml rum vàng pha trộn, 7,5 ml falernum, 7,5 ml allspice dram, 15 ml chanh xanh, 15 ml nước cam, 15 ml syrup mật ong và 2 dash Angostura, xay nhanh với đá vụn, rót vào ly có chân rồi thêm đá vụn; ở đây dùng ly cao. Trang trí ba quả cherry và một miếng dứa.",
+  "nguon": [
+    {"ten":"IBA (Hiệp hội Bartender Quốc tế): Three Dots and a Dash","url":"https://iba-world.com/iba-cocktail/three-dots-and-a-dash/"}
+  ],
+  "faq": [
+    {"hoi":"Allspice dram là gì?","dap":"Là rượu mùi làm từ hạt tiêu Jamaica (allspice), có mùi giống quế, đinh hương và nhục đậu khấu cộng lại. Chỉ cần lượng nhỏ vì mùi rất mạnh."},
+    {"hoi":"Falernum là gì?","dap":"Là rượu mùi (hoặc siro) vùng Caribe vị chanh, gừng, đinh hương và hạnh nhân, dùng nhiều trong cocktail tiki. Có loại có cồn nhẹ và loại siro không cồn; loại siro ngọt hơn nên giảm bớt đường."},
+    {"hoi":"Three Dots and a Dash có mạnh không?","dap":"Khá mạnh: 60 ml rum cùng hai loại rượu mùi, được làm dịu bởi nước trái cây và đá. Vị ngọt dễ uống, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["three dots and a dash","cocktail tiki","cocktail rhum agricole","cocktail falernum"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

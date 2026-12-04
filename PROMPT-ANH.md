@@ -105,6 +105,12 @@ Photorealistic editorial cocktail photograph, landscape 3:2. One single drink ce
 - **vieux-carre**: A chilled coupe glass served straight up with no ice in the glass, a clear deep reddish-brown drink, a dark cocktail cherry at the bottom and a strip of orange peel on the rim.
 - **brandy-crusta**: A small stemmed wine glass with a thick crust of white sugar on the outside of the rim, a long continuous ribbon of orange peel curled around the inside of the glass, a clear amber drink inside, no ice.
 - **paper-plane**: A chilled coupe glass served straight up with no ice in the glass, a slightly cloudy orange-amber drink, no garnish.
+- **zombie**: A tall highball glass filled with coarse crushed ice, a cloudy deep amber-orange drink, a fresh mint sprig standing on top.
+- **three-dots-and-a-dash**: A tall glass filled with crushed ice, a cloudy golden-amber drink, a cocktail pick laid across the rim holding three dark red cherries and one long rectangular chunk of fresh pineapple.
+- **missionarys-downfall**: A large stemmed wine glass filled with a smooth pale green frozen blended drink with tiny flecks of mint, a fresh mint sprig and a thin pineapple slice on the rim.
+- **iba-tiki**: A tall highball glass filled with crushed ice, a cloudy golden-yellow drink, a thin lime wheel and a dried pineapple slice on the rim.
+- **illegal**: A chilled coupe glass served straight up with no ice in the glass, a pale, slightly cloudy straw-colored drink with a very thin layer of fine foam, no garnish.
+- **naked-and-famous**: A chilled coupe glass served straight up with no ice in the glass, a slightly cloudy coral-orange drink, no garnish.
 - **daiquiri-xoai**: A chilled coupe glass served straight up with no ice in the glass, a vivid golden-yellow smooth mango drink with a thin layer of fine froth, a small fresh mango slice notched onto the rim, a halved ripe yellow mango slightly out of focus beside the glass.
 - **margarita-dua-hau**: A heavy rocks glass filled with ice cubes, half of the rim coated with coarse salt mixed with red chili powder, a bright watermelon-pink drink, a small triangle of fresh watermelon with green rind notched onto the rim.
 - **gin-tonic-sa-gung**: A tall highball glass filled with ice, a clear sparkling drink with fine bubbles, a bruised fresh lemongrass stalk standing in the glass and two thin slices of fresh ginger visible among the ice, a thin lime wheel on the rim.

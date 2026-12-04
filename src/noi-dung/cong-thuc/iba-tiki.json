@@ -1,0 +1,59 @@
+{
+  "slug": "iba-tiki",
+  "thu_tu": 128,
+  "ten": "IBA Tiki",
+  "tieu_de_seo": "Cách pha IBA Tiki: rum, chanh dây, dứa | Saigon Shake & Stir",
+  "ten_phu": "Hai loại rum vàng, amaretto, Frangelico, chanh dây, dứa và chanh xanh, dầm gừng, lắc lạnh, rót trên đá vụn",
+  "mo_ta": "Công thức IBA Tiki: dầm gừng, lắc 2 loại rum vàng, amaretto, Frangelico, maraschino, chanh dây xay, 90 ml nước dứa, chanh xanh, lọc vào ly đầy đá vụn.",
+  "tom_tat": "IBA Tiki gồm **30 ml rum vàng đậm, 30 ml rum vàng có mùi khói, 15 ml amaretto, 5 ml Frangelico, 5 giọt maraschino, 30 ml chanh dây xay, 90 ml nước dứa, 30 ml nước cốt chanh xanh và 1 lát gừng**. Dầm gừng, lắc tất cả với đá rồi lọc vào ly cao đầy đá vụn, trang trí lát chanh và lát dứa sấy. Ly chua ngọt nhiệt đới, thơm hạnh nhân và gừng.",
+  "ly": "highball",
+  "nhom": "highball",
+  "kieu": "lac",
+  "da": "vun",
+  "cach_pha": "Dầm gừng, lắc (shake)",
+  "do_kho": "Trung bình",
+  "thoi_gian_phut": 6,
+  "ruou_nen": "Rum",
+  "chai": ["rum_vang","amaretto","frangelico","maraschino"],
+  "trang_tri": ["lat_cam_chanh","trai_cay"],
+  "nguyen_lieu": [
+    {"luong":"30 ml","ten":"rum vàng loại ủ lâu, đậm vị"},
+    {"luong":"30 ml","ten":"rum vàng loại ủ có mùi khói"},
+    {"luong":"15 ml","ten":"amaretto (rượu mùi hạnh nhân)"},
+    {"luong":"5 ml","ten":"Frangelico (rượu mùi hạt phỉ)"},
+    {"luong":"5 giọt","ten":"maraschino (rượu mùi anh đào)"},
+    {"luong":"30 ml","ten":"chanh dây xay nhuyễn, lọc bỏ hạt"},
+    {"luong":"90 ml","ten":"nước dứa ép tươi"},
+    {"luong":"30 ml","ten":"nước cốt chanh xanh vắt tươi"},
+    {"luong":"1 lát","ten":"gừng tươi mỏng"},
+    {"luong":"1 lát","ten":"chanh và 1 lát dứa sấy khô để trang trí"},
+    {"luong":"Đầy ly","ten":"đá vụn, thêm đá viên để lắc"}
+  ],
+  "cac_buoc": [
+    "Cho lát gừng vào bình lắc, dầm cho dập.",
+    "Thêm tất cả nguyên liệu còn lại trừ đồ trang trí, thêm đá viên.",
+    "Đậy chặt và lắc mạnh khoảng 15 giây.",
+    "Lọc vào ly cao đầy đá vụn, cài lát chanh và lát dứa sấy lên miệng ly."
+  ],
+  "meo": [
+    "**Hai loại rum IBA ghi theo nhãn Havana Club.** Ở nhà có thể dùng một rum vàng đậm và một rum vàng có mùi khói, hoặc hai chai rum vàng bất kỳ.",
+    "**Maraschino chỉ vài giọt**, đủ thoảng mùi.",
+    "**Dứa sấy** làm sẵn bằng cách sấy lát dứa mỏng trong lò ở nhiệt độ thấp; không có thì dùng miếng dứa tươi."
+  ],
+  "bien_tau": [
+    {"ten":"Mai Tai","mo_ta":"Một ly tiki kinh điển với rum, rượu mùi cam, orgeat và chanh. Xem [Mai Tai](/cong-thuc/mai-tai/)."}
+  ],
+  "nguon_goc": "IBA Tiki là một công thức theo phong cách tiki trong danh sách cocktail chính thức của IBA.",
+  "so_voi_iba": "Giống công thức IBA về định lượng: 30 ml rum Havana Club Profundo, 30 ml rum Havana Club Smoky, 15 ml amaretto, 5 ml Frangelico, 5 giọt maraschino, 30 ml chanh dây xay, 90 ml nước dứa, 30 ml chanh xanh và 1 lát gừng, dầm gừng, lắc, lọc vào ly tiki đầy đá vụn. Ở đây ghi loại rum thay cho nhãn cụ thể và dùng ly cao.",
+  "nguon": [
+    {"ten":"IBA (Hiệp hội Bartender Quốc tế): IBA Tiki","url":"https://iba-world.com/iba-cocktail/iba-tiki/"}
+  ],
+  "faq": [
+    {"hoi":"Frangelico là gì?","dap":"Là rượu mùi Ý vị hạt phỉ (hazelnut), ngọt và thơm như bánh hạt. Ở đây chỉ dùng 5 ml."},
+    {"hoi":"Ly tiki là gì?","dap":"Là ly hoặc cốc gốm cao, thường tạo hình mặt tượng, dùng cho cocktail rum nhiệt đới. Ở nhà dùng ly cao là được."},
+    {"hoi":"IBA Tiki có mạnh không?","dap":"Khá mạnh: 60 ml rum cùng hai loại rượu mùi, pha với nhiều nước trái cây nên rất dễ uống. Hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["iba tiki","cocktail tiki","cocktail rum chanh dây","cocktail rum dứa"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}
