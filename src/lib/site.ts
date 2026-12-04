@@ -94,7 +94,8 @@ export const TIEU_DE_TOI_DA = gioiHanSeo.tieu_de[1];
 export const MO_TA_TOI_DA = gioiHanSeo.mo_ta[1];
 
 /** Số ký tự Unicode (dạng NFC), đếm giống bước kiểm tra trong scripts/. */
-export const doDai = (s: string) => [...s.normalize('NFC')].length;
+// Cùng cách đếm với doDai trong scripts/thu-vien-kiem-tra.mjs: NFC, gộp khoảng trắng, bỏ đầu cuối.
+export const doDai = (s: string) => [...s.normalize('NFC').replace(/\s+/g, ' ').trim()].length;
 
 /**
  * Nối tên kiểu "A, B và C". Nếu dài quá toiDa ký tự thì giữ các tên đầu và gói phần còn lại thành "và N món khác".

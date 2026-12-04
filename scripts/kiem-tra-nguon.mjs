@@ -99,8 +99,12 @@ function kiemTraDoanTimKiem(tep, cacTruong) {
 function layDoanTimKiem(tep, vanBan) {
   const khoi = vanBan.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1] ?? '';
   const ketQua = {};
-  for (const [, truong, phanSau] of khoi.matchAll(/^(tieu_de_seo|mo_ta):(.*)$/gm)) {
-    const khop = phanSau.match(/^[ \t]*"((?:[^"\\\r\n]|\\.)*)"[ \t]*\r?$/);
+  // Khóa cấp gốc (không thụt lề), kể cả dạng có nháy "mo_ta" hay có khoảng trắng trước dấu hai chấm.
+  for (const khopKhoa of khoi.matchAll(/^(?:"(tieu_de_seo|mo_ta)"|'(tieu_de_seo|mo_ta)'|(tieu_de_seo|mo_ta))[ \t]*:(.*)$/gm)) {
+    const truong = khopKhoa[1] ?? khopKhoa[2] ?? khopKhoa[3];
+    const phanSau = khopKhoa[4];
+    // Cho phép chú thích YAML sau dấu nháy đóng: mo_ta: "…"  # ghi chú
+    const khop = phanSau.match(/^[ \t]*"((?:[^"\\\r\n]|\\.)*)"[ \t]*(?:#.*)?\r?$/);
     let giaTri;
     try { giaTri = khop && JSON.parse(`"${khop[1]}"`); } catch { giaTri = undefined; }
     if (typeof giaTri === 'string') ketQua[truong] = giaTri;

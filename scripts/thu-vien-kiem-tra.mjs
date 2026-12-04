@@ -92,6 +92,8 @@ export function docHtml(vanBan) {
     }
     if (dong) {
       if (ten === 'template') trongMau = Math.max(0, trongMau - 1);
+      // Vị trí thẻ đóng </head> thật đầu tiên; comment, script và chuỗi trong template đã bị bỏ qua ở trên.
+      if (ten === 'head' && !trongMau && cacThe.cuoiHead === undefined) cacThe.cuoiHead = batDau;
       dauVanBan = viTri;
       continue;
     }

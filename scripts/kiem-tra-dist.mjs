@@ -98,9 +98,10 @@ function chay() {
     const soH1 = theTrang.filter((the) => the.ten === 'h1').length;
     if (soH1 !== 1) baoLoi(tep, `cần đúng 1 thẻ <h1>, tìm thấy ${soH1}`);
     // Chỉ title và meta description trong <head> là của trang; <title> trong SVG ở thân trang thì bỏ qua.
-    const cuoiHead = doc(tep).search(/<\/head\s*>/i);
-    if (cuoiHead < 0) baoLoi(tep, 'thiếu thẻ đóng </head>');
-    const theHead = theTrang.filter((the) => cuoiHead < 0 || the.viTri < cuoiHead);
+    // cuoiHead do docHtml ghi lúc gặp thẻ đóng thật, nên "</head>" trong comment hay script không tính.
+    const cuoiHead = cacThe.cuoiHead;
+    if (cuoiHead === undefined) baoLoi(tep, 'thiếu thẻ đóng </head>');
+    const theHead = theTrang.filter((the) => cuoiHead === undefined || the.viTri < cuoiHead);
     const tieuDe = theHead.filter((the) => the.ten === 'title');
     if (!tieuDe.length || tieuDe.some((the) => !giaiMaEntity(the.noiDung).trim())) baoLoi(tep, '<title> thiếu hoặc rỗng');
     const moTa = theHead.filter((the) => the.ten === 'meta' && the.thuocTinh.name?.toLowerCase() === 'description');
