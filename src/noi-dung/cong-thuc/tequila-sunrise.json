@@ -16,6 +16,7 @@
   "thoi_gian_phut": 3,
   "ruou_nen": "Tequila",
   "chai": ["tequila"],
+  "trang_tri": ["lat_cam_chanh", "cherry_o_liu"],
   "nguyen_lieu": [
     {"luong": "45 ml", "ten": "tequila trắng (blanco)"},
     {"luong": "90 ml", "ten": "nước cam vắt tươi, đã lọc bỏ tép"},

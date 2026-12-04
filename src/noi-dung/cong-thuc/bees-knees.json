@@ -15,6 +15,7 @@
   "thoi_gian_phut": 4,
   "ruou_nen": "Gin",
   "chai": ["gin"],
+  "trang_tri": ["vo_cam_chanh"],
   "nguyen_lieu": [
     {"luong": "52,5 ml", "ten": "dry gin"},
     {"luong": "22,5 ml", "ten": "nước cốt chanh vàng vắt tươi"},

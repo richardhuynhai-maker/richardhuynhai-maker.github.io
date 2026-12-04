@@ -17,6 +17,7 @@
   "ruou_nen": "Vodka",
   "chai": ["vodka", "triple_sec"],
   "chai_thay": {"triple_sec": ["khong_can_chai"]},
+  "trang_tri": ["vo_cam_chanh"],
   "nguyen_lieu": [
     {"luong": "40 ml", "ten": "vodka, tốt nhất là vodka hương chanh (citron)"},
     {"luong": "15 ml", "ten": "Cointreau hoặc triple sec"},

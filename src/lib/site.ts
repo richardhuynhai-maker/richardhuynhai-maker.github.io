@@ -1,6 +1,7 @@
 // Thông tin chung của website và các hàm định dạng dùng ở nhiều trang.
 import caiDat from '../cau-hinh.json';
 import gioiHanSeo from '../gioi-han-seo.json';
+import dsTrangTri from '../trang-tri.json';
 
 type MangXaHoi = 'threads' | 'instagram' | 'tiktok';
 
@@ -73,6 +74,10 @@ export const TEN_DA = {
   khong_da: 'Không đá trong ly',
   xay: 'Xay cùng đá',
 } as const;
+/** Bài Trang trí cocktail; mỗi kiểu trang trí có mục #tt-<mã> (mã và tên ngắn trong src/trang-tri.json). */
+export const BAI_TRANG_TRI_ID = 'trang-tri-cocktail';
+export const BAI_TRANG_TRI = `/kien-thuc/${BAI_TRANG_TRI_ID}/`;
+export const TEN_TRANG_TRI: Record<string, string> = Object.fromEntries(dsTrangTri.kieu.map((k) => [k.ma, k.ten]));
 /** Bài 4 nhóm cocktail cơ bản; mỗi nhóm có mục #nhom-<khóa>. */
 export const BAI_NHOM = '/kien-thuc/cac-nhom-cocktail-co-ban/';
 export const TEN_NHOM = {

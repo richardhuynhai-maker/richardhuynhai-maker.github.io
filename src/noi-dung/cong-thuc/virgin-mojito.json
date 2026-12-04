@@ -18,6 +18,7 @@
   "thoi_gian_phut": 3,
   "ruou_nen": "Không cồn",
   "chai": [],
+  "trang_tri": ["bac_ha", "lat_cam_chanh"],
   "nguyen_lieu": [
     {"luong": "30 ml", "ten": "nước cốt chanh xanh vắt tươi"},
     {"luong": "20 ml", "ten": "syrup đường, hoặc 3 thìa cà phê đường trắng"},

@@ -16,6 +16,7 @@
   "thoi_gian_phut": 3,
   "ruou_nen": "Gin",
   "chai": ["gin", "campari", "vermouth_do"],
+  "trang_tri": ["vo_cam_chanh"],
   "nguyen_lieu": [
     {"luong": "30 ml", "ten": "gin"},
     {"luong": "30 ml", "ten": "Campari"},

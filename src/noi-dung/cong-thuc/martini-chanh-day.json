@@ -17,6 +17,7 @@
   "ruou_nen": "Vodka",
   "chai": ["vodka"],
   "chai_tuy_chon": ["ruou_mui_chanh_day", "vang_no"],
+  "trang_tri": ["trai_cay"],
   "nguyen_lieu": [
     {"luong": "45 ml", "ten": "vodka, tốt nhất là vodka hương vani"},
     {"luong": "30 ml", "ten": "cốt chanh dây tươi (khoảng 2 quả)"},

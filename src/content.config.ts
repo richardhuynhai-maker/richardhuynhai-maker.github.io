@@ -4,6 +4,7 @@ import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import dsChai from './chai-ruou.json';
+import dsTrangTri from './trang-tri.json';
 
 const hoiDap = z.array(z.object({ hoi: z.string(), dap: z.string() })).default([]);
 // Kiểu ly: dùng chung cho công thức và bài Các loại ly (scripts/kiem-tra-nguon.mjs đọc danh sách này).
@@ -17,6 +18,8 @@ const kieu = z.enum(['lac', 'khuay', 'dam', 'rot', 'xay']);
 const da = z.enum(['vien', 'vien_lon', 'vun', 'khong_da', 'xay']);
 // Chai rượu: mã lấy từ src/chai-ruou.json (dùng cho công cụ Pha được gì với chai đang có; scripts/kiem-tra-nguon.mjs đối chiếu với nguyên liệu).
 const chai = z.enum(dsChai.chai.map((c) => c.ma) as [string, ...string[]]);
+// Kiểu trang trí: mã lấy từ src/trang-tri.json, dùng chung cho công thức và bài Trang trí cocktail (scripts/kiem-tra-nguon.mjs đối chiếu với nguyên liệu và các bước).
+const trangTri = z.enum(dsTrangTri.kieu.map((k) => k.ma) as [string, ...string[]]);
 
 const congThuc = defineCollection({
   loader: glob({ pattern: '*.json', base: './src/noi-dung/cong-thuc' }),
@@ -45,6 +48,8 @@ const congThuc = defineCollection({
     chai_tuy_chon: z.array(chai).default([]),
     // Cách thay mà Mẹo hoặc Hỏi đáp của chính công thức cho phép: chai bắt buộc → chai thay thế, hoặc "khong_can_chai" khi có cách pha không cần chai đó.
     chai_thay: z.record(chai, z.array(z.union([chai, z.literal('khong_can_chai')]))).default({}),
+    // Kiểu trang trí của ly (rỗng khi công thức không trang trí). Mỗi mã phải có trong nguyên liệu hoặc các bước pha.
+    trang_tri: z.array(trangTri),
     nguyen_lieu: z.array(z.object({ luong: z.string(), ten: z.string() })),
     cac_buoc: z.array(z.string()),
     meo: z.array(z.string()).default([]),
@@ -84,6 +89,8 @@ const kienThuc = defineCollection({
     cac_ly: z.array(z.object({ ly, mo_ta: z.string() })).optional(),
     // Chỉ bài Đá trong cocktail dùng: mỗi mục một loại đá, trang tự liệt kê công thức phục vụ với loại đá đó.
     cac_loai_da: z.array(z.object({ da, mo_ta: z.string() })).optional(),
+    // Chỉ bài Trang trí cocktail dùng: mỗi mục một kiểu trang trí (#tt-<mã>), trang tự liệt kê công thức dùng kiểu đó.
+    cac_trang_tri: z.array(z.object({ trang_tri: trangTri, tieu_de: z.string(), mo_ta: z.string() })).optional(),
     // Chỉ bài 4 nhóm cocktail dùng: mỗi mục một nhóm, vi_du là slug một công thức trong nhóm để hiện nguyên liệu mẫu.
     cac_nhom: z.array(z.object({ nhom, mo_ta: z.string(), vi_du: z.string() })).optional(),
     // Chỉ bài Rượu mùi và nguyên liệu lạ dùng: khop là các từ khóa tìm trong tên nguyên liệu của công thức (so không dấu).

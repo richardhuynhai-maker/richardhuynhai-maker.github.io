@@ -17,6 +17,7 @@
   "thoi_gian_phut": 5,
   "ruou_nen": "Rum",
   "chai": ["rum_trang"],
+  "trang_tri": ["bac_ha"],
   "nguyen_lieu": [
     {"luong": "45 ml", "ten": "rum trắng"},
     {"luong": "20 ml", "ten": "nước cốt chanh tươi (chanh xanh)"},

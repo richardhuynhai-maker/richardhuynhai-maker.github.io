@@ -17,6 +17,7 @@
   "ruou_nen": "Vodka",
   "chai": ["vodka"],
   "chai_tuy_chon": ["ruou_mui_vai"],
+  "trang_tri": ["trai_cay"],
   "nguyen_lieu": [
     {"luong": "45 ml", "ten": "vodka"},
     {"luong": "15 ml", "ten": "rượu mùi vải (lychee liqueur), không bắt buộc"},

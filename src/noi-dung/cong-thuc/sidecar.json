@@ -16,6 +16,7 @@
   "thoi_gian_phut": 5,
   "ruou_nen": "Brandy",
   "chai": ["brandy", "triple_sec"],
+  "trang_tri": ["vien_ly", "vo_cam_chanh"],
   "nguyen_lieu": [
     {"luong": "50 ml", "ten": "cognac hoặc brandy"},
     {"luong": "20 ml", "ten": "Cointreau hoặc triple sec"},

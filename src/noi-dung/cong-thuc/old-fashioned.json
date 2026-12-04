@@ -17,6 +17,7 @@
   "thoi_gian_phut": 4,
   "ruou_nen": "Whiskey",
   "chai": ["whiskey", "bitters"],
+  "trang_tri": ["vo_cam_chanh"],
   "nguyen_lieu": [
     {"luong": "60 ml", "ten": "whiskey bourbon hoặc rye"},
     {"luong": "1 viên", "ten": "đường, hoặc 5–10 ml syrup đường"},

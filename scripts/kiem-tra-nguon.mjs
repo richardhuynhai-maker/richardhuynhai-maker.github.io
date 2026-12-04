@@ -18,7 +18,7 @@ const dungKieu = (giaTri, kieu) => kieu === 'mảng' ? Array.isArray(giaTri)
 const batBuoc = {
   ten: 'chuỗi', ten_phu: 'chuỗi', mo_ta: 'chuỗi', tom_tat: 'chuỗi', ly: 'chuỗi', nhom: 'chuỗi', kieu: 'chuỗi', da: 'chuỗi',
   cach_pha: 'chuỗi', do_kho: 'chuỗi', thoi_gian_phut: 'số', ruou_nen: 'chuỗi',
-  nguyen_lieu: 'mảng', cac_buoc: 'mảng', ngay_dang: 'chuỗi', ngay_cap_nhat: 'chuỗi', chai: 'mảng',
+  nguyen_lieu: 'mảng', cac_buoc: 'mảng', ngay_dang: 'chuỗi', ngay_cap_nhat: 'chuỗi', chai: 'mảng', trang_tri: 'mảng',
 };
 const tuyChon = {
   slug: 'chuỗi', thu_tu: 'số', tieu_de_seo: 'chuỗi', la_bien_tau: 'boolean', meo: 'mảng',
@@ -311,6 +311,59 @@ function chay() {
       });
     }
   }
+  // Kiểu trang trí (src/trang-tri.json): trường trang_tri của công thức, bài Trang trí cocktail và dòng "Trang trí" trên trang công thức.
+  const tepTrangTri = path.join(goc, 'src/trang-tri.json');
+  const dsTrangTri = JSON.parse(doc(tepTrangTri));
+  if (!Array.isArray(dsTrangTri.kieu) || !Array.isArray(dsTrangTri.bo_qua) || dsTrangTri.bo_qua.some((x) => typeof x !== 'string' || !x.trim())
+    || typeof dsTrangTri.dong_trang_tri !== 'string' || !dsTrangTri.dong_trang_tri.trim()) {
+    throw new Error('src/trang-tri.json cần kieu, bo_qua (mảng chuỗi) và dong_trang_tri (chuỗi)');
+  }
+  const vanTT = (s) => kyTu(s).join('');
+  // Cụm trong bo_qua (như "rượu mùi vỏ cam" trong tên blue curaçao) không tính là đồ trang trí.
+  const lamTT = (s) => dsTrangTri.bo_qua.reduce((v, b) => v.split(vanTT(b)).join(' '), vanTT(s));
+  const khopTT = new Map();
+  const cumTT = new Map();
+  const caDongTT = new Set();
+  for (const [i, k] of dsTrangTri.kieu.entries()) {
+    if (typeof k?.ma !== 'string' || !/^\w+$/.test(k.ma) || typeof k.ten !== 'string' || !k.ten.trim()) { baoLoi(tepTrangTri, `kieu[${i}] cần ma (chữ, số, gạch dưới) và ten`); continue; }
+    if (khopTT.has(k.ma)) { baoLoi(tepTrangTri, `kieu trùng mã ${k.ma}`); continue; }
+    if (!Array.isArray(k.khop) || !k.khop.length || k.khop.some((x) => typeof x !== 'string' || !x.trim())) { baoLoi(tepTrangTri, `kieu ${k.ma}: khop cần ít nhất một cụm từ`); continue; }
+    if (Object.hasOwn(k, 'ca_dong') && typeof k.ca_dong !== 'boolean') baoLoi(tepTrangTri, `kieu ${k.ma}: ca_dong phải là true/false`);
+    const ds = k.khop.map(vanTT);
+    for (const c of ds) {
+      if (cumTT.has(c)) baoLoi(tepTrangTri, `cụm khớp "${c}" dùng cho cả ${cumTT.get(c)} và ${k.ma}`);
+      else cumTT.set(c, k.ma);
+    }
+    khopTT.set(k.ma, ds);
+    if (k.ca_dong === true) caDongTT.add(k.ma);
+  }
+  const dongTT = vanTT(dsTrangTri.dong_trang_tri);
+  const maTrong = (van) => [...khopTT].filter(([, ds]) => ds.some((c) => timCum(van, c, true).length)).map(([ma]) => ma);
+  // Mỗi dòng nguyên liệu khớp kiểu nào thì công thức phải ghi kiểu đó; kiểu "ca_dong" (như viền ly) chiếm cả dòng,
+  // nên "1 lát chanh, để chà viền ly" chỉ tính là viền ly. Dòng ghi "trang trí" phải khớp ít nhất một kiểu.
+  // Ngược lại, mỗi kiểu ghi trong trang_tri phải có trong nguyên liệu hoặc các bước pha.
+  function kiemTraTrangTri(tep, duLieu) {
+    const ds = duLieu.trang_tri;
+    ds.forEach((x, i) => {
+      if (!khopTT.has(x)) baoLoi(tep, `trang_tri[${i}] có mã lạ: ${JSON.stringify(x)} (xem src/trang-tri.json)`);
+      else if (ds.indexOf(x) !== i) baoLoi(tep, `trang_tri bị lặp: ${x}`);
+    });
+    const coNhac = new Set();
+    duLieu.nguyen_lieu.forEach((n, i) => {
+      if (typeof n?.luong !== 'string' || typeof n?.ten !== 'string') return;
+      const van = lamTT(`${n.luong} ${n.ten}`);
+      let cacMa = maTrong(van);
+      cacMa.forEach((m) => coNhac.add(m));
+      const rieng = cacMa.filter((m) => caDongTT.has(m));
+      if (rieng.length) cacMa = rieng;
+      for (const m of cacMa) if (!ds.includes(m)) baoLoi(tep, `nguyen_lieu[${i}] "${n.ten}" thuộc kiểu trang trí ${m}; thêm ${m} vào trang_tri`);
+      if (!cacMa.length && timCum(van, dongTT, true).length) baoLoi(tep, `nguyen_lieu[${i}] "${n.ten}" dùng để trang trí nhưng chưa khớp kiểu nào trong src/trang-tri.json`);
+    });
+    for (const b of Array.isArray(duLieu.cac_buoc) ? duLieu.cac_buoc : []) {
+      if (typeof b === 'string') maTrong(lamTT(b)).forEach((m) => coNhac.add(m));
+    }
+    for (const m of new Set(ds)) if (khopTT.has(m) && !coNhac.has(m)) baoLoi(tep, `trang_tri ${m}: nguyên liệu và các bước pha không nhắc tới kiểu này`);
+  }
   for (const ten of ly) {
     if (!tenLy.has(ten)) baoLoi(tepSite, `ly ${ten} thiếu tên hiển thị trong TEN_LY`);
     if (!new RegExp(`ly\\s*===\\s*['"]${ten}['"]`).test(hinhLy)) baoLoi(tepLy, `ly ${ten} thiếu hình vẽ`);
@@ -382,6 +435,7 @@ function chay() {
       });
     }
     if (Array.isArray(duLieu.chai) && Array.isArray(duLieu.nguyen_lieu)) kiemTraChai(tep, duLieu);
+    if (Array.isArray(duLieu.trang_tri) && Array.isArray(duLieu.nguyen_lieu)) kiemTraTrangTri(tep, duLieu);
     kiemTraDoanTimKiem(tep, duLieu);
     if (Object.hasOwn(duLieu, 'slug') && duLieu.slug !== path.basename(tep, '.json')) {
       baoLoi(tep, `slug ${JSON.stringify(duLieu.slug)} khác tên file ${path.basename(tep, '.json')}`);

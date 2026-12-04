@@ -17,6 +17,7 @@
   "thoi_gian_phut": 6,
   "ruou_nen": "Rum",
   "chai": ["rum_vang", "triple_sec"],
+  "trang_tri": ["bac_ha", "trai_cay", "vo_cam_chanh"],
   "nguyen_lieu": [
     {"luong": "30 ml", "ten": "rum vàng Jamaica (aged rum)"},
     {"luong": "30 ml", "ten": "rum Martinique, hoặc thêm 30 ml rum vàng bất kỳ"},
