@@ -24,6 +24,10 @@ const GIOI_THIEU: Record<string, string> = {
     'Brandy là rượu chưng cất từ rượu vang hoặc nước trái cây lên men, thường được ủ trong thùng gỗ. Cognac là brandy nho làm ở vùng Cognac (Pháp). Các công thức ở đây dùng cognac hoặc một chai brandy nho bất kỳ.',
   'Vang nổ':
     'Vang nổ là rượu vang có ga. Champagne làm ở vùng Champagne (Pháp), prosecco ở Ý, cava ở Tây Ban Nha. Chọn loại ghi brut nếu muốn ly ít ngọt, và để vang thật lạnh trước khi pha.',
+  Vang:
+    'Nhóm này dùng rượu vang làm phần chính: vang trắng, vang đỏ, hoặc vang cường hóa như sherry (Tây Ban Nha) và port (Bồ Đào Nha), loại được thêm rượu mạnh nên đậm và nặng độ hơn vang thường. Vang đã mở nắp nên đậy kín, cất tủ lạnh và dùng sớm.',
+  'Nhiều loại rượu':
+    'Các ly ở đây dùng từ hai loại rượu mạnh trở lên làm nền, không có một loại chính, nên thường là những ly khá mạnh. Hãy đong đúng định lượng và uống chậm.',
   'Không cồn':
     'Mocktail là đồ uống pha theo cách của cocktail nhưng không có rượu, dành cho người không uống rượu hoặc cần lái xe.',
 };
