@@ -111,6 +111,15 @@ Photorealistic editorial cocktail photograph, landscape 3:2. One single drink ce
 - **iba-tiki**: A tall highball glass filled with crushed ice, a cloudy golden-yellow drink, a thin lime wheel and a dried pineapple slice on the rim.
 - **illegal**: A chilled coupe glass served straight up with no ice in the glass, a pale, slightly cloudy straw-colored drink with a very thin layer of fine foam, no garnish.
 - **naked-and-famous**: A chilled coupe glass served straight up with no ice in the glass, a slightly cloudy coral-orange drink, no garnish.
+- **pisco-sour**: A chilled coupe glass served straight up with no ice in the glass, a pale lemon-yellow drink topped with a thick white foam layer, a few small dark brown drops of bitters on the foam.
+- **pisco-punch**: A large stemmed wine glass with no ice, a pale golden slightly cloudy drink, no garnish.
+- **ve-n-to**: A small rocks glass filled with ice cubes, a pale yellow slightly cloudy drink, a thin strip of lemon peel on the surface and a small pick of white grapes laid across the rim.
+- **rabo-de-galo**: A rocks glass with ice cubes, a clear deep reddish-brown drink, a twist of orange peel resting in the glass.
+- **fernandito**: A large rocks glass filled with ice cubes, a very dark brown fizzy drink with a thin layer of tan foam on top, no garnish.
+- **chartreuse-swizzle**: A tall highball glass packed with crushed ice mounded above the rim, a pale yellow-green drink, a fresh mint sprig on top with a light dusting of grated nutmeg.
+- **trinidad-sour**: A chilled coupe glass served straight up with no ice in the glass, an opaque deep reddish-brown drink with a thin pinkish foam on top, no garnish.
+- **sherry-cobbler**: A rocks glass filled with crushed ice mounded above the rim, a light amber drink, a few fresh raspberries and blueberries with small orange and lemon wedges on top, two straws.
+- **porto-flip**: A chilled coupe glass served straight up with no ice in the glass, a smooth creamy reddish-brown drink with a light layer of fine foam, a dusting of grated nutmeg on top.
 - **daiquiri-xoai**: A chilled coupe glass served straight up with no ice in the glass, a vivid golden-yellow smooth mango drink with a thin layer of fine froth, a small fresh mango slice notched onto the rim, a halved ripe yellow mango slightly out of focus beside the glass.
 - **margarita-dua-hau**: A heavy rocks glass filled with ice cubes, half of the rim coated with coarse salt mixed with red chili powder, a bright watermelon-pink drink, a small triangle of fresh watermelon with green rind notched onto the rim.
 - **gin-tonic-sa-gung**: A tall highball glass filled with ice, a clear sparkling drink with fine bubbles, a bruised fresh lemongrass stalk standing in the glass and two thin slices of fresh ginger visible among the ice, a thin lime wheel on the rim.

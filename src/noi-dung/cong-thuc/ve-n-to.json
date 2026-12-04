@@ -1,0 +1,55 @@
+{
+  "slug": "ve-n-to",
+  "thu_tu": 133,
+  "ten": "Ve.n.to",
+  "tieu_de_seo": "Cách pha Ve.n.to: grappa và hoa cúc | Saigon Shake & Stir",
+  "ten_phu": "Grappa, chanh vàng, mật ong và siro hoa cúc lắc lạnh, rót trên đá, nhẹ, thơm hoa và mật ong",
+  "mo_ta": "Công thức Ve.n.to: 45 ml grappa trắng, 22,5 ml chanh vàng, 15 ml syrup mật ong, 15 ml siro hoa cúc, vài giọt lòng trắng trứng, lắc, lọc vào ly rocks có đá.",
+  "tom_tat": "Ve.n.to gồm **45 ml grappa trắng loại êm, 22,5 ml nước cốt chanh vàng, 15 ml syrup mật ong, 15 ml siro hoa cúc** và vài giọt lòng trắng trứng nếu thích, lắc mạnh với đá rồi lọc vào ly rocks nhỏ đầy đá, trang trí vỏ chanh và nho trắng. Ly vàng nhạt, chua ngọt, thơm hoa cúc và mật ong.",
+  "ly": "rocks",
+  "nhom": "sour",
+  "kieu": "lac",
+  "da": "vien",
+  "cach_pha": "Lắc (shake)",
+  "do_kho": "Trung bình",
+  "thoi_gian_phut": 5,
+  "ruou_nen": "Grappa",
+  "chai": ["grappa"],
+  "trang_tri": ["vo_cam_chanh","trai_cay"],
+  "nguyen_lieu": [
+    {"luong":"45 ml","ten":"grappa trắng loại êm"},
+    {"luong":"22,5 ml","ten":"nước cốt chanh vàng vắt tươi"},
+    {"luong":"15 ml","ten":"syrup mật ong (mật ong pha với nước hoặc trà hoa cúc, tỉ lệ 1:1)"},
+    {"luong":"15 ml","ten":"siro hoa cúc (chamomile cordial)"},
+    {"luong":"Vài giọt","ten":"lòng trắng trứng (tùy chọn)"},
+    {"luong":"1 miếng","ten":"vỏ chanh vàng và vài quả nho trắng để trang trí"},
+    {"luong":"Đầy ly","ten":"đá viên, thêm đá để lắc"}
+  ],
+  "cac_buoc": [
+    "Cho đá đầy ly rocks nhỏ.",
+    "Cho grappa, nước cốt chanh, syrup mật ong, siro hoa cúc và lòng trắng trứng (nếu dùng) vào bình lắc.",
+    "Thêm đá, đậy chặt và lắc mạnh khoảng 15 giây.",
+    "Lọc vào ly đầy đá, bóp tinh dầu vỏ chanh lên mặt ly, xiên vài quả nho đặt ngang miệng ly."
+  ],
+  "meo": [
+    "**Làm siro hoa cúc:** hãm 2 thìa canh hoa cúc khô với 100 ml nước sôi khoảng 5 phút, lọc, khuấy tan 100 g đường, để nguội.",
+    "**Pha syrup mật ong bằng trà hoa cúc** thay nước để ly thơm hoa hơn, như IBA gợi ý.",
+    "**Chọn grappa trắng loại êm**; grappa gắt sẽ át mùi hoa."
+  ],
+  "bien_tau": [
+    {"ten":"Ve.n.to không trứng","mo_ta":"Bỏ lòng trắng trứng. Ly trong hơn, không có bọt, vị vẫn như cũ."}
+  ],
+  "nguon_goc": "Ve.n.to là một cocktail grappa của Ý trong danh sách cocktail chính thức của IBA.",
+  "so_voi_iba": "Giống công thức IBA: 45 ml grappa trắng loại êm, 22,5 ml chanh vàng, 15 ml mật ong pha (có thể pha bằng trà hoa cúc), 15 ml siro hoa cúc, vài giọt lòng trắng trứng (tùy chọn), lắc mạnh, lọc vào ly tumbler nhỏ đầy đá, trang trí vỏ chanh vàng và nho trắng.",
+  "nguon": [
+    {"ten":"IBA (Hiệp hội Bartender Quốc tế): Ve.n.to","url":"https://iba-world.com/iba-cocktail/ve-n-to/"}
+  ],
+  "faq": [
+    {"hoi":"Grappa là gì?","dap":"Là rượu chưng cất của Ý làm từ bã nho (vỏ, hạt, cuống) còn lại sau khi ép nho làm vang. Grappa trắng không ủ gỗ, thơm trái cây và có thể khá gắt."},
+    {"hoi":"Uống trứng sống trong cocktail có an toàn không?","dap":"Trứng sống luôn có một rủi ro nhỏ nhiễm khuẩn. Ở đây chỉ vài giọt và không bắt buộc; người mang thai, trẻ nhỏ, người lớn tuổi hoặc có sức đề kháng yếu nên bỏ trứng."},
+    {"hoi":"Ve.n.to có mạnh không?","dap":"Vừa phải: 45 ml grappa, có chanh, mật ong và đá làm dịu. Vị dễ uống nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["ve.n.to cocktail","cocktail grappa","cocktail hoa cúc","cocktail mật ong"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}
