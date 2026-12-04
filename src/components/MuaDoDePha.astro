@@ -2,9 +2,9 @@
 // Mục "Mua đồ để pha" (bản thử), đặt ngay sau phần kết quả của bộ tính số ly: 2–3 món đúng công dụng trong công thức
 // (nguyên liệu, dụng cụ, ly). Chỉ bật ở công thức ghi trong src/mua-do-thu.json; scripts/kiem-tra-nguon.mjs chặn các
 // công thức khác và chặn liên kết ra ngoài website (chưa có liên kết mua hàng).
-// CSS và JS viết inline để chỉ nằm trong HTML của trang có mục này: các trang công thức khác dùng chung route
-// [slug].astro nhưng không nhận thêm tài nguyên nào. Lượng cho 1 đến SO_LY_TOI_DA ly tính sẵn khi dựng trang,
-// script chỉ chọn chuỗi theo số ly đang hiện ở bộ tính.
+// CSS nằm ở MuaDoDePhaCss.astro, được [slug].astro đặt vào <head> khi có mục. JS viết inline: cả hai chỉ có trong HTML
+// của trang có mục này, các trang công thức khác dùng chung route [slug].astro nhưng không nhận thêm tài nguyên nào.
+// Lượng cho 1 đến SO_LY_TOI_DA ly tính sẵn khi dựng trang, script chỉ chọn chuỗi theo số ly đang hiện ở bộ tính.
 import { SO_LY_TOI_DA, TEN_LOAI, luongCanMua } from '../lib/mua-do.js';
 
 type Muc = {
@@ -24,27 +24,6 @@ interface Props {
 const { ds } = Astro.props;
 const theoSoLy = (m: Muc) => JSON.stringify(Array.from({ length: SO_LY_TOI_DA }, (_, i) => luongCanMua(m, i + 1)));
 ---
-
-<style is:inline>
-  .mua-do { margin-top: 18px; padding: 14px 0 4px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin-bottom: 16px; }
-  .mua-do h3 { margin: 0 0 4px; font-size: 1.05rem; }
-  .mua-do-mo { margin: 0 0 8px; font-size: .88rem; color: var(--muted); }
-  .mua-do-muc { padding: 10px 0; border-bottom: 1px dashed var(--line); }
-  .mua-do-muc:last-child { border-bottom: 0; }
-  .mua-do-muc p { margin: 0 0 4px; font-size: .92rem; overflow-wrap: anywhere; }
-  .mua-do-ten { font-weight: 600; }
-  .mua-do-loai {
-    display: inline-block; margin-right: 6px; padding: 1px 8px; border: 1px solid var(--line); border-radius: 999px;
-    font-size: .74rem; font-weight: 600; color: var(--muted); vertical-align: 1px;
-  }
-  .mua-do-luong span { font-weight: 600; color: var(--accent); }
-  .mua-do-thay { color: var(--muted); }
-  .mua-do-lk { display: inline-block; padding: 6px 0; font-size: .88rem; color: var(--accent); }
-  /* Hộp nguyên liệu dính trên màn hình rộng; có thêm mục này thì hộp dài hơn màn hình, nên bỏ dính để đọc được hết. */
-  @media (min-width: 880px) {
-    .ingredients:has(.mua-do) { position: static; }
-  }
-</style>
 
 <section class="mua-do khong-in" aria-labelledby="mua-do-tieu-de">
   <h3 id="mua-do-tieu-de">Mua đồ để pha</h3>
@@ -67,17 +46,18 @@ const theoSoLy = (m: Muc) => JSON.stringify(Array.from({ length: SO_LY_TOI_DA },
 
 <script is:inline>
   // Đổi lượng theo số ly ở bộ tính (ô <output> "4 ly"). Không có JavaScript thì giữ lượng cho 1 ly.
-  // Số ly ngoài phạm vi đã tính sẵn thì ẩn dòng lượng, không hiện số sai.
+  // Chỉ nhận số ly nguyên trong phạm vi đã tính sẵn; chữ lạ (0 ly, 1,5 ly, ô rỗng, quá 20) thì ẩn dòng lượng, không hiện số sai.
   (() => {
     const oSoLy = document.querySelector('.ingredients [data-so-ly] output');
     const cacLuong = [...document.querySelectorAll('[data-mua-do-theo-ly]')];
     if (!oSoLy || !cacLuong.length) return;
     const capNhat = () => {
-      const soLy = Number.parseInt(oSoLy.textContent || '', 10) || 1;
+      const khop = /^\s*(\d+)\s*ly\s*$/.exec(oSoLy.textContent || '');
+      const soLy = khop ? Number(khop[1]) : 0;
       for (const el of cacLuong) {
         let ds = [];
         try { ds = JSON.parse(el.dataset.muaDoTheoLy || '[]'); } catch { ds = []; }
-        const chu = ds[soLy - 1];
+        const chu = soLy >= 1 && soLy <= ds.length ? ds[soLy - 1] : undefined;
         el.parentElement.hidden = typeof chu !== 'string';
         if (typeof chu === 'string') el.textContent = chu;
       }

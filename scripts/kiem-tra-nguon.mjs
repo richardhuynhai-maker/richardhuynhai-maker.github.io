@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { GIOI_HAN, baoKetQua, docHtml, giaiMaEntity, laLienKetNgoai, lietKeTep, saiDoDai } from './thu-vien-kiem-tra.mjs';
-import { phanTich } from '../src/lib/danh-sach-mua.js';
+import { phanTich, tenGoc } from '../src/lib/danh-sach-mua.js';
 
 const goc = fileURLToPath(new URL('../', import.meta.url));
 const loi = [];
@@ -76,22 +76,39 @@ function kiemTraNoiDung(tep, vanBan, trangHienTai, cacTrang) {
   }
   for (const lien of new Set(lienKet)) {
     if (!lien.trim() || laLienKetNgoai(lien.trim())) continue;
-    try {
-      let duongDan = decodeURIComponent(new URL(lien, `https://noi-bo.invalid${trangHienTai}`).pathname);
-      duongDan = duongDan.replace(/\/index\.html$/, '/');
-      if (!path.posix.extname(duongDan) && !duongDan.endsWith('/')) duongDan += '/';
-      if (!cacTrang.has(duongDan)) baoLoi(tep, `liên kết nội bộ hỏng: ${lien}`);
-    } catch {
-      baoLoi(tep, `liên kết nội bộ không hợp lệ: ${lien}`);
-    }
+    kiemTraLienKetNoiBo(tep, lien, trangHienTai, cacTrang);
   }
 }
 
-// Mục "Mua đồ để pha" (bản thử): chỉ bật ở công thức ghi trong src/mua-do-thu.json, chỉ món không cồn, 2–3 món.
-// Mỗi món có căn cứ trong chính công thức: nguyên liệu khớp đúng một dòng nguyên liệu (tên món chứa căn cứ, lượng mỗi ly
-// đọc cùng cách với công cụ Danh sách mua), dụng cụ có trong các bước, ly là ly của công thức. Trường theo từng loại
-// giống schema trong src/content.config.ts. Liên kết chỉ dẫn sang trang trong website (chưa gắn liên kết mua hàng).
+// Một liên kết nội bộ phải dẫn tới trang có thật (đường dẫn sau khi trình duyệt chuẩn hóa).
+function kiemTraLienKetNoiBo(tep, lien, trangHienTai, cacTrang) {
+  try {
+    let duongDan = decodeURIComponent(new URL(lien, `https://noi-bo.invalid${trangHienTai}`).pathname);
+    duongDan = duongDan.replace(/\/index\.html$/, '/');
+    if (!path.posix.extname(duongDan) && !duongDan.endsWith('/')) duongDan += '/';
+    if (!cacTrang.has(duongDan)) baoLoi(tep, `liên kết nội bộ hỏng: ${lien}`);
+  } catch {
+    baoLoi(tep, `liên kết nội bộ không hợp lệ: ${lien}`);
+  }
+}
+
+// Mục "Mua đồ để pha" (bản thử): chỉ bật ở công thức ghi trong src/mua-do-thu.json, chỉ món không cồn, 2–3 món, không lặp.
+// Mỗi món có căn cứ trong chính công thức: nguyên liệu khớp tên chính của đúng một dòng nguyên liệu (bỏ phần sau dấu phẩy
+// hay ngoặc như "hoặc …", cùng cách đọc với công cụ Danh sách mua) và lượng mỗi ly khớp dòng đó; dụng cụ có trong
+// BANG_DUNG_CU và thao tác của nó có trong các bước; ly là ly của công thức. Trường theo từng loại và luật khoảng trắng
+// giống schema trong src/content.config.ts. Liên kết chỉ dẫn sang trang có thật trong website (chưa gắn liên kết mua hàng).
 const GOC_NOI_BO = 'https://noi-bo.invalid';
+// Dụng cụ được nhận trong mục và thao tác nó dùng; thêm dụng cụ mới thì thêm vào đây sau khi đối chiếu bài Dụng cụ pha chế.
+const BANG_DUNG_CU = [
+  { ten: ['chày dầm', 'muddler'], thao_tac: ['dầm'] },
+  { ten: ['bình lắc', 'shaker'], thao_tac: ['lắc'] },
+  { ten: ['thìa khuấy', 'thìa dài', 'bar spoon'], thao_tac: ['khuấy'] },
+  { ten: ['rây lọc', 'strainer'], thao_tac: ['lọc'] },
+  { ten: ['jigger', 'cốc đong'], thao_tac: ['đong'] },
+  { ten: ['máy xay'], thao_tac: ['xay'] },
+];
+// Chuỗi không rỗng, không có khoảng trắng đầu hay cuối (cùng luật với chuGon trong src/content.config.ts).
+const CHU_GON = /^\S(?:[\s\S]*\S)?$/;
 const TRUONG_MUA_DO = {
   nguyen_lieu: [{ moi_ly: 'số', don_vi: 'chuỗi' }, { khoang: 'boolean' }],
   dung_cu: [{ dung_chung: 'boolean' }, {}],
@@ -111,6 +128,7 @@ function kiemTraMuaDo(tep, duLieu, { cacTrang, choPhep, tenNganLy }) {
   const thuong = (s) => String(s).normalize('NFC').toLocaleLowerCase('vi').trim();
   const nguyenLieu = Array.isArray(duLieu.nguyen_lieu) ? duLieu.nguyen_lieu : [];
   const cacBuoc = Array.isArray(duLieu.cac_buoc) ? duLieu.cac_buoc : [];
+  const daCo = new Set();
   ds.forEach((m, i) => {
     const tienTo = `mua_do[${i}].`;
     if (!laDoiTuong(m) || !Object.hasOwn(TRUONG_MUA_DO, m.loai)) {
@@ -122,28 +140,40 @@ function kiemTraMuaDo(tep, duLieu, { cacTrang, choPhep, tenNganLy }) {
     kiemTraTruong(tep, m, canCo, { thay_bang: 'chuỗi', lien_ket: 'chuỗi', ...tuyRieng }, tienTo);
     // Thiếu trường hay sai kiểu đã báo ở trên; bỏ qua món này để dữ liệu hỏng không làm dừng cả lượt soát.
     if (!Object.entries(canCo).every(([k, kieuK]) => dungKieu(m[k], kieuK))) return;
-    for (const k of ['ten', 'dung_de', 'can_cu']) if (!m[k].trim()) baoLoi(tep, `${tienTo}${k} không được rỗng`);
-    if (m.loai === 'nguyen_lieu' && !(m.moi_ly > 0 && m.don_vi.trim())) baoLoi(tep, `${tienTo}nguyên liệu cần moi_ly là số dương và don_vi`);
+    for (const k of ['ten', 'dung_de', 'can_cu', 'don_vi', 'thay_bang']) {
+      if (typeof m[k] === 'string' && !CHU_GON.test(m[k])) baoLoi(tep, `${tienTo}${k} không được rỗng hay có khoảng trắng đầu/cuối`);
+    }
+    if (m.loai === 'nguyen_lieu' && !(m.moi_ly > 0)) baoLoi(tep, `${tienTo}nguyên liệu cần moi_ly là số dương`);
     if (m.loai === 'dung_cu' && m.dung_chung !== true) baoLoi(tep, `${tienTo}dụng cụ ghi dung_chung: true (một cái dùng cho cả mẻ)`);
     if (m.loai === 'ly' && (m.moi_ly !== 1 || m.don_vi !== 'cái')) baoLoi(tep, `${tienTo}ly ghi moi_ly: 1 và don_vi: "cái"`);
     if (Object.hasOwn(m, 'lien_ket')) {
+      // Kiểm thẳng đường dẫn của liên kết (không bọc vào Markdown, để dấu ")" hay phần đuôi lạ không lọt).
       if (!lienKetNoiBo(m.lien_ket)) baoLoi(tep, `${tienTo}lien_ket chỉ được dẫn sang trang trong website (chưa gắn liên kết mua hàng): ${JSON.stringify(m.lien_ket)}`);
-      else kiemTraNoiDung(tep, `[x](${m.lien_ket})`, `/cong-thuc/${slug}/`, cacTrang);
+      else kiemTraLienKetNoiBo(tep, m.lien_ket, `/cong-thuc/${slug}/`, cacTrang);
     }
     const canCu = thuong(m.can_cu);
     if (!canCu) return;
+    const khoaMon = [`${m.loai}|${canCu}`, `ten|${thuong(m.ten)}`];
+    if (khoaMon.some((k) => daCo.has(k))) baoLoi(tep, `${tienTo}món bị lặp (${m.ten})`);
+    for (const k of khoaMon) daCo.add(k);
     if (m.loai === 'ly') {
       if (m.can_cu !== duLieu.ly) baoLoi(tep, `${tienTo}can_cu của món ly phải là mã ly của công thức (${duLieu.ly})`);
       else if (!thuong(m.ten).includes(thuong(tenNganLy.get(duLieu.ly) ?? m.can_cu))) {
         baoLoi(tep, `${tienTo}ten "${m.ten}" phải chứa tên ly của công thức (${tenNganLy.get(duLieu.ly)})`);
       }
     }
-    if (m.loai === 'dung_cu' && !cacBuoc.some((b) => typeof b === 'string' && thuong(b).includes(canCu))) {
-      baoLoi(tep, `${tienTo}can_cu "${m.can_cu}" không có trong các bước pha`);
+    if (m.loai === 'dung_cu') {
+      if (!cacBuoc.some((b) => typeof b === 'string' && thuong(b).includes(canCu))) baoLoi(tep, `${tienTo}can_cu "${m.can_cu}" không có trong các bước pha`);
+      const dungCu = BANG_DUNG_CU.filter((d) => d.ten.some((t) => thuong(m.ten).includes(t)));
+      if (!dungCu.length) baoLoi(tep, `${tienTo}dụng cụ "${m.ten}" chưa có trong BANG_DUNG_CU của bộ kiểm`);
+      else if (!dungCu.some((d) => d.thao_tac.some((t) => canCu.includes(t)))) {
+        baoLoi(tep, `${tienTo}dụng cụ "${m.ten}" không dùng cho thao tác "${m.can_cu}" (cần: ${dungCu.flatMap((d) => d.thao_tac).join(', ')})`);
+      }
     }
     if (m.loai === 'nguyen_lieu') {
       if (!thuong(m.ten).includes(canCu)) baoLoi(tep, `${tienTo}ten "${m.ten}" phải chứa căn cứ "${m.can_cu}" (đúng món trong dòng nguyên liệu)`);
-      const dong = nguyenLieu.filter((n) => typeof n?.ten === 'string' && thuong(n.ten).includes(canCu));
+      // So với tên chính của dòng: "syrup đường, hoặc 3 thìa đường trắng" chỉ là syrup đường, không phải đường trắng.
+      const dong = nguyenLieu.filter((n) => typeof n?.ten === 'string' && thuong(tenGoc(n.ten)).includes(canCu));
       if (dong.length !== 1) baoLoi(tep, `${tienTo}can_cu "${m.can_cu}" phải khớp đúng một dòng nguyên liệu (đang khớp ${dong.length})`);
       else if (typeof dong[0].luong !== 'string') baoLoi(tep, `${tienTo}dòng nguyên liệu khớp căn cứ không có lượng`);
       else {

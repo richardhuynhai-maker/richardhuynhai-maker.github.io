@@ -89,7 +89,27 @@ const CA = {
   't38-mua-do-du-lieu-hong': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: [null, 'ly', ...muaDo().slice(1)] }],
   't39-mua-do-dung-cu-co-luong': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({}, { moi_ly: 1, don_vi: 'cái' }) }],
   't40-mua-do-sai-ten-ly': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({ ten: 'Ly rocks' }) }],
+  // Dụng cụ phải đúng thao tác; nguyên liệu khớp tên chính của dòng, không khớp phần "hoặc …"; liên kết kiểm thẳng đường dẫn;
+  // không khoảng trắng thừa; không lặp món.
+  't41-mua-do-dung-cu-sai-thao-tac': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({}, { ten: 'Bình lắc' }) }],
+  't42-mua-do-khop-phan-thay-the': [true, {
+    ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, { luong: '20 ml', ten: 'syrup đường, hoặc 3 thìa cà phê đường trắng' }, da],
+    mua_do: [...muaDo().slice(1), { loai: 'nguyen_lieu', ten: 'Đường trắng', dung_de: 'Pha ngọt.', can_cu: 'đường trắng', moi_ly: 20, don_vi: 'ml' }],
+  }],
+  't43-mua-do-lien-ket-ngoac': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({ lien_ket: '/kien-thuc/cac-loai-ly-cocktail/)hong' }) }],
+  't44-mua-do-khoang-trang': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({ thay_bang: '   ' }) }],
+  't45-mua-do-lap-mon': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: [muaDo()[0], muaDo()[0], muaDo()[2]] }],
+  't46-mua-do-dung-cu-la': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({}, { ten: 'Khăn lau' }) }],
 };
+
+// Dữ liệu thật: chủ dự án duyệt thử đúng một công thức. Mở rộng phạm vi phải được duyệt lại rồi mới sửa dòng này.
+const PHAM_VI_THU = ['virgin-mojito'];
+const ctThat = path.join(repo, 'src/noi-dung/cong-thuc');
+const coMucThat = fs.readdirSync(ctThat).filter((t) => t.endsWith('.json'))
+  .filter((t) => Object.hasOwn(JSON.parse(fs.readFileSync(path.join(ctThat, t), 'utf8')), 'mua_do')).map((t) => t.replace(/\.json$/, '')).sort();
+const batThat = JSON.parse(fs.readFileSync(path.join(repo, 'src/mua-do-thu.json'), 'utf8')).cong_thuc;
+const phamViSai = [coMucThat, batThat].some((ds) => JSON.stringify([...ds].sort()) !== JSON.stringify(PHAM_VI_THU));
+if (phamViSai) console.error(`SAI phạm vi thử Mua đồ: cần đúng ${PHAM_VI_THU.join(', ')}; công thức có mua_do: ${coMucThat.join(', ') || 'không'}; src/mua-do-thu.json: ${batThat.join(', ') || 'không'}`);
 // Bật mục Mua đồ trong bản chép tạm cho các ca thử có mua_do, trừ ca kiểm danh sách bật; giữ công thức thật đang bật.
 const tepBat = path.join(tam, 'src/mua-do-thu.json');
 const dsBat = JSON.parse(fs.readFileSync(tepBat, 'utf8'));
@@ -119,5 +139,5 @@ for (const [ten, [kyVong]] of Object.entries(CA)) {
 }
 const khac = out.split('\n').filter((l) => /\.(json|md|ts|astro): /.test(l) && !Object.keys(CA).some((t) => l.includes(`/${t}.json`)));
 if (khac.length) console.error(`Lỗi ngoài ca thử:\n  ${khac.join('\n  ')}`);
-if (sai || khac.length) process.exit(1);
-console.log(`Ca hồi quy bộ kiểm tra: ${Object.keys(CA).length} ca đều đúng.`);
+if (sai || khac.length || phamViSai) process.exit(1);
+console.log(`Ca hồi quy bộ kiểm tra: ${Object.keys(CA).length} ca đều đúng; phạm vi thử Mua đồ đúng ${PHAM_VI_THU.join(', ')}.`);

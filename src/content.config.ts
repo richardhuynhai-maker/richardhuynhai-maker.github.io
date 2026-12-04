@@ -24,18 +24,20 @@ const trangTri = z.enum(dsTrangTri.kieu.map((k) => k.ma) as [string, ...string[]
 // Mục "Mua đồ để pha" (bản thử): mỗi loại một bộ trường riêng, giống luật trong scripts/kiem-tra-nguon.mjs.
 // Nguyên liệu có lượng mỗi ly và đơn vị; dụng cụ dùng chung cho cả mẻ; ly thì một cái mỗi ly.
 // Liên kết chỉ dẫn sang trang trong website: bắt đầu bằng "/", không "//", không gạch ngược hay khoảng trắng.
+// Chữ không rỗng, không có khoảng trắng đầu hay cuối (không tự cắt, để giống CHU_GON của bộ kiểm nguồn).
 const lienKetNoiBo = z.string().regex(/^\/(?![/\\])[^\s\\]*$/);
+const chuGon = z.string().regex(/^\S(?:[\s\S]*\S)?$/);
 const coBanMuaDo = {
-  ten: z.string().trim().min(1),
-  dung_de: z.string().trim().min(1),
-  can_cu: z.string().trim().min(1),
-  thay_bang: z.string().optional(),
+  ten: chuGon,
+  dung_de: chuGon,
+  can_cu: chuGon,
+  thay_bang: chuGon.optional(),
   lien_ket: lienKetNoiBo.optional(),
 };
 const muaDo = z
   .array(
     z.discriminatedUnion('loai', [
-      z.object({ loai: z.literal('nguyen_lieu'), ...coBanMuaDo, moi_ly: z.number().positive(), don_vi: z.string().trim().min(1), khoang: z.boolean().optional() }).strict(),
+      z.object({ loai: z.literal('nguyen_lieu'), ...coBanMuaDo, moi_ly: z.number().positive(), don_vi: chuGon, khoang: z.boolean().optional() }).strict(),
       z.object({ loai: z.literal('dung_cu'), ...coBanMuaDo, dung_chung: z.literal(true) }).strict(),
       z.object({ loai: z.literal('ly'), ...coBanMuaDo, moi_ly: z.literal(1), don_vi: z.literal('cái') }).strict(),
     ]),

@@ -6,6 +6,7 @@ import DuongDan from '../../components/DuongDan.astro';
 import HoiDap from '../../components/HoiDap.astro';
 import TheCongThuc from '../../components/TheCongThuc.astro';
 import MuaDoDePha from '../../components/MuaDoDePha.astro';
+import MuaDoDePhaCss from '../../components/MuaDoDePhaCss.astro';
 import { layCongThuc } from '../../lib/du-lieu';
 import { TRANG_KIEM_CHUNG, kiemChung } from '../../lib/kiem-chung';
 import { nhomRuouNen } from '../../lib/ruou-nen';
@@ -71,7 +72,10 @@ const trichDan = d.nguon.map((x) => x.url ?? x.ten);
 if (trichDan.length) duLieu.citation = trichDan;
 ---
 <Goc tieuDe={d.tieu_de_seo ?? `Cách pha ${d.ten} | ${TEN}`} moTa={d.mo_ta} loaiOg="article" muc="/cong-thuc/" anhOg={anhDayDu} phuDau={Boolean(d.anh)}>
-  <JsonLd slot="head" data={duLieu} />
+  <Fragment slot="head">
+    <JsonLd data={duLieu} />
+    {d.mua_do && <MuaDoDePhaCss />}
+  </Fragment>
   <article>
     {d.anh ? (
       <header class="stage stage-ct">
