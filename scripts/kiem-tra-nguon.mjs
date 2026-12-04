@@ -16,14 +16,14 @@ const dungKieu = (giaTri, kieu) => kieu === 'mảng' ? Array.isArray(giaTri)
       : typeof giaTri === ({ chuỗi: 'string', boolean: 'boolean' })[kieu];
 
 const batBuoc = {
-  ten: 'chuỗi', ten_phu: 'chuỗi', mo_ta: 'chuỗi', tom_tat: 'chuỗi', ly: 'chuỗi', nhom: 'chuỗi', kieu: 'chuỗi',
+  ten: 'chuỗi', ten_phu: 'chuỗi', mo_ta: 'chuỗi', tom_tat: 'chuỗi', ly: 'chuỗi', nhom: 'chuỗi', kieu: 'chuỗi', da: 'chuỗi',
   cach_pha: 'chuỗi', do_kho: 'chuỗi', thoi_gian_phut: 'số', ruou_nen: 'chuỗi',
   nguyen_lieu: 'mảng', cac_buoc: 'mảng', ngay_dang: 'chuỗi', ngay_cap_nhat: 'chuỗi',
 };
 const tuyChon = {
   slug: 'chuỗi', thu_tu: 'số', tieu_de_seo: 'chuỗi', la_bien_tau: 'boolean', meo: 'mảng',
   bien_tau: 'mảng', nguon_goc: 'chuỗi', faq: 'mảng', tu_khoa: 'mảng', anh: 'chuỗi',
-  khong_con: 'boolean', so_voi_iba: 'chuỗi', nguon: 'mảng', kiem_chung: 'đối tượng',
+  khong_con: 'boolean', so_voi_iba: 'chuỗi', nguon: 'mảng', kiem_chung: 'đối tượng', da_thay: 'mảng',
 };
 
 function kiemTraTruong(tep, duLieu, canCo, coTheCo = {}, tienTo = '') {
@@ -148,6 +148,11 @@ function chay() {
   const tenLy = layNhan('TEN_LY');
   const nhom = layEnum('nhom');
   const tenNhom = layNhan('TEN_NHOM');
+  const da = layEnum('da');
+  const tenDa = layNhan('TEN_DA');
+  if (da.size !== tenDa.size || [...da].some((ten) => !tenDa.has(ten))) {
+    baoLoi(tepSite, `TEN_DA (${[...tenDa].join(', ')}) không khớp enum (${[...da].join(', ')})`);
+  }
   if (kieu.size !== nhanKieu.size || [...kieu].some((ten) => !nhanKieu.has(ten))) {
     baoLoi(tepSite, `KIEU (${[...nhanKieu].join(', ')}) không khớp enum (${[...kieu].join(', ')})`);
   }
@@ -213,6 +218,15 @@ function chay() {
     if (!ly.has(duLieu.ly)) baoLoi(tep, `ly không thuộc enum: ${JSON.stringify(duLieu.ly)}`);
     if (!nhom.has(duLieu.nhom)) baoLoi(tep, `nhom không thuộc enum: ${JSON.stringify(duLieu.nhom)}`);
     if (!kieu.has(duLieu.kieu)) baoLoi(tep, `kieu không thuộc enum: ${JSON.stringify(duLieu.kieu)}`);
+    if (!da.has(duLieu.da)) baoLoi(tep, `da không thuộc enum: ${JSON.stringify(duLieu.da)}`);
+    // Món xay luôn xay cùng đá, và chỉ món xay mới ghi da là xay.
+    if ((duLieu.da === 'xay') !== (duLieu.kieu === 'xay')) baoLoi(tep, `da "${duLieu.da}" không khớp kieu "${duLieu.kieu}" (món xay phải có da là xay)`);
+    if (Array.isArray(duLieu.da_thay)) {
+      duLieu.da_thay.forEach((x, i) => {
+        if (!da.has(x)) baoLoi(tep, `da_thay[${i}] không thuộc enum: ${JSON.stringify(x)}`);
+        if (x === duLieu.da || duLieu.da_thay.indexOf(x) !== i) baoLoi(tep, `da_thay[${i}] trùng da hoặc bị lặp: ${JSON.stringify(x)}`);
+      });
+    }
     kiemTraDoanTimKiem(tep, duLieu);
     if (Object.hasOwn(duLieu, 'slug') && duLieu.slug !== path.basename(tep, '.json')) {
       baoLoi(tep, `slug ${JSON.stringify(duLieu.slug)} khác tên file ${path.basename(tep, '.json')}`);

@@ -11,6 +11,9 @@ const ly = z.enum(['highball', 'rocks', 'coupe', 'vang', 'martini', 'flute']);
 const nhom = z.enum(['sour', 'highball', 'khuay', 'trang_mieng']);
 // Cách pha: dùng chung cho công thức và bài Thuật ngữ pha chế (nhãn hiển thị là KIEU trong src/lib/site.ts).
 const kieu = z.enum(['lac', 'khuay', 'dam', 'rot', 'xay']);
+// Đá khi phục vụ: dùng chung cho công thức và bài Đá trong cocktail (nhãn hiển thị là TEN_DA trong src/lib/site.ts).
+// vien: ly uống có đá viên; vien_lon: một viên đá lớn; vun: đá bào hoặc đá đập vụn; khong_da: lọc ra ly không đá; xay: xay cùng đá.
+const da = z.enum(['vien', 'vien_lon', 'vun', 'khong_da', 'xay']);
 
 const congThuc = defineCollection({
   loader: glob({ pattern: '*.json', base: './src/noi-dung/cong-thuc' }),
@@ -27,6 +30,9 @@ const congThuc = defineCollection({
     ly,
     nhom,
     kieu,
+    da,
+    // Loại đá dùng thay được, theo chính dòng nguyên liệu (ví dụ "đá viên hoặc đá bào").
+    da_thay: z.array(da).default([]),
     cach_pha: z.string(),
     do_kho: z.string(),
     thoi_gian_phut: z.number(),
@@ -68,6 +74,8 @@ const kienThuc = defineCollection({
     thoi_gian_doc: z.number(),
     // Chỉ bài Các loại ly dùng: mỗi mục một kiểu ly, trang tự liệt kê công thức dùng ly đó.
     cac_ly: z.array(z.object({ ly, mo_ta: z.string() })).optional(),
+    // Chỉ bài Đá trong cocktail dùng: mỗi mục một loại đá, trang tự liệt kê công thức phục vụ với loại đá đó.
+    cac_loai_da: z.array(z.object({ da, mo_ta: z.string() })).optional(),
     // Chỉ bài 4 nhóm cocktail dùng: mỗi mục một nhóm, vi_du là slug một công thức trong nhóm để hiện nguyên liệu mẫu.
     cac_nhom: z.array(z.object({ nhom, mo_ta: z.string(), vi_du: z.string() })).optional(),
     // Chỉ bài Rượu mùi và nguyên liệu lạ dùng: khop là các từ khóa tìm trong tên nguyên liệu của công thức (so không dấu).

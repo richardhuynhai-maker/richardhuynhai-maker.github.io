@@ -19,9 +19,10 @@ Tiêu đề và mô tả trang có ngưỡng độ dài của dự án, để Go
 - Trong file Markdown, viết hai trường này trên một dòng, trong ngoặc kép: `mo_ta: "…"`.
 - CI báo lỗi khi vượt ngưỡng, kể cả với tiêu đề do trang tự dựng (trang rượu nền, công cụ). Ngưỡng khai báo một lần ở `src/gioi-han-seo.json`, dùng chung cho trang web và bước kiểm tra.
 
-Hai trường bắt buộc dùng danh sách cố định (khai báo trong `src/content.config.ts`):
+Ba trường bắt buộc dùng danh sách cố định (khai báo trong `src/content.config.ts`):
 - `"ly"`: kiểu ly, một trong `highball`, `rocks`, `coupe`, `vang`, `martini`, `flute`. Trang công thức dẫn sang đúng mục trong bài Các loại ly cocktail.
 - `"nhom"`: nhóm cocktail, một trong `sour` (rượu, vị chua, vị ngọt), `highball` (rượu và nhiều nước pha), `khuay` (gần như toàn rượu), `trang_mieng` (có kem, dừa hoặc cà phê). Mocktail xếp theo khung của nó (hiện cả ba đều là `sour`). Trang công thức ghi tên nhóm ở đầu mục Biến tấu và dẫn sang bài 4 nhóm cocktail cơ bản, nơi công thức tự hiện trong danh sách của nhóm.
+- `"da"`: đá khi phục vụ, một trong `vien` (ly uống có đá viên), `vien_lon` (một viên đá lớn), `vun` (đá bào hoặc đá đập vụn), `khong_da` (lắc hoặc khuấy rồi lọc ra ly không đá), `xay` (xay cùng đá; bắt buộc với món có `"kieu": "xay"` và chỉ dùng cho món đó). Ghi theo đá trong ly uống, không phải đá để lắc. Nếu dòng nguyên liệu đá cho chọn loại khác ("đá viên hoặc đá bào"), ghi loại đó vào `"da_thay"` (danh sách, không bắt buộc). Trang công thức có dòng "Đá" dẫn sang đúng mục trong bài [Đá trong cocktail](/kien-thuc/da-trong-cocktail/); bài đó tự liệt kê công thức theo từng loại đá, và build báo lỗi nếu loại đá đang dùng chưa có mục trong `cac_loai_da` của bài.
 
 Bài `ruou-mui-va-nguyen-lieu-cocktail.md` giải thích nguyên liệu lạ (rượu mùi, vermouth, bitters...). Mỗi mục trong `cac_nguyen_lieu` có 5 trường:
 - `ma`: mã mục, chỉ chữ thường không dấu, số và gạch ngang. Mã phải khác nhau và nên giữ cố định, vì link `#nl-<ma>` từ trang công thức trỏ vào đây.

@@ -28,7 +28,7 @@ Khi lắc mạnh với đá, bạn làm được bốn việc cùng lúc:
 
 - **Trộn đều** những nguyên liệu khó hòa vào nhau như nước cốt chanh, syrup, trứng với rượu.
 - **Làm lạnh nhanh**, vì đá va đập liên tục vào chất lỏng.
-- **Pha loãng vừa đủ.** Nước đá tan ra là một phần của công thức, giúp rượu dịu và dễ uống hơn.
+- **Pha loãng vừa đủ.** Nước đá tan ra là một phần của công thức, giúp rượu dịu và dễ uống hơn. Chọn loại đá và dùng bao nhiêu đá, xem bài [Đá trong cocktail](/kien-thuc/da-trong-cocktail/).
 - **Tạo bọt khí**, khiến ly cocktail nhẹ, hơi đục và có lớp bọt trên mặt.
 
 Ví dụ trên website: [Margarita](/cong-thuc/margarita/), [Daiquiri](/cong-thuc/daiquiri/), [Cosmopolitan](/cong-thuc/cosmopolitan/), [Whiskey Sour](/cong-thuc/whiskey-sour/), [Espresso Martini cà phê phin](/cong-thuc/espresso-martini-ca-phe-phin/).
