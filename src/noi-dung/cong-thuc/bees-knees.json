@@ -15,10 +15,10 @@
   "thoi_gian_phut": 4,
   "ruou_nen": "Gin",
   "nguyen_lieu": [
-    {"luong": "52,5 ml", "ten": "gin"},
+    {"luong": "52,5 ml", "ten": "dry gin"},
     {"luong": "22,5 ml", "ten": "nước cốt chanh vàng vắt tươi"},
     {"luong": "22,5 ml", "ten": "nước cam vắt tươi"},
-    {"luong": "2 thìa cà phê", "ten": "syrup mật ong (khoảng 10 ml)"},
+    {"luong": "10 ml", "ten": "syrup mật ong (2 thìa cà phê)"},
     {"luong": "1 miếng", "ten": "vỏ chanh vàng hoặc vỏ cam để trang trí (tùy thích)"},
     {"luong": "Đầy bình", "ten": "đá viên"}
   ],
@@ -26,7 +26,7 @@
     "Làm lạnh ly coupe: để ly trong ngăn đá, hoặc cho đá và nước vào ly vài phút.",
     "Cho syrup mật ong, nước cốt chanh vàng và nước cam vào bình lắc, khuấy cho mật ong tan hết.",
     "Thêm gin và đá đến khoảng 2/3 bình, đậy chặt và lắc mạnh khoảng 10–15 giây.",
-    "Đổ bỏ đá trong ly coupe, rồi lọc rượu vào ly.",
+    "Đổ hết cả đá lẫn nước làm lạnh khỏi ly coupe, rồi lọc rượu vào ly.",
     "Nếu thích, bóp nhẹ vỏ chanh vàng hoặc vỏ cam trên mặt ly cho tinh dầu rơi xuống rồi thả vào."
   ],
   "meo": [
@@ -35,17 +35,17 @@
     "**Nếm rồi chỉnh.** Mật ong mỗi loại ngọt và thơm khác nhau. Thấy chua quá thì thêm một chút syrup mật ong rồi lắc lại vài giây."
   ],
   "bien_tau": [
-    {"ten": "Bản không nước cam", "mo_ta": "Nhiều quán pha Bee's Knees chỉ với gin, nước cốt chanh vàng và syrup mật ong, không có nước cam. Vị chua và rõ mùi mật ong hơn; tăng syrup mật ong lên bằng lượng nước cốt chanh."},
+    {"ten": "Bản không nước cam", "mo_ta": "Nhiều quán pha Bee's Knees chỉ với gin, nước cốt chanh vàng và syrup mật ong, không có nước cam. Bỏ nước cam thì cần thêm syrup mật ong: bắt đầu với khoảng 15 ml, nếm rồi thêm dần cho cân với vị chua của chanh."},
     {"ten": "Gold Rush", "mo_ta": "Thay gin bằng whiskey bourbon, bỏ nước cam, giữ chanh vàng và syrup mật ong. Vị ấm và ngọt hơn, gần với [Whiskey Sour](/cong-thuc/whiskey-sour/)."}
   ],
   "nguon_goc": "Bee's Knees thường được xếp vào thời kỳ Cấm rượu ở Mỹ (những năm 1920). Cụm từ \"the bee's knees\" là tiếng lóng thời đó, nghĩa là \"tuyệt nhất\". Người ta hay kể rằng mật ong và chanh giúp che vị gắt của gin kém chất lượng thời đó, nhưng chuyện này khó kiểm chứng.",
-  "so_voi_iba": "Định lượng giống công thức IBA: 52,5 ml gin, 22,5 ml nước cốt chanh vàng, 22,5 ml nước cam và 2 thìa cà phê syrup mật ong; khuấy tan mật ong với nước cốt, thêm gin, lắc với đá rồi lọc vào ly cocktail lạnh. Nhiều công thức khác không có nước cam, xem phần Biến tấu.",
+  "so_voi_iba": "Định lượng giống công thức IBA: 52,5 ml gin, 22,5 ml nước cốt chanh vàng, 22,5 ml nước cam và 2 thìa cà phê (khoảng 10 ml) syrup mật ong; khuấy tan mật ong với nước cốt, thêm gin, lắc với đá rồi lọc vào ly cocktail lạnh. Nhiều công thức khác không có nước cam, xem phần Biến tấu.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Bee's Knees", "url": "https://iba-world.com/iba-cocktail/bees-knees/"}
   ],
   "faq": [
     {"hoi": "Bee's Knees nghĩa là gì?", "dap": "\"The bee's knees\" là tiếng lóng tiếng Anh những năm 1920, nghĩa là \"tuyệt nhất\", \"hết ý\". Tên này cũng gợi đến mật ong trong ly."},
-    {"hoi": "Không có chanh vàng thì dùng chanh xanh được không?", "dap": "Được, nhưng chanh xanh chua gắt hơn. Bắt đầu với ít nước cốt hơn một chút, nếm rồi chỉnh lại cho cân với vị ngọt của mật ong."},
+    {"hoi": "Không có chanh vàng thì dùng chanh xanh được không?", "dap": "Được, nhưng vị sẽ khác: chanh xanh thường gắt hơn và mùi khác chanh vàng. Bắt đầu với ít nước cốt hơn một chút, nếm rồi chỉnh lại cho cân với vị ngọt của mật ong."},
     {"hoi": "Bee's Knees có mạnh không?", "dap": "Khá mạnh. Một ly có hơn 50 ml gin, vị chua ngọt dễ uống nên dễ quên là ly có nhiều rượu. Hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["cách pha bee's knees", "cocktail gin mật ong", "bees knees cocktail", "cocktail mật ong chanh"],

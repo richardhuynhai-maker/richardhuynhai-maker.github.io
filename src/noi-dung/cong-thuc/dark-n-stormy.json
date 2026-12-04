@@ -15,9 +15,9 @@
   "thoi_gian_phut": 2,
   "ruou_nen": "Rum",
   "nguyen_lieu": [
-    {"luong": "60 ml", "ten": "rum đen (dark rum)"},
     {"luong": "100 ml", "ten": "bia gừng (ginger beer) để lạnh"},
-    {"luong": "1 miếng", "ten": "chanh để trang trí"},
+    {"luong": "60 ml", "ten": "rum đen (dark rum)"},
+    {"luong": "1 miếng", "ten": "chanh xanh để trang trí"},
     {"luong": "Đầy ly", "ten": "đá viên"}
   ],
   "cac_buoc": [

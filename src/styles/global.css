@@ -479,7 +479,12 @@ a.card:hover .card-img { transform: scale(1.035); }
   border-radius: var(--radius);
   background: var(--line);
 }
-@media (min-width: 760px) { .specs { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+/* Số ô lẻ trên màn hình hẹp: ô cuối trải hết hàng; màn hình rộng: tự chia cột theo số ô, không để ô trống. */
+.spec:last-child:nth-child(odd) { grid-column: 1 / -1; }
+@media (min-width: 760px) {
+  .specs { grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); }
+  .spec:last-child:nth-child(odd) { grid-column: auto; }
+}
 .spec { padding: 14px 18px; background: var(--surface); }
 .spec dt {
   margin: 0 0 4px;

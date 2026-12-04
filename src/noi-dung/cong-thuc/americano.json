@@ -17,7 +17,7 @@
   "nguyen_lieu": [
     {"luong": "30 ml", "ten": "Campari"},
     {"luong": "30 ml", "ten": "vermouth đỏ ngọt (sweet vermouth / vermouth rosso)"},
-    {"luong": "30–60 ml", "ten": "soda không đường, để lạnh"},
+    {"luong": "30 ml", "ten": "soda không đường, để lạnh"},
     {"luong": "1/2 lát", "ten": "cam để trang trí"},
     {"luong": "1 miếng", "ten": "vỏ chanh vàng (tùy thích)"},
     {"luong": "Đầy ly", "ten": "đá viên"}
@@ -29,16 +29,16 @@
     "Cài nửa lát cam lên miệng ly. Nếu có vỏ chanh vàng, bóp nhẹ trên mặt ly cho tinh dầu rơi xuống rồi thả vào."
   ],
   "meo": [
-    "**Muốn nhẹ hơn nữa:** dùng ly cao (highball), thêm soda cho đầy ly. Vị đắng dịu đi, hợp để uống chậm khi trời nóng.",
+    "**Muốn ly dịu hơn:** dùng ly cao (highball), thêm soda cho đầy ly. Đồ uống loãng hơn và vị đắng dịu đi, nhưng lượng rượu trong ly vẫn như cũ.",
     "**Soda phải lạnh và mới mở.** Soda ấm hoặc đã mở lâu làm ly nhanh nhạt và mất ga.",
     "**Bảo quản vermouth trong tủ lạnh.** Vermouth là rượu vang nên sau khi mở nắp sẽ mất mùi dần; dùng trong khoảng một tháng là ngon nhất."
   ],
   "bien_tau": [
     {"ten": "Negroni", "mo_ta": "Thêm 30 ml gin, bỏ soda, khuấy với đá rồi rót ra ly có một viên đá lớn. Đậm và mạnh hơn nhiều. Xem [cách pha Negroni](/cong-thuc/negroni/)."},
-    {"ten": "Milano-Torino", "mo_ta": "Bỏ soda, chỉ rót Campari và vermouth vào ly có đá. Tên gọi ghép từ quê của hai loại rượu: Campari (Milano) và vermouth (Torino)."}
+    {"ten": "Milano-Torino", "mo_ta": "Bỏ soda, chỉ rót Campari và vermouth vào ly có đá. Tên gọi gợi đến hai thành phố gắn với hai loại rượu: Campari với Milano, vermouth với Torino."}
   ],
-  "nguon_goc": "Theo câu chuyện phổ biến, ly này bắt nguồn từ quán của Gaspare Campari ở Milano (Ý) vào nửa sau thế kỷ 19, ban đầu là Campari pha vermouth gọi là Milano-Torino, sau đó thêm soda. Cái tên Americano thường được giải thích là do du khách Mỹ ưa chuộng, nhưng chưa có tài liệu nào chứng minh chắc chắn.",
-  "so_voi_iba": "Campari và vermouth giống công thức IBA (30 ml mỗi loại), rót thẳng vào ly old fashioned (rocks) đầy đá. IBA chỉ ghi \"một chút soda\"; ở đây ghi 30–60 ml cho dễ đong. IBA trang trí bằng nửa lát cam và vỏ chanh vàng.",
+  "nguon_goc": "Theo câu chuyện phổ biến, ly này bắt nguồn từ quán của Gaspare Campari ở Milano (Ý) vào nửa sau thế kỷ 19, ban đầu là Campari pha vermouth gọi là Milano-Torino, sau đó thêm soda. Cái tên Americano thường được giải thích là do du khách Mỹ ưa chuộng, nhưng nguồn gốc tên gọi chưa được xác nhận chắc chắn.",
+  "so_voi_iba": "Campari và vermouth giống công thức IBA (30 ml mỗi loại), rót thẳng vào ly old fashioned (rocks) đầy đá. IBA chỉ ghi \"một chút soda\"; ở đây ghi 30 ml cho dễ đong. IBA trang trí bằng nửa lát cam và vỏ chanh vàng; ở đây vỏ chanh vàng là tùy thích.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Americano", "url": "https://iba-world.com/iba-cocktail/americano/"}
   ],

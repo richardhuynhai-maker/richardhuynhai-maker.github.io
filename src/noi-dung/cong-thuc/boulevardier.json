@@ -10,6 +10,7 @@
   "nhom": "khuay",
   "kieu": "khuay",
   "da": "khong_da",
+  "da_thay": ["vien_lon"],
   "cach_pha": "Khuấy (stir)",
   "do_kho": "Dễ",
   "thoi_gian_phut": 3,
@@ -25,7 +26,7 @@
     "Làm lạnh ly coupe: để ly trong ngăn đá, hoặc cho đá và nước vào ly vài phút.",
     "Cho đá viên vào ly khuấy (hoặc một cốc thủy tinh lớn) đến gần đầy, rồi rót whiskey, Campari và vermouth vào.",
     "Khuấy đều, nhẹ tay khoảng 20–30 giây cho rượu lạnh và loãng vừa phải.",
-    "Đổ bỏ đá trong ly coupe, rồi lọc rượu vào ly, giữ đá khuấy lại.",
+    "Đổ hết cả đá lẫn nước làm lạnh khỏi ly coupe, rồi lọc rượu vào ly, giữ đá khuấy lại.",
     "Cầm miếng vỏ cam, mặt vỏ hướng xuống ly, bóp nhẹ để tinh dầu bắn lên mặt rượu, rồi thả vỏ vào ly."
   ],
   "meo": [

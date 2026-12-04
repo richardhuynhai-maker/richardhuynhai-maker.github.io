@@ -11,6 +11,7 @@
   "nhom": "sour",
   "kieu": "lac",
   "da": "vien",
+  "da_thay": ["khong_da"],
   "cach_pha": "Lắc (shake)",
   "do_kho": "Trung bình",
   "thoi_gian_phut": 5,

@@ -10,7 +10,7 @@ import TheCongThuc from '../../components/TheCongThuc.astro';
 import { layCongThuc, layKienThuc } from '../../lib/du-lieu';
 import { dungNguyenLieu } from '../../lib/nguyen-lieu';
 import { BAI_TN_ID } from '../../lib/thuat-ngu';
-import { TEN, TEN_DA, TEN_LY, TEN_NHOM, URL_GOC, fmt, ngayIso, ngayVn, toChuc, tron } from '../../lib/site';
+import { BAI_DA_ID, TEN, TEN_DA, TEN_LY, TEN_NHOM, URL_GOC, fmt, ngayIso, ngayVn, toChuc, tron } from '../../lib/site';
 
 export async function getStaticPaths() {
   const ds = await layKienThuc();
@@ -34,10 +34,13 @@ const cacDa = (d.cac_loai_da ?? []).map((x) => ({
   thay: tatCa.filter((r) => r.data.da_thay.includes(x.da)),
 }));
 if (new Set(cacDa.map((x) => x.da)).size !== cacDa.length) throw new Error(`${b.id}: cac_loai_da có loại đá bị lặp`);
-if (cacDa.length > 0) {
-  // Dòng "Đá" của mọi trang công thức dẫn tới #da-<khóa>, nên loại đá nào đang dùng cũng phải có mục.
+if (b.id === BAI_DA_ID || cacDa.length > 0) {
+  // Dòng "Đá" của mọi trang công thức dẫn tới #da-<khóa>, nên loại đá nào đang dùng (kể cả trong da_thay) cũng phải có mục.
+  // Bài Đá luôn phải qua bước này, kể cả khi lỡ xóa hết cac_loai_da.
   for (const r of tatCa) {
-    if (!cacDa.some((x) => x.da === r.data.da)) throw new Error(`${b.id}: thiếu mục cho loại đá "${r.data.da}" (công thức ${r.id})`);
+    for (const loai of [r.data.da, ...r.data.da_thay]) {
+      if (!cacDa.some((x) => x.da === loai)) throw new Error(`${b.id}: thiếu mục cho loại đá "${loai}" (công thức ${r.id})`);
+    }
   }
 }
 // Bài 4 nhóm cocktail: mỗi nhóm một mục, kèm nguyên liệu của một công thức mẫu và các công thức cùng nhóm.
