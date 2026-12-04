@@ -1,0 +1,51 @@
+{
+  "slug": "aperol-spritz-chanh-day",
+  "thu_tu": 93,
+  "ten": "Aperol Spritz chanh dây",
+  "tieu_de_seo": "Cách pha Aperol Spritz chanh dây | Saigon Shake & Stir",
+  "ten_phu": "Aperol, ruột chanh dây, prosecco và soda trên đá, cam rực, đắng nhẹ và thơm chanh dây",
+  "mo_ta": "Công thức Aperol Spritz chanh dây: 45 ml Aperol, 15 ml ruột chanh dây, 75 ml prosecco, 30 ml soda, rót vào ly vang đầy đá, thả nửa quả chanh dây.",
+  "tom_tat": "Aperol Spritz chanh dây gồm **45 ml Aperol, 15 ml ruột chanh dây, 75 ml prosecco và 30 ml soda**, rót vào ly vang đầy đá, khuấy nhẹ và thả nửa quả chanh dây. Ly màu cam rực, đắng nhẹ của Aperol, thơm và chua kiểu nhiệt đới của chanh dây, sủi bọt.",
+  "ly": "vang",
+  "nhom": "highball",
+  "kieu": "rot",
+  "da": "vien",
+  "cach_pha": "Rót thẳng (build)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 3,
+  "ruou_nen": "Aperol",
+  "chai": ["aperol", "vang_no"],
+  "trang_tri": ["trai_cay"],
+  "nguyen_lieu": [
+    {"luong": "45 ml", "ten": "Aperol"},
+    {"luong": "15 ml", "ten": "ruột chanh dây (khoảng 1 quả)"},
+    {"luong": "75 ml", "ten": "prosecco, để lạnh"},
+    {"luong": "30 ml", "ten": "soda không đường, để lạnh"},
+    {"luong": "1/2 quả", "ten": "chanh dây để trang trí"},
+    {"luong": "Đầy ly", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Cho đá đầy ly vang.",
+    "Cho ruột chanh dây và Aperol vào ly, khuấy vài vòng cho chanh dây tan đều.",
+    "Rót prosecco, rồi rót soda.",
+    "Khuấy thật nhẹ một vòng, thả nửa quả chanh dây lên mặt ly."
+  ],
+  "meo": [
+    "**Chọn chanh dây chín vỏ nhăn** để ruột thơm và bớt chua gắt.",
+    "**Không thích hạt** thì lọc ruột chanh dây qua rây trước khi cho vào ly.",
+    "**Rót vang sau Aperol** và khuấy nhẹ để giữ ga."
+  ],
+  "bien_tau": [
+    {"ten": "Spritz chanh dây không cồn", "mo_ta": "Bỏ Aperol và prosecco; dùng 20 ml siro chanh dây, vài giọt nước cam và 150 ml soda."}
+  ],
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên Aperol Spritz và thêm chanh dây, loại quả trồng nhiều ở Lâm Đồng và Tây Nguyên.",
+  "so_voi_iba": "Aperol Spritz chanh dây không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir, dựa trên [Aperol Spritz](/cong-thuc/aperol-spritz/), thêm chanh dây và giảm Aperol cho cân vị chua.",
+  "faq": [
+    {"hoi": "Dùng Campari thay Aperol được không?", "dap": "Được, nhưng Campari đắng và mạnh hơn nhiều; giảm còn 30 ml và thêm 5–10 ml syrup đường."},
+    {"hoi": "Dùng siro chanh dây được không?", "dap": "Được, dùng khoảng 10 ml. Siro ngọt hơn ruột tươi, nên ly sẽ bớt chua."},
+    {"hoi": "Aperol Spritz chanh dây có mạnh không?", "dap": "Nhẹ hơn cocktail pha rượu mạnh: Aperol ít cồn, pha với vang nổ và soda. Nhưng ga làm cồn ngấm nhanh, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["aperol spritz chanh dây", "spritz chanh dây", "cocktail aperol", "cocktail chanh dây"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

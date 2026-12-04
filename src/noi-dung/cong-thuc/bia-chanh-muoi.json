@@ -1,0 +1,51 @@
+{
+  "slug": "bia-chanh-muoi",
+  "thu_tu": 92,
+  "ten": "Bia chanh muối",
+  "tieu_de_seo": "Cách pha bia chanh muối tại nhà | Saigon Shake & Stir",
+  "ten_phu": "Bia lager lạnh với chanh muối dầm và chút đường trên đá, chua mặn mát, rất dễ pha",
+  "mo_ta": "Cách pha bia chanh muối: dầm 1 trái chanh muối với 10 ml nước ngâm chanh và 10 ml syrup đường, thêm đá, rót 250 ml bia lager lạnh, cài lát chanh.",
+  "tom_tat": "Bia chanh muối gồm **250 ml bia lager lạnh, 1 trái chanh muối, 10 ml nước ngâm chanh muối và 10 ml syrup đường**. Dầm chanh muối với syrup trong ly, thêm đá rồi rót bia nghiêng theo thành ly. Ly chua mặn nhẹ, mát, bớt đắng hơn bia thường, hợp với đồ nướng.",
+  "ly": "highball",
+  "nhom": "highball",
+  "kieu": "dam",
+  "da": "vien",
+  "cach_pha": "Dầm, pha trực tiếp trong ly",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 2,
+  "ruou_nen": "Bia",
+  "chai": ["bia_lager"],
+  "trang_tri": ["lat_cam_chanh"],
+  "nguyen_lieu": [
+    {"luong": "250 ml", "ten": "bia lager, để thật lạnh"},
+    {"luong": "1 trái", "ten": "chanh muối (chanh ngâm muối lâu ngày)"},
+    {"luong": "10 ml", "ten": "nước ngâm chanh muối"},
+    {"luong": "10 ml", "ten": "syrup đường"},
+    {"luong": "1 lát", "ten": "chanh tươi để trang trí"},
+    {"luong": "Vài viên", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Cho chanh muối, nước ngâm chanh và syrup đường vào đáy ly, dầm cho chanh nát và ra nước.",
+    "Cho vài viên đá vào ly.",
+    "Nghiêng ly, rót bia từ từ theo thành ly để bọt không trào.",
+    "Khuấy nhẹ một vòng, cài lát chanh lên miệng ly."
+  ],
+  "meo": [
+    "**Không có chanh muối?** Dùng 15 ml nước cốt chanh tươi và 1 nhúm muối; vị sẽ tươi hơn nhưng thiếu mùi chanh muối lâu năm.",
+    "**Chỉ cho vài viên đá.** Bia đá quen thuộc ở Việt Nam, nhưng nhiều đá quá sẽ làm bia nhạt nhanh.",
+    "**Nếm rồi chỉnh.** Chanh muối mỗi hũ mặn khác nhau; mặn quá thì bớt nước ngâm, thêm syrup."
+  ],
+  "bien_tau": [
+    {"ten": "Bia chanh muối ớt", "mo_ta": "Dầm thêm 1 lát ớt cùng chanh muối. Ly cay nhẹ, hợp đồ nhắm."}
+  ],
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, kết hợp bia lager với chanh muối, thứ nhiều gia đình Việt ngâm sẵn trong hũ.",
+  "so_voi_iba": "Bia chanh muối không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir.",
+  "faq": [
+    {"hoi": "Dùng loại bia nào?", "dap": "Bia lager vàng nhẹ phổ biến ở Việt Nam là hợp nhất. Bia đen hoặc bia có vị đắng đậm sẽ át mùi chanh muối."},
+    {"hoi": "Chanh muối mua ở đâu?", "dap": "Chanh muối bán trong hũ ở chợ và một số siêu thị, hoặc tự ngâm từ chanh ta với muối hột trong vài tuần."},
+    {"hoi": "Bia chanh muối có mạnh không?", "dap": "Nhẹ, gần như uống một ly bia. Nhưng vẫn có cồn và rất dễ uống liền nhiều ly; hãy uống có chừng mực và không lái xe sau khi uống."}
+  ],
+  "tu_khoa": ["bia chanh muối", "bia chanh", "cocktail bia", "cách pha bia chanh"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

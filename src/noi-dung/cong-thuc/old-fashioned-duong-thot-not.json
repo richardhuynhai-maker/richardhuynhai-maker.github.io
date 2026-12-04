@@ -1,0 +1,52 @@
+{
+  "slug": "old-fashioned-duong-thot-not",
+  "thu_tu": 89,
+  "ten": "Old Fashioned đường thốt nốt",
+  "tieu_de_seo": "Old Fashioned với đường thốt nốt | Saigon Shake & Stir",
+  "ten_phu": "Bourbon, syrup đường thốt nốt và bitters khuấy lạnh trên một viên đá lớn, thơm vị caramel",
+  "mo_ta": "Công thức Old Fashioned đường thốt nốt: 60 ml bourbon, 7,5 ml syrup đường thốt nốt, 2 dash Angostura bitters, khuấy với đá, rót trên viên đá lớn, vỏ cam.",
+  "tom_tat": "Old Fashioned đường thốt nốt gồm **60 ml bourbon, 7,5 ml syrup đường thốt nốt và 2 dash Angostura bitters**, khuấy với đá rồi rót vào ly rocks có một viên đá lớn, bóp tinh dầu vỏ cam lên mặt. Đường thốt nốt cho mùi caramel và chút vị khói nhẹ, hợp với mùi gỗ của bourbon.",
+  "ly": "rocks",
+  "nhom": "khuay",
+  "kieu": "khuay",
+  "da": "vien_lon",
+  "da_thay": ["vien"],
+  "cach_pha": "Khuấy (stir)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Whiskey",
+  "chai": ["whiskey", "bitters"],
+  "trang_tri": ["vo_cam_chanh"],
+  "nguyen_lieu": [
+    {"luong": "60 ml", "ten": "whiskey bourbon"},
+    {"luong": "7,5 ml", "ten": "syrup đường thốt nốt (đường thốt nốt và nước tỉ lệ 1:1)"},
+    {"luong": "2 dash", "ten": "Angostura bitters"},
+    {"luong": "1 dải", "ten": "vỏ cam để trang trí"},
+    {"luong": "1 viên", "ten": "đá lớn để phục vụ (hoặc đá viên đầy ly), thêm đá viên để khuấy"}
+  ],
+  "cac_buoc": [
+    "Làm syrup: đun 100 g đường thốt nốt với 100 ml nước, khuấy đến khi tan hết, lọc rồi để nguội.",
+    "Cho đá viên vào ly khuấy (hoặc một cốc lớn), rót bourbon, syrup đường thốt nốt và bitters vào.",
+    "Khuấy khoảng 20–30 giây cho lạnh và hòa đều.",
+    "Đặt viên đá lớn vào ly rocks, lọc rượu vào ly.",
+    "Vặn dải vỏ cam trên mặt ly cho tinh dầu rơi xuống, chà nhẹ vỏ quanh miệng ly rồi thả vào ly."
+  ],
+  "meo": [
+    "**Đường thốt nốt mỗi nơi ngọt khác nhau.** Lần đầu dùng 7,5 ml, nếm rồi tăng lên 10 ml nếu thích ngọt.",
+    "**Lọc syrup kỹ** vì đường thốt nốt có thể lẫn cặn.",
+    "**Một viên đá lớn** tan chậm, giữ ly không nhạt khi nhâm nhi."
+  ],
+  "bien_tau": [
+    {"ten": "Old Fashioned rum đường thốt nốt", "mo_ta": "Thay bourbon bằng rum vàng. Ly ngọt và thơm mật mía hơn."}
+  ],
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên Old Fashioned và dùng đường thốt nốt, đặc sản quen thuộc của vùng Bảy Núi, An Giang.",
+  "so_voi_iba": "Old Fashioned đường thốt nốt không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir, dựa trên [Old Fashioned](/cong-thuc/old-fashioned/) và dùng syrup đường thốt nốt thay đường.",
+  "faq": [
+    {"hoi": "Dùng đường thốt nốt dạng bánh được không?", "dap": "Được. Bào hoặc đập nhỏ bánh đường rồi đun với nước như bình thường; dạng bánh hay dạng sệt đều làm syrup được."},
+    {"hoi": "Syrup đường thốt nốt để được bao lâu?", "dap": "Khoảng một đến hai tuần trong ngăn mát, đựng trong lọ sạch có nắp."},
+    {"hoi": "Old Fashioned đường thốt nốt có mạnh không?", "dap": "Có. Ly gần như chỉ có rượu: 60 ml bourbon, rất ít đường và bitters. Hãy uống chậm, nhâm nhi và uống có chừng mực."}
+  ],
+  "tu_khoa": ["old fashioned đường thốt nốt", "cocktail đường thốt nốt", "cocktail bourbon", "old fashioned việt nam"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

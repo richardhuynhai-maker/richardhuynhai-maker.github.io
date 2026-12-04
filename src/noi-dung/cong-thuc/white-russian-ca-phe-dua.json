@@ -1,0 +1,51 @@
+{
+  "slug": "white-russian-ca-phe-dua",
+  "thu_tu": 91,
+  "ten": "White Russian cà phê dừa",
+  "tieu_de_seo": "Cách pha White Russian cà phê dừa | Saigon Shake & Stir",
+  "ten_phu": "Vodka, rượu mùi cà phê và cà phê phin trên đá, phủ lớp nước cốt dừa béo như cà phê cốt dừa",
+  "mo_ta": "Công thức White Russian cà phê dừa: 40 ml vodka, 20 ml rượu mùi cà phê, 30 ml cà phê phin trên đá, phủ 30 ml nước cốt dừa lắc với 10 ml sữa đặc.",
+  "tom_tat": "White Russian cà phê dừa gồm **40 ml vodka, 20 ml rượu mùi cà phê và 30 ml cà phê phin đậm** rót trên đá, sau đó phủ lớp **30 ml nước cốt dừa lắc với 10 ml sữa đặc**. Ly hai tầng nâu và trắng, đắng thơm cà phê, béo ngậy mùi dừa, gợi nhớ ly cà phê cốt dừa.",
+  "ly": "rocks",
+  "nhom": "trang_mieng",
+  "kieu": "rot",
+  "da": "vien",
+  "cach_pha": "Rót thẳng vào ly, phủ lớp cốt dừa",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 5,
+  "ruou_nen": "Vodka",
+  "chai": ["vodka", "ruou_mui_ca_phe"],
+  "trang_tri": [],
+  "nguyen_lieu": [
+    {"luong": "40 ml", "ten": "vodka"},
+    {"luong": "20 ml", "ten": "rượu mùi cà phê (coffee liqueur)"},
+    {"luong": "30 ml", "ten": "cà phê phin pha đậm, để nguội"},
+    {"luong": "30 ml", "ten": "nước cốt dừa béo"},
+    {"luong": "10 ml", "ten": "sữa đặc"},
+    {"luong": "Đầy ly", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Cho đá đầy ly rocks.",
+    "Rót vodka, rượu mùi cà phê và cà phê vào ly, khuấy vài vòng.",
+    "Cho nước cốt dừa và sữa đặc vào một hũ có nắp, lắc khoảng 10 giây cho sánh và hòa đều.",
+    "Rót từ từ hỗn hợp cốt dừa lên lưng thìa để phủ thành lớp trắng trên mặt ly. Khuấy trước khi uống."
+  ],
+  "meo": [
+    "**Dùng nước cốt dừa béo**, loại đặc; nước cốt loãng sẽ không nổi thành lớp.",
+    "**Cà phê phải nguội hẳn** để đá không tan nhanh.",
+    "**Thích ngọt hơn** thì tăng sữa đặc lên 15 ml; thích đắng thì bỏ sữa đặc."
+  ],
+  "bien_tau": [
+    {"ten": "Cà phê cốt dừa đá xay có rượu", "mo_ta": "Cho tất cả vào máy xay với khoảng 1 cốc đá, xay mịn. Ly thành món đá xay béo như cà phê cốt dừa ngoài quán."}
+  ],
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên White Russian và lấy ý từ cà phê cốt dừa, món cà phê quen thuộc ở các quán cà phê Việt Nam.",
+  "so_voi_iba": "White Russian cà phê dừa không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir, dựa trên [White Russian](/cong-thuc/white-russian/), thêm cà phê phin và thay kem tươi bằng nước cốt dừa với sữa đặc.",
+  "faq": [
+    {"hoi": "Uống ly này buổi tối có mất ngủ không?", "dap": "Có thể, vì ly có cà phê thật. Người nhạy cảm với caffeine nên giảm cà phê hoặc uống sớm."},
+    {"hoi": "Dùng kem dừa đóng hộp được không?", "dap": "Được. Kem dừa (coconut cream) đặc và béo hơn nước cốt dừa, nổi thành lớp rất đẹp; có thể bớt sữa đặc vì một số loại đã ngọt."},
+    {"hoi": "White Russian cà phê dừa có mạnh không?", "dap": "Có. Ly có 40 ml vodka và 20 ml rượu mùi; cà phê và cốt dừa làm vị rất dịu. Hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cocktail cà phê dừa", "white russian cà phê", "cà phê cốt dừa có rượu", "cocktail cốt dừa"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

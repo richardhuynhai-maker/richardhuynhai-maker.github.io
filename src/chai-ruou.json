@@ -35,7 +35,8 @@
     { "ma": "vang_no", "ten": "Vang nổ (prosecco, cava, champagne)", "nhom": "khai_vi", "khop": ["vang nổ", "vang sủi", "prosecco", "champagne", "cava"] },
     { "ma": "vang_trang", "ten": "Vang trắng khô", "nhom": "khai_vi", "khop": ["vang trắng"] },
     { "ma": "vang_do", "ten": "Vang đỏ", "nhom": "khai_vi", "khop": ["vang đỏ"] },
-    { "ma": "bitters", "ten": "Angostura bitters", "nhom": "khac", "khop": ["bitters"] }
+    { "ma": "bitters", "ten": "Angostura bitters", "nhom": "khac", "khop": ["bitters"] },
+    { "ma": "bia_lager", "ten": "Bia lager", "nhom": "khac", "khop": ["bia lager"] }
   ],
   "tu_co_con": ["rượu", "vang", "bia", "rum", "gin", "vodka", "tequila", "mezcal", "whiskey", "whisky", "bourbon", "brandy", "cognac", "cachaça", "vermouth", "curaçao", "liqueur", "schnapps", "bitters", "champagne", "prosecco", "cava", "sake", "soju"],
   "khong_tinh": ["bia gừng", "cherry ngâm rượu"],
@@ -52,6 +53,7 @@
     "Aperol": ["aperol"],
     "Vang nổ": ["vang_no"],
     "Vang": ["vang_trang", "vang_do"],
-    "Rượu mùi": ["creme_de_cacao", "creme_de_menthe"]
+    "Rượu mùi": ["creme_de_cacao", "creme_de_menthe"],
+    "Bia": ["bia_lager"]
   }
 }

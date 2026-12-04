@@ -1,0 +1,52 @@
+{
+  "slug": "mit-colada",
+  "thu_tu": 94,
+  "ten": "Mít colada",
+  "tieu_de_seo": "Cách pha Mít colada: rum, mít, cốt dừa | Saigon Shake & Stir",
+  "ten_phu": "Rum trắng, mít chín, nước cốt dừa và chút chanh xay với đá, béo, ngọt thơm mùi mít",
+  "mo_ta": "Công thức Mít colada: xay 45 ml rum trắng, 60 g mít chín, 30 ml nước cốt dừa, 15 ml syrup đường, 10 ml chanh với 1 cốc đá, rót vào ly cao, cài miếng mít.",
+  "tom_tat": "Mít colada gồm **45 ml rum trắng, 60 g mít chín, 30 ml nước cốt dừa, 15 ml syrup đường và 10 ml nước cốt chanh xanh**, xay mịn với khoảng 1 cốc đá rồi rót vào ly highball, cài một miếng mít. Ly vàng nhạt, béo mùi dừa, thơm mít chín, mát lạnh như sinh tố.",
+  "ly": "highball",
+  "nhom": "trang_mieng",
+  "kieu": "xay",
+  "da": "xay",
+  "cach_pha": "Xay (blend)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 5,
+  "ruou_nen": "Rum",
+  "chai": ["rum_trang"],
+  "trang_tri": ["trai_cay"],
+  "nguyen_lieu": [
+    {"luong": "45 ml", "ten": "rum trắng"},
+    {"luong": "60 g", "ten": "mít chín bỏ hạt (khoảng 3–4 múi)"},
+    {"luong": "30 ml", "ten": "nước cốt dừa"},
+    {"luong": "15 ml", "ten": "syrup đường"},
+    {"luong": "10 ml", "ten": "nước cốt chanh xanh vắt tươi"},
+    {"luong": "1 miếng", "ten": "mít để trang trí"},
+    {"luong": "1 cốc", "ten": "đá viên (khoảng 150 g)"}
+  ],
+  "cac_buoc": [
+    "Bỏ hạt mít, cắt nhỏ. Giữ lại một miếng để trang trí.",
+    "Cho rum, mít, nước cốt dừa, syrup, nước cốt chanh và đá vào máy xay.",
+    "Xay đến khi mịn và sánh, khoảng 20–30 giây.",
+    "Rót vào ly highball, cài miếng mít lên miệng ly."
+  ],
+  "meo": [
+    "**Chọn mít chín thơm**, múi vàng và dày. Mít Thái múi giòn, mít ta múi mềm và thơm hơn; loại nào cũng dùng được.",
+    "**Chút chanh giúp ly bớt ngấy**, đừng bỏ.",
+    "**Mít rất ngọt.** Nếm trước khi xay, có thể giảm syrup còn 10 ml."
+  ],
+  "bien_tau": [
+    {"ten": "Mít colada không cồn", "mo_ta": "Bỏ rum, thêm 30 ml nước dừa tươi rồi xay như bình thường."}
+  ],
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên khung rum và cốt dừa của Piña Colada, dùng mít thay dứa.",
+  "so_voi_iba": "Mít colada không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir, dựa trên [Piña Colada](/cong-thuc/pina-colada/), dùng mít chín thay nước dứa và thêm chút chanh.",
+  "faq": [
+    {"hoi": "Dùng mít sấy được không?", "dap": "Không nên. Mít sấy khô giòn, không xay mịn được và vị khác hẳn. Hãy dùng mít tươi hoặc mít đông lạnh."},
+    {"hoi": "Không có máy xay thì sao?", "dap": "Dầm thật nhuyễn mít, rồi lắc với các nguyên liệu khác và đá, lọc qua rây vào ly đầy đá. Ly sẽ loãng hơn bản xay."},
+    {"hoi": "Mít colada có mạnh không?", "dap": "Vừa phải: 45 ml rum, xay với nhiều đá và trái cây. Vị ngọt béo như sinh tố nên rất dễ uống; hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cocktail mít", "mít colada", "cocktail cốt dừa", "cocktail rum xay"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

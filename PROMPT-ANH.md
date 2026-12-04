@@ -97,6 +97,13 @@ Photorealistic editorial cocktail photograph, landscape 3:2. One single drink ce
 - **gin-smash-dua-hau**: A heavy rocks glass filled with ice cubes, a pale watermelon-pink slightly cloudy drink, a small triangle of fresh watermelon with green rind notched onto the rim, a few fresh basil leaves on the bar counter beside the glass.
 - **gin-tonic-buoi-hong**: A tall highball glass filled with ice, a pale blush-pink sparkling drink with fine bubbles, a wedge of pink-fleshed pomelo with thick green rind notched onto the rim.
 - **mojito-nuoc-dua**: A tall highball glass filled with ice, a pale, very slightly cloudy drink with bruised fresh mint leaves visible among the ice, a tall fresh mint sprig standing in the glass, a fresh green coconut slightly out of focus beside the glass.
+- **old-fashioned-duong-thot-not**: A heavy rocks glass with one large clear ice cube, a deep amber drink, a wide strip of orange peel resting on the ice, a small piece of rough golden-brown palm sugar on the bar counter beside the glass.
+- **daiquiri-mang-cau**: A chilled coupe glass served straight up with no ice in the glass, an opaque creamy milky-white drink with a smooth surface, a whole green spiky soursop slightly out of focus beside the glass, no garnish.
+- **white-russian-ca-phe-dua**: A heavy rocks glass filled with ice, a dark coffee-brown drink with a thick creamy white coconut layer floating on top, clearly two layers, no garnish.
+- **bia-chanh-muoi**: A tall highball glass with a few ice cubes, a pale golden beer with a thin white foam head, a crushed preserved lime with dark yellow skin visible at the bottom of the glass, a thin fresh lime wheel on the rim.
+- **aperol-spritz-chanh-day**: A large stemmed wine glass filled with ice, a vivid bright orange sparkling drink with fine bubbles, half a purple passion fruit with yellow pulp and black seeds floating on top.
+- **mit-colada**: A tall highball glass filled to the top with a thick smooth pale yellow frozen blended drink, a piece of golden jackfruit flesh notched onto the rim.
+- **sangria-nhiet-doi**: A large stemmed wine glass filled with ice, a deep ruby-red drink with small cubes of yellow mango and pineapple and thin orange slices visible among the ice.
 - **soda-tac-xi-muoi**: A tall highball glass filled with ice, a pale yellow sparkling non-alcoholic drink with fine bubbles, a dark preserved salted plum at the bottom of the glass, a halved small green calamansi floating on top.
 - **tra-dao-cam-sa**: A tall highball glass filled with ice, an amber iced tea with a thin layer of light foam on top, golden canned peach slices and a thin orange slice in the glass, a short bruised lemongrass stalk in the glass.
 
