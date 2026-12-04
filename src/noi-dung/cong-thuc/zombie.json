@@ -40,13 +40,14 @@
   "meo": [
     "**Hỗn hợp Donn** là 2 phần nước bưởi chùm và 1 phần syrup quế; làm syrup quế bằng cách đun 100 ml syrup đường với 1 thanh quế khoảng 5 phút rồi để nguội.",
     "**Xay nhanh (flash blend)** chỉ vài giây để ly lạnh và có đá vụn, không phải sinh tố.",
-    "**Ly rất mạnh.** Có thể chia một ly cho hai người."
+    "**Ly rất mạnh.** Có thể chia một ly cho hai người.",
+    "**Không đủ ba loại rum** thì dùng chung một chai rum đen cho phần Jamaica và Demerara (75 ml); ly mất bớt tầng hương."
   ],
   "bien_tau": [
     {"ten":"Zombie lắc","mo_ta":"Không có máy xay thì lắc tất cả với đá rồi rót cả đá vào ly cao đầy đá vụn."}
   ],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, Zombie do Donn Beach (Don the Beachcomber) tạo ra ở Hollywood vào cuối thập niên 1930, và quán từng giới hạn mỗi khách hai ly.",
-  "so_voi_iba": "Giống công thức IBA: 45 ml rum đen Jamaica, 45 ml rum vàng Puerto Rico, 30 ml rum Demerara, 20 ml chanh xanh, 15 ml falernum, 15 ml Donn's mix (2 phần bưởi chùm, 1 phần syrup quế), 1 thìa cà phê siro lựu, 1 dash Angostura và 6 giọt Pernod, xay nhanh với 170 g đá, rót vào ly cao, trang trí lá bạc hà.",
+  "nguon_goc": "Theo các tài liệu thường được dẫn, Zombie do Donn Beach (Don the Beachcomber) tạo ra ở Hollywood vào thập niên 1930, và quán từng giới hạn mỗi khách hai ly.",
+  "so_voi_iba": "Giống công thức IBA: 45 ml rum đen Jamaica, 45 ml rum vàng Puerto Rico, 30 ml rum Demerara, 20 ml chanh xanh, 15 ml falernum, 15 ml Donn's mix (2 phần bưởi chùm, 1 phần syrup quế), 1 thìa cà phê siro lựu, 1 dash Angostura và 6 giọt Pernod (ở đây dùng absinthe hoặc Pernod), xay nhanh với 170 g đá, rót vào ly cao, trang trí lá bạc hà.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Zombie","url":"https://iba-world.com/iba-cocktail/zombie/"}
   ],

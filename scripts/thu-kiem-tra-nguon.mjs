@@ -50,6 +50,22 @@ const CA = {
     nguyen_lieu: [{ luong: '45 ml', ten: 'gin' }, { luong: '1 quả', ten: 'cherry maraschino ngâm siro để trang trí' }, da],
     cac_buoc: ['Rót gin, thêm đá.', 'Thả cherry vào ly.'],
   }],
+  // Vòng 13: cách viết khác của chai có cồn phải bị bắt trong mocktail; "rượu gin không cồn" và Peychaud’s bitters không báo nhầm.
+  't18-ruby-port-mocktail': [true, { ...mock, nguyen_lieu: [{ luong: '30 ml', ten: 'ruby port' }, da] }],
+  't19-kahlua-khong-dau': [true, { ...mock, nguyen_lieu: [{ luong: '20 ml', ten: 'Kahlua' }, da] }],
+  't20-benedictine-khong-dau': [true, { ...mock, nguyen_lieu: [{ luong: '10 ml', ten: 'Benedictine' }, da] }],
+  't21-bia-gung-ngoac-co-con': [true, { ...mock, nguyen_lieu: [{ luong: '120 ml', ten: 'bia gừng (có cồn)' }, da] }],
+  't22-ruou-gin-khong-con': [false, { ...mock, nguyen_lieu: [{ luong: '45 ml', ten: 'rượu gin không cồn' }, da] }],
+  't23-peychaud-nhay-cong': [false, { chai: ['gin', 'peychaud'], chai_tuy_chon: [], chai_thay: {}, trang_tri: [], nguyen_lieu: [{ luong: '45 ml', ten: 'gin' }, { luong: '2 dash', ten: 'Peychaud’s bitters' }, { luong: '120 ml', ten: 'nước tonic' }, da] }],
+  // Câu phủ định không phải căn cứ để bỏ chai.
+  't24-khong-duoc-bo-lillet': [true, {
+    chai: ['gin', 'lillet'], chai_tuy_chon: [], chai_thay: { lillet: ['khong_can_chai'] }, trang_tri: [],
+    nguyen_lieu: [{ luong: '45 ml', ten: 'gin' }, { luong: '15 ml', ten: 'Lillet Blanc' }, da],
+    meo: ['Không được bỏ Lillet Blanc, vì ly sẽ mất vị đắng nhẹ.'], faq: [{ hoi: 'Lillet Blanc là gì?', dap: 'Là rượu khai vị của Pháp, pha từ vang trắng.' }],
+  }],
+  // Bạc hà chỉ để dầm hay để xay không phải đồ trang trí, kể cả khi bước pha nhắc tới.
+  't25-bac-ha-chi-dam': [true, { trang_tri: ['bac_ha'], nguyen_lieu: [{ luong: '45 ml', ten: 'gin' }, { luong: '8 lá', ten: 'bạc hà để dầm' }, da], cac_buoc: ['Dầm 8 lá bạc hà.', 'Rót gin, thêm đá.'] }],
+  't26-bac-ha-de-xay': [false, { trang_tri: [], nguyen_lieu: [{ luong: '45 ml', ten: 'gin' }, { luong: '10 lá', ten: 'bạc hà để xay' }, da], cac_buoc: ['Xay gin với bạc hà và đá.'] }],
 };
 for (const [ten, [, sua]] of Object.entries(CA)) {
   const r = {

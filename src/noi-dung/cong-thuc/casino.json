@@ -23,7 +23,8 @@
     {"luong": "10 ml", "ten": "maraschino (rượu mùi anh đào)"},
     {"luong": "10 ml", "ten": "nước cốt chanh vàng vắt tươi"},
     {"luong": "2 dash", "ten": "orange bitters (bitters cam)"},
-    {"luong": "1 dải", "ten": "vỏ chanh vàng và 1 quả cherry để trang trí"},
+    {"luong": "1 dải", "ten": "vỏ chanh vàng để trang trí"},
+    {"luong": "1 quả", "ten": "cherry để trang trí"},
     {"luong": "Đầy bình", "ten": "đá viên để lắc, cùng đá viên đầy ly để phục vụ"}
   ],
   "cac_buoc": [

@@ -22,7 +22,8 @@
     {"luong": "25 ml", "ten": "nước cốt chanh vàng vắt tươi"},
     {"luong": "15 ml", "ten": "syrup đường"},
     {"luong": "Khoảng 60 ml", "ten": "soda không đường"},
-    {"luong": "1 lát", "ten": "chanh vàng và 1 quả cherry để trang trí"},
+    {"luong": "1 lát", "ten": "chanh vàng để trang trí"},
+    {"luong": "1 quả", "ten": "cherry để trang trí"},
     {"luong": "Đầy ly", "ten": "đá viên"}
   ],
   "cac_buoc": [

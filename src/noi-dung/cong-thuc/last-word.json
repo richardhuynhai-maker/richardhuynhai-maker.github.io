@@ -16,6 +16,7 @@
   "thoi_gian_phut": 3,
   "ruou_nen": "Gin",
   "chai": ["gin","chartreuse_xanh","maraschino"],
+  "chai_thay": {"chartreuse_xanh":["chartreuse_vang"]},
   "trang_tri": [],
   "nguyen_lieu": [
     {"luong":"22,5 ml","ten":"gin"},
@@ -32,13 +33,13 @@
   ],
   "meo": [
     "**Bốn phần bằng nhau** nên dễ pha theo tỉ lệ: muốn pha hai ly thì mỗi thứ 45 ml.",
-    "**Chartreuse xanh khó thay.** Đây là rượu mùi thảo mộc của Pháp, rất đậm; thiếu chai này thì nên pha món khác.",
+    "**Chartreuse xanh khó thay.** Đây là rượu mùi thảo mộc của Pháp, rất đậm. Cách thay gần nhất là Chartreuse vàng (xem Hỏi đáp), nhưng ly ngọt và dịu hơn; rượu mùi thảo mộc khác cho ra một ly khác hẳn.",
     "**Dùng chanh xanh vắt tươi**, vì chanh đóng chai làm ly kém tươi và khó cân với hai loại rượu mùi."
   ],
   "bien_tau": [
     {"ten":"Naked and Famous","mo_ta":"Cùng kiểu bốn phần bằng nhau nhưng dùng mezcal, Chartreuse vàng, Aperol và chanh. Xem [Naked and Famous](/cong-thuc/naked-and-famous/)."}
   ],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, Last Word xuất hiện ở Detroit Athletic Club (Mỹ) vào khoảng thập niên 1920, rồi được nhiều quầy bar biết lại từ đầu những năm 2000.",
+  "nguon_goc": "Theo các tài liệu thường được dẫn, Last Word gắn với Detroit Athletic Club (Mỹ) từ đầu thế kỷ 20, rồi được nhiều quầy bar biết lại từ đầu những năm 2000.",
   "so_voi_iba": "Giống công thức IBA: 22,5 ml gin, 22,5 ml Chartreuse xanh, 22,5 ml maraschino và 22,5 ml nước cốt chanh xanh, lắc với đá, lọc vào ly cocktail đã làm lạnh, không trang trí.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Last Word","url":"https://iba-world.com/iba-cocktail/last-word/"}

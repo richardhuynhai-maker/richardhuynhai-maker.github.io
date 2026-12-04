@@ -27,7 +27,8 @@
     {"luong":"90 ml","ten":"nước dứa ép tươi"},
     {"luong":"30 ml","ten":"nước cốt chanh xanh vắt tươi"},
     {"luong":"1 lát","ten":"gừng tươi mỏng"},
-    {"luong":"1 lát","ten":"chanh và 1 lát dứa sấy khô để trang trí"},
+    {"luong":"1 lát","ten":"chanh để trang trí"},
+    {"luong":"1 lát","ten":"dứa sấy khô để trang trí"},
     {"luong":"Đầy ly","ten":"đá vụn, thêm đá viên để lắc"}
   ],
   "cac_buoc": [
@@ -37,7 +38,7 @@
     "Lọc vào ly cao đầy đá vụn, cài lát chanh và lát dứa sấy lên miệng ly."
   ],
   "meo": [
-    "**Hai loại rum IBA ghi theo nhãn Havana Club.** Ở nhà có thể dùng một rum vàng đậm và một rum vàng có mùi khói, hoặc hai chai rum vàng bất kỳ.",
+    "**Hai loại rum IBA ghi theo nhãn Havana Club.** Ở nhà có thể dùng một rum vàng đậm và một rum vàng có mùi khói, hoặc 60 ml một chai rum vàng bất kỳ; ly sẽ ít tầng hương hơn.",
     "**Maraschino chỉ vài giọt**, đủ thoảng mùi.",
     "**Dứa sấy** làm sẵn bằng cách sấy lát dứa mỏng trong lò ở nhiệt độ thấp; không có thì dùng miếng dứa tươi."
   ],

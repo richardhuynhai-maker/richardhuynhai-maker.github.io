@@ -16,6 +16,7 @@
   "thoi_gian_phut": 3,
   "ruou_nen": "Mezcal",
   "chai": ["mezcal","chartreuse_vang","aperol"],
+  "chai_thay": {"mezcal":["tequila"]},
   "trang_tri": [],
   "nguyen_lieu": [
     {"luong":"22,5 ml","ten":"mezcal"},

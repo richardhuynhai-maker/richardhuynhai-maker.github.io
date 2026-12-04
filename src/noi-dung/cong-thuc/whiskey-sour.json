@@ -23,7 +23,7 @@
     {"luong": "45 ml", "ten": "whiskey bourbon"},
     {"luong": "25 ml", "ten": "nước cốt chanh vàng"},
     {"luong": "20 ml", "ten": "syrup đường"},
-    {"luong": "20 ml", "ten": "lòng trắng trứng (tùy chọn)"},
+    {"luong": "20 ml", "ten": "lòng trắng trứng đã thanh trùng hoặc aquafaba (tùy chọn)"},
     {"luong": "Vài giọt", "ten": "Angostura bitters để trang trí (tùy chọn)"},
     {"luong": "Đầy bình", "ten": "đá viên"}
   ],
@@ -52,7 +52,7 @@
   ],
   "faq": [
     {"hoi": "Có bắt buộc dùng lòng trắng trứng không?", "dap": "Không. Lòng trắng trứng chỉ tạo lớp bọt và kết cấu mượt hơn. Không dùng trứng thì ly rượu vẫn đúng là Whiskey Sour, chỉ là không có bọt."},
-    {"hoi": "Uống trứng sống trong cocktail có an toàn không?", "dap": "Lòng trắng trứng sống có thể mang vi khuẩn Salmonella; trứng tươi hay rửa sạch vỏ cũng không loại bỏ được nguy cơ này. Nên dùng lòng trắng trứng đã thanh trùng (bán dạng hộp) hoặc aquafaba (nước luộc đậu gà), hoặc bỏ trứng. Phụ nữ mang thai, trẻ nhỏ, người lớn tuổi hoặc có sức đề kháng yếu không nên dùng trứng sống."},
+    {"hoi": "Uống trứng sống trong cocktail có an toàn không?", "dap": "Lòng trắng trứng sống có thể mang vi khuẩn Salmonella; trứng tươi hay rửa sạch vỏ cũng không loại bỏ được nguy cơ này. Nên dùng lòng trắng trứng đã thanh trùng (bán dạng hộp) hoặc aquafaba (nước luộc đậu gà), hoặc bỏ trứng. Người lớn tuổi hoặc có sức đề kháng yếu không nên dùng trứng sống. Phụ nữ mang thai không nên uống ly này, dù có trứng hay không, vì đây vẫn là đồ uống có cồn."},
     {"hoi": "Nên dùng loại whiskey nào?", "dap": "Bourbon là lựa chọn kinh điển nhờ vị ngọt của vani và caramel. Whisky Scotch pha trộn (blended) cũng dùng được, cho vị khô hơn."}
   ],
   "tu_khoa": ["cách pha whiskey sour", "công thức whiskey sour", "cocktail bourbon", "dry shake lòng trắng trứng"],

@@ -23,7 +23,9 @@
     {"luong":"1 thìa cà phê","ten":"đường cát mịn"},
     {"luong":"1/2","ten":"lát cam, cắt làm hai miếng"},
     {"luong":"1/2","ten":"lát chanh vàng, cắt làm hai miếng"},
-    {"luong":"Vài quả","ten":"mâm xôi hoặc việt quất, 1 miếng cam và 1 miếng chanh để trang trí"},
+    {"luong":"Vài quả","ten":"mâm xôi hoặc việt quất để trang trí"},
+    {"luong":"1 miếng","ten":"cam để trang trí"},
+    {"luong":"1 miếng","ten":"chanh để trang trí"},
     {"luong":"Đầy ly","ten":"đá vụn, thêm đá viên để lắc"}
   ],
   "cac_buoc": [

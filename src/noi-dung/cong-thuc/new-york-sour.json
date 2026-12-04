@@ -21,9 +21,10 @@
     {"luong": "60 ml", "ten": "whiskey rye hoặc bourbon"},
     {"luong": "30 ml", "ten": "nước cốt chanh vàng vắt tươi"},
     {"luong": "22,5 ml", "ten": "syrup đường (đường và nước tỉ lệ 1:1)"},
-    {"luong": "Vài giọt", "ten": "lòng trắng trứng"},
+    {"luong": "Vài giọt", "ten": "lòng trắng trứng đã thanh trùng (hoặc aquafaba)"},
     {"luong": "15 ml", "ten": "vang đỏ khô (như Shiraz hoặc Malbec)"},
-    {"luong": "1 dải", "ten": "vỏ chanh vàng hoặc vỏ cam, cùng 1 quả cherry để trang trí"},
+    {"luong": "1 dải", "ten": "vỏ chanh vàng hoặc vỏ cam để trang trí"},
+    {"luong": "1 quả", "ten": "cherry để trang trí"},
     {"luong": "Đầy bình", "ten": "đá viên để lắc, cùng đá viên đầy ly để phục vụ"}
   ],
   "cac_buoc": [

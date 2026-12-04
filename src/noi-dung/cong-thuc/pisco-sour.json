@@ -31,7 +31,7 @@
     "Cho pisco, nước cốt chanh, syrup và lòng trắng trứng vào bình lắc, thêm đá.",
     "Đậy chặt và lắc thật mạnh khoảng 15–20 giây.",
     "Lọc vào ly coupe, chờ vài giây cho bọt ổn định.",
-    "Nhỏ vài giọt bitters lên mặt bọt."
+    "Nếu dùng bitters, nhỏ vài giọt lên mặt bọt."
   ],
   "meo": [
     "**Muốn bọt dày hơn** thì lắc khô (không đá) khoảng 10 giây trước, rồi thêm đá lắc tiếp.",
@@ -42,13 +42,13 @@
     {"ten":"Whiskey Sour","mo_ta":"Cùng khung rượu, chanh vàng, đường và lòng trắng trứng, dùng bourbon. Xem [Whiskey Sour](/cong-thuc/whiskey-sour/)."}
   ],
   "nguon_goc": "Theo các tài liệu thường được dẫn, Pisco Sour gắn với quầy bar của Victor Morris, một người Mỹ ở Lima (Peru), vào thập niên 1920. Cả Peru và Chile đều xem pisco là rượu truyền thống của mình.",
-  "so_voi_iba": "Giống công thức IBA về định lượng: 60 ml pisco, 30 ml chanh vàng, 20 ml syrup đường và 1 lòng trắng trứng sống, lắc với đá, lọc vào ly lạnh, nhỏ vài giọt bitters (IBA ghi Amargo bitters) lên mặt. IBA dùng ly goblet; ở đây dùng ly coupe.",
+  "so_voi_iba": "Giống công thức IBA về định lượng: 60 ml pisco, 30 ml chanh vàng, 20 ml syrup đường và 1 lòng trắng trứng sống, lắc với đá, lọc vào ly lạnh, nhỏ vài giọt bitters (IBA ghi Amargo bitters) lên mặt. IBA dùng ly goblet; ở đây dùng ly coupe, và vài giọt bitters trên bọt là tùy chọn.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Pisco Sour","url":"https://iba-world.com/iba-cocktail/pisco-sour/"}
   ],
   "faq": [
     {"hoi":"Pisco là gì?","dap":"Là rượu chưng cất từ rượu nho của Peru và Chile, thường không ủ thùng gỗ nên trong suốt, thơm hoa và trái cây."},
-    {"hoi":"Uống trứng sống trong cocktail có an toàn không?","dap":"Lòng trắng trứng sống có thể mang vi khuẩn Salmonella; trứng tươi hay rửa sạch vỏ cũng không loại bỏ được nguy cơ này. Nên dùng lòng trắng trứng đã thanh trùng (bán dạng hộp) hoặc aquafaba (nước luộc đậu gà), hoặc bỏ trứng. Phụ nữ mang thai, trẻ nhỏ, người lớn tuổi hoặc có sức đề kháng yếu không nên dùng trứng sống."},
+    {"hoi":"Uống trứng sống trong cocktail có an toàn không?","dap":"Lòng trắng trứng sống có thể mang vi khuẩn Salmonella; trứng tươi hay rửa sạch vỏ cũng không loại bỏ được nguy cơ này. Nên dùng lòng trắng trứng đã thanh trùng (bán dạng hộp) hoặc aquafaba (nước luộc đậu gà), hoặc bỏ trứng. Người lớn tuổi hoặc có sức đề kháng yếu không nên dùng trứng sống. Phụ nữ mang thai không nên uống ly này, dù có trứng hay không, vì đây vẫn là đồ uống có cồn."},
     {"hoi":"Pisco Sour có mạnh không?","dap":"Khá mạnh: 60 ml pisco, chua ngọt và mượt nên rất dễ uống. Hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["cách pha pisco sour","pisco sour","cocktail pisco","cocktail lòng trắng trứng"],

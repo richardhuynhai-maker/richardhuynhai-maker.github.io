@@ -11,6 +11,7 @@
   "nhom": "sour",
   "kieu": "lac",
   "da": "vun",
+  "da_thay": ["vien"],
   "cach_pha": "Lắc (shake), rưới rượu mùi lên trên",
   "do_kho": "Dễ",
   "thoi_gian_phut": 4,
