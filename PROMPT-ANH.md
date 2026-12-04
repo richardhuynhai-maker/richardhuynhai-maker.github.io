@@ -92,7 +92,7 @@ Photorealistic editorial cocktail photograph, landscape 3:2. One single drink ce
 - **paradise**: A small chilled coupe glass served straight up with no ice in the glass, a cloudy golden-orange drink, no garnish.
 - **angel-face**: A chilled coupe glass served straight up with no ice in the glass, a clear warm amber drink, no garnish.
 - **ramos-fizz**: A tall highball glass with no ice, a creamy opaque white drink with a very thick, smooth white foam head rising just above the rim of the glass, no garnish.
-- **singapore-sling**: A tall highball glass, a cloudy pinkish-coral drink with a thin layer of fine foam on top, a wedge of fresh pineapple and a dark red cocktail cherry on the rim.
+- **singapore-sling**: A tall highball glass with no ice, a cloudy pinkish-coral drink with a thin layer of fine foam on top, a wedge of fresh pineapple and a dark red cocktail cherry on the rim.
 - **tuxedo**: A chilled martini glass served straight up with no ice in the glass, a clear pale straw-colored drink, a dark cocktail cherry at the bottom and a thin strip of lemon peel on the rim.
 - **vesper**: A chilled martini glass served straight up with no ice in the glass, a crystal-clear, very slightly cloudy pale drink, a long thin strip of lemon peel in the glass.
 - **french-martini**: A chilled martini glass served straight up with no ice in the glass, a deep pinkish-purple drink with a thin layer of pale pink foam on top, a small strip of lemon peel on the rim.
