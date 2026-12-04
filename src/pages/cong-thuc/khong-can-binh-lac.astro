@@ -9,7 +9,7 @@ import TheCongThuc from '../../components/TheCongThuc.astro';
 import { layCongThuc, moiNhat } from '../../lib/du-lieu';
 import { KIEU_KHONG_BINH_LAC, TRANG_KHONG_BINH_LAC, coBuoc, khongCanBinhLac } from '../../lib/khong-binh-lac';
 import { nhomRuouNen } from '../../lib/ruou-nen';
-import { BAI_LY, KIEU, MO_TA_TOI_DA, TEN, TEN_LY, TIEU_DE_TOI_DA, URL_GOC, ngayIso, doDai } from '../../lib/site';
+import { BAI_LY, KIEU, MO_TA_TOI_DA, TEN, TEN_LY, TIEU_DE_TOI_DA, URL_GOC, chuThoiGian, ngayIso, doDai, tongPhut } from '../../lib/site';
 
 const tatCa = await layCongThuc();
 const ds = khongCanBinhLac(tatCa);
@@ -20,8 +20,8 @@ const dsLac = tatCa.filter((r) => r.data.kieu === 'lac');
 const viDuLac = dsLac.slice(0, 3);
 const noi = (ten: string[]) => (ten.length > 1 ? `${ten.slice(0, -1).join(', ')} và ${ten.at(-1)}` : ten[0] ?? '');
 const tenCua = (cac: typeof ds) => noi(cac.map((r) => r.data.ten));
-const nhanhNhat = so ? Math.min(...ds.map((r) => r.data.thoi_gian_phut)) : 0;
-const dsNhanh = ds.filter((r) => r.data.thoi_gian_phut === nhanhNhat);
+const nhanhNhat = so ? Math.min(...ds.map((r) => tongPhut(r.data))) : 0;
+const dsNhanh = ds.filter((r) => tongPhut(r.data) === nhanhNhat);
 // Dụng cụ riêng, đọc từ các bước pha của từng công thức.
 const dsChayDam = ds.filter((r) => r.data.kieu === 'dam' || coBuoc(r, /chày dầm/i));
 const dsLyKhuay = ds.filter((r) => coBuoc(r, /ly khuấy/i));
@@ -159,7 +159,7 @@ const trangNen = nhomRuouNen(tatCa);
                     <th scope="row"><a href={`/cong-thuc/${r.id}/`}>{r.data.ten}</a></th>
                     <td>{KIEU[r.data.kieu]}</td>
                     <td>{TEN_LY[r.data.ly]}</td>
-                    <td>{r.data.thoi_gian_phut} phút</td>
+                    <td>{chuThoiGian(r.data)}</td>
                   </tr>
                 ))}
               </tbody>

@@ -27,6 +27,17 @@ const tenChai: Record<string, string> = Object.fromEntries(dsChai.chai.map((c) =
 const soMon = new Map<string, number>();
 for (const ct of ds) for (const ma of [...ct.chai, ...ct.tuy]) soMon.set(ma, (soMon.get(ma) ?? 0) + 1);
 const dungLamThay = new Set(ds.flatMap((ct) => Object.values(ct.thay).flat()));
+// Số món mà chai thay được cho một chai khác (chỉ đếm món chưa dùng chai đó trong công thức gốc).
+const soThay = new Map<string, number>();
+for (const ct of ds) {
+  for (const ma of new Set(Object.values(ct.thay).flat())) {
+    if (ma !== KHONG_CAN_CHAI && !ct.chai.includes(ma) && !ct.tuy.includes(ma)) soThay.set(ma, (soThay.get(ma) ?? 0) + 1);
+  }
+}
+const nhanSo = (ma: string) => [
+  soMon.has(ma) && `${soMon.get(ma)} món gốc`,
+  soThay.has(ma) && `thay được ở ${soThay.get(ma)} món`,
+].filter(Boolean).join(', ');
 const cacNhom = dsChai.nhom
   .map((n) => ({ ...n, chai: dsChai.chai.filter((c) => c.nhom === n.ma && (soMon.has(c.ma) || dungLamThay.has(c.ma))) }))
   .filter((n) => n.chai.length > 0);
@@ -50,7 +61,7 @@ const faq = [
   },
   {
     hoi: '“Pha được với cách thay” khác “Pha được ngay” thế nào?',
-    dap: '“Pha được ngay” là bạn có đủ mọi chai công thức ghi. “Pha được với cách thay” là bạn thiếu đúng một chai, nhưng phần Mẹo hoặc Hỏi đáp của chính công thức có cách thay, như dùng rum vàng thay rum đen hay syrup thay rượu mùi cà phê. Ly pha theo cách thay sẽ khác bản gốc một chút; mở công thức để xem cách làm.',
+    dap: '“Pha được ngay” là bạn có đủ mọi chai bắt buộc mà công thức ghi; chai không bắt buộc thì không cần có. “Pha được với cách thay” là bạn thiếu đúng một chai, nhưng phần Mẹo hoặc Hỏi đáp của chính công thức có cách thay, như dùng rum vàng thay rum đen hay syrup thay rượu mùi cà phê. Ly pha theo cách thay sẽ khác bản gốc một chút; mở công thức để xem cách làm.',
   },
   {
     hoi: 'Vì sao rum tách thành rum trắng, rum vàng và rum đen?',
@@ -58,7 +69,7 @@ const faq = [
   },
   {
     hoi: 'Lựa chọn của tôi được lưu ở đâu?',
-    dap: 'Phép tính chạy ngay trên trình duyệt của bạn. Lựa chọn được lưu trong bộ nhớ trình duyệt trên máy bạn, và trong đường dẫn trên thanh địa chỉ (dạng ?co=…) để chia sẻ hoặc lưu dấu trang. Khi mở hay chia sẻ đường dẫn đó, danh sách chai nằm trong địa chỉ trang, nên được gửi tới máy chủ như mọi địa chỉ web khác. Bấm **Bỏ chọn hết** để xóa lựa chọn đã lưu trên máy.',
+    dap: 'Phép tính chạy ngay trên trình duyệt của bạn. Lựa chọn được lưu trong bộ nhớ trình duyệt trên máy bạn, và trong đường dẫn trên thanh địa chỉ (dạng ?co=…) để chia sẻ hoặc lưu dấu trang. Danh sách chai nằm trong địa chỉ trang, nên mỗi khi đường dẫn đó được mở, bởi bạn hay người được bạn chia sẻ, nó được gửi tới máy chủ như mọi địa chỉ web khác. Bấm **Bỏ chọn hết** để xóa lựa chọn đã lưu trên máy.',
   },
 ];
 
@@ -96,7 +107,7 @@ const duLieu = {
       <form class="tool tu-ruou" data-tu-ruou hidden>
         <div class="tool-box">
           <h2 class="tool-h">Tủ rượu nhà bạn</h2>
-          <p class="note">Chọn mọi chai đang có. Chỉ tính chai rượu; nước ép, siro, nước có ga và đá xem trong từng công thức.</p>
+          <p class="note">Chọn mọi chai đang có. Chỉ tính chai rượu; nước ép, siro, nước có ga và đá xem trong từng công thức. Số cạnh mỗi chai: số món có chai đó trong công thức gốc, và số món mà chai đó dùng thay được cho chai khác.</p>
           {cacNhom.map((n) => (
             <fieldset class="tr-nhom">
               <legend>{n.ten}</legend>
@@ -104,7 +115,7 @@ const duLieu = {
                 {n.chai.map((c) => (
                   <label class="tr-o">
                     <input type="checkbox" value={c.ma} data-chai />
-                    <span>{c.ten}{soMon.has(c.ma) && <small> · {soMon.get(c.ma)} món</small>}</span>
+                    <span>{c.ten} <small>· {nhanSo(c.ma)}</small></span>
                   </label>
                 ))}
               </div>

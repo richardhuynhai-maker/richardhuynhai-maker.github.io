@@ -13,6 +13,7 @@
   "cach_pha": "Ngâm trái cây, rót thẳng (build)",
   "do_kho": "Dễ",
   "thoi_gian_phut": 10,
+  "thoi_gian_ngam_phut": 60,
   "ruou_nen": "Vang",
   "chai": ["vang_do", "brandy"],
   "chai_thay": {"brandy": ["khong_can_chai", "triple_sec"]},

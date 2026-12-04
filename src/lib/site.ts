@@ -88,6 +88,15 @@ export const TEN_NHOM = {
   trang_mieng: 'Kiểu tráng miệng (kem, dừa, cà phê)',
 } as const;
 
+/** Thời gian của một công thức: phút pha, cộng phút ngâm (nếu có) như Sangria. */
+type ThoiGian = { thoi_gian_phut: number; thoi_gian_ngam_phut?: number };
+const chuPhut = (n: number) => (n >= 60 && n % 60 === 0 ? `${n / 60} giờ` : `${n} phút`);
+/** Tổng số phút tối thiểu từ lúc bắt đầu đến lúc uống được (dùng để sắp xếp và cho totalTime). */
+export const tongPhut = (d: ThoiGian) => d.thoi_gian_phut + (d.thoi_gian_ngam_phut ?? 0);
+/** Chữ hiển thị: "5 phút", hoặc "10 phút pha, cộng ít nhất 1 giờ ngâm". */
+export const chuThoiGian = (d: ThoiGian) =>
+  d.thoi_gian_ngam_phut ? `${d.thoi_gian_phut} phút pha, cộng ít nhất ${chuPhut(d.thoi_gian_ngam_phut)} ngâm` : `${d.thoi_gian_phut} phút`;
+
 /** Các kênh mạng xã hội đã điền link trong cau-hinh.json, dạng [link, tên kênh]. */
 export function mangXaHoi(): [string, string][] {
   const kenh: [MangXaHoi, string][] = [['threads', 'Threads'], ['instagram', 'Instagram'], ['tiktok', 'TikTok']];

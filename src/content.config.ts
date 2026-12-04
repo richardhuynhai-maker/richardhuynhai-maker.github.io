@@ -42,6 +42,8 @@ const congThuc = defineCollection({
     cach_pha: z.string(),
     do_kho: z.string(),
     thoi_gian_phut: z.number(),
+    // Thời gian chờ ngâm (phút, mức tối thiểu ghi trong các bước), tính riêng với thời gian pha; ví dụ Sangria ngâm trái cây ít nhất 1 giờ.
+    thoi_gian_ngam_phut: z.number().positive().optional(),
     ruou_nen: z.string(),
     // Chai rượu bắt buộc phải có để pha (rỗng với mocktail), và chai ghi "không bắt buộc" trong nguyên liệu.
     chai: z.array(chai),
