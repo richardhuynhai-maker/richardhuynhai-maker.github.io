@@ -28,13 +28,16 @@ const duLieu = {
 
 <script>
   // Câu trả lời nằm trong <details> đóng sẵn. Khi in thì mở hết để bản in có đủ hỏi và đáp, in xong trả lại như cũ.
-  let moKhiIn: HTMLDetailsElement[] = [];
+  // Dùng Set để beforeprint lặp lại (trước afterprint) không làm mất các mục do script đã mở.
+  const moKhiIn = new Set<HTMLDetailsElement>();
   window.addEventListener('beforeprint', () => {
-    moKhiIn = [...document.querySelectorAll<HTMLDetailsElement>('.faq details:not([open])')];
-    for (const d of moKhiIn) d.open = true;
+    for (const d of document.querySelectorAll<HTMLDetailsElement>('.faq details:not([open])')) {
+      d.open = true;
+      moKhiIn.add(d);
+    }
   });
   window.addEventListener('afterprint', () => {
     for (const d of moKhiIn) d.open = false;
-    moKhiIn = [];
+    moKhiIn.clear();
   });
 </script>
