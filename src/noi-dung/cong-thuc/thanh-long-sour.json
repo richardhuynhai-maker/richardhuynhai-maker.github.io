@@ -1,0 +1,54 @@
+{
+  "slug": "thanh-long-sour",
+  "thu_tu": 84,
+  "ten": "Thanh long sour",
+  "tieu_de_seo": "Cách pha Thanh long sour với gin | Saigon Shake & Stir",
+  "ten_phu": "Gin, thanh long ruột đỏ dầm nhuyễn, chanh xanh và lòng trắng trứng, hồng tím rực rỡ",
+  "mo_ta": "Công thức Thanh long sour: 45 ml gin, 40 g thanh long ruột đỏ dầm, 20 ml chanh xanh, 15 ml syrup, lòng trắng trứng tùy thích, lắc rồi lọc vào ly coupe.",
+  "tom_tat": "Thanh long sour gồm **45 ml gin, khoảng 40 g thanh long ruột đỏ dầm nhuyễn, 20 ml nước cốt chanh xanh và 15 ml syrup đường**, thêm lòng trắng trứng nếu thích, lắc kỹ rồi lọc hai lần vào ly coupe. Ly màu hồng tím rực rỡ, chua ngọt nhẹ, có lớp bọt mịn trên mặt.",
+  "ly": "coupe",
+  "nhom": "sour",
+  "kieu": "lac",
+  "da": "khong_da",
+  "cach_pha": "Lắc (shake), lọc hai lần",
+  "do_kho": "Trung bình",
+  "thoi_gian_phut": 6,
+  "ruou_nen": "Gin",
+  "chai": ["gin"],
+  "trang_tri": ["trai_cay"],
+  "nguyen_lieu": [
+    {"luong": "45 ml", "ten": "gin"},
+    {"luong": "Khoảng 40 g", "ten": "thanh long ruột đỏ (khoảng 2 muỗng canh), dầm nhuyễn"},
+    {"luong": "20 ml", "ten": "nước cốt chanh xanh vắt tươi"},
+    {"luong": "15 ml", "ten": "syrup đường"},
+    {"luong": "20 ml", "ten": "lòng trắng trứng (tùy chọn)"},
+    {"luong": "1 lát", "ten": "thanh long mỏng để trang trí"},
+    {"luong": "Đầy bình", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Làm lạnh ly coupe trong ngăn đá vài phút.",
+    "Dầm nhuyễn thanh long trong bình lắc, thêm gin, nước cốt chanh, syrup và lòng trắng trứng (nếu dùng).",
+    "Nếu có trứng, đậy nắp và lắc không đá khoảng 10 giây cho nổi bọt.",
+    "Thêm đá đến khoảng 2/3 bình, lắc thật mạnh thêm 10–15 giây.",
+    "Lọc hai lần, qua dụng cụ lọc đá và rây lọc mịn, vào ly coupe để giữ lại hạt. Cài lát thanh long lên miệng ly."
+  ],
+  "meo": [
+    "**Dùng thanh long ruột đỏ** để có màu hồng tím; thanh long ruột trắng nhạt màu và ít vị hơn.",
+    "**Thanh long ngọt nhẹ, ít chua**, nên cần chanh để ly không nhạt. Nếm rồi chỉnh chanh và syrup.",
+    "**Lọc hai lần** để ly mịn, không lẫn hạt. Xem [lọc kép](/kien-thuc/thuat-ngu-pha-che-cocktail/#tu-double-strain) trong bài thuật ngữ."
+  ],
+  "bien_tau": [
+    {"ten": "Thanh long sour chanh dây", "mo_ta": "Thay 10 ml nước cốt chanh bằng 15 ml ruột chanh dây. Ly thơm và chua kiểu nhiệt đới hơn."},
+    {"ten": "Thanh long sour vodka", "mo_ta": "Dùng vodka thay gin để màu và vị thanh long nổi rõ hơn mùi thảo mộc."}
+  ],
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên khung của các ly sour cổ điển và dùng thanh long ruột đỏ, loại quả trồng nhiều ở Bình Thuận.",
+  "so_voi_iba": "Thanh long sour không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir, dựa trên khung rượu, chanh, đường và lòng trắng trứng của các ly sour như [Whiskey Sour](/cong-thuc/whiskey-sour/).",
+  "faq": [
+    {"hoi": "Không dùng trứng được không?", "dap": "Được. Ly sẽ không có lớp bọt, màu vẫn đẹp và vị như cũ."},
+    {"hoi": "Màu thanh long có bị phai không?", "dap": "Màu hồng tím khá bền trong vài chục phút. Pha xong nên uống ngay để màu và bọt đẹp nhất."},
+    {"hoi": "Thanh long sour có mạnh không?", "dap": "Vừa phải: 45 ml gin được làm dịu bởi trái cây, chanh và đường. Vị nhẹ dễ uống, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cocktail thanh long", "thanh long sour", "cocktail gin thanh long", "cocktail màu hồng"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "paloma-oi-hong",
+  "thu_tu": 83,
+  "ten": "Paloma ổi hồng muối ớt",
+  "tieu_de_seo": "Cách pha Paloma ổi hồng muối ớt | Saigon Shake & Stir",
+  "ten_phu": "Tequila, nước ép ổi hồng, chanh và soda trong ly viền muối ớt, như ổi chấm muối ớt",
+  "mo_ta": "Công thức Paloma ổi hồng: 45 ml tequila, 60 ml nước ép ổi hồng, 15 ml chanh, 10 ml syrup, lắc rồi lọc vào ly cao viền muối ớt có đá, thêm 60 ml soda.",
+  "tom_tat": "Paloma ổi hồng muối ớt gồm **45 ml tequila, 60 ml nước ép ổi hồng, 15 ml nước cốt chanh xanh và 10 ml syrup đường**, lắc với đá rồi lọc vào ly highball có đá và viền muối ớt, rót thêm **60 ml soda**. Ly màu hồng san hô, thơm ổi chín, chua ngọt, mặn cay nhẹ ở viền.",
+  "ly": "highball",
+  "nhom": "sour",
+  "kieu": "lac",
+  "da": "vien",
+  "cach_pha": "Lắc (shake), thêm soda",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 5,
+  "ruou_nen": "Tequila",
+  "chai": ["tequila"],
+  "trang_tri": ["vien_ly", "trai_cay"],
+  "nguyen_lieu": [
+    {"luong": "45 ml", "ten": "tequila, nên chọn loại 100% agave"},
+    {"luong": "60 ml", "ten": "nước ép ổi hồng (ổi ruột hồng xay với chút nước rồi lọc)"},
+    {"luong": "15 ml", "ten": "nước cốt chanh xanh vắt tươi"},
+    {"luong": "10 ml", "ten": "syrup đường"},
+    {"luong": "Khoảng 60 ml", "ten": "soda không đường, để lạnh"},
+    {"luong": "Vài nhúm", "ten": "muối hạt nhỏ trộn chút ớt bột để làm viền ly"},
+    {"luong": "1 miếng", "ten": "ổi để trang trí"},
+    {"luong": "Đầy bình", "ten": "đá viên để lắc, cùng đá viên đầy ly để phục vụ"}
+  ],
+  "cac_buoc": [
+    "Trộn muối với ớt bột, trải ra đĩa. Xoa chanh quanh nửa vòng ngoài miệng ly highball rồi lăn vào đĩa muối ớt. Cho đá vào ly.",
+    "Cho tequila, nước ổi, nước cốt chanh và syrup vào bình lắc, thêm đá đến khoảng 2/3 bình.",
+    "Đậy chặt, lắc mạnh khoảng 10 giây, rồi lọc vào ly.",
+    "Rót soda lên trên, khuấy nhẹ một vòng.",
+    "Khứa một đường ở miếng ổi rồi cài lên miệng ly."
+  ],
+  "meo": [
+    "**Làm nước ổi:** xay 1 quả ổi ruột hồng chín (bỏ ruột hạt) với khoảng 50 ml nước, lọc qua rây. Nước ổi đóng hộp cũng dùng được nhưng thường ngọt hơn.",
+    "**Chọn ổi chín thơm**, vỏ hơi ngả vàng; ổi xanh giòn ít mùi.",
+    "**Chỉ viền nửa vòng ly** để người uống chọn ngụm có muối ớt hay không."
+  ],
+  "bien_tau": [
+    {"ten": "Paloma ổi không viền ớt", "mo_ta": "Chỉ dùng muối hạt nhỏ làm viền, hoặc bỏ viền và thêm 1 nhúm muối vào bình lắc như Paloma cổ điển."}
+  ],
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên khung tequila, chanh và soda của Paloma, dùng ổi hồng thay bưởi và lấy ý từ món ổi chấm muối ớt.",
+  "so_voi_iba": "Paloma ổi hồng muối ớt không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir, dựa trên [Paloma](/cong-thuc/paloma/) và dùng nước ép ổi hồng thay soda bưởi.",
+  "faq": [
+    {"hoi": "Dùng ổi ruột trắng được không?", "dap": "Được, vị vẫn thơm nhưng ly sẽ có màu trắng đục thay vì hồng."},
+    {"hoi": "Không có soda thì sao?", "dap": "Bỏ soda và lọc thẳng vào ly có đá. Ly sẽ đậm vị ổi hơn và mạnh hơn một chút."},
+    {"hoi": "Paloma ổi hồng có mạnh không?", "dap": "Vừa phải: 45 ml tequila pha với nước ổi và soda. Vị trái cây dễ uống, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cocktail ổi", "paloma ổi", "cocktail ổi hồng", "cocktail tequila trái cây"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

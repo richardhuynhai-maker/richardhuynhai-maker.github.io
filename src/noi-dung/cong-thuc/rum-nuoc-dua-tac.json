@@ -1,0 +1,51 @@
+{
+  "slug": "rum-nuoc-dua-tac",
+  "thu_tu": 82,
+  "ten": "Rum nước dừa tắc",
+  "tieu_de_seo": "Cách pha Rum nước dừa tắc | Saigon Shake & Stir",
+  "ten_phu": "Rum trắng, nước dừa tươi và chút nước cốt tắc trên đá, nhẹ, ngọt thanh và mát",
+  "mo_ta": "Công thức Rum nước dừa tắc: 45 ml rum trắng, 120 ml nước dừa tươi, 15 ml nước cốt tắc, rót thẳng vào ly cao đầy đá, khuấy nhẹ, thả nửa trái tắc.",
+  "tom_tat": "Rum nước dừa tắc gồm **45 ml rum trắng, 120 ml nước dừa tươi và 15 ml nước cốt tắc**, rót thẳng vào ly highball đầy đá rồi khuấy nhẹ. Ly trong, ngọt thanh của nước dừa, chua thơm nhẹ của tắc, rất dễ pha và hợp ngày nóng.",
+  "ly": "highball",
+  "nhom": "highball",
+  "kieu": "rot",
+  "da": "vien",
+  "cach_pha": "Rót thẳng (build)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 2,
+  "ruou_nen": "Rum",
+  "chai": ["rum_trang"],
+  "trang_tri": ["lat_cam_chanh"],
+  "nguyen_lieu": [
+    {"luong": "45 ml", "ten": "rum trắng"},
+    {"luong": "120 ml", "ten": "nước dừa tươi, để lạnh"},
+    {"luong": "15 ml", "ten": "nước cốt tắc (khoảng 4 trái)"},
+    {"luong": "5 ml", "ten": "syrup đường (tùy thích)"},
+    {"luong": "1 trái", "ten": "tắc bổ đôi để trang trí"},
+    {"luong": "Đầy ly", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Cho đá đầy ly highball.",
+    "Rót rum, nước dừa và nước cốt tắc vào ly. Nếm thử, thích ngọt hơn thì thêm syrup.",
+    "Khuấy nhẹ khoảng 10 giây.",
+    "Thả trái tắc bổ đôi vào ly."
+  ],
+  "meo": [
+    "**Nước dừa phải tươi và lạnh.** Nước dừa đóng hộp thường đã thêm đường và kém thơm; nếu dùng thì bỏ syrup.",
+    "**Dừa xiêm** cho nước ngọt và thơm, hợp nhất cho ly này.",
+    "**Không có tắc** thì dùng 10 ml nước cốt chanh xanh."
+  ],
+  "bien_tau": [
+    {"ten": "Rum nước dừa dứa", "mo_ta": "Thay 30 ml nước dừa bằng 30 ml nước ép dứa. Ly thơm và ngọt kiểu nhiệt đới hơn."}
+  ],
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, kết hợp rum trắng với nước dừa tươi và tắc, những thứ dễ mua ở mọi khu chợ Việt Nam.",
+  "so_voi_iba": "Rum nước dừa tắc không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir.",
+  "faq": [
+    {"hoi": "Dùng nước dừa đóng chai được không?", "dap": "Được, nhưng chọn loại không thêm đường và bỏ syrup. Nước dừa tươi vẫn thơm hơn."},
+    {"hoi": "Có cần lắc không?", "dap": "Không. Các nguyên liệu đều loãng và dễ hòa, chỉ cần khuấy nhẹ trong ly."},
+    {"hoi": "Rum nước dừa tắc có mạnh không?", "dap": "Nhẹ hơn nhiều cocktail khác vì 45 ml rum được pha với nhiều nước dừa. Nhưng ly rất giống nước giải khát, dễ uống nhanh; hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["rum nước dừa", "cocktail nước dừa", "cocktail tắc", "cocktail rum dễ pha"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

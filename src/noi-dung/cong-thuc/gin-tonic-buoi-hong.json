@@ -1,0 +1,50 @@
+{
+  "slug": "gin-tonic-buoi-hong",
+  "thu_tu": 87,
+  "ten": "Gin tonic bưởi hồng",
+  "tieu_de_seo": "Cách pha Gin tonic bưởi hồng | Saigon Shake & Stir",
+  "ten_phu": "Gin, nước bưởi da xanh ruột hồng và tonic trên đá, hồng nhạt, đắng thanh và thơm vỏ bưởi",
+  "mo_ta": "Công thức Gin tonic bưởi hồng: 45 ml gin, 30 ml nước bưởi ruột hồng vắt tươi, 120 ml nước tonic lạnh, rót vào ly cao đầy đá, khuấy nhẹ, cài miếng bưởi.",
+  "tom_tat": "Gin tonic bưởi hồng gồm **45 ml gin, 30 ml nước bưởi ruột hồng vắt tươi và 120 ml nước tonic**, rót vào ly highball đầy đá, khuấy nhẹ và cài một miếng bưởi. Ly màu hồng nhạt, đắng thanh của tonic, ngọt nhẹ và thơm bưởi.",
+  "ly": "highball",
+  "nhom": "highball",
+  "kieu": "rot",
+  "da": "vien",
+  "cach_pha": "Rót thẳng (build)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 3,
+  "ruou_nen": "Gin",
+  "chai": ["gin"],
+  "trang_tri": ["lat_cam_chanh"],
+  "nguyen_lieu": [
+    {"luong": "45 ml", "ten": "gin"},
+    {"luong": "30 ml", "ten": "nước bưởi da xanh ruột hồng vắt tươi"},
+    {"luong": "120 ml", "ten": "nước tonic, để lạnh"},
+    {"luong": "1 miếng", "ten": "bưởi để trang trí"},
+    {"luong": "Đầy ly", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Cho đá đầy ly highball.",
+    "Rót gin và nước bưởi vào ly.",
+    "Rót tonic từ từ theo thành ly để giữ ga, khuấy nhẹ một vòng.",
+    "Cài miếng bưởi lên miệng ly. Muốn thơm hơn, vặn một mẩu vỏ bưởi trên mặt ly cho tinh dầu rơi xuống."
+  ],
+  "meo": [
+    "**Bưởi da xanh ruột hồng** ngọt, ít đắng và có màu đẹp. Bưởi ruột trắng cũng dùng được, ly sẽ trong hơn.",
+    "**Tinh dầu vỏ bưởi rất thơm.** Chỉ cần vặn một mẩu vỏ nhỏ; nhiều quá sẽ đắng.",
+    "**Tonic phải lạnh và mới mở** để ly còn nhiều ga."
+  ],
+  "bien_tau": [
+    {"ten": "Gin tonic bưởi hương thảo", "mo_ta": "Thêm một nhánh hương thảo vào ly. Mùi lá thơm hợp với vị đắng nhẹ của bưởi."}
+  ],
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dùng bưởi da xanh ruột hồng, giống bưởi nổi tiếng của Bến Tre và các tỉnh miền Tây.",
+  "so_voi_iba": "Gin tonic bưởi hồng không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir, dựa trên [Gin tonic](/cong-thuc/gin-tonic/) và thêm nước bưởi.",
+  "faq": [
+    {"hoi": "Bưởi ta khác bưởi chùm (grapefruit) thế nào?", "dap": "Bưởi ta to, múi khô và ngọt hơn, ít đắng. Bưởi chùm nhỏ hơn, nhiều nước, chua và đắng rõ. Ly này dùng bưởi ta nên dịu hơn."},
+    {"hoi": "Vắt bưởi thế nào cho ra nhiều nước?", "dap": "Tách múi, bóc bỏ màng, rồi bóp tép bưởi qua rây hoặc dùng máy ép chậm. Khoảng 4–5 múi cho 30 ml nước."},
+    {"hoi": "Gin tonic bưởi hồng có mạnh không?", "dap": "Nhẹ hơn nhiều cocktail khác vì 45 ml gin pha với nhiều tonic. Nhưng ly vẫn có cồn và dễ uống; hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["gin tonic bưởi", "cocktail bưởi", "gin tonic bưởi hồng", "cocktail gin dễ pha"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}
