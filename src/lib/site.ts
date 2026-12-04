@@ -1,5 +1,6 @@
 // Thông tin chung của website và các hàm định dạng dùng ở nhiều trang.
 import caiDat from '../cau-hinh.json';
+import gioiHanSeo from '../gioi-han-seo.json';
 
 type MangXaHoi = 'threads' | 'instagram' | 'tiktok';
 
@@ -34,7 +35,7 @@ export const CONG_CU = [
   {
     duongDan: '/cong-cu/danh-sach-mua/',
     ten: 'Danh sách mua cho buổi tiệc',
-    moTa: 'Chọn nhiều công thức và số ly, cộng dồn nguyên liệu thành danh sách đi chợ. Điều chỉnh phần mua dư, tính số chai theo cỡ bạn nhập và chia sẻ lựa chọn bằng đường dẫn.',
+    moTa: 'Chọn nhiều công thức và số ly, cộng dồn nguyên liệu thành danh sách đi chợ, thêm phần mua dư, tính số chai theo cỡ bạn nhập. Chia sẻ lựa chọn bằng đường dẫn.',
     ngay: new Date('2026-12-02'),
   },
   {
@@ -83,6 +84,31 @@ export function fmt(s: string): string {
 /** Bỏ định dạng, dùng cho dữ liệu có cấu trúc và llms.txt. */
 export function tron(s: string): string {
   return s.replace(/\*\*(.+?)\*\*/g, '$1').replace(LIEN_KET, '$1');
+}
+
+/**
+ * Độ dài tối đa của tiêu đề và mô tả trang (ngưỡng biên tập để Google ít cắt), đọc từ src/gioi-han-seo.json,
+ * cùng file mà scripts/kiem-tra-dist.mjs dùng để kiểm sau build.
+ */
+export const TIEU_DE_TOI_DA = gioiHanSeo.tieu_de[1];
+export const MO_TA_TOI_DA = gioiHanSeo.mo_ta[1];
+
+/** Số ký tự Unicode (dạng NFC), đếm giống bước kiểm tra trong scripts/. */
+// Cùng cách đếm với doDai trong scripts/thu-vien-kiem-tra.mjs: NFC, gộp khoảng trắng, bỏ đầu cuối.
+export const doDai = (s: string) => [...s.normalize('NFC').replace(/\s+/g, ' ').trim()].length;
+
+/**
+ * Nối tên kiểu "A, B và C". Nếu dài quá toiDa ký tự thì giữ các tên đầu và gói phần còn lại thành "và N món khác".
+ * Trả chuỗi rỗng khi không tên nào vừa, để nơi gọi bỏ hẳn phần liệt kê.
+ */
+export function noiTenVua(ten: string[], toiDa: number): string {
+  for (let k = ten.length; k > 0; k--) {
+    const chuoi = k < ten.length
+      ? `${ten.slice(0, k).join(', ')} và ${ten.length - k} món khác`
+      : k > 1 ? `${ten.slice(0, -1).join(', ')} và ${ten.at(-1)}` : ten[0];
+    if (doDai(chuoi) <= toiDa) return chuoi;
+  }
+  return '';
 }
 
 /** Chữ thường, bỏ dấu tiếng Việt, dùng cho ô tìm công thức. */

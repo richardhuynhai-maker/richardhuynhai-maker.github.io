@@ -2,7 +2,7 @@
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { baoKetQua, docHtml, giaiMaEntity, laLienKetNgoai, lietKeTep } from './thu-vien-kiem-tra.mjs';
+import { GIOI_HAN, baoKetQua, docHtml, giaiMaEntity, laLienKetNgoai, lietKeTep, saiDoDai } from './thu-vien-kiem-tra.mjs';
 
 const goc = fileURLToPath(new URL('../', import.meta.url));
 const loi = [];
@@ -85,6 +85,34 @@ function kiemTraNoiDung(tep, vanBan, trangHienTai, cacTrang) {
   }
 }
 
+// Tiêu đề và mô tả ghi trong nội dung. Tiêu đề do trang .astro tự dựng thì kiem-tra-dist kiểm sau build.
+function kiemTraDoanTimKiem(tep, cacTruong) {
+  for (const [truong, gioiHan] of [['tieu_de_seo', GIOI_HAN.tieuDe], ['mo_ta', GIOI_HAN.moTa]]) {
+    if (typeof cacTruong[truong] !== 'string') continue;
+    const sai = saiDoDai(cacTruong[truong], gioiHan);
+    if (sai) baoLoi(tep, `${truong} ${sai} (GIOI_HAN trong scripts/thu-vien-kiem-tra.mjs)`);
+  }
+}
+
+// Đọc tieu_de_seo và mo_ta trong frontmatter. Hai trường này phải viết trên một dòng, trong ngoặc kép,
+// để bước này đo được ngay; dạng YAML khác (không nháy, nháy đơn, nhiều dòng) bị báo lỗi thay vì bỏ qua.
+function layDoanTimKiem(tep, vanBan) {
+  const khoi = vanBan.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1] ?? '';
+  const ketQua = {};
+  // Khóa cấp gốc (không thụt lề), kể cả dạng có nháy "mo_ta" hay có khoảng trắng trước dấu hai chấm.
+  for (const khopKhoa of khoi.matchAll(/^(?:"(tieu_de_seo|mo_ta)"|'(tieu_de_seo|mo_ta)'|(tieu_de_seo|mo_ta))[ \t]*:(.*)$/gm)) {
+    const truong = khopKhoa[1] ?? khopKhoa[2] ?? khopKhoa[3];
+    const phanSau = khopKhoa[4];
+    // Cho phép chú thích YAML sau dấu nháy đóng: mo_ta: "…"  # ghi chú
+    const khop = phanSau.match(/^[ \t]*"((?:[^"\\\r\n]|\\.)*)"[ \t]*(?:#.*)?\r?$/);
+    let giaTri;
+    try { giaTri = khop && JSON.parse(`"${khop[1]}"`); } catch { giaTri = undefined; }
+    if (typeof giaTri === 'string') ketQua[truong] = giaTri;
+    else baoLoi(tep, `${truong} cần viết trên một dòng trong ngoặc kép, ví dụ ${truong}: "…"`);
+  }
+  return ketQua;
+}
+
 function chay() {
   const thuMuc = (ten) => path.join(goc, 'src', 'noi-dung', ten);
   const cacTep = (ten, duoi) => lietKeTep(thuMuc(ten))
@@ -157,6 +185,7 @@ function chay() {
     if (!ly.has(duLieu.ly)) baoLoi(tep, `ly không thuộc enum: ${JSON.stringify(duLieu.ly)}`);
     if (!nhom.has(duLieu.nhom)) baoLoi(tep, `nhom không thuộc enum: ${JSON.stringify(duLieu.nhom)}`);
     if (!kieu.has(duLieu.kieu)) baoLoi(tep, `kieu không thuộc enum: ${JSON.stringify(duLieu.kieu)}`);
+    kiemTraDoanTimKiem(tep, duLieu);
     if (Object.hasOwn(duLieu, 'slug') && duLieu.slug !== path.basename(tep, '.json')) {
       baoLoi(tep, `slug ${JSON.stringify(duLieu.slug)} khác tên file ${path.basename(tep, '.json')}`);
     }
@@ -217,6 +246,7 @@ function chay() {
     const noiDung = doc(tep);
     const duongDan = `${kienThuc.includes(tep) ? '/kien-thuc' : ''}/${path.basename(tep, '.md')}/`;
     kiemTraNoiDung(tep, noiDung, duongDan, cacTrang);
+    kiemTraDoanTimKiem(tep, layDoanTimKiem(tep, noiDung));
     if ((noiDung.match(/\*\*/g) ?? []).length % 2) baoLoi(tep, 'số dấu ** phải chẵn');
   }
   baoKetQua(loi, `Đã kiểm tra ${congThuc.length + kienThuc.length + trang.length} file nội dung (${congThuc.length} công thức, ${kienThuc.length + trang.length} Markdown) và enum/nhãn/hình ly, nhóm cocktail: không có lỗi.`);

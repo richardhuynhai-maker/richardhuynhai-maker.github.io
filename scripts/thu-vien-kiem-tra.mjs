@@ -1,5 +1,5 @@
 // Các hàm dùng chung, chỉ dựa vào thư viện có sẵn của Node.
-import { readdirSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 
 export function lietKeTep(thuMuc) {
@@ -92,6 +92,8 @@ export function docHtml(vanBan) {
     }
     if (dong) {
       if (ten === 'template') trongMau = Math.max(0, trongMau - 1);
+      // Vị trí thẻ đóng </head> thật đầu tiên; comment, script và chuỗi trong template đã bị bỏ qua ở trên.
+      if (ten === 'head' && !trongMau && cacThe.cuoiHead === undefined) cacThe.cuoiHead = batDau;
       dauVanBan = viTri;
       continue;
     }
@@ -135,6 +137,23 @@ export function docSrcset(chuoi) {
     if (url) ketQua.push(url);
   }
   return ketQua;
+}
+
+/**
+ * Khoảng độ dài [tối thiểu, tối đa] của title và meta description: ngưỡng biên tập của dự án để Google ít cắt
+ * đoạn hiện trên kết quả tìm kiếm (Google đo theo độ rộng hiển thị và có thể tự viết lại đoạn trích).
+ * Khai báo một lần ở src/gioi-han-seo.json, src/lib/site.ts cũng đọc file này.
+ */
+const gioiHanSeo = JSON.parse(readFileSync(new URL('../src/gioi-han-seo.json', import.meta.url), 'utf8'));
+export const GIOI_HAN = { tieuDe: gioiHanSeo.tieu_de, moTa: gioiHanSeo.mo_ta };
+
+/** Độ dài tính theo ký tự Unicode (dạng NFC, gộp khoảng trắng), không theo đơn vị UTF-16. */
+export const doDai = (chuoi) => [...chuoi.normalize('NFC').replace(/\s+/g, ' ').trim()].length;
+
+/** Mô tả lỗi độ dài, hoặc chuỗi rỗng nếu chuỗi nằm trong khoảng [toiThieu, toiDa]. */
+export function saiDoDai(chuoi, [toiThieu, toiDa]) {
+  const n = doDai(chuoi);
+  return n > toiDa ? `dài ${n} ký tự, tối đa ${toiDa}` : n < toiThieu ? `chỉ ${n} ký tự, tối thiểu ${toiThieu}` : '';
 }
 
 export function laLienKetNgoai(url) {

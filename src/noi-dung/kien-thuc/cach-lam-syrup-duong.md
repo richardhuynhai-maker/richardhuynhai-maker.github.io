@@ -1,7 +1,7 @@
 ---
 thu_tu: 3
 tieu_de: "Cách làm syrup đường và 5 loại syrup pha chế tại nhà"
-tieu_de_seo: "Cách làm syrup đường (simple syrup) pha cocktail tại nhà | Saigon Shake & Stir"
+tieu_de_seo: "Cách làm syrup đường (simple syrup) | Saigon Shake & Stir"
 mo_ta: "Cách làm syrup đường 1:1 và 2:1 cho cocktail, cùng 5 loại syrup dễ làm tại nhà: vani, mật ong, gừng, sả, grenadine. Kèm cách bảo quản và quy đổi sang đường cát."
 tom_tat: "**Syrup đường (simple syrup) là đường trắng hòa tan trong nước theo tỉ lệ 1:1.** Đun nhỏ lửa đến khi đường tan hết, để nguội, cất tủ lạnh và dùng trong khoảng 2 tuần. 15 ml syrup ngọt tương đương khoảng 2 thìa cà phê đường cát."
 thoi_gian_doc: 5
