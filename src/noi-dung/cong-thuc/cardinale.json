@@ -1,0 +1,54 @@
+{
+  "slug": "cardinale",
+  "thu_tu": 47,
+  "ten": "Cardinale",
+  "tieu_de_seo": "Cách pha Cardinale: gin, vermouth khô | Saigon Shake & Stir",
+  "ten_phu": "Gin, vermouth khô và một chút Campari khuấy lạnh, ly khô với sắc hồng đỏ",
+  "mo_ta": "Công thức Cardinale: 40 ml gin, 20 ml vermouth khô, 10 ml Campari, khuấy với đá rồi lọc vào ly martini đã làm lạnh, trang trí vỏ chanh vàng.",
+  "tom_tat": "Cardinale gồm **40 ml gin, 20 ml vermouth khô và 10 ml Campari**, khuấy với đá rồi lọc vào ly martini đã làm lạnh, trang trí bằng vỏ chanh vàng. Ly màu hồng đỏ, khô và đắng nhẹ, vị nằm giữa [Dry Martini](/cong-thuc/dry-martini/) và [Negroni](/cong-thuc/negroni/).",
+  "ly": "martini",
+  "nhom": "khuay",
+  "kieu": "khuay",
+  "da": "khong_da",
+  "cach_pha": "Khuấy (stir)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Gin",
+  "chai": ["gin", "vermouth_kho", "campari"],
+  "trang_tri": ["vo_cam_chanh"],
+  "nguyen_lieu": [
+    {"luong": "40 ml", "ten": "gin"},
+    {"luong": "20 ml", "ten": "vermouth khô (dry vermouth)"},
+    {"luong": "10 ml", "ten": "Campari"},
+    {"luong": "1 dải", "ten": "vỏ chanh vàng để trang trí"},
+    {"luong": "Đầy ly khuấy", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Làm lạnh ly martini trong ngăn đá vài phút, hoặc cho đá và nước vào ly trong lúc pha.",
+    "Cho đá đầy ly khuấy (hoặc một cốc lớn), rót gin, vermouth khô và Campari vào.",
+    "Khuấy đều khoảng 20–30 giây, đến khi thành cốc lạnh buốt.",
+    "Đổ bỏ đá trong ly martini, lọc rượu vào ly.",
+    "Cầm dải vỏ chanh vàng, mặt vỏ hướng xuống ly, vặn nhẹ cho tinh dầu rơi lên mặt rượu, rồi thả vào ly hoặc cài lên miệng ly."
+  ],
+  "meo": [
+    "**Khuấy, không lắc.** Ly chỉ có rượu nên khuấy giữ ly trong và mượt; lắc làm ly đục và có bọt khí.",
+    "**Vermouth là rượu vang có pha thêm**, mở rồi nên đậy kín và cất ngăn mát để giữ mùi.",
+    "**Campari rất đắng.** Lượng 10 ml chỉ tạo sắc đỏ và vị đắng nhẹ; lần đầu pha nên giữ đúng lượng này."
+  ],
+  "bien_tau": [
+    {"ten": "Negroni", "mo_ta": "Dùng vermouth đỏ ngọt thay vermouth khô và chia đều ba loại rượu. Ly ngọt và đắng hơn hẳn. Xem [cách pha Negroni](/cong-thuc/negroni/)."}
+  ],
+  "nguon_goc": "Cardinale là một ly cổ điển có nguồn gốc ở Ý. Tên gọi nghĩa là hồng y, thường được cho là gợi màu đỏ của áo hồng y.",
+  "so_voi_iba": "Giống công thức IBA: 40 ml gin, 20 ml vermouth khô và 10 ml Campari, khuấy với đá trong ly khuấy rồi lọc vào ly cocktail đã làm lạnh, trang trí vỏ chanh vàng.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Cardinale", "url": "https://iba-world.com/iba-cocktail/cardinale/"}
+  ],
+  "faq": [
+    {"hoi": "Cardinale khác Negroni thế nào?", "dap": "Negroni chia đều gin, vermouth đỏ ngọt và Campari, nên ngọt và đắng đậm. Cardinale dùng vermouth khô và chỉ một chút Campari, nên khô hơn, nhẹ đắng hơn và vị gin rõ hơn."},
+    {"hoi": "Không có ly khuấy thì làm sao?", "dap": "Dùng một cốc thủy tinh lớn hoặc nửa dưới của bình lắc, khuấy bằng thìa dài rồi lọc qua rây nhỏ."},
+    {"hoi": "Cardinale có mạnh không?", "dap": "Có. Ly chỉ có rượu, không có nước ép pha loãng, gần với độ mạnh của Dry Martini. Hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha cardinale", "cocktail gin campari vermouth khô", "cardinale cocktail", "cocktail gin khuấy"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

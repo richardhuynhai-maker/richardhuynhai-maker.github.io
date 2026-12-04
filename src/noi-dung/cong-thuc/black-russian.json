@@ -1,0 +1,51 @@
+{
+  "slug": "black-russian",
+  "thu_tu": 45,
+  "ten": "Black Russian",
+  "tieu_de_seo": "Cách pha Black Russian: vodka, cà phê | Saigon Shake & Stir",
+  "ten_phu": "Vodka và rượu mùi cà phê trên đá, ly nâu đen chỉ hai nguyên liệu",
+  "mo_ta": "Công thức Black Russian: 50 ml vodka, 20 ml rượu mùi cà phê, rót thẳng vào ly rocks đầy đá rồi khuấy nhẹ. Thêm kem tươi lên mặt là thành White Russian.",
+  "tom_tat": "Black Russian gồm **50 ml vodka và 20 ml rượu mùi cà phê**, rót thẳng vào ly rocks đầy đá rồi khuấy nhẹ. Ly màu nâu đen, thơm cà phê, ngọt nhẹ và vị rượu khá rõ. Thả thêm một lớp kem tươi lên mặt là thành [White Russian](/cong-thuc/white-russian/).",
+  "ly": "rocks",
+  "nhom": "khuay",
+  "kieu": "rot",
+  "da": "vien",
+  "cach_pha": "Rót thẳng (build), khuấy nhẹ",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 2,
+  "ruou_nen": "Vodka",
+  "chai": ["vodka", "ruou_mui_ca_phe"],
+  "trang_tri": [],
+  "nguyen_lieu": [
+    {"luong": "50 ml", "ten": "vodka"},
+    {"luong": "20 ml", "ten": "rượu mùi cà phê (coffee liqueur)"},
+    {"luong": "Đầy ly", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Cho đá viên đầy ly rocks.",
+    "Rót vodka rồi rót rượu mùi cà phê vào ly.",
+    "Khuấy nhẹ khoảng 10 giây cho rượu lạnh và hòa đều."
+  ],
+  "meo": [
+    "**Rượu mùi cà phê quyết định gần hết mùi vị.** Ly chỉ có hai nguyên liệu, nên chọn loại có mùi cà phê rõ. Thấy ngọt quá thì giảm xuống 15 ml.",
+    "**Dùng đá to, lạnh và khô** để đá tan chậm, ly không nhạt nhanh.",
+    "**Muốn làm White Russian:** thả một lớp kem tươi lên mặt ly rồi khuấy chậm. Xem [cách pha White Russian](/cong-thuc/white-russian/)."
+  ],
+  "bien_tau": [
+    {"ten": "White Russian", "mo_ta": "Thả một lớp kem tươi lên mặt ly rồi khuấy chậm. IBA ghi biến tấu này ngay trong công thức Black Russian."},
+    {"ten": "Black Russian cà phê phin", "mo_ta": "Thêm 15 ml cà phê phin pha đậm, để nguội. Vị cà phê rõ và đắng hơn, bớt ngọt."}
+  ],
+  "nguon_goc": "Theo câu chuyện thường được kể, bartender Gustave Tops pha ly này ở khách sạn Metropole tại Brussels (Bỉ) vào cuối những năm 1940.",
+  "so_voi_iba": "Giống công thức IBA: 50 ml vodka và 20 ml rượu mùi cà phê, rót vào ly old fashioned (ly rocks) đầy đá rồi khuấy nhẹ, không trang trí. Cách làm White Russian lấy theo ghi chú trong chính công thức IBA. Biến tấu cà phê phin là gợi ý của Saigon Shake & Stir, không có trong công thức IBA.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Black Russian", "url": "https://iba-world.com/iba-cocktail/black-russian/"}
+  ],
+  "faq": [
+    {"hoi": "Black Russian khác White Russian thế nào?", "dap": "Cùng vodka và rượu mùi cà phê, nhưng White Russian có thêm kem tươi nên béo, dịu và dễ uống hơn. Black Russian không có kem, vị rượu rõ hơn."},
+    {"hoi": "Có cần lắc không?", "dap": "Không. Ly không có nước ép hay kem nên chỉ cần rót vào ly có đá rồi khuấy nhẹ là rượu đã lạnh và hòa đều."},
+    {"hoi": "Black Russian có mạnh không?", "dap": "Có. Ly gần như chỉ có rượu: 50 ml vodka và 20 ml rượu mùi cà phê, không có nước ép pha loãng. Vị cà phê ngọt dễ làm quên độ mạnh, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha black russian", "cocktail vodka cà phê", "black russian cocktail", "cocktail hai nguyên liệu"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

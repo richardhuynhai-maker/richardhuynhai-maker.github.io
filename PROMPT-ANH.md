@@ -53,6 +53,14 @@ Photorealistic editorial cocktail photograph, landscape 3:2. One single drink ce
 - **gin-basil-smash**: A chilled coupe glass served straight up with no ice in the glass, a vivid pale-green, slightly cloudy drink with a thin layer of fine froth, no garnish in the glass, a few fresh Italian basil leaves on the bar counter beside the glass.
 - **horses-neck**: A tall highball glass filled with ice, pale golden sparkling ginger ale drink with fine bubbles, one very long continuous spiral of lemon peel coiled inside the glass along the wall, with one end hanging over the rim.
 - **bellini**: A tall champagne flute with no ice in the glass, a soft pale peach-pink lightly sparkling drink with fine bubbles and a thin delicate foam on top, no garnish, half a ripe white peach slightly out of focus beside the glass.
+- **black-russian**: A heavy rocks glass filled with ice cubes, a deep dark-brown, almost black clear drink, no garnish, a few roasted coffee beans slightly out of focus on the bar counter beside the glass.
+- **between-the-sheets**: A chilled coupe glass served straight up with no ice in the glass, a pale golden-amber slightly hazy drink with a thin layer of fine froth, no garnish, half a lemon slightly out of focus beside the glass.
+- **cardinale**: A chilled martini glass served straight up with no ice in the glass, a clear bright rosy-red drink, a thin strip of lemon peel resting on the rim.
+- **champagne-cocktail**: A tall champagne flute with no ice in the glass, pale golden champagne with a steady stream of fine bubbles rising from a sugar cube at the bottom of the glass, a thin orange peel twist and a red cocktail cherry on the rim.
+- **clover-club**: A chilled coupe glass served straight up with no ice in the glass, a soft pink drink with a thick smooth white foam layer on top, three fresh raspberries on a small cocktail pick resting across the rim.
+- **lemon-drop-martini**: A chilled martini glass served straight up with no ice in the glass, a pale lemon-yellow slightly cloudy drink with fine tiny bubbles on the surface, no garnish, a halved lemon slightly out of focus beside the glass.
+- **sea-breeze**: A tall highball glass filled with ice, bright rosy-red drink, a thin orange peel twist and a red cocktail cherry on the rim, a halved pink grapefruit slightly out of focus beside the glass.
+- **white-lady**: A chilled coupe glass served straight up with no ice in the glass, a pale milky-white slightly cloudy drink with a thin layer of fine froth, no garnish.
 
 Mẹo: mỗi ảnh nên tạo trong một cuộc trò chuyện mới. Tạo nhiều ảnh trong cùng một cuộc trò chuyện, ChatGPT có thể ngừng trả lời.
 

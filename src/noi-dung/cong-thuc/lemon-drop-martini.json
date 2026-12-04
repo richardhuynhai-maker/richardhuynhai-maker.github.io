@@ -1,0 +1,53 @@
+{
+  "slug": "lemon-drop-martini",
+  "thu_tu": 50,
+  "ten": "Lemon Drop Martini",
+  "tieu_de_seo": "Cách pha Lemon Drop Martini | Saigon Shake & Stir",
+  "ten_phu": "Vodka, rượu mùi cam và chanh vàng lắc lạnh, chua ngọt như kẹo chanh",
+  "mo_ta": "Công thức Lemon Drop Martini: 30 ml vodka, 20 ml triple sec, 15 ml nước cốt chanh vàng vắt tươi, lắc thật lạnh với đá rồi lọc vào ly martini đã làm lạnh.",
+  "tom_tat": "Lemon Drop Martini gồm **30 ml vodka, 20 ml triple sec và 15 ml nước cốt chanh vàng**, lắc thật lạnh với đá rồi lọc vào ly martini đã làm lạnh. Ly màu vàng nhạt, chua ngọt và thơm chanh, gợi vị loại kẹo chanh (lemon drop) mà ly được đặt tên theo.",
+  "ly": "martini",
+  "nhom": "sour",
+  "kieu": "lac",
+  "da": "khong_da",
+  "cach_pha": "Lắc (shake)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Vodka",
+  "chai": ["vodka", "triple_sec"],
+  "trang_tri": [],
+  "nguyen_lieu": [
+    {"luong": "30 ml", "ten": "vodka"},
+    {"luong": "20 ml", "ten": "triple sec hoặc Cointreau"},
+    {"luong": "15 ml", "ten": "nước cốt chanh vàng vắt tươi"},
+    {"luong": "Đầy bình", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Làm lạnh ly martini trong ngăn đá vài phút.",
+    "Cho vodka, triple sec và nước cốt chanh vàng vào bình lắc.",
+    "Thêm đá đến khoảng 2/3 bình, đậy chặt và lắc mạnh khoảng 10–15 giây.",
+    "Lọc vào ly martini đã làm lạnh."
+  ],
+  "meo": [
+    "**Dùng chanh vàng.** Tên ly là kẹo chanh vàng; chanh xanh cho vị gắt và mùi khác.",
+    "**Tự chỉnh chua ngọt:** thấy chua quá thì thêm 5 ml syrup đường, thấy ngọt quá thì thêm 5 ml chanh.",
+    "**Lắc thật mạnh** để ly lạnh sâu và có lớp bọt li ti trên mặt."
+  ],
+  "bien_tau": [
+    {"ten": "Lemon Drop viền đường", "mo_ta": "Trước khi rót, xoa nước chanh quanh nửa vòng ngoài miệng ly rồi lăn vào đường cát. Mỗi ngụm ngọt hơn, giống kẹo chanh. IBA không ghi bước này."},
+    {"ten": "Lemon Drop vodka hương chanh", "mo_ta": "Dùng vodka hương chanh thay vodka thường để mùi vỏ chanh rõ hơn."}
+  ],
+  "nguon_goc": "Theo các tài liệu thường được dẫn, Lemon Drop ra đời ở San Francisco (Mỹ) vào những năm 1970 và được đặt theo tên loại kẹo chanh phủ đường.",
+  "so_voi_iba": "Giống công thức IBA: 30 ml vodka, 20 ml triple sec và 15 ml nước cốt chanh vàng, lắc với đá rồi lọc vào ly cocktail đã làm lạnh, không trang trí. Viền đường chỉ là biến tấu, IBA không ghi.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Lemon Drop Martini", "url": "https://iba-world.com/iba-cocktail/lemon-drop-martini/"}
+  ],
+  "faq": [
+    {"hoi": "Lemon Drop khác Cosmopolitan thế nào?", "dap": "Cả hai đều có vodka và rượu mùi cam. Cosmopolitan thêm nước ép nam việt quất và dùng chanh xanh, nên có màu hồng và vị quả mọng. Lemon Drop chỉ có chanh vàng, màu vàng nhạt và vị chanh rõ. Xem [cách pha Cosmopolitan](/cong-thuc/cosmopolitan/)."},
+    {"hoi": "Có cần viền đường không?", "dap": "Không bắt buộc. Công thức IBA không có viền đường; đây là cách nhiều người thích thêm để ly ngọt như kẹo."},
+    {"hoi": "Lemon Drop Martini có mạnh không?", "dap": "Có. Ly gồm 30 ml vodka và 20 ml rượu mùi cam, chỉ có 15 ml chanh. Vị chua ngọt dễ uống, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha lemon drop", "lemon drop martini", "cocktail vodka chanh vàng", "cocktail kẹo chanh"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}
