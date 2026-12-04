@@ -3,7 +3,7 @@ thu_tu: 5
 tieu_de: "4 nhóm cocktail cơ bản: hiểu khung công thức để tự pha và biến tấu"
 tieu_de_seo: "4 nhóm cocktail cơ bản để tự biến tấu | Saigon Shake & Stir"
 mo_ta: "Sour, highball, rượu khuấy và kiểu tráng miệng: khung công thức của từng nhóm cocktail, ví dụ trên website, và cách tự biến tấu từ một công thức đã biết."
-tom_tat: "**Sour gồm rượu nền, vị chua và vị ngọt cân nhau. Highball là rượu kéo dài bằng nhiều nước pha như soda, tonic hay nước ép. Rượu khuấy gần như toàn rượu, khuấy với đá.** Nhóm thứ tư là các ly kiểu tráng miệng có kem, dừa hoặc cà phê. Mỗi công thức trên website thuộc một trong 4 nhóm này; mocktail được xếp theo vị chua ngọt nên nằm ở nhóm sour. Biết ly mình thích thuộc nhóm nào, bạn có thể đổi một nguyên liệu cùng vai trò rồi nếm và chỉnh lại."
+tom_tat: "**Sour gồm rượu nền, vị chua và vị ngọt cân nhau. Highball là rượu kéo dài bằng nhiều nước pha như soda, tonic hay nước ép. Rượu khuấy gần như toàn rượu, khuấy với đá.** Nhóm thứ tư là các ly kiểu tráng miệng có kem, dừa hoặc cà phê. Mỗi công thức trên website thuộc một trong 4 nhóm này; mocktail cũng vậy, phần lớn nằm ở nhóm sour, một số ở nhóm highball hoặc tráng miệng. Biết ly mình thích thuộc nhóm nào, bạn có thể đổi một nguyên liệu cùng vai trò rồi nếm và chỉnh lại."
 thoi_gian_doc: 6
 ngay_dang: 2026-12-03
 ngay_cap_nhat: 2026-12-03
@@ -13,7 +13,7 @@ cac_nhom:
     mo_ta: "Khung: **rượu nền, vị chua và vị ngọt**. Vị chua thường là nước cốt chanh; vị ngọt là syrup, đường hoặc rượu mùi ngọt như triple sec. Hai vị này phải cân nhau: chua quá thì thêm một ít syrup, ngọt quá thì thêm một ít chanh. Phần lớn ly sour được lắc với đá để chanh, đường và rượu hòa đều. Rót thêm soda lên trên thì ly dài và nhẹ hơn, như Tom Collins hay Mojito. Rót vang nổ, như French 75, thì ly có bọt nhưng có thêm cồn từ vang. Các mocktail trên website cũng xếp vào nhóm này vì vị chính là chua và ngọt cân nhau, phần rượu được thay bằng nước trái cây hoặc soda."
   - nhom: highball
     vi_du: gin-tonic
-    mo_ta: "Khung: **rượu kéo dài bằng nhiều nước pha** như tonic, soda, bia gừng, cola, nước ép hoặc vang nổ. Nước pha thường nhiều hơn rượu; chanh hay rượu mùi, nếu có, chỉ là phần nhỏ. Các ly highball trên website đều pha thẳng trong ly, không cần bình lắc, nên đây là nhóm dễ bắt đầu nhất. Phần lớn chỉ cần khuấy nhẹ; món có lớp màu như Tequila Sunrise thì làm đúng thứ tự rót trong công thức. Nước có ga thì không lắc, để giữ ga. Đổi rượu hoặc đổi nước pha là có một ly khác: rum, cola và chút chanh là Cuba Libre; vodka, bia gừng và chút chanh là Moscow Mule."
+    mo_ta: "Khung: **rượu kéo dài bằng nhiều nước pha** như tonic, soda, bia gừng, cola, nước ép hoặc vang nổ. Nước pha thường nhiều hơn rượu; chanh hay rượu mùi, nếu có, chỉ là phần nhỏ. Nhiều ly highball trên website pha thẳng trong ly, không cần bình lắc, nên đây là nhóm dễ bắt đầu. Một số ly cần thêm bước: Bloody Mary và Bellini khuấy trong cốc riêng rồi rót ra; Singapore Sling, Zombie và vài ly tiki lắc hoặc xay trước; ly có dầm như Mule sả gừng thì dầm ngay trong ly. Hãy làm theo đúng các bước của từng công thức. Phần lớn chỉ cần khuấy nhẹ; món có lớp màu như Tequila Sunrise thì làm đúng thứ tự rót trong công thức. Nước có ga thì không lắc, để giữ ga. Đổi rượu hoặc đổi nước pha là có một ly khác: rum, cola và chút chanh là Cuba Libre; vodka, bia gừng và chút chanh là Moscow Mule."
   - nhom: khuay
     vi_du: negroni
     mo_ta: "Khung: **gần như toàn rượu**: một rượu nền kết hợp với vermouth, rượu mùi đắng như Campari, hoặc một chút đường và vài giọt bitters. Không có nước trái cây nên khuấy với đá thay vì lắc, để rượu lạnh, trong và mượt. Gần như không có nước pha nên ly nhỏ nhưng đậm rượu: uống chậm, và đừng tăng lượng rượu khi biến tấu. Cách biến tấu quen thuộc là đổi rượu nền, ví dụ Negroni đổi gin sang whiskey thành Boulevardier."
@@ -30,7 +30,7 @@ faq:
   - hoi: "Biến tấu có cần đổi định lượng không?"
     dap: "Nếu hai nguyên liệu có độ ngọt, độ chua gần nhau, như rượu nền này sang rượu nền khác hay chanh xanh sang chanh vàng, bắt đầu từ định lượng cũ rồi nếm và chỉnh. Syrup đặc 2:1 ngọt hơn syrup 1:1, nên chỉ dùng khoảng 2/3 lượng cũ. Không tăng lượng rượu so với công thức gốc."
   - hoi: "Mocktail thuộc nhóm nào?"
-    dap: "Các mocktail hiện có trên website đều xếp vào nhóm sour, vì vị chính là chua và ngọt cân nhau. Bỏ rượu thường phải chỉnh lại cả công thức: Virgin Mojito dùng nhiều chanh và syrup hơn Mojito, còn mocktail dưa hấu lấy nước dưa làm nền và soda chỉ là tùy chọn."
+    dap: "Phần lớn mocktail trên website xếp vào nhóm sour, vì vị chính là chua và ngọt cân nhau; các ly kéo dài bằng soda hay tonic như cà phê cam tonic nằm ở nhóm highball, còn xoài chanh dây đá xay nằm ở nhóm tráng miệng. Bỏ rượu thường phải chỉnh lại cả công thức: Virgin Mojito dùng nhiều chanh và syrup hơn Mojito, còn mocktail dưa hấu lấy nước dưa làm nền và soda chỉ là tùy chọn."
 ---
 
 Bạn không cần học thuộc từng công thức. Mỗi nhóm dưới đây có một khung công thức riêng. Hiểu khung, bạn sẽ biết vì sao ly đó có những nguyên liệu ấy, pha ly mới nhanh hơn, và tự biến tấu được khi nhà thiếu một thứ.

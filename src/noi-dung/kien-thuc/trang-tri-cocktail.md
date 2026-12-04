@@ -10,7 +10,7 @@ ngay_cap_nhat: 2026-12-04
 cac_trang_tri:
   - trang_tri: vo_cam_chanh
     tieu_de: "Vỏ cam, vỏ chanh bóp tinh dầu"
-    mo_ta: "Đây là kiểu trang trí đổi mùi rõ nhất. Dùng dao bào rau củ hoặc dao nhỏ sắc lấy **một miếng vỏ mỏng cỡ ngón tay cái**, chỉ lấy phần vỏ có màu; lớp cùi trắng bên dưới có vị đắng. Cầm miếng vỏ phía trên mặt ly, **mặt có màu hướng xuống**, gập hoặc bóp nhẹ cho tinh dầu bắn lên mặt rượu. Sau đó có thể chà mặt vỏ quanh miệng ly, rồi thả vỏ vào ly hoặc cài lên miệng ly, tùy công thức. Muốn có dải vỏ dài như French 75 thì gọt vòng quanh quả, rồi xoắn dải vỏ ngay trên mặt ly."
+    mo_ta: "Đây là kiểu trang trí đổi mùi rõ nhất. Dùng dao bào rau củ hoặc dao nhỏ sắc lấy **một miếng vỏ mỏng cỡ ngón tay cái**, chỉ lấy phần vỏ có màu; lớp cùi trắng bên dưới có vị đắng. Cầm miếng vỏ phía trên mặt ly, **mặt có màu hướng xuống**, gập hoặc bóp nhẹ cho tinh dầu bắn lên mặt rượu. Sau đó có thể chà mặt vỏ quanh miệng ly, rồi thả vỏ vào ly hoặc cài lên miệng ly, tùy công thức. Muốn có dải vỏ dài như French 75 thì gọt vòng quanh quả, rồi xoắn dải vỏ ngay trên mặt ly. Riêng Horse's Neck đặt dải vỏ chanh xoắn ốc vào ly **trước** khi cho đá và rót rượu, để dải vỏ cuộn dọc thành ly."
   - trang_tri: lat_cam_chanh
     tieu_de: "Lát hoặc miếng cam, chanh, bưởi, tắc"
     mo_ta: "**Lát tròn** cắt ngang quả. Khứa một đường từ tâm ra mép vỏ để cài lên miệng ly, hoặc thả thẳng vào ly đá. Lát cam to thì cắt đôi thành nửa lát, như Americano hay Sex on the Beach. **Miếng múi** cắt dọc theo chiều dài quả, khứa ở phần thịt để cài lên miệng ly; người uống có thể vắt vào ly trước khi uống, như Dark 'n' Stormy hay Cuba Libre. **Tắc** nhỏ thì bổ đôi rồi thả vào ly, như Soda tắc xí muội. Nên cắt ngay trước khi dùng để mặt cắt không bị khô."
@@ -48,7 +48,7 @@ Trang trí là bước cuối, làm khi rượu đã ở trong ly. Riêng viền
 ## Kiểu nào đổi mùi vị, kiểu nào chủ yếu để nhìn
 
 - **Đổi mùi rõ:** vỏ cam, vỏ chanh bóp tinh dầu. Tinh dầu nổi trên mặt ly nên là mùi đầu tiên người uống ngửi thấy. Nhánh bạc hà cắm sát ống hút, hay chút nhục đậu khấu nạo trên mặt ly, cũng cho mùi thơm mỗi lần uống.
-- **Đổi vị:** viền muối hoặc viền đường, vì ngụm nào cũng chạm vào viền ly. Lát hoặc miếng chanh cũng vậy nếu người uống vắt vào ly.
+- **Đổi vị:** viền muối hoặc viền đường, vì khi uống ở phía có viền, ngụm rượu chạm vào muối hay đường trước. Lát hoặc miếng chanh cũng vậy nếu người uống vắt vào ly.
 - **Chủ yếu để nhìn:** lát cam, cherry, miếng trái cây, hạt cà phê trên bọt, mứt gừng, quả ớt.
 
 Không có đồ trang trí thì cứ pha theo công thức. Trên mỗi trang công thức, dòng **Trang trí** ghi kiểu trang trí của ly đó và dẫn về đúng mục trong bài này. Công thức nào không cần trang trí, như [Caipirinha](/cong-thuc/caipirinha/), thì ghi "Không cần".

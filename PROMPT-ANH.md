@@ -5,7 +5,7 @@ Dán từng câu lệnh vào ChatGPT để tạo ảnh. Mỗi câu = phần riê
 
 ## Phần chung (thêm vào cuối mỗi câu)
 
-Photorealistic editorial cocktail photograph, landscape 3:2. One single drink centered on a dark walnut bar counter, deep bottle-green wall behind, softly blurred with a few warm golden bokeh lights. Warm side light from the left, gentle rim light on the glass, visible condensation, crisp realistic ice, natural reflections. Shot on an 85mm lens, shallow depth of field. No people, no hands, no text, no logos, no labelled bottles.
+Photorealistic editorial cocktail photograph, landscape 3:2. One single drink centered on a dark walnut bar counter, deep bottle-green wall behind, softly blurred with a few warm golden bokeh lights. Warm side light from the left, gentle rim light on the glass, visible condensation, natural reflections. Shot on an 85mm lens, shallow depth of field. No people, no hands, no text, no logos, no labelled bottles.
 
 ## Từng ly
 
@@ -57,7 +57,7 @@ Photorealistic editorial cocktail photograph, landscape 3:2. One single drink ce
 - **between-the-sheets**: A chilled coupe glass served straight up with no ice in the glass, a pale golden-amber slightly hazy drink with a thin layer of fine froth, no garnish, half a lemon slightly out of focus beside the glass.
 - **cardinale**: A chilled martini glass served straight up with no ice in the glass, a clear bright rosy-red drink, a thin strip of lemon peel resting on the rim.
 - **champagne-cocktail**: A tall champagne flute with no ice in the glass, pale golden champagne with a steady stream of fine bubbles rising from a sugar cube at the bottom of the glass, a thin orange peel twist and a red cocktail cherry on the rim.
-- **clover-club**: A chilled coupe glass served straight up with no ice in the glass, a soft pink drink with a thick smooth white foam layer on top, three fresh raspberries on a small cocktail pick resting across the rim.
+- **clover-club**: A chilled coupe glass served straight up with no ice in the glass, a soft pink drink with a thin layer of fine white foam on top, three fresh raspberries on a small cocktail pick resting across the rim.
 - **lemon-drop-martini**: A chilled martini glass served straight up with no ice in the glass, a pale lemon-yellow slightly cloudy drink with fine tiny bubbles on the surface, no garnish, a halved lemon slightly out of focus beside the glass.
 - **sea-breeze**: A tall highball glass filled with ice, bright rosy-red drink, a thin orange peel twist and a red cocktail cherry on the rim, a halved pink grapefruit slightly out of focus beside the glass.
 - **white-lady**: A chilled coupe glass served straight up with no ice in the glass, a pale milky-white slightly cloudy drink with a thin layer of fine froth, no garnish.
@@ -76,7 +76,7 @@ Photorealistic editorial cocktail photograph, landscape 3:2. One single drink ce
 - **penicillin**: A heavy rocks glass filled with ice cubes, a pale golden-yellow slightly cloudy drink with a slightly darker amber layer floating on top, two slices of candied ginger on a small pick resting across the rim.
 - **rusty-nail**: A heavy rocks glass with one large clear ice cube, a clear deep amber-gold drink, a thin lemon peel twist in the glass.
 - **french-connection**: A heavy rocks glass filled with ice cubes, a clear warm amber-brown drink, no garnish, a few whole almonds slightly out of focus on the bar counter beside the glass.
-- **grand-margarita**: A heavy rocks glass filled with ice cubes, half of the rim coated with coarse white sea salt, a pale yellow-gold slightly cloudy drink, a thin lime wheel on the rim.
+- **grand-margarita**: A heavy rocks glass filled with ice cubes, half of the rim coated with fine white salt, a pale yellow-gold slightly cloudy drink, a thin lime wheel on the rim.
 - **kir**: A stemmed white wine glass with no ice, a clear pale rosy-pink chilled wine drink with light condensation on the glass, no garnish.
 - **russian-spring-punch**: A tall highball glass filled with ice, a bright magenta-pink sparkling drink with fine rising bubbles, three fresh blackberries floating on top and a thin lemon slice on the rim.
 - **alexander**: A chilled coupe glass served straight up with no ice in the glass, a smooth creamy light-brown drink with a fine velvety surface, a light dusting of freshly grated nutmeg on top.
@@ -122,7 +122,7 @@ Photorealistic editorial cocktail photograph, landscape 3:2. One single drink ce
 - **porto-flip**: A chilled coupe glass served straight up with no ice in the glass, a smooth creamy reddish-brown drink with a light layer of fine foam, a dusting of grated nutmeg on top.
 - **daiquiri-xoai**: A chilled coupe glass served straight up with no ice in the glass, a vivid golden-yellow smooth mango drink with a thin layer of fine froth, a small fresh mango slice notched onto the rim, a halved ripe yellow mango slightly out of focus beside the glass.
 - **margarita-dua-hau**: A heavy rocks glass filled with ice cubes, half of the rim coated with coarse salt mixed with red chili powder, a bright watermelon-pink drink, a small triangle of fresh watermelon with green rind notched onto the rim.
-- **gin-tonic-sa-gung**: A tall highball glass filled with ice, a clear sparkling drink with fine bubbles, a bruised fresh lemongrass stalk standing in the glass and two thin slices of fresh ginger visible among the ice, a thin lime wheel on the rim.
+- **gin-tonic-sa-gung**: A tall highball glass filled with ice, a clear sparkling drink with fine bubbles, a few short bruised pieces of fresh lemongrass and two thin slices of fresh ginger visible among the ice, a thin lime wheel on the rim.
 - **whiskey-sour-me**: A heavy rocks glass filled with ice cubes, a warm brownish-amber slightly cloudy drink with a thin layer of fine white foam on top, no garnish, a few dried tamarind pods slightly out of focus on the bar counter beside the glass.
 - **gin-tac-xi-muoi**: A tall highball glass filled with ice, a pale golden-yellow sparkling drink with fine bubbles, a dark preserved salted plum at the bottom of the glass, a halved small green calamansi floating on top.
 - **whiskey-tra-dao**: A tall highball glass filled with ice, a clear amber-brown iced tea drink, two slices of golden canned peach visible in the glass, condensation on the glass.
@@ -130,22 +130,22 @@ Photorealistic editorial cocktail photograph, landscape 3:2. One single drink ce
 - **rum-nuoc-dua-tac**: A tall highball glass filled with ice, a clear, very slightly cloudy pale drink, a halved small green calamansi floating on top, a fresh green coconut with a straw slightly out of focus beside the glass.
 - **paloma-oi-hong**: A tall highball glass filled with ice, half of the rim coated with coarse salt mixed with red chili powder, a coral-pink sparkling drink with fine bubbles, a wedge of pink guava with green skin notched onto the rim.
 - **thanh-long-sour**: A chilled coupe glass served straight up with no ice in the glass, a vivid magenta-pink drink with a smooth thin layer of pale pink foam on top, a thin slice of red dragon fruit with black seeds notched onto the rim.
-- **mule-sa-gung**: A tall highball glass filled with ice, a pale golden drink with fine bubbles from ginger beer, a bruised fresh lemongrass stalk standing in the glass and two thin slices of fresh ginger among the ice, a thin lime wheel on the rim.
+- **mule-sa-gung**: A tall highball glass filled with ice, a pale golden drink with fine bubbles from ginger beer, a few short bruised pieces of fresh lemongrass and two thin slices of fresh ginger among the ice, a thin lime wheel on the rim.
 - **gin-smash-dua-hau**: A heavy rocks glass filled with ice cubes, a pale watermelon-pink slightly cloudy drink, a small triangle of fresh watermelon with green rind notched onto the rim, a few fresh basil leaves on the bar counter beside the glass.
 - **gin-tonic-buoi-hong**: A tall highball glass filled with ice, a pale blush-pink sparkling drink with fine bubbles, a wedge of pink-fleshed pomelo with thick green rind notched onto the rim.
 - **mojito-nuoc-dua**: A tall highball glass filled with ice, a pale, very slightly cloudy drink with bruised fresh mint leaves visible among the ice, a tall fresh mint sprig standing in the glass, a fresh green coconut slightly out of focus beside the glass.
 - **old-fashioned-duong-thot-not**: A heavy rocks glass with one large clear ice cube, a deep amber drink, a wide strip of orange peel resting on the ice, a small piece of rough golden-brown palm sugar on the bar counter beside the glass.
 - **daiquiri-mang-cau**: A chilled coupe glass served straight up with no ice in the glass, an opaque creamy milky-white drink with a smooth surface, a whole green spiky soursop slightly out of focus beside the glass, no garnish.
-- **white-russian-ca-phe-dua**: A heavy rocks glass filled with ice, a dark coffee-brown drink with a thick creamy white coconut layer floating on top, clearly two layers, no garnish.
+- **white-russian-ca-phe-dua**: A heavy rocks glass filled with ice, a dark coffee-brown drink with a creamy white coconut layer on top that blends softly into the coffee below, no garnish.
 - **bia-chanh-muoi**: A tall highball glass with a few ice cubes, a pale golden beer with a thin white foam head, a crushed preserved lime with dark yellow skin visible at the bottom of the glass, a thin fresh lime wheel on the rim.
 - **aperol-spritz-chanh-day**: A large stemmed wine glass filled with ice, a vivid bright orange sparkling drink with fine bubbles, half a purple passion fruit with yellow pulp and black seeds floating on top.
 - **mit-colada**: A tall highball glass filled to the top with a thick smooth pale yellow frozen blended drink, a piece of golden jackfruit flesh notched onto the rim.
 - **sangria-nhiet-doi**: A large stemmed wine glass filled with ice, a deep ruby-red drink with small cubes of yellow mango and pineapple and thin orange slices visible among the ice.
 - **soda-tac-xi-muoi**: A tall highball glass filled with ice, a pale yellow sparkling non-alcoholic drink with fine bubbles, a dark preserved salted plum at the bottom of the glass, a halved small green calamansi floating on top.
-- **tra-dao-cam-sa**: A tall highball glass filled with ice, an amber iced tea with a thin layer of light foam on top, golden canned peach slices and a thin orange slice in the glass, a short bruised lemongrass stalk in the glass.
+- **tra-dao-cam-sa**: A tall highball glass filled with ice, an amber iced tea with a thin layer of light foam on top, golden canned peach slices and a thin orange slice in the glass.
 - **dua-gung-soda**: A tall highball glass filled with ice, a pale golden sparkling drink with fine bubbles and a thin foam line on top, a wedge of fresh pineapple notched onto the rim, two thin slices of fresh ginger on the bar counter beside the glass.
 - **soda-chanh-muoi**: A tall highball glass filled with ice, a pale, very slightly cloudy sparkling drink with fine bubbles, a crushed preserved lime with dark yellow skin visible at the bottom of the glass, a thin fresh lime wheel on the rim.
-- **ca-phe-cam-tonic**: A tall highball glass filled with ice, a clearly layered drink with bright orange juice at the bottom, clear sparkling tonic in the middle and a dark coffee layer on top, a thin orange slice tucked inside the glass.
+- **ca-phe-cam-tonic**: A tall highball glass filled with ice, a sparkling drink shading from orange at the bottom to dark coffee brown on top, the middle softly blended, a thin orange slice tucked inside the glass.
 - **xoai-chanh-day-da-xay**: A tall highball glass filled to the top with a thick smooth golden-orange frozen blended drink, half a purple passion fruit with yellow pulp and black seeds resting on top.
 - **sa-gung-mat-ong-soda**: A tall highball glass filled with ice, a pale golden sparkling drink with fine bubbles, a thin lime wheel on the rim, a bruised fresh lemongrass stalk and a small jar of honey slightly out of focus beside the glass.
 

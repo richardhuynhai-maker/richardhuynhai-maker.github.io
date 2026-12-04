@@ -22,7 +22,7 @@
     {"luong":"15 ml","ten":"nước cốt chanh vàng vắt tươi"},
     {"luong":"30 ml","ten":"syrup đường"},
     {"luong":"60 ml","ten":"kem tươi (whipping cream)"},
-    {"luong":"30 ml","ten":"lòng trắng trứng (khoảng 1 quả)"},
+    {"luong":"30 ml","ten":"lòng trắng trứng (khoảng 1 quả), nên dùng loại đã thanh trùng"},
     {"luong":"3 dash","ten":"nước hoa cam (orange flower water)"},
     {"luong":"2 giọt","ten":"tinh chất vani"},
     {"luong":"Khoảng 30–60 ml","ten":"soda không đường, để lạnh"},
@@ -50,7 +50,7 @@
   ],
   "faq": [
     {"hoi":"Nước hoa cam là gì, mua ở đâu?","dap":"Là nước cất từ hoa cam đắng, không cồn, dùng nhiều trong bánh ngọt Trung Đông và Pháp. Có thể tìm ở cửa hàng nguyên liệu làm bánh."},
-    {"hoi":"Uống trứng sống trong cocktail có an toàn không?","dap":"Trứng sống luôn có một rủi ro nhỏ nhiễm khuẩn. Hãy dùng trứng tươi, vỏ sạch. Phụ nữ mang thai, trẻ nhỏ, người lớn tuổi hoặc có sức đề kháng yếu nên dùng aquafaba (nước luộc đậu gà) hoặc bỏ trứng."},
+    {"hoi":"Uống trứng sống trong cocktail có an toàn không?","dap":"Lòng trắng trứng sống có thể mang vi khuẩn Salmonella; trứng tươi hay rửa sạch vỏ cũng không loại bỏ được nguy cơ này. Nên dùng lòng trắng trứng đã thanh trùng (bán dạng hộp) hoặc aquafaba (nước luộc đậu gà), hoặc bỏ trứng. Phụ nữ mang thai, trẻ nhỏ, người lớn tuổi hoặc có sức đề kháng yếu không nên dùng trứng sống."},
     {"hoi":"Ramos Gin Fizz có mạnh không?","dap":"Vừa phải: 45 ml gin trong một ly lớn có kem, trứng và soda. Vị béo ngọt rất dễ uống, nên hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["ramos gin fizz","cách pha ramos fizz","cocktail gin kem trứng","cocktail bọt cao"],

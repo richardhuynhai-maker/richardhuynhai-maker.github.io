@@ -28,7 +28,7 @@
     {"luong": "Đầy bình", "ten": "đá viên"}
   ],
   "cac_buoc": [
-    "Cho bourbon, nước cốt chanh, syrup đường và lòng trắng trứng vào bình lắc.",
+    "Cho bourbon, nước cốt chanh, syrup đường và lòng trắng trứng (nếu dùng) vào bình lắc.",
     "Nếu có lòng trắng trứng: đậy nắp và **lắc không đá** (dry shake) khoảng 10–15 giây để trứng nổi bọt.",
     "Cho đá vào bình, lắc thật mạnh thêm 10–15 giây, đến khi thành bình lạnh buốt.",
     "Lọc vào ly rocks có đá, hoặc vào ly coupe không đá.",
@@ -36,7 +36,7 @@
   ],
   "meo": [
     "**Lắc không đá trước** giúp lòng trắng trứng nở đều, cho lớp bọt dày và mịn hơn hẳn.",
-    "**Dùng trứng thật tươi** và rửa sạch vỏ. Nếu ngại trứng sống, thay bằng 20 ml nước luộc đậu gà (aquafaba); loại nước này cũng tạo bọt rất tốt.",
+    "**Nên dùng lòng trắng trứng đã thanh trùng** (bán dạng hộp) hoặc 20 ml nước luộc đậu gà (aquafaba); cả hai đều tạo bọt tốt.",
     "**Tự chỉnh vị chua ngọt:** thấy chua quá thì thêm 5 ml syrup, thấy ngọt quá thì thêm 5 ml chanh.",
     "**Dùng chanh xanh cũng được** nhưng vị chua gắt hơn; khi đó hãy giảm xuống còn 20 ml."
   ],
@@ -52,7 +52,7 @@
   ],
   "faq": [
     {"hoi": "Có bắt buộc dùng lòng trắng trứng không?", "dap": "Không. Lòng trắng trứng chỉ tạo lớp bọt và kết cấu mượt hơn. Không dùng trứng thì ly rượu vẫn đúng là Whiskey Sour, chỉ là không có bọt."},
-    {"hoi": "Uống trứng sống trong cocktail có an toàn không?", "dap": "Trứng sống luôn có một rủi ro nhỏ nhiễm khuẩn. Hãy dùng trứng tươi, vỏ sạch. Phụ nữ mang thai, trẻ nhỏ, người lớn tuổi hoặc có sức đề kháng yếu nên dùng aquafaba hoặc bỏ trứng."},
+    {"hoi": "Uống trứng sống trong cocktail có an toàn không?", "dap": "Lòng trắng trứng sống có thể mang vi khuẩn Salmonella; trứng tươi hay rửa sạch vỏ cũng không loại bỏ được nguy cơ này. Nên dùng lòng trắng trứng đã thanh trùng (bán dạng hộp) hoặc aquafaba (nước luộc đậu gà), hoặc bỏ trứng. Phụ nữ mang thai, trẻ nhỏ, người lớn tuổi hoặc có sức đề kháng yếu không nên dùng trứng sống."},
     {"hoi": "Nên dùng loại whiskey nào?", "dap": "Bourbon là lựa chọn kinh điển nhờ vị ngọt của vani và caramel. Whisky Scotch pha trộn (blended) cũng dùng được, cho vị khô hơn."}
   ],
   "tu_khoa": ["cách pha whiskey sour", "công thức whiskey sour", "cocktail bourbon", "dry shake lòng trắng trứng"],

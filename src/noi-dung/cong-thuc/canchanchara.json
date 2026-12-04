@@ -10,6 +10,7 @@
   "nhom": "sour",
   "kieu": "rot",
   "da": "vun",
+  "da_thay": ["vien"],
   "cach_pha": "Rót thẳng (build) trên đá vụn",
   "do_kho": "Dễ",
   "thoi_gian_phut": 4,

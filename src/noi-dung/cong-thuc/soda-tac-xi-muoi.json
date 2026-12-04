@@ -44,7 +44,7 @@
   "faq": [
     {"hoi": "Xí muội mua ở đâu?", "dap": "Xí muội bán trong hũ ở chợ, tiệm tạp hóa và cửa hàng ô mai. Chọn loại mơ muối mềm, có nhiều thịt quả."},
     {"hoi": "Pha sẵn cho nhiều người được không?", "dap": "Được. Dầm sẵn xí muội với nước tắc và syrup trong bình, để ngăn mát; khi phục vụ mới rót ra ly đá và thêm soda để giữ ga."},
-    {"hoi": "Soda tắc xí muội có hợp cho trẻ em không?", "dap": "Không có cồn nên ai cũng uống được. Xí muội có khá nhiều muối và đường, nên mỗi lần chỉ nên uống một ly."}
+    {"hoi": "Soda tắc xí muội có cồn không?", "dap": "Không. Ly chỉ có tắc, xí muội, đường và soda, hợp cho người không uống rượu hoặc phải lái xe. Xí muội có khá nhiều muối và đường, nên mỗi lần chỉ nên uống một ly."}
   ],
   "tu_khoa": ["soda tắc xí muội", "tắc xí muội", "mocktail tắc", "đồ uống không cồn việt nam"],
   "ngay_dang": "2026-12-04",

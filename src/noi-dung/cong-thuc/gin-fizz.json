@@ -38,10 +38,10 @@
     "**Dùng ngay sau khi pha.** Không có đá giữ lạnh, ly ngon nhất khi còn lạnh và còn ga."
   ],
   "bien_tau": [
-    {"ten": "Silver Fizz", "mo_ta": "Thêm khoảng 20 ml lòng trắng trứng. Lắc không đá khoảng 10 giây cho trứng nổi bọt, rồi cho đá vào lắc tiếp. Lớp bọt dày và mịn hơn hẳn."},
+    {"ten": "Silver Fizz", "mo_ta": "Thêm khoảng 20 ml lòng trắng trứng đã thanh trùng (hoặc aquafaba, nước luộc đậu gà), vì ly không có bước đun nóng nào. Lắc không đá khoảng 10 giây cho trứng nổi bọt, rồi cho đá vào lắc tiếp. Lớp bọt dày và mịn hơn hẳn."},
     {"ten": "Fizz tắc", "mo_ta": "Thay nước cốt chanh vàng bằng 30 ml nước cốt tắc (quất), nếm rồi thêm syrup nếu cần. Thơm mùi vỏ tắc."}
   ],
-  "nguon_goc": "Fizz là cả một nhóm đồ uống gồm rượu, nước cốt chanh, đường và nước có ga. Các tài liệu thường dẫn sách hướng dẫn pha chế của bartender người Mỹ Jerry Thomas, bản in năm 1876, là một trong những nơi đầu tiên ghi công thức fizz. Gin Fizz rất phổ biến ở Mỹ vào đầu thế kỷ 20.",
+  "nguon_goc": "Fizz là cả một nhóm đồ uống gồm rượu, nước cốt chanh, đường và nước có ga. Theo các tài liệu thường được dẫn, Gin Fizz rất phổ biến ở Mỹ vào đầu thế kỷ 20.",
   "so_voi_iba": "Gin, chanh vàng và syrup giống công thức IBA (45 ml, 30 ml, 10 ml), lắc với đá rồi rót vào ly cao, không đá. IBA chỉ ghi \"một chút soda\"; ở đây ghi khoảng 30 ml cho dễ đong. IBA trang trí bằng lát chanh vàng, có thể thêm vỏ chanh vàng.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Gin Fizz", "url": "https://iba-world.com/iba-cocktail/gin-fizz/"}

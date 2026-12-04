@@ -18,7 +18,8 @@
   "trang_tri": ["bac_ha"],
   "nguyen_lieu": [
     {"luong": "60 ml", "ten": "whiskey bourbon"},
-    {"luong": "4 nhánh", "ten": "bạc hà (húng lủi), thêm 1 nhánh đẹp để trang trí"},
+    {"luong": "4 nhánh", "ten": "bạc hà (húng lủi) để dầm"},
+    {"luong": "1 nhánh", "ten": "bạc hà đẹp để trang trí"},
     {"luong": "1 thìa cà phê", "ten": "đường xay mịn, hoặc 10 ml syrup đường"},
     {"luong": "2 thìa cà phê", "ten": "nước lọc (bỏ nếu dùng syrup đường)"},
     {"luong": "Đầy ly", "ten": "đá đập vụn hoặc đá bào"}
@@ -34,7 +35,7 @@
     "**Đá vụn là phần quan trọng nhất.** Không có máy bào đá, cho đá viên vào túi sạch, bọc khăn rồi đập bằng chày hoặc vật nặng. Đập xong dùng ngay. Xem thêm bài [Đá trong cocktail](/kien-thuc/da-trong-cocktail/).",
     "**Cắm bạc hà sát ống hút** để mũi ngửi thấy mùi bạc hà mỗi lần uống. Phần lớn mùi thơm của ly đến từ nhánh bạc hà trên mặt.",
     "**Mua đúng loại lá.** Ở miền Nam, \"bạc hà\" ngoài chợ có thể là dọc mùng dùng nấu canh chua. Khi mua, hãy hỏi lá húng lủi.",
-    "**Ly kim loại giữ lạnh tốt hơn.** Nếu có cốc inox, mặt ngoài cốc sẽ đọng sương trắng rất đẹp; ly thủy tinh cũng được, chỉ là ít đọng sương hơn."
+    "**Cốc kim loại nhanh lạnh và dễ thấy sương.** Nếu có cốc inox, mặt ngoài cốc sẽ đọng sương trắng rất đẹp; ly thủy tinh cũng được, chỉ là ít đọng sương hơn."
   ],
   "bien_tau": [
     {"ten": "Julep cognac", "mo_ta": "Thay bourbon bằng cognac hoặc brandy, giữ nguyên bạc hà, đường và đá vụn. Vị trái cây, mềm hơn."},

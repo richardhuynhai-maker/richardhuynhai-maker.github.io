@@ -44,7 +44,7 @@
   "faq": [
     {"hoi": "Dùng trà túi lọc được không?", "dap": "Được. Trà đen túi lọc thông thường là đủ; chỉ cần hãm đậm hơn một chút."},
     {"hoi": "Không có bình lắc thì sao?", "dap": "Khuấy đều các nguyên liệu trong ly có đá là được. Ly sẽ không có lớp bọt nhẹ nhưng vị như nhau."},
-    {"hoi": "Trà đào cam sả có caffeine không?", "dap": "Có, vì dùng trà đen. Người nhạy cảm với caffeine nên uống trước buổi chiều, hoặc dùng trà đã khử caffeine."}
+    {"hoi": "Trà đào cam sả có cồn không?", "dap": "Không có cồn, nhưng có caffeine vì dùng trà đen. Người nhạy cảm với caffeine nên uống trước buổi chiều, hoặc dùng trà đã khử caffeine."}
   ],
   "tu_khoa": ["trà đào cam sả", "cách làm trà đào", "đồ uống không cồn", "mocktail trà đào"],
   "ngay_dang": "2026-12-04",
