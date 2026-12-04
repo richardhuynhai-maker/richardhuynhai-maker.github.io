@@ -41,6 +41,10 @@ Photorealistic editorial cocktail photograph, landscape 3:2. One single drink ce
 - **sex-on-the-beach**: A tall highball glass filled with ice, drink with an orange-to-deep-red sunset gradient, half an orange slice on the rim.
 - **mimosa**: A tall champagne flute with a bright orange, lightly sparkling orange juice drink with fine bubbles, a thin orange peel twist on the rim, no ice in the glass.
 - **white-russian**: A heavy rocks glass with large ice cubes, dark coffee-brown drink with a layer of white cream floating on top and slowly swirling into the coffee color.
+- **americano**: A heavy rocks glass filled with ice cubes, bright translucent ruby-red sparkling drink with a few fine bubbles, half an orange slice tucked against the inside of the glass and a thin lemon peel twist on top.
+- **boulevardier**: A chilled coupe glass served straight up with no ice in the glass, a clear deep reddish-amber drink, a wide orange peel twist resting on the rim.
+- **dark-n-stormy**: A tall highball glass filled with ice, pale golden ginger beer in the lower part with a dark brown rum layer floating on top like a storm cloud, a lime wedge on the rim.
+- **bees-knees**: A chilled coupe glass served straight up with no ice in the glass, a pale golden, slightly cloudy drink with a thin layer of fine froth, a thin lemon peel twist on the rim, a small honey dipper slightly out of focus beside the glass.
 
 Mẹo: mỗi ảnh nên tạo trong một cuộc trò chuyện mới. Tạo nhiều ảnh trong cùng một cuộc trò chuyện, ChatGPT có thể ngừng trả lời.
 

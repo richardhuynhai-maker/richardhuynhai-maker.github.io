@@ -1,0 +1,53 @@
+{
+  "slug": "boulevardier",
+  "thu_tu": 34,
+  "ten": "Boulevardier",
+  "tieu_de_seo": "Cách pha Boulevardier whiskey Campari | Saigon Shake & Stir",
+  "ten_phu": "Whiskey, Campari và vermouth đỏ, người anh em ấm áp của Negroni",
+  "mo_ta": "Công thức Boulevardier: 45 ml whiskey bourbon hoặc rye, 30 ml Campari, 30 ml vermouth đỏ ngọt, khuấy với đá rồi lọc ra ly lạnh. Vị ấm và tròn hơn Negroni.",
+  "tom_tat": "Boulevardier gồm **45 ml whiskey bourbon hoặc rye, 30 ml Campari và 30 ml vermouth đỏ ngọt**, khuấy với đá rồi lọc vào ly coupe đã làm lạnh, trang trí bằng vỏ cam. Giống Negroni nhưng thay gin bằng whiskey, nên vị ấm, ngọt và tròn hơn. Ly gần như toàn rượu, khá mạnh.",
+  "ly": "coupe",
+  "nhom": "khuay",
+  "kieu": "khuay",
+  "da": "khong_da",
+  "cach_pha": "Khuấy (stir)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 3,
+  "ruou_nen": "Whiskey",
+  "nguyen_lieu": [
+    {"luong": "45 ml", "ten": "whiskey bourbon hoặc rye"},
+    {"luong": "30 ml", "ten": "Campari"},
+    {"luong": "30 ml", "ten": "vermouth đỏ ngọt (sweet vermouth / vermouth rosso)"},
+    {"luong": "1 miếng", "ten": "vỏ cam"},
+    {"luong": "Đầy ly khuấy", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Làm lạnh ly coupe: để ly trong ngăn đá, hoặc cho đá và nước vào ly vài phút.",
+    "Cho đá viên vào ly khuấy (hoặc một cốc thủy tinh lớn) đến gần đầy, rồi rót whiskey, Campari và vermouth vào.",
+    "Khuấy đều, nhẹ tay khoảng 20–30 giây cho rượu lạnh và loãng vừa phải.",
+    "Đổ bỏ đá trong ly coupe, rồi lọc rượu vào ly, giữ đá khuấy lại.",
+    "Cầm miếng vỏ cam, mặt vỏ hướng xuống ly, bóp nhẹ để tinh dầu bắn lên mặt rượu, rồi thả vỏ vào ly."
+  ],
+  "meo": [
+    "**Bourbon hay rye?** Bourbon cho vị ngọt và tròn, rye cay và khô hơn. Mới uống lần đầu thì chọn bourbon.",
+    "**Khuấy, đừng lắc.** Ly chỉ có rượu, nên khuấy giữ cho rượu trong và mượt. Xem thêm [khi nào lắc, khi nào khuấy](/kien-thuc/khi-nao-lac-khi-nao-khuay/).",
+    "**Thích uống với đá?** Lọc rượu ra ly rocks có một viên đá lớn như Negroni. Đá to tan chậm nên ly không bị nhạt nhanh."
+  ],
+  "bien_tau": [
+    {"ten": "Negroni", "mo_ta": "Thay whiskey bằng gin, ba loại rượu bằng nhau 30 ml. Vị thảo mộc và khô hơn. Xem [cách pha Negroni](/cong-thuc/negroni/)."},
+    {"ten": "Old Pal", "mo_ta": "Dùng rye whiskey và thay vermouth đỏ ngọt bằng vermouth trắng khô (dry vermouth), ba loại rượu bằng nhau. Vị khô và sắc hơn."}
+  ],
+  "nguon_goc": "Boulevardier thường được gắn với Erskine Gwynne, một nhà văn người Mỹ ra tạp chí tên Boulevardier ở Paris những năm 1920. Công thức xuất hiện trong cuốn Barflies and Cocktails (1927) của bartender Harry MacElhone, chủ quán Harry's New York Bar ở Paris.",
+  "so_voi_iba": "Định lượng giống công thức IBA: 45 ml bourbon hoặc rye, 30 ml Campari, 30 ml vermouth đỏ ngọt, khuấy với đá rồi lọc vào ly cocktail đã làm lạnh. IBA trang trí bằng vỏ cam, có thể thêm vỏ chanh vàng.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Boulevardier", "url": "https://iba-world.com/iba-cocktail/boulevardier/"}
+  ],
+  "faq": [
+    {"hoi": "Boulevardier khác Negroni thế nào?", "dap": "Boulevardier dùng whiskey thay cho gin và nhiều rượu nền hơn một chút (45 ml so với 30 ml). Vì vậy vị ấm, ngọt và tròn hơn, ít mùi thảo mộc của gin."},
+    {"hoi": "Nên dùng loại whiskey nào?", "dap": "Bourbon hoặc rye whiskey của Mỹ. Bourbon cho vị ngọt, mùi vani và gỗ; rye cay và khô hơn. Whiskey Scotland vẫn pha được nhưng vị sẽ khác, nhất là loại có mùi khói."},
+    {"hoi": "Boulevardier có mạnh không?", "dap": "Có. Cả ly chỉ có rượu, không có nước ép hay soda làm loãng. Hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha boulevardier", "công thức boulevardier", "cocktail whiskey campari", "negroni whiskey"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

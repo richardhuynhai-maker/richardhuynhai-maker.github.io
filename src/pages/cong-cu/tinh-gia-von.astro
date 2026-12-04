@@ -19,6 +19,8 @@ function phanTich(luong: string): { sl: number | null; dv: 'ml' | 'g' | 'cái' }
   return { sl, dv };
 }
 
+// Số công thức trong câu dẫn tự đếm, không ghi cứng.
+const soCongThuc = (await layCongThuc()).length;
 const ds = (await layCongThuc())
   .map((r) => ({
     s: r.id,
@@ -178,7 +180,7 @@ const duLieu = {
         <li>Đong bằng jigger thay vì rót ước lượng. Rót dư 5 ml mỗi ly là con số nhỏ, nhưng nhân với vài trăm ly mỗi tháng thì không nhỏ.</li>
         <li>Bấm "Sao chép bảng giá vốn" để dán vào sổ ghi chép hoặc gửi cho người cùng quản lý quán.</li>
       </ul>
-      <p>Chưa có công thức? Xem <a href="/cong-thuc/">32 công thức cocktail và mocktail</a> có sẵn định lượng theo ml, hoặc bài <a href="/kien-thuc/cach-lam-syrup-duong/">cách làm syrup đường</a> để tính giá syrup tự nấu.</p>
+      <p>Chưa có công thức? Xem <a href="/cong-thuc/">{soCongThuc} công thức cocktail và mocktail</a> có sẵn định lượng theo ml, hoặc bài <a href="/kien-thuc/cach-lam-syrup-duong/">cách làm syrup đường</a> để tính giá syrup tự nấu.</p>
       <HoiDap ds={faq} />
     </div>
   </section>

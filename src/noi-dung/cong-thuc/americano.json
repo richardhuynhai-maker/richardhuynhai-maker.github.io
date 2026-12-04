@@ -1,0 +1,53 @@
+{
+  "slug": "americano",
+  "thu_tu": 33,
+  "ten": "Americano",
+  "tieu_de_seo": "Cách pha cocktail Americano Campari | Saigon Shake & Stir",
+  "ten_phu": "Campari, vermouth đỏ và soda, ly khai vị nhẹ nhàng",
+  "mo_ta": "Công thức cocktail Americano: 30 ml Campari, 30 ml vermouth đỏ ngọt và soda, rót thẳng vào ly đầy đá. Nhẹ hơn Negroni, đắng nhẹ, hợp để mở đầu bữa tối.",
+  "tom_tat": "Americano gồm **30 ml Campari, 30 ml vermouth đỏ ngọt và một ít soda**, rót thẳng vào ly rocks đầy đá, trang trí bằng nửa lát cam. Vị đắng nhẹ, hơi ngọt, thơm thảo mộc. Không có gin nên nhẹ hơn Negroni, là ly dễ pha để làm quen với vị đắng của Campari.",
+  "ly": "rocks",
+  "nhom": "highball",
+  "kieu": "rot",
+  "da": "vien",
+  "cach_pha": "Rót thẳng (build)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 2,
+  "ruou_nen": "Campari",
+  "nguyen_lieu": [
+    {"luong": "30 ml", "ten": "Campari"},
+    {"luong": "30 ml", "ten": "vermouth đỏ ngọt (sweet vermouth / vermouth rosso)"},
+    {"luong": "30–60 ml", "ten": "soda không đường, để lạnh"},
+    {"luong": "1/2 lát", "ten": "cam để trang trí"},
+    {"luong": "1 miếng", "ten": "vỏ chanh vàng (tùy thích)"},
+    {"luong": "Đầy ly", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Cho đá đầy ly rocks.",
+    "Rót Campari và vermouth vào ly.",
+    "Thêm soda, rồi khuấy nhẹ một hai vòng từ đáy lên cho hòa đều mà không mất ga.",
+    "Cài nửa lát cam lên miệng ly. Nếu có vỏ chanh vàng, bóp nhẹ trên mặt ly cho tinh dầu rơi xuống rồi thả vào."
+  ],
+  "meo": [
+    "**Muốn nhẹ hơn nữa:** dùng ly cao (highball), thêm soda cho đầy ly. Vị đắng dịu đi, hợp để uống chậm khi trời nóng.",
+    "**Soda phải lạnh và mới mở.** Soda ấm hoặc đã mở lâu làm ly nhanh nhạt và mất ga.",
+    "**Bảo quản vermouth trong tủ lạnh.** Vermouth là rượu vang nên sau khi mở nắp sẽ mất mùi dần; dùng trong khoảng một tháng là ngon nhất."
+  ],
+  "bien_tau": [
+    {"ten": "Negroni", "mo_ta": "Thêm 30 ml gin, bỏ soda, khuấy với đá rồi rót ra ly có một viên đá lớn. Đậm và mạnh hơn nhiều. Xem [cách pha Negroni](/cong-thuc/negroni/)."},
+    {"ten": "Milano-Torino", "mo_ta": "Bỏ soda, chỉ rót Campari và vermouth vào ly có đá. Tên gọi ghép từ quê của hai loại rượu: Campari (Milano) và vermouth (Torino)."}
+  ],
+  "nguon_goc": "Theo câu chuyện phổ biến, ly này bắt nguồn từ quán của Gaspare Campari ở Milano (Ý) vào nửa sau thế kỷ 19, ban đầu là Campari pha vermouth gọi là Milano-Torino, sau đó thêm soda. Cái tên Americano thường được giải thích là do du khách Mỹ ưa chuộng, nhưng chưa có tài liệu nào chứng minh chắc chắn.",
+  "so_voi_iba": "Campari và vermouth giống công thức IBA (30 ml mỗi loại), rót thẳng vào ly old fashioned (rocks) đầy đá. IBA chỉ ghi \"một chút soda\"; ở đây ghi 30–60 ml cho dễ đong. IBA trang trí bằng nửa lát cam và vỏ chanh vàng.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Americano", "url": "https://iba-world.com/iba-cocktail/americano/"}
+  ],
+  "faq": [
+    {"hoi": "Cocktail Americano có liên quan đến cà phê Americano không?", "dap": "Không. Cocktail Americano là Campari, vermouth đỏ và soda. Cà phê Americano là espresso pha thêm nước nóng. Hai thứ chỉ trùng tên."},
+    {"hoi": "Americano có mạnh không?", "dap": "Nhẹ hơn Negroni vì không có gin và có thêm soda, nhưng Campari và vermouth vẫn là đồ uống có cồn. Hãy uống chậm và uống có chừng mực."},
+    {"hoi": "Thay Campari bằng Aperol được không?", "dap": "Được. Aperol ngọt hơn, ít đắng hơn và nhẹ cồn hơn Campari, nên ly sẽ dịu hơn và không còn đúng vị Americano gốc."}
+  ],
+  "tu_khoa": ["cách pha americano cocktail", "cocktail americano", "campari vermouth soda", "cocktail campari dễ pha"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

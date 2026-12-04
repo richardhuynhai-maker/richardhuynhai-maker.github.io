@@ -1,0 +1,51 @@
+{
+  "slug": "dark-n-stormy",
+  "thu_tu": 35,
+  "ten": "Dark 'n' Stormy",
+  "tieu_de_seo": "Cách pha Dark 'n' Stormy rum bia gừng | Saigon Shake & Stir",
+  "ten_phu": "Rum đen nổi trên bia gừng, chỉ hai nguyên liệu",
+  "mo_ta": "Công thức Dark 'n' Stormy: 100 ml bia gừng rót vào ly đầy đá, 60 ml rum đen rót nổi lên trên, thêm chanh. Ly highball hai lớp màu, cay nồng mùi gừng.",
+  "tom_tat": "Dark 'n' Stormy gồm **60 ml rum đen và 100 ml bia gừng**: rót bia gừng vào ly highball đầy đá, rồi rót rum thật chậm cho nổi thành lớp sẫm màu bên trên, cài miếng chanh. Vị cay nồng của gừng, ngọt đậm của rum. Chỉ hai nguyên liệu, không cần bình lắc.",
+  "ly": "highball",
+  "nhom": "highball",
+  "kieu": "rot",
+  "da": "vien",
+  "cach_pha": "Rót thẳng (build), rum rót nổi lên trên",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 2,
+  "ruou_nen": "Rum",
+  "nguyen_lieu": [
+    {"luong": "60 ml", "ten": "rum đen (dark rum)"},
+    {"luong": "100 ml", "ten": "bia gừng (ginger beer) để lạnh"},
+    {"luong": "1 miếng", "ten": "chanh để trang trí"},
+    {"luong": "Đầy ly", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Cho đá đầy ly highball.",
+    "Rót bia gừng vào ly.",
+    "Rót rum thật chậm sát thành ly, hoặc rót qua lưng thìa khuấy, để rum nổi thành lớp sẫm màu bên trên.",
+    "Không khuấy nữa để giữ lớp. Cài miếng chanh lên miệng ly; người uống có thể vắt chanh và khuấy trước khi uống."
+  ],
+  "meo": [
+    "**Bia gừng khác soda gừng (ginger ale).** Bia gừng cay và đậm vị gừng hơn, là thứ tạo nên ly này. Dùng soda gừng thì ly ngọt và nhạt hơn.",
+    "**Rum đen tạo lớp màu rõ nhất.** Rum vàng vẫn pha được nhưng lớp trên không sẫm bằng.",
+    "**Bia gừng phải lạnh.** Đá tan chậm hơn và ly giữ ga lâu hơn."
+  ],
+  "bien_tau": [
+    {"ten": "Thêm chanh", "mo_ta": "Thêm 10–15 ml nước cốt chanh xanh vào ly trước khi rót bia gừng. Vị tươi và chua nhẹ hơn."},
+    {"ten": "Moscow Mule", "mo_ta": "Thay rum đen bằng vodka, thêm nước cốt chanh và khuấy đều. Vị nhẹ và trong hơn. Xem [cách pha Moscow Mule](/cong-thuc/moscow-mule/)."}
+  ],
+  "nguon_goc": "Dark 'n' Stormy gắn với Bermuda và hãng rum Gosling's ở đó; tên gọi và công thức gốc gắn với rum của hãng này. Theo câu chuyện phổ biến, cái tên đến từ màu của ly, sẫm như mây giông.",
+  "so_voi_iba": "Định lượng giống công thức IBA: 60 ml rum, 100 ml bia gừng, rót bia gừng vào ly highball đầy đá rồi cho rum nổi lên trên, trang trí bằng chanh. IBA ghi rõ rum Goslings; ở đây ghi rum đen nói chung, dùng loại bạn có.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Dark 'N' Stormy", "url": "https://iba-world.com/iba-cocktail/dark-n-stormy/"}
+  ],
+  "faq": [
+    {"hoi": "Dark 'n' Stormy khác Moscow Mule thế nào?", "dap": "Dark 'n' Stormy dùng rum đen rót nổi lên trên và thường không có nước cốt chanh trong ly. Moscow Mule dùng vodka, có nước cốt chanh và khuấy đều. Cả hai đều dùng bia gừng."},
+    {"hoi": "Bia gừng có cồn không?", "dap": "Bia gừng bán sẵn để pha cocktail thường là nước ngọt có ga không cồn hoặc gần như không cồn. Hãy xem nhãn để chắc chắn."},
+    {"hoi": "Dark 'n' Stormy có mạnh không?", "dap": "Một ly có 60 ml rum, được làm dịu bởi bia gừng và đá. Uống dễ nhưng vẫn có khá nhiều rượu, hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha dark n stormy", "cocktail rum bia gừng", "dark and stormy", "cocktail rum đen"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

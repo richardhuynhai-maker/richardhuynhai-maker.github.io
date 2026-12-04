@@ -36,8 +36,8 @@
     "**Bảo quản vermouth trong tủ lạnh.** Vermouth là rượu vang nên sau khi mở nắp sẽ mất mùi dần; dùng trong khoảng một tháng là ngon nhất."
   ],
   "bien_tau": [
-    {"ten": "Boulevardier", "mo_ta": "Thay gin bằng whiskey bourbon hoặc rye. Vị ấm, ngọt và tròn hơn."},
-    {"ten": "Americano", "mo_ta": "Bỏ gin, thêm soda cho đầy ly highball. Nhẹ hơn nhiều, hợp để mở đầu buổi tối."},
+    {"ten": "Boulevardier", "mo_ta": "Thay gin bằng 45 ml whiskey bourbon hoặc rye, khuấy rồi lọc ra ly coupe lạnh. Vị ấm, ngọt và tròn hơn. Xem [cách pha Boulevardier](/cong-thuc/boulevardier/)."},
+    {"ten": "Americano", "mo_ta": "Bỏ gin, rót Campari và vermouth vào ly đầy đá rồi thêm soda. Nhẹ hơn nhiều, hợp để mở đầu buổi tối. Xem [cách pha Americano](/cong-thuc/americano/)."},
     {"ten": "Negroni Sbagliato", "mo_ta": "Thay gin bằng rượu vang sủi (prosecco), rót thẳng vào ly có đá. Nhẹ và có bọt."}
   ],
   "nguon_goc": "Theo giai thoại được kể nhiều nhất, Negroni ra đời khoảng năm 1919 ở Florence (Ý), khi Bá tước Camillo Negroni nhờ người pha chế thay soda trong ly Americano bằng gin cho đậm hơn. Câu chuyện này chưa được kiểm chứng hoàn toàn, nhưng Negroni đã trở thành một trong những cocktail kinh điển nổi tiếng nhất.",
@@ -52,5 +52,5 @@
   ],
   "tu_khoa": ["cách pha negroni", "công thức negroni", "cocktail gin campari", "negroni 1:1:1"],
   "ngay_dang": "2026-12-01",
-  "ngay_cap_nhat": "2026-12-02"
+  "ngay_cap_nhat": "2026-12-04"
 }
