@@ -10,7 +10,7 @@ import TheCongThuc from '../../components/TheCongThuc.astro';
 import { layCongThuc, layKienThuc } from '../../lib/du-lieu';
 import { dungNguyenLieu } from '../../lib/nguyen-lieu';
 import { BAI_TN_ID } from '../../lib/thuat-ngu';
-import { BAI_DA_ID, TEN, TEN_DA, TEN_LY, TEN_NHOM, URL_GOC, fmt, ngayIso, ngayVn, toChuc, tron } from '../../lib/site';
+import { BAI_DA_ID, BAI_TRANG_TRI_ID, TEN, TEN_DA, TEN_LY, TEN_NHOM, TEN_TRANG_TRI, URL_GOC, fmt, ngayIso, ngayVn, toChuc, tron } from '../../lib/site';
 
 export async function getStaticPaths() {
   const ds = await layKienThuc();
@@ -40,6 +40,21 @@ if (b.id === BAI_DA_ID || cacDa.length > 0) {
   for (const r of tatCa) {
     for (const loai of [r.data.da, ...r.data.da_thay]) {
       if (!cacDa.some((x) => x.da === loai)) throw new Error(`${b.id}: thiếu mục cho loại đá "${loai}" (công thức ${r.id})`);
+    }
+  }
+}
+// Bài Trang trí cocktail: mỗi kiểu trang trí một mục, kèm các công thức dùng kiểu đó.
+const cacTT = (d.cac_trang_tri ?? []).map((x) => {
+  const ds = tatCa.filter((r) => r.data.trang_tri.includes(x.trang_tri));
+  if (ds.length === 0) throw new Error(`${b.id}: cac_trang_tri ${x.trang_tri} chưa có công thức nào dùng`);
+  return { ...x, ds };
+});
+if (new Set(cacTT.map((x) => x.trang_tri)).size !== cacTT.length) throw new Error(`${b.id}: cac_trang_tri có kiểu bị lặp`);
+if (b.id === BAI_TRANG_TRI_ID || cacTT.length > 0) {
+  // Dòng "Trang trí" của mọi trang công thức dẫn tới #tt-<mã>, nên mọi kiểu đang dùng phải có mục.
+  for (const r of tatCa) {
+    for (const m of r.data.trang_tri) {
+      if (!cacTT.some((x) => x.trang_tri === m)) throw new Error(`${b.id}: thiếu mục cho kiểu trang trí "${m}" (công thức ${r.id})`);
     }
   }
 }
@@ -154,6 +169,19 @@ const duLieu = {
                   {x.thay.map((r, i) => <>{i > 0 && ', '}<a href={`/cong-thuc/${r.id}/`}>{r.data.ten}</a></>)}.
                 </p>
               )}
+            </section>
+          ))}
+        </section>
+      )}
+      {cacTT.length > 0 && (
+        <section class="cac-tt" aria-labelledby="muc-cac-tt">
+          <h2 id="muc-cac-tt">Từng kiểu trang trí và công thức dùng kiểu đó</h2>
+          {cacTT.map((x) => (
+            <section class="muc-the" aria-labelledby={`tt-${x.trang_tri}`}>
+              <h3 id={`tt-${x.trang_tri}`}>{x.tieu_de}</h3>
+              <p class="ds-nhan">Trên trang công thức ghi là: {TEN_TRANG_TRI[x.trang_tri]}</p>
+              <p set:html={fmt(x.mo_ta)} />
+              <DsCongThuc ds={x.ds} nhan="Công thức trên website trang trí theo kiểu này" rong="" />
             </section>
           ))}
         </section>

@@ -1,0 +1,61 @@
+{
+  "slug": "zombie",
+  "anh": "zombie.jpg",
+  "thu_tu": 125,
+  "ten": "Zombie",
+  "tieu_de_seo": "Cách pha Zombie: tiki ba loại rum | Saigon Shake & Stir",
+  "ten_phu": "Ba loại rum, chanh xanh, falernum, bưởi chùm, quế, siro lựu và chút absinthe xay nhanh với đá, rất mạnh",
+  "mo_ta": "Công thức Zombie: 45 ml rum đen Jamaica, 45 ml rum vàng, 30 ml rum Demerara, chanh xanh, falernum, bưởi chùm, syrup quế, siro lựu, xay nhanh với đá.",
+  "tom_tat": "Zombie gồm **45 ml rum đen Jamaica, 45 ml rum vàng Puerto Rico, 30 ml rum đen Demerara, 20 ml nước cốt chanh xanh, 15 ml falernum, 15 ml hỗn hợp Donn (10 ml nước bưởi chùm và 5 ml syrup quế), 1 thìa cà phê siro lựu, 1 dash Angostura và 6 giọt absinthe**, xay nhanh vài giây với khoảng 170 g đá rồi rót vào ly cao, trang trí bạc hà. Ly chua ngọt, thơm gia vị, nhưng có tới 120 ml rum.",
+  "ly": "highball",
+  "nhom": "highball",
+  "kieu": "xay",
+  "da": "xay",
+  "cach_pha": "Xay nhanh (flash blend)",
+  "do_kho": "Khó",
+  "thoi_gian_phut": 8,
+  "ruou_nen": "Rum",
+  "chai": ["rum_den","rum_vang","falernum","bitters","absinthe"],
+  "trang_tri": ["bac_ha"],
+  "nguyen_lieu": [
+    {"luong":"45 ml","ten":"rum đen Jamaica"},
+    {"luong":"45 ml","ten":"rum vàng Puerto Rico"},
+    {"luong":"30 ml","ten":"rum đen Demerara (Guyana)"},
+    {"luong":"20 ml","ten":"nước cốt chanh xanh vắt tươi"},
+    {"luong":"15 ml","ten":"falernum"},
+    {"luong":"10 ml","ten":"nước bưởi chùm vàng (grapefruit) vắt tươi"},
+    {"luong":"5 ml","ten":"syrup quế"},
+    {"luong":"1 thìa cà phê","ten":"siro lựu (grenadine)"},
+    {"luong":"1 dash","ten":"Angostura bitters"},
+    {"luong":"6 giọt","ten":"absinthe hoặc Pernod"},
+    {"luong":"1 nhánh","ten":"bạc hà để trang trí"},
+    {"luong":"Khoảng 170 g","ten":"đá viên đập nhỏ"}
+  ],
+  "cac_buoc": [
+    "Cho tất cả nguyên liệu trừ bạc hà vào máy xay cùng khoảng 170 g đá đập nhỏ.",
+    "Bấm xay theo nhịp vài giây, chỉ cho hòa và lạnh, không xay thành đá bào mịn.",
+    "Rót cả đá vào ly cao.",
+    "Cắm nhánh bạc hà lên mặt ly."
+  ],
+  "meo": [
+    "**Hỗn hợp Donn** là 2 phần nước bưởi chùm và 1 phần syrup quế; làm syrup quế bằng cách đun 100 ml syrup đường với 1 thanh quế khoảng 5 phút rồi để nguội.",
+    "**Xay nhanh (flash blend)** chỉ vài giây để ly lạnh và có đá vụn, không phải sinh tố.",
+    "**Ly rất mạnh.** Có thể chia một ly cho hai người."
+  ],
+  "bien_tau": [
+    {"ten":"Zombie lắc","mo_ta":"Không có máy xay thì lắc tất cả với đá rồi rót cả đá vào ly cao đầy đá vụn."}
+  ],
+  "nguon_goc": "Theo các tài liệu thường được dẫn, Zombie do Donn Beach (Don the Beachcomber) tạo ra ở Hollywood vào cuối thập niên 1930, và quán từng giới hạn mỗi khách hai ly.",
+  "so_voi_iba": "Giống công thức IBA: 45 ml rum đen Jamaica, 45 ml rum vàng Puerto Rico, 30 ml rum Demerara, 20 ml chanh xanh, 15 ml falernum, 15 ml Donn's mix (2 phần bưởi chùm, 1 phần syrup quế), 1 thìa cà phê siro lựu, 1 dash Angostura và 6 giọt Pernod, xay nhanh với 170 g đá, rót vào ly cao, trang trí lá bạc hà.",
+  "nguon": [
+    {"ten":"IBA (Hiệp hội Bartender Quốc tế): Zombie","url":"https://iba-world.com/iba-cocktail/zombie/"}
+  ],
+  "faq": [
+    {"hoi":"Falernum là gì?","dap":"Là rượu mùi (hoặc siro) vùng Caribe vị chanh, gừng, đinh hương và hạnh nhân, dùng nhiều trong cocktail tiki. Có loại có cồn nhẹ và loại siro không cồn; loại siro ngọt hơn nên giảm bớt đường."},
+    {"hoi":"Bưởi chùm khác bưởi ta thế nào?","dap":"Bưởi chùm (grapefruit) quả nhỏ hơn, vỏ mỏng, nước nhiều, vị chua đắng hơn bưởi ta. Không có thì dùng nước bưởi ta và thêm vài giọt chanh."},
+    {"hoi":"Zombie có mạnh không?","dap":"Rất mạnh: 120 ml rum trong một ly, vị trái cây và gia vị che gần hết mùi cồn. Không nên uống quá một ly, hãy uống chậm, uống có chừng mực và không lái xe sau khi uống."}
+  ],
+  "tu_khoa": ["cách pha zombie","zombie cocktail","cocktail tiki","cocktail ba loại rum"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

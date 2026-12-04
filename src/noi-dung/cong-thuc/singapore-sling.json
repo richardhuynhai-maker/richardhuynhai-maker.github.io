@@ -1,0 +1,61 @@
+{
+  "slug": "singapore-sling",
+  "anh": "singapore-sling.jpg",
+  "thu_tu": 112,
+  "ten": "Singapore Sling",
+  "tieu_de_seo": "Cách pha Singapore Sling theo IBA | Saigon Shake & Stir",
+  "ten_phu": "Gin, rượu mùi cherry, Cointreau, Bénédictine, nước dứa, chanh và siro lựu lắc lạnh, hồng cam, chua ngọt nhiệt đới",
+  "mo_ta": "Công thức Singapore Sling: gin, rượu mùi cherry, Cointreau, Bénédictine, 120 ml nước dứa, chanh xanh, siro lựu, bitters, lắc với đá, lọc vào ly cao.",
+  "tom_tat": "Singapore Sling gồm **30 ml gin, 15 ml rượu mùi cherry, 7,5 ml Cointreau, 7,5 ml Bénédictine, 120 ml nước dứa, 15 ml nước cốt chanh xanh, 10 ml siro lựu và 1 dash Angostura bitters**, lắc với đá rồi lọc vào ly cao, trang trí miếng dứa và cherry. Ly màu hồng cam, có lớp bọt mỏng từ nước dứa, chua ngọt và thơm trái cây.",
+  "ly": "highball",
+  "nhom": "highball",
+  "kieu": "lac",
+  "da": "khong_da",
+  "da_thay": ["vien"],
+  "cach_pha": "Lắc (shake)",
+  "do_kho": "Trung bình",
+  "thoi_gian_phut": 5,
+  "ruou_nen": "Gin",
+  "chai": ["gin","ruou_mui_cherry","triple_sec","benedictine","bitters"],
+  "chai_thay": {"benedictine": ["khong_can_chai"]},
+  "trang_tri": ["trai_cay","cherry_o_liu"],
+  "nguyen_lieu": [
+    {"luong":"30 ml","ten":"gin"},
+    {"luong":"15 ml","ten":"rượu mùi cherry (cherry brandy, như Luxardo Sangue Morlacco hoặc Cherry Heering)"},
+    {"luong":"7,5 ml","ten":"Cointreau (rượu mùi cam)"},
+    {"luong":"7,5 ml","ten":"Bénédictine"},
+    {"luong":"120 ml","ten":"nước dứa ép tươi"},
+    {"luong":"15 ml","ten":"nước cốt chanh xanh vắt tươi"},
+    {"luong":"10 ml","ten":"siro lựu (grenadine)"},
+    {"luong":"1 dash","ten":"Angostura bitters"},
+    {"luong":"1 miếng","ten":"dứa và 1 quả cherry ngâm siro để trang trí"},
+    {"luong":"Đầy bình","ten":"đá viên"}
+  ],
+  "cac_buoc": [
+    "Làm lạnh ly cao trong ngăn đá vài phút.",
+    "Cho tất cả nguyên liệu trừ đồ trang trí vào bình lắc.",
+    "Thêm đá, đậy chặt và lắc mạnh khoảng 15 giây cho nước dứa tạo bọt.",
+    "Lọc vào ly, cài miếng dứa và cherry lên miệng ly."
+  ],
+  "meo": [
+    "**Nước dứa ép tươi** cho lớp bọt mịn trên mặt; nước dứa hộp có đường thì giảm siro lựu.",
+    "**Nhiều quầy bar rót trên đá viên** cho ly mát lâu; khi đó lọc vào ly đầy đá.",
+    "**Bénédictine chỉ 7,5 ml** nhưng cho mùi thảo mộc và mật ong; không có thì ly vẫn pha được nhưng kém sâu vị."
+  ],
+  "bien_tau": [
+    {"ten":"Gin Sling đơn giản","mo_ta":"Chỉ dùng gin, rượu mùi cherry, chanh, đường và soda. Ly nhẹ và ít nguyên liệu hơn nhiều."}
+  ],
+  "nguon_goc": "Theo các tài liệu thường được dẫn, Singapore Sling ra đời ở khách sạn Raffles (Singapore) vào đầu thế kỷ 20. Công thức thay đổi nhiều qua các thời kỳ.",
+  "so_voi_iba": "Giống công thức IBA: 30 ml gin, 15 ml rượu mùi cherry (IBA ghi Cherry Sangue Morlacco), 7,5 ml Cointreau, 7,5 ml Bénédictine, 120 ml nước dứa, 15 ml chanh xanh, 10 ml siro lựu và 1 dash Angostura, lắc với đá, lọc vào ly hurricane; ở đây dùng ly cao. Trang trí dứa và cherry.",
+  "nguon": [
+    {"ten":"IBA (Hiệp hội Bartender Quốc tế): Singapore Sling","url":"https://iba-world.com/iba-cocktail/singapore-sling/"}
+  ],
+  "faq": [
+    {"hoi":"Bénédictine là gì?","dap":"Là rượu mùi thảo mộc của Pháp, ngọt, có mùi mật ong và gia vị. Trong Singapore Sling chỉ dùng một lượng nhỏ."},
+    {"hoi":"Rượu mùi cherry khác maraschino thế nào?","dap":"Rượu mùi cherry như Cherry Heering màu đỏ sẫm, ngọt và đậm vị anh đào chín. Maraschino trong suốt, mùi hơi giống hạnh nhân. Hai chai không thay cho nhau được."},
+    {"hoi":"Singapore Sling có mạnh không?","dap":"Vừa phải: 30 ml gin và khoảng 30 ml các loại rượu mùi, pha với nhiều nước dứa. Vị trái cây rất dễ uống, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha singapore sling","singapore sling","cocktail gin nước dứa","cocktail raffles"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

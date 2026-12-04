@@ -1,5 +1,6 @@
 {
   "slug": "dark-n-stormy",
+  "anh": "dark-n-stormy.jpg",
   "thu_tu": 35,
   "ten": "Dark 'n' Stormy",
   "tieu_de_seo": "Cách pha Dark 'n' Stormy rum bia gừng | Saigon Shake & Stir",
@@ -16,6 +17,7 @@
   "ruou_nen": "Rum",
   "chai": ["rum_den"],
   "chai_thay": {"rum_den": ["rum_vang"]},
+  "trang_tri": ["lat_cam_chanh"],
   "nguyen_lieu": [
     {"luong": "100 ml", "ten": "bia gừng (ginger beer) để lạnh"},
     {"luong": "60 ml", "ten": "rum đen (dark rum)"},

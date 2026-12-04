@@ -16,6 +16,7 @@
   "thoi_gian_phut": 4,
   "ruou_nen": "Gin",
   "chai": ["gin", "vang_no"],
+  "trang_tri": ["vo_cam_chanh"],
   "nguyen_lieu": [
     {"luong": "30 ml", "ten": "gin"},
     {"luong": "15 ml", "ten": "nước cốt chanh vàng vắt tươi"},
@@ -51,7 +52,7 @@
   "faq": [
     {"hoi": "Không có ly flute thì dùng ly gì?", "dap": "Ly coupe hoặc ly vang trắng đều được. Ly flute cao và hẹp giúp giữ ga lâu hơn."},
     {"hoi": "Champagne, prosecco và cava khác nhau thế nào?", "dap": "Đều là vang nổ. Champagne đến từ vùng Champagne của Pháp và thường đắt nhất. Prosecco từ Ý thơm mùi trái cây, cava từ Tây Ban Nha khô hơn. Cả ba đều dùng được."},
-    {"hoi": "French 75 có mạnh không?", "dap": "Mạnh hơn vẻ ngoài: 30 ml gin cộng với vang nổ. Bọt ga làm cồn ngấm nhanh hơn, hãy uống chậm."}
+    {"hoi": "French 75 có mạnh không?", "dap": "Mạnh hơn vẻ ngoài: 30 ml gin cộng thêm vang nổ trong cùng một ly. Vị chua ngọt, có ga nên dễ uống nhanh; hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["cách pha french 75", "công thức french 75", "cocktail champagne", "cocktail vang nổ"],
   "ngay_dang": "2026-12-02",

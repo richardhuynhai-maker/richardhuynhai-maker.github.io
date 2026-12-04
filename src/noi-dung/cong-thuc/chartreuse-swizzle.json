@@ -1,0 +1,55 @@
+{
+  "slug": "chartreuse-swizzle",
+  "anh": "chartreuse-swizzle.jpg",
+  "thu_tu": 136,
+  "ten": "Chartreuse Swizzle",
+  "tieu_de_seo": "Cách pha Chartreuse Swizzle | Saigon Shake & Stir",
+  "ten_phu": "Chartreuse xanh, nước dứa, chanh xanh và falernum đánh swizzle trên đá vụn, mát và thơm thảo mộc",
+  "mo_ta": "Công thức Chartreuse Swizzle: 45 ml Chartreuse xanh, 30 ml nước dứa, 22,5 ml chanh xanh, 15 ml falernum, đánh swizzle với đá vụn trong ly cao.",
+  "tom_tat": "Chartreuse Swizzle gồm **45 ml Chartreuse xanh, 30 ml nước dứa ép tươi, 22,5 ml nước cốt chanh xanh và 15 ml falernum**, rót vào ly cao, thêm đá vụn, đánh mạnh bằng que swizzle hoặc thìa dài rồi phủ thêm đá vụn, trang trí bạc hà và chút nhục đậu khấu nạo. Ly xanh vàng nhạt, chua ngọt mát lạnh, thơm thảo mộc.",
+  "ly": "highball",
+  "nhom": "highball",
+  "kieu": "rot",
+  "da": "vun",
+  "cach_pha": "Rót thẳng, đánh swizzle với đá vụn",
+  "do_kho": "Trung bình",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Rượu mùi",
+  "chai": ["chartreuse_xanh","falernum"],
+  "trang_tri": ["bac_ha","gia_vi"],
+  "nguyen_lieu": [
+    {"luong":"45 ml","ten":"Chartreuse xanh (green Chartreuse)"},
+    {"luong":"30 ml","ten":"nước dứa ép tươi"},
+    {"luong":"22,5 ml","ten":"nước cốt chanh xanh vắt tươi"},
+    {"luong":"15 ml","ten":"falernum"},
+    {"luong":"1 nhánh","ten":"bạc hà và chút nhục đậu khấu nạo để trang trí"},
+    {"luong":"Đầy ly","ten":"đá vụn, thêm để phủ lên trên"}
+  ],
+  "cac_buoc": [
+    "Rót Chartreuse, nước dứa, nước cốt chanh và falernum vào ly cao.",
+    "Cho đá vụn khoảng 2/3 ly.",
+    "Cắm que swizzle hoặc thìa pha chế xuống đáy ly, xoay nhanh giữa hai lòng bàn tay và kéo lên xuống đến khi thành ly đọng sương.",
+    "Phủ thêm đá vụn cho đầy ly, cắm nhánh bạc hà và nạo chút nhục đậu khấu lên trên."
+  ],
+  "meo": [
+    "**Đánh swizzle** là xoay que nhanh trong đá vụn để làm lạnh và hòa đều mà không cần bình lắc.",
+    "**Không có que swizzle** thì dùng thìa pha chế dài, xoay và kéo lên xuống.",
+    "**Nhục đậu khấu nạo tươi** thơm hơn bột xay sẵn; chỉ cần rất ít."
+  ],
+  "bien_tau": [
+    {"ten":"Last Word","mo_ta":"Một ly Chartreuse xanh khác: gin, Chartreuse, maraschino và chanh bằng nhau. Xem [Last Word](/cong-thuc/last-word/)."}
+  ],
+  "nguon_goc": "Theo các tài liệu thường được dẫn, Chartreuse Swizzle do bartender Marcovaldo Dionysos tạo ra ở San Francisco vào đầu những năm 2000.",
+  "so_voi_iba": "Giống công thức IBA: 45 ml Chartreuse xanh, 30 ml nước dứa, 22,5 ml chanh xanh và 15 ml falernum rót vào ly cao, thêm đá vụn nhỏ, đánh swizzle mạnh rồi thêm đá vụn cho đầy, trang trí lá bạc hà và nhục đậu khấu nạo.",
+  "nguon": [
+    {"ten":"IBA (Hiệp hội Bartender Quốc tế): Chartreuse Swizzle","url":"https://iba-world.com/iba-cocktail/chartreuse-swizzle/"}
+  ],
+  "faq": [
+    {"hoi":"Que swizzle là gì?","dap":"Là que có mấy nhánh nhỏ ở đầu, vốn làm từ cành cây ở vùng Caribe. Xoay que giữa hai lòng bàn tay trong ly đá vụn giúp làm lạnh nhanh."},
+    {"hoi":"Falernum là gì?","dap":"Là rượu mùi (hoặc siro) vùng Caribe vị chanh, gừng, đinh hương và hạnh nhân. Loại siro không cồn thường ngọt hơn, nên giảm chút nếu dùng."},
+    {"hoi":"Chartreuse Swizzle có mạnh không?","dap":"Khá mạnh: 45 ml Chartreuse xanh nặng độ, dù có nước dứa, chanh và nhiều đá vụn. Hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["chartreuse swizzle","cocktail chartreuse","cocktail swizzle","cocktail falernum"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

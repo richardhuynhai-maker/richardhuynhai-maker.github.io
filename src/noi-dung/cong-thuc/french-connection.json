@@ -1,0 +1,51 @@
+{
+  "slug": "french-connection",
+  "anh": "french-connection.jpg",
+  "thu_tu": 67,
+  "ten": "French Connection",
+  "tieu_de_seo": "Cách pha French Connection: cognac | Saigon Shake & Stir",
+  "ten_phu": "Cognac và amaretto chia đều trên đá, ấm mùi nho và hạnh nhân",
+  "mo_ta": "Công thức French Connection: 35 ml cognac, 35 ml amaretto (rượu mùi hạnh nhân), rót thẳng vào ly rocks đầy đá rồi khuấy nhẹ. Hai nguyên liệu, dễ pha.",
+  "tom_tat": "French Connection gồm **35 ml cognac và 35 ml amaretto**, rót thẳng vào ly rocks đầy đá rồi khuấy nhẹ, không trang trí. Amaretto là rượu mùi vị hạnh nhân, nên ly ngọt ấm, thơm hạnh nhân và mùi nho của cognac, hợp để nhâm nhi sau bữa ăn.",
+  "ly": "rocks",
+  "nhom": "khuay",
+  "kieu": "rot",
+  "da": "vien",
+  "cach_pha": "Rót thẳng (build), khuấy nhẹ",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 2,
+  "ruou_nen": "Brandy",
+  "chai": ["brandy", "amaretto"],
+  "trang_tri": [],
+  "nguyen_lieu": [
+    {"luong": "35 ml", "ten": "cognac"},
+    {"luong": "35 ml", "ten": "amaretto (rượu mùi hạnh nhân)"},
+    {"luong": "Đầy ly", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Cho đá đầy ly rocks.",
+    "Rót cognac và amaretto vào ly.",
+    "Khuấy nhẹ khoảng 10 giây."
+  ],
+  "meo": [
+    "**Thấy ngọt quá?** Giảm amaretto xuống 20–25 ml; vị cognac sẽ nổi hơn.",
+    "**Không cần cognac đắt.** Amaretto có vị rất rõ, nên một chai brandy nho bình thường cũng pha ngon."
+  ],
+  "bien_tau": [
+    {"ten": "Godfather", "mo_ta": "Thay cognac bằng scotch whisky. Ly khô hơn, vị mạch nha rõ hơn."},
+    {"ten": "Godmother", "mo_ta": "Thay cognac bằng vodka. Ly nhẹ và ngọt vị hạnh nhân hơn."}
+  ],
+  "nguon_goc": "Tên ly thường được cho là lấy theo bộ phim The French Connection ra mắt năm 1971.",
+  "so_voi_iba": "Giống công thức IBA: 35 ml cognac và 35 ml amaretto, rót thẳng vào ly old fashioned đầy đá, khuấy nhẹ, không trang trí.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): French Connection", "url": "https://iba-world.com/iba-cocktail/french-connection/"}
+  ],
+  "faq": [
+    {"hoi": "Amaretto là gì?", "dap": "Amaretto là rượu mùi của Ý, vị ngọt và thơm như hạnh nhân. Một số loại làm từ nhân hạt mơ hoặc hạt đào chứ không phải hạnh nhân, nhưng mùi tương tự."},
+    {"hoi": "Uống French Connection lúc nào hợp?", "dap": "Ly ngọt ấm và đậm, thường hợp để nhâm nhi chậm sau bữa ăn, thay cho món tráng miệng."},
+    {"hoi": "French Connection có mạnh không?", "dap": "Có. Ly chỉ có cognac và rượu mùi, không có nước ép pha loãng. Vị ngọt dễ uống, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha french connection", "cocktail cognac amaretto", "french connection cocktail", "cocktail hạnh nhân"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

@@ -1,6 +1,7 @@
 // Thông tin chung của website và các hàm định dạng dùng ở nhiều trang.
 import caiDat from '../cau-hinh.json';
 import gioiHanSeo from '../gioi-han-seo.json';
+import dsTrangTri from '../trang-tri.json';
 
 type MangXaHoi = 'threads' | 'instagram' | 'tiktok';
 
@@ -62,6 +63,7 @@ export const TEN_LY = {
   vang: 'Ly vang (chân cao, miệng rộng)',
   martini: 'Ly martini (miệng chữ V)',
   flute: 'Ly flute (ly sâm panh cao)',
+  coc_nong: 'Ly chịu nhiệt (đồ uống nóng)',
 } as const;
 /** Bài Đá trong cocktail; mỗi loại đá có mục #da-<khóa>. */
 export const BAI_DA_ID = 'da-trong-cocktail';
@@ -73,6 +75,10 @@ export const TEN_DA = {
   khong_da: 'Không đá trong ly',
   xay: 'Xay cùng đá',
 } as const;
+/** Bài Trang trí cocktail; mỗi kiểu trang trí có mục #tt-<mã> (mã và tên ngắn trong src/trang-tri.json). */
+export const BAI_TRANG_TRI_ID = 'trang-tri-cocktail';
+export const BAI_TRANG_TRI = `/kien-thuc/${BAI_TRANG_TRI_ID}/`;
+export const TEN_TRANG_TRI: Record<string, string> = Object.fromEntries(dsTrangTri.kieu.map((k) => [k.ma, k.ten]));
 /** Bài 4 nhóm cocktail cơ bản; mỗi nhóm có mục #nhom-<khóa>. */
 export const BAI_NHOM = '/kien-thuc/cac-nhom-cocktail-co-ban/';
 export const TEN_NHOM = {
@@ -81,6 +87,15 @@ export const TEN_NHOM = {
   khuay: 'Rượu khuấy (gần như toàn rượu)',
   trang_mieng: 'Kiểu tráng miệng (kem, dừa, cà phê)',
 } as const;
+
+/** Thời gian của một công thức: phút pha, cộng phút ngâm (nếu có) như Sangria. */
+type ThoiGian = { thoi_gian_phut: number; thoi_gian_ngam_phut?: number };
+const chuPhut = (n: number) => (n >= 60 && n % 60 === 0 ? `${n / 60} giờ` : `${n} phút`);
+/** Tổng số phút tối thiểu từ lúc bắt đầu đến lúc uống được (dùng để sắp xếp và cho totalTime). */
+export const tongPhut = (d: ThoiGian) => d.thoi_gian_phut + (d.thoi_gian_ngam_phut ?? 0);
+/** Chữ hiển thị: "5 phút", hoặc "10 phút pha, cộng ít nhất 1 giờ ngâm". */
+export const chuThoiGian = (d: ThoiGian) =>
+  d.thoi_gian_ngam_phut ? `${d.thoi_gian_phut} phút pha, cộng ít nhất ${chuPhut(d.thoi_gian_ngam_phut)} ngâm` : `${d.thoi_gian_phut} phút`;
 
 /** Các kênh mạng xã hội đã điền link trong cau-hinh.json, dạng [link, tên kênh]. */
 export function mangXaHoi(): [string, string][] {

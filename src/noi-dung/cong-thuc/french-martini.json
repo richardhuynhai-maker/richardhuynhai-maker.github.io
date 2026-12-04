@@ -1,0 +1,55 @@
+{
+  "slug": "french-martini",
+  "anh": "french-martini.jpg",
+  "thu_tu": 115,
+  "ten": "French Martini",
+  "tieu_de_seo": "Cách pha French Martini với mâm xôi | Saigon Shake & Stir",
+  "ten_phu": "Vodka, rượu mùi mâm xôi và chút nước dứa lắc lạnh, hồng tím, ngọt thơm trái cây với lớp bọt mịn",
+  "mo_ta": "Công thức French Martini: 45 ml vodka, 15 ml rượu mùi mâm xôi, 15 ml nước dứa, lắc với đá rồi lọc vào ly martini lạnh, bóp tinh dầu vỏ chanh vàng.",
+  "tom_tat": "French Martini gồm **45 ml vodka, 15 ml rượu mùi mâm xôi (raspberry liqueur) và 15 ml nước dứa ép tươi**, lắc với đá rồi lọc vào ly martini đã làm lạnh, bóp tinh dầu vỏ chanh vàng lên mặt. Ly màu hồng tím, ngọt thơm mâm xôi, nước dứa tạo lớp bọt mỏng trên mặt.",
+  "ly": "martini",
+  "nhom": "sour",
+  "kieu": "lac",
+  "da": "khong_da",
+  "cach_pha": "Lắc (shake)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 3,
+  "ruou_nen": "Vodka",
+  "chai": ["vodka","ruou_mui_mam_xoi"],
+  "chai_thay": {"ruou_mui_mam_xoi": ["creme_de_cassis"]},
+  "trang_tri": ["vo_cam_chanh"],
+  "nguyen_lieu": [
+    {"luong":"45 ml","ten":"vodka"},
+    {"luong":"15 ml","ten":"rượu mùi mâm xôi (raspberry liqueur, như Chambord)"},
+    {"luong":"15 ml","ten":"nước dứa ép tươi"},
+    {"luong":"1 miếng","ten":"vỏ chanh vàng để trang trí"},
+    {"luong":"Đầy bình","ten":"đá viên"}
+  ],
+  "cac_buoc": [
+    "Làm lạnh ly martini trong ngăn đá vài phút.",
+    "Cho vodka, rượu mùi mâm xôi và nước dứa vào bình lắc.",
+    "Thêm đá, đậy chặt và lắc mạnh khoảng 15 giây cho nước dứa tạo bọt.",
+    "Lọc vào ly martini, bóp tinh dầu vỏ chanh lên mặt ly."
+  ],
+  "meo": [
+    "**Lắc mạnh** để nước dứa tạo lớp bọt mịn trên mặt.",
+    "**Nước dứa ép tươi** thơm và bọt đẹp hơn loại đóng hộp.",
+    "**Thích ít ngọt** thì giảm rượu mùi mâm xôi còn 10 ml."
+  ],
+  "bien_tau": [
+    {"ten":"French Martini nhiều dứa","mo_ta":"Tăng nước dứa lên 45 ml, như nhiều quầy bar vẫn pha. Ly dịu, nhiều bọt và dễ uống hơn."}
+  ],
+  "nguon_goc": "French Martini phổ biến từ khoảng cuối thế kỷ 20. Tên thường được giải thích là vì dùng rượu mùi mâm xôi của Pháp; người tạo ra ly không rõ.",
+  "so_voi_iba": "Giống công thức IBA: 45 ml vodka, 15 ml rượu mùi mâm xôi và 15 ml nước dứa ép tươi, lắc với đá, lọc vào ly cocktail đã làm lạnh, bóp tinh dầu vỏ chanh vàng lên mặt.",
+  "nguon": [
+    {"ten":"IBA (Hiệp hội Bartender Quốc tế): French Martini","url":"https://iba-world.com/iba-cocktail/french-martini/"}
+  ],
+  "faq": [
+    {"hoi":"French Martini có phải Martini không?","dap":"Không hẳn. Martini cổ điển là gin hoặc vodka với vermouth khô. Nhiều cocktail lọc vào ly martini được gọi là \"martini\" như French Martini, Espresso Martini."},
+    {"hoi":"Không có rượu mùi mâm xôi thì sao?","dap":"Có thể dùng crème de cassis (rượu mùi lý chua đen); ly đậm màu và vị chua hơn một chút."},
+    {"hoi":"French Martini có mạnh không?","dap":"Khá mạnh: 45 ml vodka và 15 ml rượu mùi, chỉ có ít nước dứa. Vị ngọt dễ uống, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha french martini","french martini","cocktail mâm xôi","cocktail vodka nước dứa"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

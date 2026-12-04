@@ -1,0 +1,57 @@
+{
+  "slug": "sazerac",
+  "anh": "sazerac.jpg",
+  "thu_tu": 121,
+  "ten": "Sazerac",
+  "tieu_de_seo": "Cách pha Sazerac: cognac và absinthe | Saigon Shake & Stir",
+  "ten_phu": "Cognac, viên đường và Peychaud's bitters khuấy lạnh, rót vào ly đã tráng absinthe, thơm hồi và vỏ chanh",
+  "mo_ta": "Công thức Sazerac: tráng ly rocks bằng absinthe, khuấy 50 ml cognac, 1 viên đường, 2 dash Peychaud's bitters với đá, lọc vào ly không đá, vỏ chanh vàng.",
+  "tom_tat": "Sazerac gồm **50 ml cognac, 1 viên đường, 2 dash Peychaud's bitters và 10 ml absinthe để tráng ly**. Tráng ly rocks lạnh bằng absinthe, khuấy cognac, đường và bitters với đá, rồi lọc vào ly (không đá), bóp tinh dầu vỏ chanh vàng. Ly màu hổ phách hồng, đậm rượu, thơm hồi và vỏ chanh.",
+  "ly": "rocks",
+  "nhom": "khuay",
+  "kieu": "khuay",
+  "da": "khong_da",
+  "cach_pha": "Khuấy (stir), tráng ly absinthe",
+  "do_kho": "Trung bình",
+  "thoi_gian_phut": 5,
+  "ruou_nen": "Brandy",
+  "chai": ["brandy","peychaud","absinthe"],
+  "trang_tri": ["vo_cam_chanh"],
+  "chai_thay": {"brandy":["whiskey"],"peychaud":["bitters"]},
+  "nguyen_lieu": [
+    {"luong":"50 ml","ten":"cognac"},
+    {"luong":"1 viên","ten":"đường (hoặc 5 ml syrup đường)"},
+    {"luong":"2 dash","ten":"bitters Peychaud"},
+    {"luong":"10 ml","ten":"absinthe để tráng ly (đổ bỏ phần thừa)"},
+    {"luong":"1 miếng","ten":"vỏ chanh vàng để trang trí"},
+    {"luong":"Ít đá vụn","ten":"để làm lạnh ly, thêm đá viên để khuấy"}
+  ],
+  "cac_buoc": [
+    "Rót absinthe vào ly rocks đã làm lạnh, xoay cho phủ lòng ly, thêm ít đá vụn rồi để sang một bên.",
+    "Cho viên đường và bitters vào ly khuấy, nghiền cho đường tan, thêm cognac và đá viên.",
+    "Khuấy khoảng 20–30 giây.",
+    "Đổ bỏ đá và phần absinthe thừa trong ly rocks, lọc rượu vào ly.",
+    "Bóp tinh dầu vỏ chanh lên mặt ly; có thể chà vỏ quanh miệng ly."
+  ],
+  "meo": [
+    "**Phục vụ không đá**: đá chỉ dùng để làm lạnh ly và khuấy, rồi đổ đi.",
+    "**Dùng syrup đường** cho nhanh nếu viên đường khó tan.",
+    "**Peychaud's bitters** có màu đỏ, mùi hồi và hoa nhẹ; đây là thứ làm ly có màu hơi hồng."
+  ],
+  "bien_tau": [
+    {"ten":"Sazerac rye","mo_ta":"Thay cognac bằng rye whiskey, kiểu pha phổ biến ở Mỹ ngày nay. Ly cay và khô hơn."}
+  ],
+  "nguon_goc": "Sazerac gắn với New Orleans (Mỹ) từ thế kỷ 19. Theo ghi chú của IBA, công thức gốc dùng cognac; sau Nội chiến Mỹ cognac khó mua nên rye whiskey được dùng thay.",
+  "so_voi_iba": "Giống công thức IBA: tráng ly old fashioned lạnh bằng 10 ml absinthe và để đá vụn trong ly; khuấy 50 ml cognac, 1 viên đường và 2 dash Peychaud's bitters với đá; bỏ đá và absinthe thừa rồi lọc rượu vào ly, trang trí vỏ chanh vàng.",
+  "nguon": [
+    {"ten":"IBA (Hiệp hội Bartender Quốc tế): Sazerac","url":"https://iba-world.com/iba-cocktail/sazerac/"}
+  ],
+  "faq": [
+    {"hoi":"Dùng rye whiskey thay cognac được không?","dap":"Được. Theo ghi chú của IBA, rye whiskey từng thay cognac sau Nội chiến Mỹ, và nhiều quầy bar ngày nay pha Sazerac bằng rye."},
+    {"hoi":"Không có Peychaud's bitters thì sao?","dap":"Dùng Angostura bitters với cùng lượng. Ly sẽ thơm quế, đinh hương hơn và mất chút mùi hồi, hoa của Peychaud's."},
+    {"hoi":"Sazerac có mạnh không?","dap":"Rất mạnh. Ly gần như chỉ có rượu: 50 ml cognac cùng absinthe tráng ly, không có nước ép. Hãy uống chậm, uống có chừng mực và không lái xe sau khi uống."}
+  ],
+  "tu_khoa": ["cách pha sazerac","sazerac","cocktail cognac absinthe","cocktail new orleans"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

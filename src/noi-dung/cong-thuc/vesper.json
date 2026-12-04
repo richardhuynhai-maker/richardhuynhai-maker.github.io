@@ -1,0 +1,55 @@
+{
+  "slug": "vesper",
+  "anh": "vesper.jpg",
+  "thu_tu": 114,
+  "ten": "Vesper",
+  "tieu_de_seo": "Cách pha Vesper: gin, vodka và Lillet | Saigon Shake & Stir",
+  "ten_phu": "Gin, vodka và Lillet Blanc lắc lạnh, lọc vào ly martini, khô và mạnh, thơm vỏ chanh",
+  "mo_ta": "Công thức Vesper: 45 ml gin, 15 ml vodka, 7,5 ml Lillet Blanc, lắc với đá rồi lọc vào ly martini đã làm lạnh, bóp tinh dầu vỏ chanh vàng lên mặt.",
+  "tom_tat": "Vesper gồm **45 ml gin, 15 ml vodka và 7,5 ml Lillet Blanc**, lắc với đá rồi lọc vào ly martini đã làm lạnh, bóp tinh dầu vỏ chanh vàng lên mặt. Ly trong, khô và mạnh, Lillet thêm chút vị đắng ngọt của vỏ cam.",
+  "ly": "martini",
+  "nhom": "khuay",
+  "kieu": "lac",
+  "da": "khong_da",
+  "cach_pha": "Lắc (shake)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 3,
+  "ruou_nen": "Gin",
+  "chai": ["gin","vodka","lillet"],
+  "chai_thay": {"lillet": ["vermouth_kho"]},
+  "trang_tri": ["vo_cam_chanh"],
+  "nguyen_lieu": [
+    {"luong":"45 ml","ten":"gin"},
+    {"luong":"15 ml","ten":"vodka"},
+    {"luong":"7,5 ml","ten":"Lillet Blanc"},
+    {"luong":"1 miếng","ten":"vỏ chanh vàng để trang trí"},
+    {"luong":"Đầy bình","ten":"đá viên"}
+  ],
+  "cac_buoc": [
+    "Làm lạnh ly martini trong ngăn đá vài phút.",
+    "Cho gin, vodka và Lillet Blanc vào bình lắc.",
+    "Thêm đá, đậy chặt và lắc mạnh khoảng 10 giây.",
+    "Lọc vào ly martini, bóp tinh dầu vỏ chanh lên mặt ly rồi thả vỏ vào ly."
+  ],
+  "meo": [
+    "**Lắc rất lạnh**: ly gần như chỉ có rượu, nên càng lạnh càng dễ uống.",
+    "**Lillet Blanc mở nắp rồi cất tủ lạnh**, vì đây là rượu khai vị gốc vang.",
+    "**Muốn ly trong hơn** thì khuấy thay vì lắc; vị gần như nhau, chỉ khác độ trong và lượng bọt nhỏ."
+  ],
+  "bien_tau": [
+    {"ten":"Dry Martini","mo_ta":"Chỉ gin và vermouth khô, khuấy. Xem [Dry Martini](/cong-thuc/dry-martini/)."}
+  ],
+  "nguon_goc": "Vesper được nhắc tới trong tiểu thuyết Casino Royale (1953) của Ian Fleming, khi nhân vật James Bond gọi một ly martini pha gin, vodka và Kina Lillet.",
+  "so_voi_iba": "Giống công thức IBA: 45 ml gin, 15 ml vodka và 7,5 ml Lillet Blanc, lắc với đá, lọc vào ly cocktail đã làm lạnh, trang trí vỏ chanh vàng.",
+  "nguon": [
+    {"ten":"IBA (Hiệp hội Bartender Quốc tế): Vesper","url":"https://iba-world.com/iba-cocktail/vesper/"}
+  ],
+  "faq": [
+    {"hoi":"Lillet Blanc là gì?","dap":"Là rượu khai vị của Pháp làm từ vang trắng và rượu mùi vỏ cam, vị ngọt nhẹ và hơi đắng. Không có thì có thể dùng Cocchi Americano hoặc vermouth khô; ly sẽ khác vị."},
+    {"hoi":"Vì sao Vesper lắc chứ không khuấy?","dap":"IBA ghi lắc với đá, giống cách James Bond gọi ly trong truyện. Lắc làm ly lạnh nhanh và hơi đục; khuấy thì ly trong hơn."},
+    {"hoi":"Vesper có mạnh không?","dap":"Rất mạnh. Ly chỉ có rượu: 45 ml gin, 15 ml vodka và Lillet, không có nước ép. Hãy uống chậm, uống có chừng mực và không lái xe sau khi uống."}
+  ],
+  "tu_khoa": ["cách pha vesper","vesper martini","cocktail james bond","cocktail lillet"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

@@ -16,6 +16,8 @@
   "thoi_gian_phut": 3,
   "ruou_nen": "Gin",
   "chai": ["gin", "campari", "vermouth_do"],
+  "chai_thay": {"campari": ["aperol"]},
+  "trang_tri": ["vo_cam_chanh"],
   "nguyen_lieu": [
     {"luong": "30 ml", "ten": "gin"},
     {"luong": "30 ml", "ten": "Campari"},
@@ -48,7 +50,7 @@
   ],
   "faq": [
     {"hoi": "Negroni có đắng không?", "dap": "Có. Campari tạo nên vị đắng đặc trưng của Negroni. Nếu mới uống lần đầu, bạn có thể giảm Campari xuống 20 ml rồi tăng dần."},
-    {"hoi": "Không có Campari thì thay bằng gì?", "dap": "Có thể dùng các loại rượu khai vị đắng màu đỏ khác (bitter aperitivo). Vị sẽ khác một chút, nhưng cấu trúc ly rượu vẫn giữ nguyên."},
+    {"hoi": "Không có Campari thì thay bằng gì?", "dap": "Có thể dùng các loại rượu khai vị đắng màu đỏ khác (bitter aperitivo). Vị sẽ khác một chút, nhưng cấu trúc ly rượu vẫn giữ nguyên. Aperol cũng dùng được nhưng nhẹ và ngọt hơn nhiều, nên ly sẽ ít đắng và có màu cam."},
     {"hoi": "Negroni có nặng không?", "dap": "Khá nặng, vì cả ly chỉ có rượu và không được pha loãng bằng soda. Hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["cách pha negroni", "công thức negroni", "cocktail gin campari", "negroni 1:1:1"],

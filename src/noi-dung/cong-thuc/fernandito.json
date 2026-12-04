@@ -1,0 +1,51 @@
+{
+  "slug": "fernandito",
+  "anh": "fernandito.jpg",
+  "thu_tu": 135,
+  "ten": "Fernandito",
+  "tieu_de_seo": "Cách pha Fernandito: Fernet và cola | Saigon Shake & Stir",
+  "ten_phu": "Fernet-Branca rót trên đá, thêm cola, khuấy nhẹ, nâu sẫm, đắng thảo mộc và ngọt có ga",
+  "mo_ta": "Công thức Fernandito: rót 50 ml Fernet-Branca vào ly rocks lớn đầy đá, thêm cola cho đầy ly, khuấy nhẹ. Hai nguyên liệu, rất dễ pha ở nhà.",
+  "tom_tat": "Fernandito gồm **50 ml Fernet-Branca và cola cho đầy ly**, rót vào ly rocks lớn đầy đá rồi khuấy nhẹ. Ly nâu sẫm, đắng thảo mộc và mát kiểu bạc hà của Fernet, ngọt có ga của cola.",
+  "ly": "rocks",
+  "nhom": "highball",
+  "kieu": "rot",
+  "da": "vien",
+  "cach_pha": "Rót thẳng (build), khuấy nhẹ",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 2,
+  "ruou_nen": "Amaro",
+  "chai": ["fernet"],
+  "trang_tri": [],
+  "nguyen_lieu": [
+    {"luong":"50 ml","ten":"Fernet-Branca"},
+    {"luong":"Khoảng 120–150 ml","ten":"cola, để lạnh"},
+    {"luong":"Đầy ly","ten":"đá viên"}
+  ],
+  "cac_buoc": [
+    "Cho đá đầy ly rocks lớn (double old fashioned).",
+    "Rót Fernet-Branca vào ly.",
+    "Rót cola từ từ cho đầy ly, khuấy nhẹ một vòng."
+  ],
+  "meo": [
+    "**Rót cola từ từ**, Fernet và cola dễ sủi bọt mạnh.",
+    "**Lần đầu thử** có thể giảm Fernet còn 30 ml, vì vị đắng rất đậm.",
+    "**Cola để thật lạnh** cho ly giữ ga và đá lâu tan."
+  ],
+  "bien_tau": [
+    {"ten":"Cuba Libre","mo_ta":"Một ly cola khác với rum và chanh xanh. Xem [Cuba Libre](/cong-thuc/cuba-libre/)."}
+  ],
+  "nguon_goc": "Fernet pha cola rất phổ biến ở Argentina, nơi ly này thường được gọi là \"Fernet con coca\".",
+  "so_voi_iba": "Giống công thức IBA: 50 ml Fernet-Branca rót vào ly double old fashioned có đá, thêm cola cho đầy ly, khuấy nhẹ, không trang trí.",
+  "nguon": [
+    {"ten":"IBA (Hiệp hội Bartender Quốc tế): Fernandito","url":"https://iba-world.com/iba-cocktail/fernandito/"}
+  ],
+  "faq": [
+    {"hoi":"Fernet-Branca là gì?","dap":"Là một loại amaro (rượu thảo mộc đắng) của Ý, rất đắng, có mùi bạc hà và gia vị, độ cồn khá cao."},
+    {"hoi":"Dùng cola không đường được không?","dap":"Được. Ly sẽ đắng hơn vì thiếu vị ngọt cân Fernet; nếm rồi chỉnh lượng Fernet."},
+    {"hoi":"Fernandito có mạnh không?","dap":"Vừa phải: 50 ml Fernet trong một ly cola lớn. Cola ngọt có ga làm dễ uống nhanh, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["fernandito","fernet cola","cocktail fernet","fernet con coca"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

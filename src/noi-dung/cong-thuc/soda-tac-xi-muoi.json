@@ -1,0 +1,53 @@
+{
+  "slug": "soda-tac-xi-muoi",
+  "anh": "soda-tac-xi-muoi.jpg",
+  "thu_tu": 96,
+  "ten": "Soda tắc xí muội (không cồn)",
+  "tieu_de_seo": "Cách làm soda tắc xí muội không cồn | Saigon Shake & Stir",
+  "ten_phu": "Nước cốt tắc, xí muội dầm và soda trên đá, chua mặn ngọt, mát lạnh, không có rượu",
+  "mo_ta": "Cách làm soda tắc xí muội không cồn: dầm 1–2 trái xí muội với 25 ml nước cốt tắc và 20 ml syrup đường, thêm đá và 150 ml soda, khuấy nhẹ.",
+  "tom_tat": "Soda tắc xí muội gồm **25 ml nước cốt tắc, 20 ml syrup đường, 1–2 trái xí muội và khoảng 150 ml soda**. Dầm xí muội với nước tắc và syrup trong ly, thêm đá rồi rót soda, khuấy nhẹ. Ly chua thơm vỏ tắc, mặn ngọt của xí muội, sủi bọt và không có cồn.",
+  "khong_con": true,
+  "ly": "highball",
+  "nhom": "sour",
+  "kieu": "dam",
+  "da": "vien",
+  "cach_pha": "Dầm, pha trực tiếp trong ly",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 3,
+  "ruou_nen": "Không cồn",
+  "chai": [],
+  "trang_tri": ["lat_cam_chanh"],
+  "nguyen_lieu": [
+    {"luong": "25 ml", "ten": "nước cốt tắc (khoảng 6–7 trái)"},
+    {"luong": "20 ml", "ten": "syrup đường"},
+    {"luong": "1–2 trái", "ten": "xí muội (ô mai mơ muối)"},
+    {"luong": "Khoảng 150 ml", "ten": "soda không đường, để lạnh"},
+    {"luong": "1 trái", "ten": "tắc bổ đôi để trang trí"},
+    {"luong": "Đầy ly", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Cho xí muội, nước cốt tắc và syrup đường vào đáy ly highball, dầm cho xí muội tan bớt.",
+    "Cho đá đầy ly.",
+    "Rót soda từ từ theo thành ly, khuấy nhẹ một vòng.",
+    "Thả trái tắc bổ đôi vào ly."
+  ],
+  "meo": [
+    "**Nếm rồi chỉnh.** Xí muội mỗi loại mặn ngọt khác nhau; loại đã ngọt thì giảm syrup còn 10–15 ml.",
+    "**Vắt tắc qua rây nhỏ** để bỏ hạt; hạt tắc làm nước bị đắng.",
+    "**Dùng nước lọc lạnh** thay soda nếu muốn ly dịu, không có ga."
+  ],
+  "bien_tau": [
+    {"ten": "Tắc xí muội có gin", "mo_ta": "Thêm 45 ml gin và giảm soda còn khoảng 60 ml. Xem [Gin tắc xí muội](/cong-thuc/gin-tac-xi-muoi/)."}
+  ],
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên ly tắc xí muội quen thuộc ở các quán nước Sài Gòn, thêm soda cho mát và sủi bọt.",
+  "so_voi_iba": "Đồ uống không cồn này không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir.",
+  "faq": [
+    {"hoi": "Xí muội mua ở đâu?", "dap": "Xí muội bán trong hũ ở chợ, tiệm tạp hóa và cửa hàng ô mai. Chọn loại mơ muối mềm, có nhiều thịt quả."},
+    {"hoi": "Pha sẵn cho nhiều người được không?", "dap": "Được. Dầm sẵn xí muội với nước tắc và syrup trong bình, để ngăn mát; khi phục vụ mới rót ra ly đá và thêm soda để giữ ga."},
+    {"hoi": "Soda tắc xí muội có cồn không?", "dap": "Không. Ly chỉ có tắc, xí muội, đường và soda, hợp cho người không uống rượu hoặc phải lái xe. Xí muội có khá nhiều muối và đường, nên mỗi lần chỉ nên uống một ly."}
+  ],
+  "tu_khoa": ["soda tắc xí muội", "tắc xí muội", "mocktail tắc", "đồ uống không cồn việt nam"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "irish-coffee",
+  "anh": "irish-coffee.jpg",
+  "thu_tu": 118,
+  "ten": "Irish Coffee",
+  "tieu_de_seo": "Cách pha Irish Coffee với kem tươi | Saigon Shake & Stir",
+  "ten_phu": "Cà phê nóng, Irish whiskey và chút đường trong ly chịu nhiệt, phủ lớp kem tươi lạnh nổi trên mặt",
+  "mo_ta": "Công thức Irish Coffee: 120 ml cà phê đen nóng, 50 ml Irish whiskey, 1 thìa cà phê đường, khuấy tan rồi phủ 50 ml kem tươi lạnh lên mặt qua lưng thìa.",
+  "tom_tat": "Irish Coffee gồm **120 ml cà phê đen nóng, 50 ml Irish whiskey, 1 thìa cà phê đường và 50 ml kem tươi lạnh**. Rót cà phê vào ly chịu nhiệt đã làm ấm, thêm whiskey và đường, khuấy tan, rồi rót kem thật nhẹ qua lưng thìa để nổi thành lớp trắng. Uống qua lớp kem mát để vào ngụm cà phê nóng ngọt có rượu bên dưới.",
+  "ly": "coc_nong",
+  "nhom": "trang_mieng",
+  "kieu": "rot",
+  "da": "khong_da",
+  "cach_pha": "Rót thẳng, phủ lớp kem",
+  "do_kho": "Trung bình",
+  "thoi_gian_phut": 6,
+  "ruou_nen": "Whiskey",
+  "chai": ["whiskey_ireland"],
+  "trang_tri": [],
+  "nguyen_lieu": [
+    {"luong":"120 ml","ten":"cà phê đen nóng, pha đậm"},
+    {"luong":"50 ml","ten":"Irish whiskey"},
+    {"luong":"1 thìa cà phê","ten":"đường (hoặc khoảng 10 ml syrup đường)"},
+    {"luong":"50 ml","ten":"kem tươi (whipping cream), để lạnh, đánh hơi sánh"}
+  ],
+  "cac_buoc": [
+    "Tráng ly chịu nhiệt bằng nước nóng cho ly ấm, đổ nước đi.",
+    "Rót cà phê nóng vào ly, thêm whiskey và đường, khuấy đến khi đường tan hết.",
+    "Đánh nhẹ kem tươi lạnh đến khi hơi sánh, vẫn còn chảy được.",
+    "Úp một chiếc thìa sát mặt cà phê, rót kem thật chậm qua lưng thìa để kem nổi thành lớp. Không khuấy."
+  ],
+  "meo": [
+    "**Kem đánh vừa đủ sánh** thì nổi đẹp; kem lỏng quá sẽ chìm, đánh bông cứng quá thì nằm thành cục.",
+    "**Đường giúp kem nổi**, vì cà phê có đường nặng hơn; đừng bỏ đường.",
+    "**Cẩn thận khi rót đồ uống nóng.** Dùng ly chịu nhiệt, không dùng ly thủy tinh mỏng."
+  ],
+  "bien_tau": [
+    {"ten":"Irish Coffee cà phê phin","mo_ta":"Dùng cà phê phin pha đậm, thêm nước nóng cho đủ 120 ml. Ly đậm và đắng hơn."}
+  ],
+  "nguon_goc": "Theo các tài liệu thường được dẫn, Irish Coffee do đầu bếp Joe Sheridan pha cho hành khách ở sân bay Foynes (Ireland) vào thập niên 1940.",
+  "so_voi_iba": "Giống công thức IBA: 120 ml cà phê nóng, 50 ml Irish whiskey, ít nhất 1 thìa cà phê đường (có thể thay bằng syrup), khuấy tan trong ly Irish coffee đã làm ấm, rồi phủ 50 ml kem tươi lạnh qua lưng thìa; không trang trí.",
+  "nguon": [
+    {"ten":"IBA (Hiệp hội Bartender Quốc tế): Irish Coffee","url":"https://iba-world.com/iba-cocktail/irish-coffee/"}
+  ],
+  "faq": [
+    {"hoi":"Vì sao kem của tôi bị chìm?","dap":"Thường do kem quá lỏng hoặc cà phê chưa có đường. Đánh kem đến khi hơi sánh và rót thật chậm qua lưng thìa sát mặt ly."},
+    {"hoi":"Uống Irish Coffee buổi tối có mất ngủ không?","dap":"Có thể, vì ly có 120 ml cà phê. Người nhạy cảm với caffeine nên uống sớm hoặc dùng cà phê ít caffeine."},
+    {"hoi":"Irish Coffee có mạnh không?","dap":"Có: 50 ml whiskey trong một ly cà phê. Đồ uống nóng và ngọt dễ uống nhanh, cà phê làm tỉnh táo nhưng không làm giảm lượng cồn. Hãy uống chậm, uống có chừng mực và không lái xe sau khi uống."}
+  ],
+  "tu_khoa": ["cách pha irish coffee","irish coffee","cà phê whiskey","cocktail nóng"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "mojito-nuoc-dua",
+  "anh": "mojito-nuoc-dua.jpg",
+  "thu_tu": 88,
+  "ten": "Mojito nước dừa",
+  "tieu_de_seo": "Cách pha Mojito nước dừa | Saigon Shake & Stir",
+  "ten_phu": "Rum trắng, chanh, bạc hà dầm và nước dừa tươi thay soda, mát, ngọt thanh",
+  "mo_ta": "Công thức Mojito nước dừa: dầm 6–8 lá bạc hà với 20 ml chanh và 10 ml syrup, thêm đá, 45 ml rum trắng và 90 ml nước dừa tươi, khuấy nhẹ, cắm nhánh bạc hà.",
+  "tom_tat": "Mojito nước dừa gồm **45 ml rum trắng, 20 ml nước cốt chanh xanh, 10 ml syrup đường, 6–8 lá bạc hà và 90 ml nước dừa tươi**. Dầm nhẹ bạc hà với chanh và syrup, thêm đá, rót rum rồi nước dừa thay cho soda. Ly mát bạc hà, ngọt thanh của dừa, không có ga và dịu hơn [Mojito](/cong-thuc/mojito/) thường.",
+  "ly": "highball",
+  "nhom": "sour",
+  "kieu": "dam",
+  "da": "vien",
+  "da_thay": ["vun"],
+  "cach_pha": "Dầm, pha trực tiếp trong ly",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Rum",
+  "chai": ["rum_trang"],
+  "trang_tri": ["bac_ha"],
+  "nguyen_lieu": [
+    {"luong": "45 ml", "ten": "rum trắng"},
+    {"luong": "20 ml", "ten": "nước cốt chanh xanh vắt tươi"},
+    {"luong": "10 ml", "ten": "syrup đường"},
+    {"luong": "6–8 lá", "ten": "bạc hà (húng lủi)"},
+    {"luong": "90 ml", "ten": "nước dừa tươi, để lạnh"},
+    {"luong": "1 nhánh", "ten": "bạc hà để trang trí"},
+    {"luong": "Đầy ly", "ten": "đá viên hoặc đá bào"}
+  ],
+  "cac_buoc": [
+    "Cho lá bạc hà, nước cốt chanh và syrup vào đáy ly highball, dầm nhẹ vài cái cho lá dậy mùi.",
+    "Cho đá đầy ly, rót rum vào.",
+    "Rót nước dừa lên trên, khuấy từ dưới lên để bạc hà phân đều.",
+    "Cắm nhánh bạc hà cạnh miệng ly."
+  ],
+  "meo": [
+    "**Dầm nhẹ, không giã nát lá**, để bạc hà thơm mà không đắng.",
+    "**Nước dừa đã ngọt**, nên syrup chỉ cần 10 ml; nếm rồi chỉnh.",
+    "**Muốn có ga** thì dùng 60 ml nước dừa và 30 ml soda."
+  ],
+  "bien_tau": [
+    {"ten": "Mojito nước dừa không cồn", "mo_ta": "Bỏ rum, tăng nước dừa lên khoảng 150 ml. Xem thêm [Virgin Mojito](/cong-thuc/virgin-mojito/)."}
+  ],
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên Mojito và dùng nước dừa tươi thay soda.",
+  "so_voi_iba": "Mojito nước dừa không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir, dựa trên [Mojito](/cong-thuc/mojito/), thay soda bằng nước dừa và giảm đường.",
+  "faq": [
+    {"hoi": "Dùng nước cốt dừa được không?", "dap": "Không nên. Nước cốt dừa béo và đặc, sẽ thành một ly khác hẳn, gần với Piña Colada. Ly này cần nước dừa trong."},
+    {"hoi": "Đá bào hay đá viên?", "dap": "Cả hai đều được. Đá bào làm ly lạnh nhanh và mát hơn, nhưng tan nhanh nên uống ngay."},
+    {"hoi": "Mojito nước dừa có mạnh không?", "dap": "Vừa phải: 45 ml rum pha với nước dừa và đá. Vị mát ngọt rất dễ uống, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["mojito nước dừa", "mojito dừa", "cocktail nước dừa", "cocktail rum bạc hà"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

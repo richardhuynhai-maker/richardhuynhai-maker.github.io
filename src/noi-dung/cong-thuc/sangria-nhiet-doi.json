@@ -1,0 +1,56 @@
+{
+  "slug": "sangria-nhiet-doi",
+  "anh": "sangria-nhiet-doi.jpg",
+  "thu_tu": 95,
+  "ten": "Sangria trái cây nhiệt đới",
+  "tieu_de_seo": "Cách làm Sangria trái cây nhiệt đới | Saigon Shake & Stir",
+  "ten_phu": "Vang đỏ, chút brandy, nước cam và xoài, dứa, cam ngâm lạnh, thêm soda, hợp cho tiệc",
+  "mo_ta": "Công thức Sangria nhiệt đới cho 1 ly: 120 ml vang đỏ, 15 ml brandy, 30 ml nước cam, 10 ml syrup, xoài, dứa, cam ngâm lạnh ít nhất 1 giờ, thêm đá và soda.",
+  "tom_tat": "Sangria trái cây nhiệt đới gồm **120 ml vang đỏ, 15 ml brandy, 30 ml nước cam và 10 ml syrup đường** ngâm cùng vài miếng xoài, dứa và lát cam ít nhất 1 giờ trong ngăn mát, rồi rót vào ly vang có đá và thêm **30 ml soda**. Ly đỏ ruby, ngọt mùi trái cây, chát nhẹ của vang. Pha nhiều ly một lúc thì tăng số ly ở danh sách nguyên liệu.",
+  "ly": "vang",
+  "nhom": "highball",
+  "kieu": "rot",
+  "da": "vien",
+  "cach_pha": "Ngâm trái cây, rót thẳng (build)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 10,
+  "thoi_gian_ngam_phut": 60,
+  "ruou_nen": "Vang",
+  "chai": ["vang_do", "brandy"],
+  "chai_thay": {"brandy": ["khong_can_chai", "triple_sec"]},
+  "trang_tri": ["trai_cay", "lat_cam_chanh"],
+  "nguyen_lieu": [
+    {"luong": "120 ml", "ten": "vang đỏ nhẹ, ít chát"},
+    {"luong": "15 ml", "ten": "brandy hoặc cognac"},
+    {"luong": "30 ml", "ten": "nước cam vắt tươi"},
+    {"luong": "10 ml", "ten": "syrup đường"},
+    {"luong": "3–4 miếng", "ten": "xoài và dứa cắt nhỏ"},
+    {"luong": "2 lát", "ten": "cam mỏng"},
+    {"luong": "30 ml", "ten": "soda không đường, để lạnh"},
+    {"luong": "Đầy ly", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Cho vang đỏ, brandy, nước cam, syrup, xoài, dứa và lát cam vào bình hoặc hũ thủy tinh, khuấy đều.",
+    "Đậy kín, ngâm trong ngăn mát ít nhất 1 giờ, tốt nhất 2–4 giờ, để trái cây ngấm vang.",
+    "Cho đá đầy ly vang, múc cả vang và vài miếng trái cây vào ly.",
+    "Rót soda lên trên, khuấy nhẹ một vòng."
+  ],
+  "meo": [
+    "**Pha theo bình cho tiệc.** Bấm thêm số ly ở danh sách nguyên liệu để có tổng lượng; một chai vang 750 ml đủ cho khoảng 6 ly.",
+    "**Chọn vang đỏ nhẹ, giá vừa phải.** Vang đắt hay quá chát không cần thiết vì đã pha với trái cây.",
+    "**Không ngâm quá qua đêm.** Trái cây mềm nhũn và vang có thể đắng vì vỏ cam."
+  ],
+  "bien_tau": [
+    {"ten": "Sangria vang trắng", "mo_ta": "Dùng vang trắng khô thay vang đỏ, thêm vài lát vải hoặc chanh dây. Ly nhẹ và tươi hơn."}
+  ],
+  "nguon_goc": "Sangria là đồ uống truyền thống của Tây Ban Nha và Bồ Đào Nha, có rất nhiều cách pha. Bản này là công thức của Saigon Shake & Stir, dùng trái cây nhiệt đới dễ mua ở Việt Nam.",
+  "so_voi_iba": "Sangria không có trong danh sách cocktail chính thức của IBA. Bản trái cây nhiệt đới này là công thức của Saigon Shake & Stir.",
+  "faq": [
+    {"hoi": "Không có brandy thì sao?", "dap": "Có thể bỏ, hoặc thay bằng 15 ml rượu mùi cam. Ly sẽ nhẹ hơn và vẫn thơm trái cây."},
+    {"hoi": "Sangria để được bao lâu?", "dap": "Hỗn hợp đã ngâm nên dùng trong ngày. Chỉ thêm đá và soda khi rót ra ly để không bị nhạt."},
+    {"hoi": "Sangria có mạnh không?", "dap": "Vừa phải, gần một ly vang có thêm chút brandy. Vị trái cây ngọt rất dễ uống liền nhiều ly ở tiệc; hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["sangria", "cách làm sangria", "sangria trái cây", "cocktail vang đỏ"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

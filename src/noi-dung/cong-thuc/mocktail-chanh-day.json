@@ -17,6 +17,7 @@
   "thoi_gian_phut": 4,
   "ruou_nen": "Không cồn",
   "chai": [],
+  "trang_tri": ["trai_cay", "bac_ha"],
   "nguyen_lieu": [
     {"luong": "Khoảng 40 ml", "ten": "ruột chanh dây (khoảng 2 quả)"},
     {"luong": "10 ml", "ten": "nước cốt chanh xanh vắt tươi"},

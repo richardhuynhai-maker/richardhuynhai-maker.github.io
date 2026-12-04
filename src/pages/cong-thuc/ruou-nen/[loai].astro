@@ -7,7 +7,7 @@ import DuongDan from '../../../components/DuongDan.astro';
 import TheCongThuc from '../../../components/TheCongThuc.astro';
 import { layCongThuc, moiNhat } from '../../../lib/du-lieu';
 import { nhomRuouNen } from '../../../lib/ruou-nen';
-import { KIEU, MO_TA_TOI_DA, TEN, TIEU_DE_TOI_DA, URL_GOC, doDai, ngayIso, noiTenVua } from '../../../lib/site';
+import { KIEU, MO_TA_TOI_DA, TEN, TIEU_DE_TOI_DA, URL_GOC, chuThoiGian, doDai, ngayIso, noiTenVua, tongPhut } from '../../../lib/site';
 
 export async function getStaticPaths() {
   const nhom = nhomRuouNen(await layCongThuc());
@@ -27,7 +27,7 @@ const cachPha = [...demKieu.entries()]
   .sort((a, b) => b[1] - a[1])
   .map(([k, c]) => `${KIEU[k as keyof typeof KIEU].toLowerCase()} ${c} ly`)
   .join(', ');
-const nhanhNhat = n.ds.reduce((a, r) => (r.data.thoi_gian_phut < a.data.thoi_gian_phut ? r : a));
+const nhanhNhat = n.ds.reduce((a, r) => (tongPhut(r.data) < tongPhut(a.data) ? r : a));
 const moDau = laMocktail
   ? `Có ${so} công thức mocktail không cồn: ${lietKe}.`
   : `Có ${so} công thức cocktail dùng ${n.goc.toLowerCase()} làm rượu nền: ${lietKe}.`;
@@ -73,7 +73,7 @@ const khac = nhom.filter((x) => x.slug !== n.slug);
       <div class="answer hub-tom-tat">
         <p class="label">Tóm tắt nhanh</p>
         <p>
-          {tomTat} Ly nhanh nhất là <a href={`/cong-thuc/${nhanhNhat.id}/`}>{nhanhNhat.data.ten}</a>, khoảng {nhanhNhat.data.thoi_gian_phut} phút.
+          {tomTat} Ly nhanh nhất là <a href={`/cong-thuc/${nhanhNhat.id}/`}>{nhanhNhat.data.ten}</a>, khoảng {chuThoiGian(nhanhNhat.data)}.
         </p>
       </div>
       {n.gioiThieu && <p class="hub-intro">{n.gioiThieu}</p>}
@@ -94,7 +94,7 @@ const khac = nhom.filter((x) => x.slug !== n.slug);
                 <th scope="row"><a href={`/cong-thuc/${r.id}/`}>{r.data.ten}</a></th>
                 <td>{KIEU[r.data.kieu as keyof typeof KIEU]}</td>
                 <td>{r.data.do_kho}</td>
-                <td>{r.data.thoi_gian_phut} phút</td>
+                <td>{chuThoiGian(r.data)}</td>
               </tr>
             ))}
           </tbody>

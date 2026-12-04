@@ -18,6 +18,7 @@
   "ruou_nen": "Vodka",
   "chai": ["vodka", "ruou_mui_ca_phe"],
   "chai_thay": {"ruou_mui_ca_phe": ["khong_can_chai"]},
+  "trang_tri": ["tren_bot"],
   "nguyen_lieu": [
     {"luong": "50 ml", "ten": "vodka"},
     {"luong": "30 ml", "ten": "rượu mùi cà phê (coffee liqueur)"},
@@ -46,7 +47,7 @@
     {"ten": "Dùng cà phê hòa tan", "mo_ta": "Khi vội, hòa 2 thìa cà phê bột cà phê hòa tan đen (không đường) với 30 ml nước nóng, để nguội rồi dùng. Vị sẽ kém hơn cà phê phin."}
   ],
   "nguon_goc": "Espresso Martini do bartender người Anh Dick Bradsell sáng tạo ở London vào cuối thập niên 1980. Giai thoại kể rằng một vị khách muốn một thức uống vừa giúp tỉnh táo vừa có rượu. Dù tên có chữ \"Martini\", cocktail này không có vermouth như Martini cổ điển; chữ này chủ yếu chỉ kiểu ly chữ V thường dùng để phục vụ.",
-  "so_voi_iba": "Công thức gốc theo IBA (tên Espresso Martini) gồm 50 ml vodka, 30 ml Kahlúa (rượu mùi cà phê), 10 ml syrup đường và 1 shot espresso. Bản ở đây giữ nguyên vodka, rượu mùi và syrup, chỉ thay espresso bằng 30 ml cà phê phin robusta, nên đây là bản biến tấu.",
+  "so_voi_iba": "Công thức gốc theo IBA (tên Espresso Martini) gồm 50 ml vodka, 30 ml Kahlúa (rượu mùi cà phê), 10 ml syrup đường và 1 shot espresso. Bản ở đây giữ nguyên vodka, rượu mùi và syrup, chỉ thay espresso bằng 30 ml cà phê phin robusta, nên đây là bản biến tấu. Xem bản theo IBA: [Espresso Martini](/cong-thuc/espresso-martini/).",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Espresso Martini", "url": "https://iba-world.com/iba-cocktail/espresso-martini/"}
   ],

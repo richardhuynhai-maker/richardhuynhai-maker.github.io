@@ -17,11 +17,13 @@
   "thoi_gian_phut": 6,
   "ruou_nen": "Không cồn",
   "chai": [],
+  "trang_tri": ["trai_cay", "bac_ha"],
   "nguyen_lieu": [
     {"luong": "120 ml", "ten": "nước dưa hấu tươi, xay rồi lọc (khoảng 200 g dưa bỏ hạt)"},
     {"luong": "15 ml", "ten": "nước cốt chanh xanh vắt tươi"},
     {"luong": "10 ml", "ten": "syrup đường, tùy độ ngọt của dưa"},
-    {"luong": "6 lá", "ten": "bạc hà (húng lủi), thêm 1 nhánh để trang trí"},
+    {"luong": "6 lá", "ten": "bạc hà (húng lủi)"},
+    {"luong": "1 nhánh", "ten": "bạc hà để trang trí"},
     {"luong": "Khoảng 60 ml", "ten": "soda không đường, không bắt buộc"},
     {"luong": "1 miếng", "ten": "dưa hấu nhỏ để trang trí"},
     {"luong": "Đầy bình", "ten": "đá viên"}

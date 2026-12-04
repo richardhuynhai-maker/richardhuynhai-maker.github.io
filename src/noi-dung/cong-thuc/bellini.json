@@ -1,0 +1,56 @@
+{
+  "slug": "bellini",
+  "anh": "bellini.jpg",
+  "thu_tu": 44,
+  "ten": "Bellini",
+  "tieu_de_seo": "Cách pha Bellini: prosecco và đào xay | Saigon Shake & Stir",
+  "ten_phu": "Prosecco và đào trắng xay nhuyễn, ly vang sủi vị đào",
+  "mo_ta": "Công thức Bellini: 100 ml prosecco và 50 ml đào trắng xay nhuyễn, khuấy nhẹ với đá rồi rót vào ly flute lạnh. Kèm cách dùng đào hộp khi không có đào tươi.",
+  "tom_tat": "Bellini gồm **100 ml prosecco và 50 ml đào trắng xay nhuyễn**. Cho đào xay vào cốc có đá, rót prosecco vào, khuấy thật nhẹ rồi rót vào ly flute đã làm lạnh. Ly có màu hồng đào nhạt, ngọt dịu, thơm đào chín và còn ga nhẹ.",
+  "ly": "flute",
+  "nhom": "highball",
+  "kieu": "khuay",
+  "da": "khong_da",
+  "cach_pha": "Khuấy nhẹ với đá, rót ra ly không đá",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 5,
+  "ruou_nen": "Vang nổ",
+  "chai": ["vang_no"],
+  "trang_tri": [],
+  "nguyen_lieu": [
+    {"luong": "50 ml", "ten": "đào trắng xay nhuyễn (đào chín gọt vỏ, bỏ hạt), để lạnh"},
+    {"luong": "100 ml", "ten": "vang sủi prosecco, để lạnh"},
+    {"luong": "Vài viên", "ten": "đá viên để khuấy"}
+  ],
+  "cac_buoc": [
+    "Làm đào xay: gọt vỏ, bỏ hạt đào chín, xay thật nhuyễn rồi lọc qua rây cho mịn. Để lạnh.",
+    "Làm lạnh ly flute trong ngăn đá vài phút.",
+    "Cho 50 ml đào xay vào ly khuấy (hoặc một cốc lớn) có vài viên đá.",
+    "Nghiêng cốc, rót prosecco thật chậm theo thành cốc để bọt không trào.",
+    "Khuấy thật nhẹ vài vòng cho đào hòa với vang, rồi rót vào ly flute, giữ đá lại trong cốc."
+  ],
+  "meo": [
+    "**Đào phải thật chín và thơm.** Vị Bellini gần như chỉ đến từ đào. Đào trắng cho màu hồng nhạt và vị dịu; đào vàng cho màu đậm hơn và vị khác.",
+    "**Không có đào tươi?** Dùng đào ngâm đóng hộp, để ráo nước ngâm rồi xay. Đào hộp thường là đào vàng và đã ngấm siro, nên ly sẽ ngọt hơn và màu đậm hơn.",
+    "**Khuấy thật ít.** Vang sủi mất ga rất nhanh khi khuấy mạnh; chỉ cần vài vòng là đào đã hòa đều.",
+    "**Mọi thứ đều phải lạnh.** Đào xay, vang và ly càng lạnh thì ly càng giữ ga lâu."
+  ],
+  "bien_tau": [
+    {"ten": "Puccini", "mo_ta": "Thay đào xay bằng nước quýt vắt tươi."},
+    {"ten": "Rossini", "mo_ta": "Thay đào xay bằng dâu tây xay nhuyễn."},
+    {"ten": "Tintoretto", "mo_ta": "Thay đào xay bằng nước lựu vắt tươi."}
+  ],
+  "nguon_goc": "Theo câu chuyện phổ biến, Giuseppe Cipriani pha ly này ở Harry's Bar tại Venice (Ý) vào khoảng những năm 1930–1940. Ông đặt tên theo họa sĩ thời Phục Hưng Giovanni Bellini, vì màu hồng đào của ly gợi nhớ một sắc màu trong tranh của ông.",
+  "so_voi_iba": "Giống công thức IBA: 100 ml prosecco và 50 ml đào trắng xay nhuyễn, khuấy nhẹ với đá rồi rót vào ly flute đã làm lạnh, không trang trí. Cách dùng đào hộp là thêm cho dễ làm ở nhà, không có trong công thức IBA. Ba biến tấu Puccini, Rossini và Tintoretto lấy theo ghi chú của IBA.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Bellini", "url": "https://iba-world.com/iba-cocktail/bellini/"}
+  ],
+  "faq": [
+    {"hoi": "Bellini khác Mimosa thế nào?", "dap": "Mimosa là nước cam pha vang nổ, rót thẳng vào ly. Bellini dùng đào xay nhuyễn với prosecco, sánh hơn, ngọt dịu và thơm đào. Xem [cách pha Mimosa](/cong-thuc/mimosa/)."},
+    {"hoi": "Dùng champagne hay cava thay prosecco được không?", "dap": "Được. Champagne và cava thường khô hơn và ít mùi trái cây hơn prosecco, nên ly sẽ bớt ngọt và vị đào nhẹ đi."},
+    {"hoi": "Bellini có mạnh không?", "dap": "Nhẹ hơn các cocktail pha rượu mạnh vì chỉ có vang nổ và đào. Nhưng vẫn là đồ uống có cồn, và vị ngọt dịu dễ uống nhanh. Hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha bellini", "cocktail đào prosecco", "bellini cocktail", "cocktail vang sủi đào"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

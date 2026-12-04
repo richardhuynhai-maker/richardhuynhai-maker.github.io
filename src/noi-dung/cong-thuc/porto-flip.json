@@ -1,0 +1,54 @@
+{
+  "slug": "porto-flip",
+  "anh": "porto-flip.jpg",
+  "thu_tu": 139,
+  "ten": "Porto Flip",
+  "tieu_de_seo": "Cách pha Porto Flip: vang port, trứng | Saigon Shake & Stir",
+  "ten_phu": "Vang port tawny, chút brandy và lòng đỏ trứng lắc lạnh, sánh mịn như kem, rắc nhục đậu khấu",
+  "mo_ta": "Công thức Porto Flip: 45 ml vang port tawny, 15 ml brandy, 10 ml lòng đỏ trứng, lắc mạnh với đá, lọc vào ly coupe đã làm lạnh, nạo nhục đậu khấu lên trên.",
+  "tom_tat": "Porto Flip gồm **45 ml vang port loại tawny, 15 ml brandy và 10 ml lòng đỏ trứng**, lắc mạnh với đá rồi lọc vào ly coupe đã làm lạnh, nạo chút nhục đậu khấu lên mặt. Ly màu nâu đỏ nhạt, sánh mịn như kem, ngọt mùi trái cây khô và gia vị, hợp sau bữa ăn.",
+  "ly": "coupe",
+  "nhom": "trang_mieng",
+  "kieu": "lac",
+  "da": "khong_da",
+  "cach_pha": "Lắc (shake)",
+  "do_kho": "Trung bình",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Vang",
+  "chai": ["vang_port","brandy"],
+  "trang_tri": ["gia_vi"],
+  "nguyen_lieu": [
+    {"luong":"45 ml","ten":"vang port loại tawny"},
+    {"luong":"15 ml","ten":"brandy"},
+    {"luong":"10 ml","ten":"lòng đỏ trứng (khoảng nửa lòng đỏ), nên dùng trứng đã thanh trùng"},
+    {"luong":"Một ít","ten":"nhục đậu khấu nạo để trang trí"},
+    {"luong":"Đầy bình","ten":"đá viên"}
+  ],
+  "cac_buoc": [
+    "Làm lạnh ly coupe trong ngăn đá vài phút.",
+    "Cho vang port, brandy và lòng đỏ trứng vào bình lắc.",
+    "Thêm đá, đậy chặt và lắc thật mạnh khoảng 15 giây cho trứng đánh mịn.",
+    "Lọc vào ly coupe, nạo chút nhục đậu khấu lên mặt ly."
+  ],
+  "meo": [
+    "**Lắc khô trước** (không đá) khoảng 10 giây giúp lòng đỏ hòa mịn hơn, rồi thêm đá lắc tiếp.",
+    "**Port tawny** ủ lâu trong thùng gỗ, màu nâu đỏ, vị hạt và caramel; port ruby trẻ hơn, đỏ và vị trái cây tươi hơn.",
+    "**Port mở nắp cất tủ lạnh** và dùng trong vài tuần."
+  ],
+  "bien_tau": [
+    {"ten":"Alexander","mo_ta":"Một ly béo sau bữa ăn khác với cognac, rượu mùi ca cao và kem. Xem [Alexander](/cong-thuc/alexander/)."}
+  ],
+  "nguon_goc": "Flip là kiểu đồ uống rất cũ pha rượu với trứng và đường; Porto Flip là phiên bản dùng vang port.",
+  "so_voi_iba": "Giống công thức IBA: 15 ml brandy, 45 ml vang port tawny đỏ và 10 ml lòng đỏ trứng, lắc với đá, lọc vào ly cocktail đã làm lạnh, rắc nhục đậu khấu nạo tươi.",
+  "nguon": [
+    {"ten":"IBA (Hiệp hội Bartender Quốc tế): Porto Flip","url":"https://iba-world.com/iba-cocktail/porto-flip/"}
+  ],
+  "faq": [
+    {"hoi":"Vang port là gì?","dap":"Là vang cường hóa (thêm rượu mạnh trong lúc lên men) của vùng Douro, Bồ Đào Nha, nên ngọt và nặng độ hơn vang thường."},
+    {"hoi":"Uống lòng đỏ trứng sống có an toàn không?","dap":"Trứng sống có thể mang vi khuẩn Salmonella; trứng tươi hay rửa sạch vỏ cũng không loại bỏ được nguy cơ này. Nên dùng trứng gà đã thanh trùng. Phụ nữ mang thai, trẻ nhỏ, người lớn tuổi hoặc có sức đề kháng yếu không nên uống ly này."},
+    {"hoi":"Porto Flip có mạnh không?","dap":"Vừa phải: 45 ml vang port và 15 ml brandy. Ly sánh ngọt như món tráng miệng, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["porto flip","cocktail vang port","cocktail lòng đỏ trứng","cocktail sau bữa ăn"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

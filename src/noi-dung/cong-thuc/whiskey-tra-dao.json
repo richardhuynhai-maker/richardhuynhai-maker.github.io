@@ -1,0 +1,53 @@
+{
+  "slug": "whiskey-tra-dao",
+  "anh": "whiskey-tra-dao.jpg",
+  "thu_tu": 80,
+  "ten": "Whiskey trà đào",
+  "tieu_de_seo": "Cách pha Whiskey trà đào | Saigon Shake & Stir",
+  "ten_phu": "Bourbon, trà đen lạnh, nước đào ngâm và chút chanh vàng trên đá, như ly trà đào có rượu",
+  "mo_ta": "Công thức Whiskey trà đào: 45 ml bourbon, 90 ml trà đen pha nguội, 30 ml nước đào ngâm, 10 ml nước cốt chanh vàng, rót vào ly cao đầy đá, thêm miếng đào.",
+  "tom_tat": "Whiskey trà đào gồm **45 ml bourbon, 90 ml trà đen pha đậm để nguội, 30 ml nước đào ngâm (lấy từ hộp đào) và 10 ml nước cốt chanh vàng**, rót vào ly highball đầy đá, khuấy đều và thả thêm miếng đào. Ly thơm trà, ngọt mùi đào, ấm nhẹ vị bourbon, rất dễ uống.",
+  "ly": "highball",
+  "nhom": "highball",
+  "kieu": "rot",
+  "da": "vien",
+  "cach_pha": "Rót thẳng (build)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 5,
+  "ruou_nen": "Whiskey",
+  "chai": ["whiskey"],
+  "trang_tri": ["trai_cay"],
+  "nguyen_lieu": [
+    {"luong": "45 ml", "ten": "whiskey bourbon"},
+    {"luong": "90 ml", "ten": "trà đen pha đậm, để nguội"},
+    {"luong": "30 ml", "ten": "nước đào ngâm (siro trong hộp đào)"},
+    {"luong": "10 ml", "ten": "nước cốt chanh vàng vắt tươi"},
+    {"luong": "1–2 miếng", "ten": "đào ngâm để trang trí"},
+    {"luong": "Đầy ly", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Pha trà: hãm 1 túi trà đen với khoảng 120 ml nước sôi trong 4–5 phút, bỏ túi trà, để nguội rồi cho vào ngăn mát.",
+    "Cho đá đầy ly highball.",
+    "Rót bourbon, trà, nước đào ngâm và nước cốt chanh vào ly.",
+    "Khuấy đều khoảng 10 giây, rồi thả miếng đào vào ly."
+  ],
+  "meo": [
+    "**Pha trà đậm hơn bình thường**, vì đá tan sẽ làm loãng ly.",
+    "**Nước đào ngâm đã ngọt.** Nếm trước; thích ngọt hơn thì thêm 5–10 ml syrup đường.",
+    "**Thêm một cây sả đập dập** vào ly để có mùi giống trà đào cam sả ngoài quán."
+  ],
+  "bien_tau": [
+    {"ten": "Rum trà đào", "mo_ta": "Thay bourbon bằng rum vàng. Ly ngọt và thơm hơn, hợp với vị đào."},
+    {"ten": "Trà đào không cồn", "mo_ta": "Bỏ bourbon, tăng trà lên 120 ml. Xem [trà đào cam sả](/cong-thuc/tra-dao-cam-sa/)."}
+  ],
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, lấy ý từ ly trà đào rất phổ biến ở các quán cà phê Việt Nam.",
+  "so_voi_iba": "Whiskey trà đào không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir.",
+  "faq": [
+    {"hoi": "Dùng trà túi lọc được không?", "dap": "Được. Trà đen túi lọc thông thường là đủ; chỉ cần hãm đậm hơn một chút."},
+    {"hoi": "Không có hộp đào thì sao?", "dap": "Dùng 15–20 ml siro đào hoặc syrup đường; ly sẽ thiếu mùi đào chín. Đào tươi cắt lát vẫn dùng để trang trí được."},
+    {"hoi": "Whiskey trà đào có mạnh không?", "dap": "Nhẹ hơn cocktail pha nhiều rượu mạnh: 45 ml bourbon pha với nhiều trà. Nhưng ly có cồn và rất giống nước giải khát, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["whiskey trà đào", "cocktail trà đào", "cocktail trà", "cocktail bourbon dễ uống"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

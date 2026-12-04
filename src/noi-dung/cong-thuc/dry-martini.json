@@ -16,6 +16,7 @@
   "thoi_gian_phut": 5,
   "ruou_nen": "Gin",
   "chai": ["gin", "vermouth_kho"],
+  "trang_tri": ["vo_cam_chanh", "cherry_o_liu"],
   "nguyen_lieu": [
     {"luong": "60 ml", "ten": "gin kiểu London Dry"},
     {"luong": "10 ml", "ten": "vermouth khô (dry vermouth)"},

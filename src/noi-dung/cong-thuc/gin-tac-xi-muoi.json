@@ -1,0 +1,54 @@
+{
+  "slug": "gin-tac-xi-muoi",
+  "anh": "gin-tac-xi-muoi.jpg",
+  "thu_tu": 79,
+  "ten": "Gin tắc xí muội",
+  "tieu_de_seo": "Cách pha Gin tắc xí muội | Saigon Shake & Stir",
+  "ten_phu": "Gin, nước cốt tắc và trái xí muội dầm, thêm soda, chua mặn ngọt như ly tắc xí muội",
+  "mo_ta": "Công thức Gin tắc xí muội: dầm 1 trái xí muội với 20 ml nước cốt tắc và 15 ml syrup đường, thêm đá, 45 ml gin và 60 ml soda, khuấy nhẹ, cài tắc bổ đôi.",
+  "tom_tat": "Gin tắc xí muội gồm **45 ml gin, 20 ml nước cốt tắc, 15 ml syrup đường, 1 trái xí muội và 60 ml soda**. Dầm xí muội với nước tắc và syrup trong ly, thêm đá, rót gin rồi soda, khuấy nhẹ. Ly chua thơm vỏ tắc, mặn ngọt của xí muội, mát và sủi nhẹ.",
+  "ly": "highball",
+  "nhom": "sour",
+  "kieu": "dam",
+  "da": "vien",
+  "cach_pha": "Dầm, pha trực tiếp trong ly",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Gin",
+  "chai": ["gin"],
+  "chai_thay": {"gin": ["rum_trang", "vodka"]},
+  "trang_tri": ["lat_cam_chanh"],
+  "nguyen_lieu": [
+    {"luong": "45 ml", "ten": "gin"},
+    {"luong": "20 ml", "ten": "nước cốt tắc (khoảng 5–6 trái)"},
+    {"luong": "15 ml", "ten": "syrup đường"},
+    {"luong": "1 trái", "ten": "xí muội (ô mai mơ muối)"},
+    {"luong": "Khoảng 60 ml", "ten": "soda không đường, để lạnh"},
+    {"luong": "1 trái", "ten": "tắc bổ đôi để trang trí"},
+    {"luong": "Đầy ly", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Cho xí muội, nước cốt tắc và syrup đường vào đáy ly highball, dầm cho xí muội tan bớt.",
+    "Cho đá đầy ly, rót gin vào, khuấy vài vòng.",
+    "Rót soda lên trên, khuấy nhẹ một vòng.",
+    "Thả trái tắc bổ đôi vào ly hoặc cài lên miệng ly."
+  ],
+  "meo": [
+    "**Nếm trước khi thêm syrup.** Xí muội mỗi loại mặn ngọt khác nhau; loại đã ngọt thì giảm syrup còn 10 ml.",
+    "**Vắt tắc bằng tay, bỏ hạt.** Hạt tắc đắng; dùng rây nhỏ để lọc nước cốt.",
+    "**Pha bằng rum trắng hoặc vodka** cũng hợp nếu không có gin."
+  ],
+  "bien_tau": [
+    {"ten": "Tắc xí muội không cồn", "mo_ta": "Bỏ gin, tăng soda lên khoảng 150 ml. Xem thêm [soda tắc xí muội](/cong-thuc/soda-tac-xi-muoi/)."}
+  ],
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, lấy ý từ ly tắc xí muội quen thuộc ở các quán nước Sài Gòn, pha theo kiểu Collins với gin và soda.",
+  "so_voi_iba": "Gin tắc xí muội không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir, dựa trên khung gin, chua, ngọt và soda của [Tom Collins](/cong-thuc/tom-collins/), dùng tắc và xí muội thay chanh vàng.",
+  "faq": [
+    {"hoi": "Xí muội là gì?", "dap": "Là mơ hoặc mận ướp muối, đường rồi phơi khô, có vị mặn, ngọt và chua. Ở Việt Nam thường bán trong hũ ở chợ và tiệm tạp hóa."},
+    {"hoi": "Không có tắc thì dùng gì?", "dap": "Dùng chanh xanh, giảm còn 15 ml vì chanh chua gắt hơn tắc. Ly sẽ mất mùi thơm vỏ tắc đặc trưng."},
+    {"hoi": "Gin tắc xí muội có mạnh không?", "dap": "Vừa phải: 45 ml gin pha với soda và nước tắc. Vị chua mặn mát rất dễ uống, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["gin tắc xí muội", "cocktail tắc", "cocktail xí muội", "cocktail việt nam"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

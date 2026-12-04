@@ -1,0 +1,57 @@
+{
+  "slug": "rabo-de-galo",
+  "anh": "rabo-de-galo.jpg",
+  "thu_tu": 134,
+  "ten": "Rabo de Galo",
+  "tieu_de_seo": "Cách pha Rabo de Galo: cachaça, Cynar | Saigon Shake & Stir",
+  "ten_phu": "Cachaça, vermouth đỏ và Cynar rót trên đá, khuấy nhẹ, nâu đỏ, đắng ngọt kiểu Brazil",
+  "mo_ta": "Công thức Rabo de Galo: 60 ml cachaça, 20 ml vermouth đỏ ngọt, 15 ml Cynar, 2 giọt Angostura (tùy chọn), rót vào ly rocks có đá, khuấy nhẹ, vỏ cam.",
+  "tom_tat": "Rabo de Galo gồm **60 ml cachaça, 20 ml vermouth đỏ ngọt và 15 ml Cynar**, thêm 2 giọt Angostura nếu thích, rót thẳng vào ly rocks, thêm đá, khuấy nhẹ và bóp vỏ cam. Ly màu nâu đỏ, mùi mía của cachaça, ngọt của vermouth và đắng nhẹ thảo mộc của Cynar.",
+  "ly": "rocks",
+  "nhom": "khuay",
+  "kieu": "rot",
+  "da": "vien",
+  "cach_pha": "Rót thẳng (build), khuấy nhẹ",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 2,
+  "ruou_nen": "Cachaça",
+  "chai": ["cachaca","vermouth_do","cynar"],
+  "chai_tuy_chon": ["bitters"],
+  "chai_thay": {"cynar": ["khong_can_chai"]},
+  "trang_tri": ["vo_cam_chanh"],
+  "nguyen_lieu": [
+    {"luong":"60 ml","ten":"cachaça"},
+    {"luong":"20 ml","ten":"vermouth đỏ ngọt"},
+    {"luong":"15 ml","ten":"Cynar"},
+    {"luong":"2 giọt","ten":"Angostura bitters (tùy chọn)"},
+    {"luong":"1 miếng","ten":"vỏ cam để trang trí"},
+    {"luong":"Đầy ly","ten":"đá viên"}
+  ],
+  "cac_buoc": [
+    "Rót cachaça, vermouth, Cynar và bitters (nếu dùng) vào ly rocks.",
+    "Thêm đá đầy ly.",
+    "Khuấy nhẹ vài vòng.",
+    "Bóp tinh dầu vỏ cam lên mặt ly rồi thả vỏ vào ly."
+  ],
+  "meo": [
+    "**Khuấy ngắn**, chỉ cho lạnh và hòa; đá tan dần khi uống sẽ làm ly dịu lại.",
+    "**Cynar là amaro có atisô**, đắng nhẹ và ngọt; không có thì có thể bỏ, ly sẽ ngọt hơn, thành cachaça pha vermouth.",
+    "**IBA ghi vermouth Cinzano Rosso**; vermouth đỏ ngọt khác cũng dùng được."
+  ],
+  "bien_tau": [
+    {"ten":"Caipirinha","mo_ta":"Ly cachaça nổi tiếng nhất của Brazil: cachaça, chanh và đường dầm. Xem [Caipirinha](/cong-thuc/caipirinha/)."}
+  ],
+  "nguon_goc": "Rabo de Galo là ly quen thuộc ở các quầy bar Brazil. Tên tiếng Bồ Đào Nha nghĩa là \"đuôi gà trống\", thường được giải thích là cách dịch chữ \"cocktail\".",
+  "so_voi_iba": "Giống công thức IBA: 60 ml cachaça, 20 ml vermouth đỏ ngọt (IBA ghi Cinzano Rosso), 15 ml Cynar và 2 giọt Angostura (tùy chọn), rót vào ly rocks, thêm đá, khuấy nhẹ, trang trí vỏ cam.",
+  "nguon": [
+    {"ten":"IBA (Hiệp hội Bartender Quốc tế): Rabo de Galo","url":"https://iba-world.com/iba-cocktail/rabo-de-galo/"}
+  ],
+  "faq": [
+    {"hoi":"Cachaça là gì?","dap":"Là rượu chưng cất từ nước mía ép tươi của Brazil, khác rum thường làm từ mật rỉ đường. Cachaça thơm mía và cỏ."},
+    {"hoi":"Cynar là gì?","dap":"Là một loại amaro (rượu thảo mộc đắng) của Ý có atisô trong công thức, đắng nhẹ và ngọt, độ cồn thấp hơn rượu mạnh."},
+    {"hoi":"Rabo de Galo có mạnh không?","dap":"Có. Ly chỉ có rượu: 60 ml cachaça, vermouth và Cynar, không có nước ép. Hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["rabo de galo","cocktail cachaça","cocktail cynar","cocktail brazil"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

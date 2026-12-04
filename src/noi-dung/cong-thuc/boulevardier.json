@@ -1,5 +1,6 @@
 {
   "slug": "boulevardier",
+  "anh": "boulevardier.jpg",
   "thu_tu": 34,
   "ten": "Boulevardier",
   "tieu_de_seo": "Cách pha Boulevardier whiskey Campari | Saigon Shake & Stir",
@@ -16,6 +17,7 @@
   "thoi_gian_phut": 3,
   "ruou_nen": "Whiskey",
   "chai": ["whiskey", "campari", "vermouth_do"],
+  "trang_tri": ["vo_cam_chanh"],
   "nguyen_lieu": [
     {"luong": "45 ml", "ten": "whiskey bourbon hoặc rye"},
     {"luong": "30 ml", "ten": "Campari"},

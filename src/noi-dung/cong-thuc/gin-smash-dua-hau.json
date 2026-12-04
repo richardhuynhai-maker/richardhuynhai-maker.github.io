@@ -1,0 +1,54 @@
+{
+  "slug": "gin-smash-dua-hau",
+  "anh": "gin-smash-dua-hau.jpg",
+  "thu_tu": 86,
+  "ten": "Gin smash dưa hấu húng quế",
+  "tieu_de_seo": "Cách pha Gin smash dưa hấu húng quế | Saigon Shake & Stir",
+  "ten_phu": "Gin, dưa hấu dầm, chanh và lá húng quế lắc mạnh, rót trên đá, hồng nhạt và thơm lá",
+  "mo_ta": "Công thức Gin smash dưa hấu: dầm 60 g dưa hấu với 6–8 lá húng quế, lắc cùng 45 ml gin, 15 ml chanh xanh, 10 ml syrup, lọc hai lần vào ly rocks có đá.",
+  "tom_tat": "Gin smash dưa hấu húng quế gồm **45 ml gin, 60 g dưa hấu, 6–8 lá húng quế, 15 ml nước cốt chanh xanh và 10 ml syrup đường**. Dầm dưa hấu và lá trong bình, lắc mạnh với đá rồi lọc hai lần vào ly rocks đầy đá. Ly hồng nhạt, mát, ngọt thanh và thơm mùi lá húng.",
+  "ly": "rocks",
+  "nhom": "sour",
+  "kieu": "lac",
+  "da": "vien",
+  "cach_pha": "Dầm, lắc (shake), lọc hai lần",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 5,
+  "ruou_nen": "Gin",
+  "chai": ["gin"],
+  "trang_tri": ["trai_cay"],
+  "nguyen_lieu": [
+    {"luong": "45 ml", "ten": "gin"},
+    {"luong": "60 g", "ten": "dưa hấu cắt khối, bỏ hạt"},
+    {"luong": "6–8 lá", "ten": "húng quế, ta hay Ý đều được"},
+    {"luong": "15 ml", "ten": "nước cốt chanh xanh vắt tươi"},
+    {"luong": "10 ml", "ten": "syrup đường"},
+    {"luong": "1 miếng", "ten": "dưa hấu nhỏ để trang trí"},
+    {"luong": "Đầy bình", "ten": "đá viên để lắc, cùng đá viên đầy ly để phục vụ"}
+  ],
+  "cac_buoc": [
+    "Cho đá đầy ly rocks.",
+    "Cho dưa hấu và lá húng quế vào bình lắc, dầm cho dưa hấu ra nước.",
+    "Thêm gin, nước cốt chanh và syrup, thêm đá đến khoảng 2/3 bình.",
+    "Đậy chặt, lắc mạnh khoảng 10–15 giây, rồi lọc hai lần qua rây mịn vào ly rocks.",
+    "Khứa một đường ở miếng dưa hấu rồi cài lên miệng ly."
+  ],
+  "meo": [
+    "**Húng quế ta và húng quế Ý đều hợp.** Húng quế ta thơm mùi hồi rõ, rất hợp với dưa hấu; húng quế Ý thơm ngọt và dịu hơn.",
+    "**Dưa hấu ngọt thì giảm syrup** còn 5 ml hoặc bỏ hẳn.",
+    "**Lọc hai lần** để ly không lẫn vụn lá và xác dưa."
+  ],
+  "bien_tau": [
+    {"ten": "Smash dưa hấu bạc hà", "mo_ta": "Thay húng quế bằng 8 lá bạc hà. Ly mát hơn, giống kiểu Mojito dưa hấu."}
+  ],
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên khung của Gin Basil Smash và thêm dưa hấu, loại quả rẻ và bán quanh năm ở Việt Nam.",
+  "so_voi_iba": "Gin smash dưa hấu húng quế không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir, dựa trên [Gin Basil Smash](/cong-thuc/gin-basil-smash/), thêm dưa hấu và giảm gin, chanh, đường cho hợp vị trái cây.",
+  "faq": [
+    {"hoi": "Dùng nước dưa hấu ép thay dưa hấu cắt khối được không?", "dap": "Được. Dùng khoảng 45 ml nước dưa hấu, bỏ bước dầm dưa nhưng vẫn dầm lá húng quế."},
+    {"hoi": "Có cần lọc hai lần không?", "dap": "Nên lọc, vì xác dưa và vụn lá làm ly đục và khó uống."},
+    {"hoi": "Gin smash dưa hấu có mạnh không?", "dap": "Vừa phải: 45 ml gin, được làm dịu bởi dưa hấu và đá. Vị mát ngọt rất dễ uống, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cocktail dưa hấu", "gin smash dưa hấu", "cocktail húng quế", "cocktail gin trái cây"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

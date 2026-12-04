@@ -1,0 +1,54 @@
+{
+  "slug": "sea-breeze",
+  "anh": "sea-breeze.jpg",
+  "thu_tu": 51,
+  "ten": "Sea Breeze",
+  "tieu_de_seo": "Cách pha Sea Breeze: vodka, cranberry | Saigon Shake & Stir",
+  "ten_phu": "Vodka, nước ép nam việt quất và nước bưởi chùm trên đá, hồng đỏ, chua nhẹ, dễ uống",
+  "mo_ta": "Công thức Sea Breeze: 40 ml vodka, 120 ml nước ép nam việt quất, 30 ml nước bưởi chùm, rót thẳng vào ly cao đầy đá, trang trí vỏ cam và cherry.",
+  "tom_tat": "Sea Breeze gồm **40 ml vodka, 120 ml nước ép nam việt quất (cranberry) và 30 ml nước bưởi chùm (grapefruit)**, rót thẳng vào ly highball đầy đá rồi khuấy nhẹ. Ly màu hồng đỏ, chua nhẹ, có vị đắng thanh của bưởi. Trang trí bằng vỏ cam và một quả cherry.",
+  "ly": "highball",
+  "nhom": "highball",
+  "kieu": "rot",
+  "da": "vien",
+  "cach_pha": "Rót thẳng (build)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 2,
+  "ruou_nen": "Vodka",
+  "chai": ["vodka"],
+  "trang_tri": ["vo_cam_chanh", "cherry_o_liu"],
+  "nguyen_lieu": [
+    {"luong": "40 ml", "ten": "vodka"},
+    {"luong": "120 ml", "ten": "nước ép nam việt quất (cranberry), để lạnh"},
+    {"luong": "30 ml", "ten": "nước bưởi chùm (grapefruit) vắt tươi"},
+    {"luong": "1 dải", "ten": "vỏ cam và 1 quả cherry để trang trí"},
+    {"luong": "Đầy ly", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Cho đá đầy ly highball.",
+    "Rót vodka, nước ép nam việt quất và nước bưởi chùm vào ly.",
+    "Khuấy nhẹ vài vòng cho đều.",
+    "Cài vỏ cam và quả cherry lên miệng ly."
+  ],
+  "meo": [
+    "**Bưởi chùm (grapefruit) khác bưởi ta.** Bưởi chùm chua và đắng nhẹ, thường bán ở cửa hàng trái cây nhập. Dùng bưởi da xanh hay bưởi năm roi cũng được, ly sẽ ngọt hơn và bớt đắng.",
+    "**Nước ép nam việt quất đóng hộp** thường đã có đường. Nếm trước; nếu loại đang dùng ngọt quá, thêm vài giọt chanh.",
+    "**Muốn ly có hai màu:** rót nước ép nam việt quất trước, rồi rót từ từ nước bưởi và vodka lên trên, không khuấy."
+  ],
+  "bien_tau": [
+    {"ten": "Bay Breeze", "mo_ta": "Thay nước bưởi bằng nước ép dứa. Ly ngọt và thơm hơn, bớt đắng."},
+    {"ten": "Cape Codder", "mo_ta": "Bỏ nước bưởi, chỉ giữ vodka và nước ép nam việt quất, thường thêm một lát chanh."}
+  ],
+  "so_voi_iba": "Giống công thức IBA: 40 ml vodka, 120 ml nước ép nam việt quất và 30 ml nước bưởi chùm (grapefruit), rót thẳng vào ly highball đầy đá, trang trí vỏ cam và cherry. Bước khuấy nhẹ là thêm cho đều vị.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Sea Breeze", "url": "https://iba-world.com/iba-cocktail/sea-breeze/"}
+  ],
+  "faq": [
+    {"hoi": "Sea Breeze khác Sex on the Beach thế nào?", "dap": "Cả hai đều có vodka và nước ép nam việt quất. Sex on the Beach thêm rượu mùi đào và nước cam nên ngọt, thơm trái cây. Sea Breeze dùng nước bưởi chùm nên chua và đắng nhẹ hơn. Xem [cách pha Sex on the Beach](/cong-thuc/sex-on-the-beach/)."},
+    {"hoi": "Dùng bưởi ta được không?", "dap": "Được. Bưởi ta ngọt và ít đắng hơn bưởi chùm, nên ly sẽ dịu hơn bản gốc. Vắt và lọc bỏ tép để nước trong."},
+    {"hoi": "Sea Breeze có mạnh không?", "dap": "Nhẹ hơn nhiều cocktail khác vì 40 ml vodka được pha với khoảng 150 ml nước ép. Nhưng ly vẫn có cồn và rất dễ uống, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha sea breeze", "cocktail vodka nam việt quất", "sea breeze cocktail", "cocktail vodka bưởi"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

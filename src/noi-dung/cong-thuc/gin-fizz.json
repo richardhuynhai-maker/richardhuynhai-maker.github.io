@@ -1,0 +1,58 @@
+{
+  "slug": "gin-fizz",
+  "anh": "gin-fizz.jpg",
+  "thu_tu": 37,
+  "ten": "Gin Fizz",
+  "tieu_de_seo": "Cách pha cocktail Gin Fizz không đá | Saigon Shake & Stir",
+  "ten_phu": "Gin, chanh vàng, đường và chút soda, lắc lạnh rồi uống không đá",
+  "mo_ta": "Công thức Gin Fizz: 45 ml gin, 30 ml nước cốt chanh vàng, 10 ml syrup đường, lắc với đá, lọc vào ly cao không đá, thêm chút soda. Khác Tom Collins ở đâu?",
+  "tom_tat": "Gin Fizz gồm **45 ml gin, 30 ml nước cốt chanh vàng, 10 ml syrup đường và một chút soda**. Lắc gin, chanh và syrup thật mạnh với đá, lọc vào ly cao đã làm lạnh, không cho đá vào ly, rồi rót chút soda lên trên. Vị chua mát, có lớp bọt mỏng, đậm hơn Tom Collins vì ít soda và không có đá trong ly.",
+  "ly": "highball",
+  "nhom": "sour",
+  "kieu": "lac",
+  "da": "khong_da",
+  "cach_pha": "Lắc (shake), thêm soda",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Gin",
+  "chai": ["gin"],
+  "trang_tri": ["lat_cam_chanh"],
+  "nguyen_lieu": [
+    {"luong": "45 ml", "ten": "gin"},
+    {"luong": "30 ml", "ten": "nước cốt chanh vàng vắt tươi"},
+    {"luong": "10 ml", "ten": "syrup đường (đường và nước tỉ lệ 1:1)"},
+    {"luong": "Khoảng 30 ml", "ten": "soda không đường, để lạnh"},
+    {"luong": "1 lát", "ten": "chanh vàng để trang trí"},
+    {"luong": "Đầy bình", "ten": "đá viên để lắc"}
+  ],
+  "cac_buoc": [
+    "Làm lạnh ly highball: để ly trong ngăn đá vài phút, hoặc cho đá và nước vào ly trong lúc pha.",
+    "Cho gin, nước cốt chanh vàng và syrup đường vào bình lắc.",
+    "Thêm đá đến khoảng 2/3 bình, đậy chặt và lắc thật mạnh khoảng 10–15 giây.",
+    "Đổ bỏ đá và nước trong ly (nếu có), rồi lọc rượu vào ly. Nhúng ống hút nếm thử; nếu thấy chua quá, lần sau thêm 5 ml syrup.",
+    "Rót khoảng 30 ml soda lạnh lên trên, khuấy nhẹ một vòng. Cài lát chanh vàng lên miệng ly."
+  ],
+  "meo": [
+    "**Gin Fizz khác Tom Collins ở chỗ không có đá trong ly.** Rượu được lắc thật lạnh rồi lọc vào ly cao, chỉ thêm một ít soda, nên vị chua và vị gin rõ hơn. Thích ly dài, nhiều đá, uống mát như nước chanh thì pha [Tom Collins](/cong-thuc/tom-collins/).",
+    "**Lắc thật mạnh.** Lắc kỹ tạo lớp bọt mỏng; soda rót sau cùng làm bọt nổi lên mặt ly.",
+    "**Soda phải lạnh và mới mở.** Ly không có đá nên soda ấm làm cả ly nhanh ấm và mất ga.",
+    "**Dùng ngay sau khi pha.** Không có đá giữ lạnh, ly ngon nhất khi còn lạnh và còn ga."
+  ],
+  "bien_tau": [
+    {"ten": "Silver Fizz", "mo_ta": "Thêm khoảng 20 ml lòng trắng trứng đã thanh trùng (hoặc aquafaba, nước luộc đậu gà), vì ly không có bước đun nóng nào. Lắc không đá khoảng 10 giây cho trứng nổi bọt, rồi cho đá vào lắc tiếp. Lớp bọt dày và mịn hơn hẳn."},
+    {"ten": "Fizz tắc", "mo_ta": "Thay nước cốt chanh vàng bằng 30 ml nước cốt tắc (quất), nếm rồi thêm syrup nếu cần. Thơm mùi vỏ tắc."}
+  ],
+  "nguon_goc": "Fizz là cả một nhóm đồ uống gồm rượu, nước cốt chanh, đường và nước có ga. Theo các tài liệu thường được dẫn, Gin Fizz rất phổ biến ở Mỹ vào đầu thế kỷ 20.",
+  "so_voi_iba": "Gin, chanh vàng và syrup giống công thức IBA (45 ml, 30 ml, 10 ml), lắc với đá rồi rót vào ly cao, không đá. IBA chỉ ghi \"một chút soda\"; ở đây ghi khoảng 30 ml cho dễ đong. IBA trang trí bằng lát chanh vàng, có thể thêm vỏ chanh vàng.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Gin Fizz", "url": "https://iba-world.com/iba-cocktail/gin-fizz/"}
+  ],
+  "faq": [
+    {"hoi": "Gin Fizz khác Tom Collins thế nào?", "dap": "Cả hai đều có gin, chanh vàng, đường và soda. Tom Collins rót vào ly cao đầy đá với nhiều soda, uống lâu. Gin Fizz lắc thật lạnh rồi lọc vào ly không đá, chỉ thêm chút soda, nên đậm và chua hơn, cần dùng ngay sau khi pha. Xem [cách pha Tom Collins](/cong-thuc/tom-collins/)."},
+    {"hoi": "Dùng chanh xanh thay chanh vàng được không?", "dap": "Được. Chanh xanh chua gắt hơn và có mùi khác, nên nếm sau khi lắc rồi chỉnh syrup cho vừa."},
+    {"hoi": "Gin Fizz có mạnh không?", "dap": "Một ly có 45 ml gin, chỉ thêm chanh, đường và chút soda, nên vẫn là ly có cồn rõ rệt. Hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha gin fizz", "công thức gin fizz", "cocktail gin chanh soda", "gin fizz không đá"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

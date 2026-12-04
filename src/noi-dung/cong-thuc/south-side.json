@@ -1,0 +1,58 @@
+{
+  "slug": "south-side",
+  "anh": "south-side.jpg",
+  "thu_tu": 63,
+  "ten": "South Side",
+  "tieu_de_seo": "Cách pha South Side: gin và bạc hà | Saigon Shake & Stir",
+  "ten_phu": "Gin, chanh vàng, đường và lá bạc hà lắc lạnh, như một ly Mojito gin không soda",
+  "mo_ta": "Công thức South Side: 60 ml gin, 30 ml nước cốt chanh vàng, 15 ml syrup đường, 5–6 lá bạc hà, lắc với đá rồi lọc hai lần vào ly coupe lạnh.",
+  "tom_tat": "South Side gồm **60 ml gin, 30 ml nước cốt chanh vàng, 15 ml syrup đường và 5–6 lá bạc hà**, lắc với đá rồi lọc hai lần vào ly coupe đã làm lạnh, trang trí nhánh bạc hà. Ly chua ngọt, mát mùi bạc hà, gọn và mạnh hơn Mojito vì không có soda.",
+  "ly": "coupe",
+  "nhom": "sour",
+  "kieu": "lac",
+  "da": "khong_da",
+  "cach_pha": "Lắc (shake), lọc hai lần",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Gin",
+  "chai": ["gin"],
+  "trang_tri": ["bac_ha"],
+  "nguyen_lieu": [
+    {"luong": "60 ml", "ten": "gin kiểu London dry"},
+    {"luong": "30 ml", "ten": "nước cốt chanh vàng vắt tươi"},
+    {"luong": "15 ml", "ten": "syrup đường (đường và nước tỉ lệ 1:1)"},
+    {"luong": "5–6 lá", "ten": "bạc hà (húng lủi)"},
+    {"luong": "Vài giọt", "ten": "lòng trắng trứng (tùy chọn)"},
+    {"luong": "1 nhánh", "ten": "bạc hà để trang trí"},
+    {"luong": "Đầy bình", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Làm lạnh ly coupe trong ngăn đá vài phút.",
+    "Cho gin, nước cốt chanh, syrup đường, lá bạc hà và lòng trắng trứng (nếu dùng) vào bình lắc.",
+    "Thêm đá đến khoảng 2/3 bình, đậy chặt và lắc mạnh khoảng 10–15 giây; nếu có trứng thì lắc thật mạnh và lâu hơn.",
+    "Lọc hai lần, qua dụng cụ lọc đá và rây lọc mịn, vào ly coupe để không lọt vụn lá.",
+    "Đặt nhánh bạc hà lên mặt ly."
+  ],
+  "meo": [
+    "**Không dầm lá.** Lắc cùng đá là lá đủ tiết mùi; dầm nát làm ly đắng và có màu xanh đục.",
+    "**Lọc hai lần** để ly trong. Xem [lọc kép](/kien-thuc/thuat-ngu-pha-che-cocktail/#tu-double-strain) trong bài thuật ngữ.",
+    "**Vỗ nhẹ nhánh bạc hà** vào lòng bàn tay trước khi đặt lên ly để lá dậy mùi."
+  ],
+  "bien_tau": [
+    {"ten": "South Side Fizz", "mo_ta": "Lọc vào ly highball có đá rồi rót thêm khoảng 60 ml soda. Ly dài, nhẹ hơn và sủi bọt."},
+    {"ten": "South Side chanh xanh", "mo_ta": "Thay chanh vàng bằng chanh xanh, giảm còn 25 ml vì chanh xanh chua gắt hơn."}
+  ],
+  "nguon_goc": "Nguồn gốc tên gọi chưa rõ. Ly thường được gắn với nước Mỹ thời Cấm rượu (những năm 1920), và có nhiều câu chuyện khác nhau về nơi đầu tiên pha nó.",
+  "so_voi_iba": "Giống công thức IBA: 60 ml London dry gin, 30 ml nước cốt chanh vàng, 15 ml syrup đường, 5–6 lá bạc hà, vài giọt lòng trắng trứng không bắt buộc, lắc với đá rồi lọc hai lần vào ly cocktail đã làm lạnh, trang trí nhánh bạc hà.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): South Side", "url": "https://iba-world.com/iba-cocktail/south-side/"}
+  ],
+  "faq": [
+    {"hoi": "South Side khác Mojito thế nào?", "dap": "Mojito dùng rum trắng, chanh xanh, dầm bạc hà trong ly và thêm soda. South Side dùng gin, chanh vàng, lắc rồi lọc vào ly không đá, không có soda. Xem [cách pha Mojito](/cong-thuc/mojito/)."},
+    {"hoi": "Có cần lòng trắng trứng không?", "dap": "Không bắt buộc. Có trứng thì ly mịn và có lớp bọt mỏng; nếu dùng, chọn lòng trắng trứng đã thanh trùng hoặc aquafaba (nước luộc đậu gà). Không có thì ly trong và mát hơn."},
+    {"hoi": "South Side có mạnh không?", "dap": "Có. Một ly có 60 ml gin, không có soda pha loãng. Vị bạc hà mát dễ uống, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha south side", "cocktail gin bạc hà", "south side cocktail", "cocktail gin chanh vàng bạc hà"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

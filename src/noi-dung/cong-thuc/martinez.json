@@ -1,0 +1,55 @@
+{
+  "slug": "martinez",
+  "anh": "martinez.jpg",
+  "thu_tu": 61,
+  "ten": "Martinez",
+  "tieu_de_seo": "Cách pha Martinez: gin và vermouth đỏ | Saigon Shake & Stir",
+  "ten_phu": "Gin và vermouth đỏ ngọt chia đều, thêm chút maraschino và bitters cam, khuấy lạnh",
+  "mo_ta": "Công thức Martinez: 45 ml gin, 45 ml vermouth đỏ ngọt, 1 thìa pha chế maraschino, 2 dash bitters cam, khuấy với đá rồi lọc vào ly coupe lạnh.",
+  "tom_tat": "Martinez gồm **45 ml gin, 45 ml vermouth đỏ ngọt, 1 thìa pha chế rượu maraschino và 2 dash bitters vị cam**, khuấy với đá rồi lọc vào ly coupe đã làm lạnh, trang trí vỏ chanh vàng. Ly màu hổ phách đỏ, ngọt nhẹ, thơm thảo mộc, thường được xem là tiền thân của [Dry Martini](/cong-thuc/dry-martini/).",
+  "ly": "coupe",
+  "nhom": "khuay",
+  "kieu": "khuay",
+  "da": "khong_da",
+  "cach_pha": "Khuấy (stir)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Gin",
+  "chai": ["gin", "vermouth_do", "maraschino", "bitters_cam"],
+  "chai_thay": {"bitters_cam": ["bitters"], "maraschino": ["khong_can_chai"]},
+  "trang_tri": ["vo_cam_chanh"],
+  "nguyen_lieu": [
+    {"luong": "45 ml", "ten": "gin kiểu London dry"},
+    {"luong": "45 ml", "ten": "vermouth đỏ ngọt (sweet vermouth)"},
+    {"luong": "1 thìa pha chế (khoảng 5 ml)", "ten": "maraschino (rượu mùi anh đào)"},
+    {"luong": "2 dash", "ten": "orange bitters (bitters cam)"},
+    {"luong": "1 dải", "ten": "vỏ chanh vàng để trang trí"},
+    {"luong": "Đầy ly khuấy", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Làm lạnh ly coupe trong ngăn đá vài phút.",
+    "Cho đá đầy ly khuấy (hoặc một cốc lớn), rót gin, vermouth, maraschino và bitters vào.",
+    "Khuấy đều khoảng 20–30 giây, đến khi thành cốc lạnh buốt.",
+    "Lọc vào ly coupe đã làm lạnh.",
+    "Vặn nhẹ dải vỏ chanh vàng trên mặt ly cho tinh dầu rơi xuống, rồi cài lên miệng ly."
+  ],
+  "meo": [
+    "**Bitters vị cam khác Angostura.** Bitters cam thơm vỏ cam và nhẹ hơn. Không có thì dùng 1 dash Angostura; ly sẽ thơm gia vị hơn và đậm màu hơn.",
+    "**Vermouth chiếm một nửa ly**, nên chọn chai còn mới và cất ngăn mát sau khi mở.",
+    "**Khuấy, không lắc** để ly trong và mượt."
+  ],
+  "bien_tau": [],
+  "nguon_goc": "Theo các tài liệu thường được dẫn, Martinez đã có trong sách pha chế ở Mỹ từ những năm 1880. Ly này thường được xem là bước trung gian trước khi có Dry Martini khô như ngày nay.",
+  "so_voi_iba": "Giống công thức IBA: 45 ml London dry gin, 45 ml vermouth đỏ ngọt, 1 thìa pha chế maraschino Luxardo, 2 dash bitters vị cam, khuấy với đá rồi lọc vào ly cocktail đã làm lạnh, trang trí vỏ chanh vàng. Ở đây dùng ly coupe.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Martinez", "url": "https://iba-world.com/iba-cocktail/martinez/"}
+  ],
+  "faq": [
+    {"hoi": "Martinez khác Manhattan thế nào?", "dap": "Cùng khung rượu nền với vermouth đỏ ngọt, khuấy lạnh. Manhattan dùng whiskey; Martinez dùng gin và thêm chút maraschino, nên nhẹ hơn và thơm thảo mộc hơn. Xem [cách pha Manhattan](/cong-thuc/manhattan/)."},
+    {"hoi": "Không có maraschino thì sao?", "dap": "Có thể bỏ. Ly sẽ mất chút mùi anh đào và hơi khô hơn, nhưng vẫn cân bằng nhờ vermouth ngọt."},
+    {"hoi": "Martinez có mạnh không?", "dap": "Có. Ly chỉ có rượu, không có nước ép, tuy vermouth làm ly dịu hơn Dry Martini. Hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha martinez", "cocktail gin vermouth đỏ", "martinez cocktail", "tiền thân martini"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

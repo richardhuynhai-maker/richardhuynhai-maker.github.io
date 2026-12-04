@@ -1,0 +1,53 @@
+{
+  "slug": "stinger",
+  "anh": "stinger.jpg",
+  "thu_tu": 73,
+  "ten": "Stinger",
+  "tieu_de_seo": "Cách pha Stinger: cognac và bạc hà | Saigon Shake & Stir",
+  "ten_phu": "Cognac và rượu mùi bạc hà trắng khuấy lạnh, ly sau bữa ăn mát và ấm cùng lúc",
+  "mo_ta": "Công thức Stinger: 50 ml cognac, 20 ml crème de menthe trắng (rượu mùi bạc hà), khuấy với đá rồi lọc vào ly martini đã làm lạnh. Hai nguyên liệu.",
+  "tom_tat": "Stinger gồm **50 ml cognac và 20 ml crème de menthe trắng (rượu mùi bạc hà)**, khuấy với đá rồi lọc vào ly martini đã làm lạnh. Ly trong, màu hổ phách nhạt, vị cognac ấm cùng hơi mát của bạc hà, hợp để nhâm nhi sau bữa ăn.",
+  "ly": "martini",
+  "nhom": "khuay",
+  "kieu": "khuay",
+  "da": "khong_da",
+  "cach_pha": "Khuấy (stir)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 3,
+  "ruou_nen": "Brandy",
+  "chai": ["brandy", "creme_de_menthe"],
+  "trang_tri": ["bac_ha"],
+  "nguyen_lieu": [
+    {"luong": "50 ml", "ten": "cognac"},
+    {"luong": "20 ml", "ten": "crème de menthe trắng (rượu mùi bạc hà)"},
+    {"luong": "1 lá", "ten": "bạc hà để trang trí (tùy thích)"},
+    {"luong": "Đầy ly khuấy", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Làm lạnh ly martini trong ngăn đá vài phút.",
+    "Cho đá đầy ly khuấy (hoặc một cốc lớn), rót cognac và crème de menthe vào.",
+    "Khuấy đều khoảng 20–30 giây, đến khi thành cốc lạnh buốt.",
+    "Lọc vào ly martini. Thích thì thả một lá bạc hà lên mặt ly."
+  ],
+  "meo": [
+    "**Dùng crème de menthe trắng** để ly giữ màu hổ phách của cognac; loại xanh cho vị giống nhau nhưng ly sẽ có màu xanh.",
+    "**Bạc hà dễ át mùi.** Lần đầu có thể giảm xuống 15 ml rồi tăng dần.",
+    "**Khuấy, không lắc**, để ly trong và mượt."
+  ],
+  "bien_tau": [
+    {"ten": "Stinger trên đá", "mo_ta": "Rót thẳng vào ly rocks đầy đá đập vụn rồi khuấy. Ly mát và nhẹ hơn khi uống lâu."}
+  ],
+  "nguon_goc": "Theo các tài liệu thường được dẫn, Stinger xuất hiện ở Mỹ vào đầu thế kỷ 20 và thường được uống sau bữa tối.",
+  "so_voi_iba": "Giống công thức IBA: 50 ml cognac và 20 ml crème de menthe trắng, khuấy với đá trong ly khuấy rồi lọc vào ly martini đã làm lạnh, lá bạc hà để trang trí không bắt buộc.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Stinger", "url": "https://iba-world.com/iba-cocktail/stinger/"}
+  ],
+  "faq": [
+    {"hoi": "Stinger khác Grasshopper thế nào?", "dap": "Cả hai đều có rượu mùi bạc hà. Stinger dùng cognac, khuấy và không có kem nên khô và mạnh hơn. Grasshopper dùng rượu mùi ca cao và kem tươi, ngọt và béo như món tráng miệng. Xem [cách pha Grasshopper](/cong-thuc/grasshopper/)."},
+    {"hoi": "Dùng brandy thường thay cognac được không?", "dap": "Được. Cognac là một loại brandy nho; một chai brandy nho bình thường cũng pha được, chỉ kém thơm hơn một chút."},
+    {"hoi": "Stinger có mạnh không?", "dap": "Có. Ly chỉ có rượu: 50 ml cognac và 20 ml rượu mùi, không có nước ép pha loãng. Hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha stinger", "cocktail cognac bạc hà", "stinger cocktail", "cocktail sau bữa ăn"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

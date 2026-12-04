@@ -1,0 +1,58 @@
+{
+  "slug": "illegal",
+  "anh": "illegal.jpg",
+  "thu_tu": 129,
+  "ten": "Illegal",
+  "tieu_de_seo": "Cách pha Illegal: mezcal và rum | Saigon Shake & Stir",
+  "ten_phu": "Mezcal, rum trắng overproof, falernum, maraschino, chanh xanh và đường lắc lạnh, khói nhẹ, chua ngọt cay",
+  "mo_ta": "Công thức Illegal: 30 ml mezcal, 15 ml rum trắng overproof, 15 ml falernum, 1 thìa pha chế maraschino, 22,5 ml chanh xanh, 15 ml syrup, lắc, lọc vào ly coupe.",
+  "tom_tat": "Illegal gồm **30 ml mezcal Espadín, 15 ml rum trắng Jamaica loại overproof, 15 ml falernum, 1 thìa pha chế maraschino, 22,5 ml nước cốt chanh xanh và 15 ml syrup đường**, thêm vài giọt lòng trắng trứng nếu thích, lắc mạnh với đá rồi lọc vào ly coupe đã làm lạnh. Ly chua ngọt, mùi khói của mezcal và gia vị của falernum.",
+  "ly": "coupe",
+  "nhom": "sour",
+  "kieu": "lac",
+  "da": "khong_da",
+  "da_thay": ["vien"],
+  "cach_pha": "Lắc (shake)",
+  "do_kho": "Trung bình",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Mezcal",
+  "chai": ["mezcal","rum_trang","falernum","maraschino"],
+  "trang_tri": [],
+  "nguyen_lieu": [
+    {"luong":"30 ml","ten":"mezcal Espadín"},
+    {"luong":"15 ml","ten":"rum trắng Jamaica loại overproof (độ cồn rất cao)"},
+    {"luong":"15 ml","ten":"falernum"},
+    {"luong":"1 thìa pha chế (khoảng 5 ml)","ten":"maraschino (rượu mùi anh đào)"},
+    {"luong":"22,5 ml","ten":"nước cốt chanh xanh vắt tươi"},
+    {"luong":"15 ml","ten":"syrup đường"},
+    {"luong":"Vài giọt","ten":"lòng trắng trứng (tùy chọn)"},
+    {"luong":"Đầy bình","ten":"đá viên"}
+  ],
+  "cac_buoc": [
+    "Làm lạnh ly coupe trong ngăn đá vài phút.",
+    "Cho tất cả nguyên liệu vào bình lắc.",
+    "Thêm đá, đậy chặt và lắc thật mạnh khoảng 15 giây.",
+    "Lọc vào ly coupe."
+  ],
+  "meo": [
+    "**Có thể phục vụ trên đá**: IBA cho phép rót vào cốc đất nung có đá viên thay cho ly coupe.",
+    "**Rum overproof rất nặng độ.** Không có thì dùng rum trắng thường; ly nhẹ hơn một chút.",
+    "**Vài giọt lòng trắng trứng** chỉ để ly mượt và có lớp bọt mỏng; bỏ đi cũng được."
+  ],
+  "bien_tau": [
+    {"ten":"Naked and Famous","mo_ta":"Một ly mezcal khác: mezcal, Chartreuse vàng, Aperol và chanh bằng nhau. Xem [Naked and Famous](/cong-thuc/naked-and-famous/)."}
+  ],
+  "nguon_goc": "Illegal là một cocktail mezcal hiện đại trong danh sách cocktail chính thức của IBA.",
+  "so_voi_iba": "Giống công thức IBA: 30 ml mezcal Espadín, 15 ml rum trắng overproof Jamaica, 15 ml falernum, 1 thìa pha chế maraschino, 22,5 ml chanh xanh, 15 ml syrup đường, vài giọt lòng trắng trứng (tùy chọn), lắc mạnh, lọc vào ly cocktail lạnh hoặc rót trên đá trong cốc đất nung; không trang trí.",
+  "nguon": [
+    {"ten":"IBA (Hiệp hội Bartender Quốc tế): Illegal","url":"https://iba-world.com/iba-cocktail/illegal/"}
+  ],
+  "faq": [
+    {"hoi":"Mezcal khác tequila thế nào?","dap":"Cả hai đều chưng cất từ cây agave ở Mexico. Tequila làm từ agave xanh ở vùng quy định; mezcal có thể dùng nhiều loại agave (Espadín là phổ biến nhất) và thường nướng agave trong hố nên có mùi khói."},
+    {"hoi":"Uống trứng sống trong cocktail có an toàn không?","dap":"Lòng trắng trứng sống có thể mang vi khuẩn Salmonella; trứng tươi hay rửa sạch vỏ cũng không loại bỏ được nguy cơ này. Ở đây chỉ vài giọt và không bắt buộc: nếu dùng, chọn lòng trắng trứng đã thanh trùng hoặc aquafaba (nước luộc đậu gà). Phụ nữ mang thai, trẻ nhỏ, người lớn tuổi hoặc có sức đề kháng yếu nên bỏ trứng."},
+    {"hoi":"Illegal có mạnh không?","dap":"Khá mạnh: mezcal cùng rum overproof rất nặng độ, chỉ có ít chanh. Hãy uống chậm, uống có chừng mực và không lái xe sau khi uống."}
+  ],
+  "tu_khoa": ["illegal cocktail","cocktail mezcal","cocktail falernum","cách pha illegal"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

@@ -1,5 +1,6 @@
 {
   "slug": "bees-knees",
+  "anh": "bees-knees.jpg",
   "thu_tu": 36,
   "ten": "Bee's Knees",
   "tieu_de_seo": "Cách pha Bee's Knees: gin, mật ong | Saigon Shake & Stir",
@@ -15,6 +16,7 @@
   "thoi_gian_phut": 4,
   "ruou_nen": "Gin",
   "chai": ["gin"],
+  "trang_tri": ["vo_cam_chanh"],
   "nguyen_lieu": [
     {"luong": "52,5 ml", "ten": "dry gin"},
     {"luong": "22,5 ml", "ten": "nước cốt chanh vàng vắt tươi"},

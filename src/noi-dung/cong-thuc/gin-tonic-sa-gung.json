@@ -1,0 +1,52 @@
+{
+  "slug": "gin-tonic-sa-gung",
+  "anh": "gin-tonic-sa-gung.jpg",
+  "thu_tu": 77,
+  "ten": "Gin tonic sả gừng",
+  "tieu_de_seo": "Cách pha Gin tonic sả gừng | Saigon Shake & Stir",
+  "ten_phu": "Gin và tonic với sả đập dập và vài lát gừng tươi, thơm the và ấm nhẹ",
+  "mo_ta": "Công thức Gin tonic sả gừng: dầm nhẹ 1 cây sả và 2 lát gừng trong ly, thêm đá, 45 ml gin và 120 ml nước tonic lạnh, khuấy nhẹ, cài lát chanh.",
+  "tom_tat": "Gin tonic sả gừng gồm **45 ml gin, 120 ml nước tonic, 1 cây sả và 2 lát gừng tươi**. Dầm nhẹ sả và gừng trong đáy ly cho dậy mùi, thêm đá, rót gin rồi tonic, khuấy nhẹ và cài lát chanh. Ly mát, đắng nhẹ của tonic, thơm sả và hơi ấm vị gừng.",
+  "ly": "highball",
+  "nhom": "highball",
+  "kieu": "dam",
+  "da": "vien",
+  "cach_pha": "Dầm nhẹ, pha trực tiếp trong ly",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Gin",
+  "chai": ["gin"],
+  "trang_tri": ["lat_cam_chanh"],
+  "nguyen_lieu": [
+    {"luong": "45 ml", "ten": "gin"},
+    {"luong": "120 ml", "ten": "nước tonic, để lạnh"},
+    {"luong": "1 cây", "ten": "sả, lấy phần gốc trắng, cắt khúc và đập dập"},
+    {"luong": "2 lát", "ten": "gừng tươi mỏng"},
+    {"luong": "1 lát", "ten": "chanh để trang trí"},
+    {"luong": "Đầy ly", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Cho sả và gừng vào đáy ly highball, dầm nhẹ vài cái cho dậy mùi, không cần dầm nát.",
+    "Cho đá đầy ly.",
+    "Rót gin, rồi rót tonic từ từ theo thành ly để giữ ga.",
+    "Khuấy nhẹ một vòng từ dưới lên, cài lát chanh lên miệng ly."
+  ],
+  "meo": [
+    "**Chỉ dầm nhẹ.** Dầm nát sả và gừng sẽ làm ly đục và cay gắt.",
+    "**Muốn mùi sả rõ hơn:** ngâm 2 cây sả đập dập trong chai gin vài giờ trước khi pha, rồi lọc bỏ sả.",
+    "**Tonic phải lạnh và mới mở** để ly còn nhiều ga."
+  ],
+  "bien_tau": [
+    {"ten": "Gin tonic sả gừng mật ong", "mo_ta": "Thêm 10 ml syrup mật ong khi dầm sả và gừng. Ly ngọt tròn hơn, bớt đắng của tonic."}
+  ],
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir. Sả và gừng là hai gia vị có ở hầu hết căn bếp Việt Nam, hợp với mùi thảo mộc của gin.",
+  "so_voi_iba": "Gin tonic sả gừng không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir, dựa trên [Gin tonic](/cong-thuc/gin-tonic/) và thêm sả, gừng.",
+  "faq": [
+    {"hoi": "Dùng sả khô được không?", "dap": "Nên dùng sả tươi; sả khô gần như không tiết mùi khi dầm. Nếu chỉ có sả khô, ngâm với gin vài giờ rồi lọc."},
+    {"hoi": "Có cần lắc không?", "dap": "Không. Tonic có ga nên chỉ pha trực tiếp trong ly và khuấy nhẹ; lắc sẽ làm mất ga."},
+    {"hoi": "Gin tonic sả gừng có mạnh không?", "dap": "Nhẹ hơn nhiều cocktail khác vì 45 ml gin được pha với nhiều tonic. Nhưng ly vẫn có cồn và rất dễ uống; hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["gin tonic sả gừng", "cocktail sả", "cocktail gừng", "gin tonic việt nam"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

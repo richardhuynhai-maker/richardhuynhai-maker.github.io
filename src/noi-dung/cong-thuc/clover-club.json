@@ -1,0 +1,57 @@
+{
+  "slug": "clover-club",
+  "anh": "clover-club.jpg",
+  "thu_tu": 49,
+  "ten": "Clover Club",
+  "tieu_de_seo": "Cách pha Clover Club: gin và mâm xôi | Saigon Shake & Stir",
+  "ten_phu": "Gin, siro mâm xôi, chanh vàng và lòng trắng trứng, ly hồng nhạt với lớp bọt mịn",
+  "mo_ta": "Công thức Clover Club: 45 ml gin, 15 ml siro mâm xôi, 15 ml nước cốt chanh vàng, vài giọt lòng trắng trứng, lắc kỹ rồi lọc vào ly coupe lạnh.",
+  "tom_tat": "Clover Club gồm **45 ml gin, 15 ml siro mâm xôi (raspberry), 15 ml nước cốt chanh vàng và vài giọt lòng trắng trứng**, lắc kỹ với đá rồi lọc vào ly coupe đã làm lạnh, trang trí vài quả mâm xôi tươi. Ly màu hồng, chua ngọt vị quả mọng, có lớp bọt mịn trên mặt.",
+  "ly": "coupe",
+  "nhom": "sour",
+  "kieu": "lac",
+  "da": "khong_da",
+  "cach_pha": "Lắc (shake)",
+  "do_kho": "Trung bình",
+  "thoi_gian_phut": 6,
+  "ruou_nen": "Gin",
+  "chai": ["gin"],
+  "trang_tri": ["trai_cay"],
+  "nguyen_lieu": [
+    {"luong": "45 ml", "ten": "gin"},
+    {"luong": "15 ml", "ten": "siro mâm xôi (raspberry syrup), mua sẵn hoặc tự nấu"},
+    {"luong": "15 ml", "ten": "nước cốt chanh vàng vắt tươi"},
+    {"luong": "Vài giọt", "ten": "lòng trắng trứng"},
+    {"luong": "Vài quả", "ten": "mâm xôi tươi để trang trí"},
+    {"luong": "Đầy bình", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Nếu chưa có siro mâm xôi, nấu trước theo phần Mẹo và để nguội.",
+    "Làm lạnh ly coupe trong ngăn đá vài phút.",
+    "Cho gin, siro mâm xôi, nước cốt chanh và lòng trắng trứng vào bình lắc. Đậy nắp, **lắc không đá** (dry shake) khoảng 10 giây cho trứng nổi bọt.",
+    "Thêm đá đến khoảng 2/3 bình, lắc thật mạnh thêm 10–15 giây.",
+    "Lọc vào ly coupe, chờ vài giây cho bọt ổn định, rồi xiên vài quả mâm xôi vào que đặt ngang miệng ly."
+  ],
+  "meo": [
+    "**Tự nấu siro mâm xôi:** cho 100 g quả mâm xôi (tươi hoặc đông lạnh), 100 g đường và 100 ml nước vào nồi, đun nhỏ lửa khoảng 5 phút, dằm nhẹ cho quả ra màu, rồi lọc bỏ hạt và để nguội. Cất ngăn mát, dùng trong vài ngày. Cách làm giống [syrup đường](/kien-thuc/cach-lam-syrup-duong/), chỉ thêm quả.",
+    "**Mâm xôi tươi khó tìm** thì dùng quả đông lạnh để nấu siro; màu và mùi vẫn tốt. Phần trang trí có thể bỏ nếu không có quả tươi.",
+    "**Muốn lớp bọt dày hơn:** IBA chỉ ghi vài giọt lòng trắng trứng; dùng khoảng 15 ml sẽ cho lớp bọt dày và mịn hơn.",
+    "**Nên dùng lòng trắng trứng đã thanh trùng** (bán dạng hộp) hoặc nước luộc đậu gà (aquafaba); cả hai đều tạo bọt tốt. Trứng tươi hay rửa sạch vỏ không loại bỏ được nguy cơ nhiễm khuẩn của trứng sống."
+  ],
+  "bien_tau": [
+    {"ten": "Clover Club dâu tây", "mo_ta": "Nấu siro bằng dâu tây thay mâm xôi, cùng tỉ lệ. Ly ngọt và thơm hơn, bớt chua của quả mọng."}
+  ],
+  "nguon_goc": "Theo các tài liệu thường được dẫn, ly mang tên câu lạc bộ Clover Club ở Philadelphia (Mỹ), nơi ly này được biết đến từ khoảng đầu thế kỷ 20, trước thời Cấm rượu.",
+  "so_voi_iba": "Giống công thức IBA: 45 ml gin, 15 ml siro mâm xôi, 15 ml nước cốt chanh vàng và vài giọt lòng trắng trứng, lắc kỹ với đá rồi lọc vào ly cocktail đã làm lạnh, trang trí mâm xôi tươi. Bước lắc không đá và cách tự nấu siro là thêm cho dễ làm ở nhà, không có trong công thức IBA.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Clover Club", "url": "https://iba-world.com/iba-cocktail/clover-club/"}
+  ],
+  "faq": [
+    {"hoi": "Không dùng trứng được không?", "dap": "Được. Ly sẽ không có lớp bọt mịn trên mặt, vị vẫn chua ngọt như cũ. Có thể thay bằng nước luộc đậu gà (aquafaba) để vẫn có bọt."},
+    {"hoi": "Không có mâm xôi thì dùng gì?", "dap": "Dùng siro dâu tây tự nấu. Ly sẽ khác bản gốc một chút: ngọt và thơm hơn, bớt chua."},
+    {"hoi": "Clover Club có mạnh không?", "dap": "Có. Một ly chứa 45 ml gin, chỉ được làm dịu bởi chanh và siro. Vị chua ngọt dễ uống, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha clover club", "cocktail gin mâm xôi", "clover club cocktail", "cocktail lòng trắng trứng"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

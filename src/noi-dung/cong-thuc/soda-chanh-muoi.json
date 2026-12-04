@@ -1,0 +1,53 @@
+{
+  "slug": "soda-chanh-muoi",
+  "anh": "soda-chanh-muoi.jpg",
+  "thu_tu": 99,
+  "ten": "Soda chanh muối (không cồn)",
+  "tieu_de_seo": "Cách làm soda chanh muối không cồn | Saigon Shake & Stir",
+  "ten_phu": "Chanh muối dầm với đường, thêm đá và soda, chua mặn ngọt, giải khát, không có rượu",
+  "mo_ta": "Cách làm soda chanh muối không cồn: dầm nửa trái chanh muối với 20 ml syrup, nếm rồi thêm nước ngâm từng thìa, thêm đá và 180 ml soda, khuấy nhẹ.",
+  "tom_tat": "Soda chanh muối gồm **nửa đến 1 trái chanh muối, tối đa 15 ml nước ngâm chanh muối, 20 ml syrup đường và khoảng 180 ml soda**. Dầm nửa trái chanh muối với syrup trong ly, nếm rồi mới thêm chanh hoặc nước ngâm cho vừa mặn, thêm đá và rót soda. Ly chua mặn ngọt, thơm mùi chanh muối lâu ngày, sủi bọt và không có cồn.",
+  "khong_con": true,
+  "ly": "highball",
+  "nhom": "sour",
+  "kieu": "dam",
+  "da": "vien",
+  "cach_pha": "Dầm, pha trực tiếp trong ly",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 2,
+  "ruou_nen": "Không cồn",
+  "chai": [],
+  "trang_tri": ["lat_cam_chanh"],
+  "nguyen_lieu": [
+    {"luong": "1/2–1 trái", "ten": "chanh muối (chanh ngâm muối lâu ngày), bắt đầu với nửa trái"},
+    {"luong": "0–15 ml", "ten": "nước ngâm chanh muối, thêm từng thìa sau khi nếm"},
+    {"luong": "20 ml", "ten": "syrup đường"},
+    {"luong": "Khoảng 180 ml", "ten": "soda không đường, để lạnh"},
+    {"luong": "1 lát", "ten": "chanh tươi để trang trí"},
+    {"luong": "Đầy ly", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Cho nửa trái chanh muối và syrup đường vào đáy ly highball, dầm cho chanh nát và ra nước. Nếm thử: muốn mặn hơn thì thêm nước ngâm từng thìa cà phê (5 ml) hoặc thêm chanh muối, nếm lại sau mỗi lần thêm.",
+    "Cho đá đầy ly.",
+    "Rót soda từ từ theo thành ly, khuấy nhẹ một vòng.",
+    "Cài lát chanh lên miệng ly."
+  ],
+  "meo": [
+    "**Cho ít trước, nếm rồi thêm.** Chanh muối mỗi hũ mặn khác nhau. Thêm syrup chỉ che bớt vị mặn chứ không làm ly bớt muối; lỡ mặn thì thêm đá, soda hoặc nước lọc.",
+    "**Dùng nước lọc lạnh** thay soda nếu muốn ly dịu, không có ga, giống ly chanh muối ngoài quán.",
+    "**Thêm vài lá bạc hà** khi dầm để ly thơm mát hơn."
+  ],
+  "bien_tau": [
+    {"ten": "Bia chanh muối", "mo_ta": "Thay soda bằng bia lager. Ly có cồn; xem [Bia chanh muối](/cong-thuc/bia-chanh-muoi/)."}
+  ],
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên ly chanh muối quen thuộc ở các quán nước Việt Nam, thêm soda cho sủi bọt.",
+  "so_voi_iba": "Đồ uống không cồn này không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir.",
+  "faq": [
+    {"hoi": "Không có chanh muối thì sao?", "dap": "Dùng 20 ml nước cốt chanh tươi và một nhúm muối. Vị tươi hơn nhưng thiếu mùi chanh muối lâu ngày."},
+    {"hoi": "Chanh muối tự ngâm được không?", "dap": "Được, nhưng nên làm theo một công thức đáng tin cậy có tỉ lệ muối rõ ràng, dùng hũ thủy tinh sạch và khô, giữ chanh luôn ngập trong nước muối. Màu vỏ chỉ cho biết chanh đã ngâm lâu, không cho biết hũ có an toàn; thấy mốc, nhớt hay mùi lạ thì bỏ cả hũ. Không chắc thì mua chanh muối đóng hũ bán sẵn."},
+    {"hoi": "Soda chanh muối có cồn không?", "dap": "Không. Ly chỉ có chanh muối, đường và soda, hợp cho người không uống rượu hoặc phải lái xe. Chanh muối khá mặn, nên người cần ăn nhạt hoặc kiêng muối nên dùng ít chanh, bỏ nước ngâm và chỉ uống một ly."}
+  ],
+  "tu_khoa": ["soda chanh muối", "chanh muối", "mocktail chanh", "đồ uống không cồn việt nam"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "jungle-bird",
+  "anh": "jungle-bird.jpg",
+  "thu_tu": 56,
+  "ten": "Jungle Bird",
+  "tieu_de_seo": "Cách pha Jungle Bird: rum đen, Campari | Saigon Shake & Stir",
+  "ten_phu": "Rum đen, Campari, nước dứa và chanh lắc lạnh, vị nhiệt đới có chút đắng",
+  "mo_ta": "Công thức Jungle Bird: 45 ml rum đen, 22,5 ml Campari, 45 ml nước dứa, 15 ml chanh, 15 ml syrup đường nâu, lắc với đá rồi lọc vào ly rocks đầy đá.",
+  "tom_tat": "Jungle Bird gồm **45 ml rum đen, 22,5 ml Campari, 45 ml nước ép dứa, 15 ml nước cốt chanh xanh và 15 ml syrup đường nâu**, lắc với đá rồi lọc vào ly rocks đầy đá, trang trí miếng dứa. Ly màu đỏ cam, ngọt thơm dứa, có vị đắng nhẹ của Campari và mùi rum đậm.",
+  "ly": "rocks",
+  "nhom": "sour",
+  "kieu": "lac",
+  "da": "vien",
+  "cach_pha": "Lắc (shake)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 5,
+  "ruou_nen": "Rum",
+  "chai": ["rum_den", "campari"],
+  "trang_tri": ["trai_cay"],
+  "nguyen_lieu": [
+    {"luong": "45 ml", "ten": "rum đen loại blackstrap"},
+    {"luong": "22,5 ml", "ten": "Campari"},
+    {"luong": "45 ml", "ten": "nước ép dứa (thơm) tươi"},
+    {"luong": "15 ml", "ten": "nước cốt chanh xanh vắt tươi"},
+    {"luong": "15 ml", "ten": "syrup đường nâu (đường nâu và nước tỉ lệ 1:1)"},
+    {"luong": "1 miếng", "ten": "dứa để trang trí"},
+    {"luong": "Đầy bình", "ten": "đá viên để lắc, cùng đá viên đầy ly để phục vụ"}
+  ],
+  "cac_buoc": [
+    "Làm syrup đường nâu: khuấy tan đường nâu với nước nóng theo tỉ lệ 1:1, để nguội.",
+    "Cho đá đầy ly rocks.",
+    "Cho rum, Campari, nước dứa, nước cốt chanh và syrup đường nâu vào bình lắc, thêm đá đến khoảng 2/3 bình.",
+    "Đậy chặt, lắc mạnh khoảng 10–15 giây, rồi lọc vào ly rocks đầy đá.",
+    "Cài miếng dứa lên miệng ly."
+  ],
+  "meo": [
+    "**Nước dứa ép tươi** cho lớp bọt nhẹ trên mặt ly và vị thơm hơn nước dứa hộp.",
+    "**Blackstrap rum** là rum đen làm từ mật rỉ đường đậm, rất sẫm màu và có vị mật mía. Không có thì dùng rum đen thường; ly sẽ nhẹ vị hơn.",
+    "**Thấy đắng quá?** Lần đầu có thể giảm Campari xuống 15 ml rồi tăng dần."
+  ],
+  "bien_tau": [
+    {"ten": "Jungle Bird Aperol", "mo_ta": "Thay Campari bằng Aperol. Ly ngọt hơn, bớt đắng và có màu cam sáng hơn."}
+  ],
+  "nguon_goc": "Theo các tài liệu thường được dẫn, Jungle Bird ra đời vào những năm 1970 ở quầy bar của khách sạn Hilton tại Kuala Lumpur (Malaysia).",
+  "so_voi_iba": "Giống công thức IBA: 45 ml rum blackstrap, 22,5 ml Campari, 45 ml nước ép dứa, 15 ml nước cốt chanh và 15 ml syrup đường demerara, lắc với đá rồi lọc vào ly rocks đầy đá, trang trí miếng dứa. Ở đây dùng đường nâu thông thường để làm syrup.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Jungle Bird", "url": "https://iba-world.com/iba-cocktail/jungle-bird/"}
+  ],
+  "faq": [
+    {"hoi": "Dùng syrup đường trắng được không?", "dap": "Được. Ly vẫn cân bằng, chỉ thiếu chút mùi mật mía của đường nâu."},
+    {"hoi": "Jungle Bird có giống Negroni không?", "dap": "Chỉ chung Campari. Jungle Bird là ly rum chua ngọt kiểu nhiệt đới với dứa và chanh; Negroni là ly khuấy chỉ có rượu, đắng và đậm hơn nhiều."},
+    {"hoi": "Jungle Bird có mạnh không?", "dap": "Vừa phải: 45 ml rum và 22,5 ml Campari, được pha với nước dứa và chanh. Vị ngọt dễ uống, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha jungle bird", "cocktail rum campari", "jungle bird cocktail", "cocktail rum dứa"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

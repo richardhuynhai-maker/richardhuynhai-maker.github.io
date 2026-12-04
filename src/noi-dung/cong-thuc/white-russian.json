@@ -18,6 +18,7 @@
   "ruou_nen": "Vodka",
   "chai": ["vodka", "ruou_mui_ca_phe"],
   "chai_thay": {"ruou_mui_ca_phe": ["khong_can_chai"]},
+  "trang_tri": [],
   "nguyen_lieu": [
     {"luong": "50 ml", "ten": "vodka"},
     {"luong": "20 ml", "ten": "rượu mùi cà phê (coffee liqueur, ví dụ Kahlúa)"},

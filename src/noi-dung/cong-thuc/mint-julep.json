@@ -1,0 +1,58 @@
+{
+  "slug": "mint-julep",
+  "anh": "mint-julep.jpg",
+  "thu_tu": 38,
+  "ten": "Mint Julep",
+  "tieu_de_seo": "Cách pha Mint Julep: bourbon, bạc hà | Saigon Shake & Stir",
+  "ten_phu": "Bourbon, bạc hà và chút đường trên đá vụn, khuấy đến khi ly đọng sương",
+  "mo_ta": "Công thức Mint Julep: 60 ml bourbon, 4 nhánh bạc hà, 1 thìa cà phê đường, dầm nhẹ rồi khuấy với đá vụn đến khi ly lạnh buốt. Kèm cách đập đá vụn tại nhà.",
+  "tom_tat": "Mint Julep gồm **60 ml bourbon, 4 nhánh bạc hà (húng lủi), 1 thìa cà phê đường và 2 thìa cà phê nước**. Dầm nhẹ bạc hà với đường và nước ngay trong ly, cho đầy đá vụn, rót bourbon rồi khuấy đến khi thành ly lạnh buốt, mờ sương. Ly đậm vị whiskey, ngọt nhẹ, thơm mát bạc hà.",
+  "ly": "rocks",
+  "nhom": "khuay",
+  "kieu": "dam",
+  "da": "vun",
+  "cach_pha": "Dầm, pha trực tiếp trong ly",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 5,
+  "ruou_nen": "Whiskey",
+  "chai": ["whiskey"],
+  "trang_tri": ["bac_ha"],
+  "nguyen_lieu": [
+    {"luong": "60 ml", "ten": "whiskey bourbon"},
+    {"luong": "4 nhánh", "ten": "bạc hà (húng lủi) để dầm"},
+    {"luong": "1 nhánh", "ten": "bạc hà đẹp để trang trí"},
+    {"luong": "1 thìa cà phê", "ten": "đường xay mịn, hoặc 10 ml syrup đường"},
+    {"luong": "2 thìa cà phê", "ten": "nước lọc (bỏ nếu dùng syrup đường)"},
+    {"luong": "Đầy ly", "ten": "đá đập vụn hoặc đá bào"}
+  ],
+  "cac_buoc": [
+    "Nhặt lá từ 4 nhánh bạc hà cho vào đáy ly rocks, thêm đường và nước.",
+    "Dầm nhẹ 3–4 lần cho đường tan và lá dậy mùi. Chỉ ấn cho lá dập nhẹ, đừng nghiền nát.",
+    "Cho đá vụn đầy ly, nén nhẹ, rồi rót bourbon vào.",
+    "Dùng thìa dài khuấy đều từ đáy lên đến khi mặt ngoài ly lạnh buốt và mờ sương. Đá xẹp xuống thì thêm đá vụn cho đầy ly.",
+    "Vỗ nhẹ nhánh bạc hà trang trí giữa hai lòng bàn tay cho dậy mùi, rồi cắm vào ly sát ống hút."
+  ],
+  "meo": [
+    "**Đá vụn là phần quan trọng nhất.** Không có máy bào đá, cho đá viên vào túi sạch, bọc khăn rồi đập bằng chày hoặc vật nặng. Đập xong dùng ngay. Xem thêm bài [Đá trong cocktail](/kien-thuc/da-trong-cocktail/).",
+    "**Cắm bạc hà sát ống hút** để mũi ngửi thấy mùi bạc hà mỗi lần uống. Phần lớn mùi thơm của ly đến từ nhánh bạc hà trên mặt.",
+    "**Mua đúng loại lá.** Ở miền Nam, \"bạc hà\" ngoài chợ có thể là dọc mùng dùng nấu canh chua. Khi mua, hãy hỏi lá húng lủi.",
+    "**Cốc kim loại nhanh lạnh và dễ thấy sương.** Nếu có cốc inox, mặt ngoài cốc sẽ đọng sương trắng rất đẹp; ly thủy tinh cũng được, chỉ là ít đọng sương hơn."
+  ],
+  "bien_tau": [
+    {"ten": "Julep cognac", "mo_ta": "Thay bourbon bằng cognac hoặc brandy, giữ nguyên bạc hà, đường và đá vụn. Vị trái cây, mềm hơn."},
+    {"ten": "Julep đường thốt nốt", "mo_ta": "Thay đường trắng bằng 10 ml syrup đường thốt nốt (nấu đường thốt nốt với nước tỉ lệ 1:1) và bỏ phần nước. Vị caramel, rất hợp với bourbon."}
+  ],
+  "nguon_goc": "Chữ julep bắt nguồn từ tiếng Ả Rập julab và tiếng Ba Tư gulab (nước hoa hồng), ban đầu chỉ một loại nước ngọt pha thuốc. Ở miền Nam nước Mỹ, julep dần thành đồ uống rượu pha đường và bạc hà trên đá vụn, và bản dùng bourbon trở thành đồ uống truyền thống của giải đua ngựa Kentucky Derby từ thế kỷ 20.",
+  "so_voi_iba": "Bourbon, bạc hà, đường và nước giống công thức IBA (60 ml bourbon, 4 nhánh bạc hà, 1 thìa cà phê đường bột, 2 thìa cà phê nước), dầm nhẹ rồi khuấy với đá vụn đến khi ly đọng sương. IBA pha trong cốc julep bằng thép không gỉ; ở đây dùng ly rocks cho dễ tìm, và thêm cách dùng syrup thay đường bột.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Mint Julep", "url": "https://iba-world.com/iba-cocktail/mint-julep/"}
+  ],
+  "faq": [
+    {"hoi": "Mint Julep khác Mojito thế nào?", "dap": "Mojito dùng rum trắng, nước cốt chanh và soda trong ly cao, chua ngọt và nhẹ. Mint Julep dùng bourbon, không có chanh hay soda, chỉ có đường và đá vụn, nên đậm vị rượu hơn nhiều. Xem [cách pha Mojito](/cong-thuc/mojito/)."},
+    {"hoi": "Dùng whiskey khác thay bourbon được không?", "dap": "Được. Rye cho vị cay và khô hơn. Whiskey khác cũng pha được nhưng vị sẽ khác bản gốc dùng bourbon."},
+    {"hoi": "Mint Julep có mạnh không?", "dap": "Có. Một ly chứa 60 ml bourbon, chỉ được làm dịu bởi chút đường và phần đá tan. Hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha mint julep", "công thức mint julep", "cocktail bourbon bạc hà", "mint julep đá vụn"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

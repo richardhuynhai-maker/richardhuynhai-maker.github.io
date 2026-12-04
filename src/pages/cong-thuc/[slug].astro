@@ -10,7 +10,8 @@ import { TRANG_KIEM_CHUNG, kiemChung } from '../../lib/kiem-chung';
 import { nhomRuouNen } from '../../lib/ruou-nen';
 import { BAI_NGUYEN_LIEU, dungNguyenLieu, layMucNguyenLieu } from '../../lib/nguyen-lieu';
 import { BAI_THUAT_NGU, layTuTheoKieu } from '../../lib/thuat-ngu';
-import { BAI_DA, BAI_LY, BAI_NHOM, TEN, TEN_DA, TEN_LY, TEN_NHOM, URL_GOC, fmt, ngayIso, ngayVn, toChuc, tron } from '../../lib/site';
+import { BAI_DA, BAI_LY, BAI_NHOM, TEN, TEN_DA, TEN_LY, TEN_NHOM, URL_GOC, chuThoiGian, fmt, ngayIso, ngayVn, tongPhut, toChuc, tron } from '../../lib/site';
+import { type DoanTrangTri, trangTriCuaMon } from '../../lib/trang-tri';
 
 export async function getStaticPaths() {
   const ds = await layCongThuc();
@@ -32,12 +33,15 @@ const nlLa = (await layMucNguyenLieu()).filter((m) => dungNguyenLieu(r, m.khop))
 // Cách pha của ly này có mục giải thích trong bài Thuật ngữ pha chế (không có bài thì không dẫn).
 const maCachPha = (await layTuTheoKieu()).get(d.kieu);
 // Dòng Ly dẫn sang đúng mục của kiểu ly đó trong bài Các loại ly; dòng Cách pha dẫn sang thuật ngữ tương ứng;
-// dòng Đá dẫn sang mục loại đá trong bài Đá trong cocktail.
-const thongSo: [string, string, string?][] = [
+// dòng Đá dẫn sang mục loại đá trong bài Đá trong cocktail; dòng Trang trí dùng chữ của chính món,
+// mỗi phần dẫn sang kiểu tương ứng trong bài Trang trí cocktail (src/lib/trang-tri.ts).
+const trangTri = trangTriCuaMon(d);
+const thongSo: [string, string | DoanTrangTri[], string?][] = [
   ['Ly', TEN_LY[d.ly], `${BAI_LY}#ly-${d.ly}`],
   ['Cách pha', d.cach_pha, maCachPha && `${BAI_THUAT_NGU}#tu-${maCachPha}`],
   ['Đá', TEN_DA[d.da], `${BAI_DA}#da-${d.da}`],
-  ['Thời gian', `${d.thoi_gian_phut} phút`],
+  ['Trang trí', trangTri.length ? trangTri : 'Không cần'],
+  ['Thời gian', chuThoiGian(d)],
   ['Độ khó', d.do_kho],
 ];
 const duongDan: [string, string][] = [['Trang chủ', '/'], ['Công thức', '/cong-thuc/'], [d.ten, p]];
@@ -51,7 +55,7 @@ const duLieu: Record<string, unknown> = {
   recipeCategory: d.khong_con ? 'Mocktail' : 'Cocktail',
   recipeYield: '1 ly',
   prepTime: `PT${d.thoi_gian_phut}M`,
-  totalTime: `PT${d.thoi_gian_phut}M`,
+  totalTime: `PT${tongPhut(d)}M`,
   recipeIngredient: d.nguyen_lieu.map((x) => `${x.luong} ${tron(x.ten)}`),
   recipeInstructions: d.cac_buoc.map((s, i) => ({ '@type': 'HowToStep', position: i + 1, text: tron(s) })),
   keywords: d.tu_khoa.join(', '),
@@ -97,7 +101,12 @@ if (trichDan.length) duLieu.citation = trichDan;
       </header>
     )}
     <div class="wrap recipe-top">
-      <dl class="specs">{thongSo.map(([k, v, lk]) => <div class="spec"><dt>{k}</dt><dd>{lk ? <a href={lk}>{v}</a> : v}</dd></div>)}</dl>
+      <dl class="specs">{thongSo.map(([k, v, lk]) => (
+        <div class="spec"><dt>{k}</dt><dd>{
+          Array.isArray(v) ? v.map(([chu, lkMuc]) => (lkMuc ? <a href={lkMuc}>{chu}</a> : chu))
+            : lk ? <a href={lk}>{v}</a> : v
+        }</dd></div>
+      ))}</dl>
       <div class="answer"><p class="label">Tóm tắt nhanh</p><p set:html={fmt(d.tom_tat)} /></div>
       <section class="verify khong-in" aria-labelledby="muc-kiem-chung">
         <div class="verify-head">
@@ -203,17 +212,25 @@ if (trichDan.length) duLieu.citation = trichDan;
 
     // Từ 10 trở lên làm tròn tới 0,5 (22,5 ml vẫn giữ nguyên); dưới 10 giữ một chữ số thập phân.
     const dinhDang = (v) => String(v >= 10 ? Math.round(v * 2) / 2 : Math.round(v * 10) / 10).replace('.', ',');
+    // Phân số giữ dạng phân số: 1/3 quả × 2 ly = 2/3 quả, 1/2 × 3 = 1 1/2.
+    const ucln = (a, b) => (b ? ucln(b, a % b) : a);
+    const phanSo = (tu, mau) => {
+      const g = ucln(tu, mau);
+      const [t, m] = [tu / g, mau / g];
+      if (m === 1) return String(t);
+      return t > m ? `${Math.floor(t / m)} ${t % m}/${m}` : `${t}/${m}`;
+    };
     const nhan = (s, n) =>
       s.replace(/(\d+(?:[.,]\d+)?)(?:\/(\d+))?/g, (_, a, b) => {
-        let v = parseFloat(a.replace(',', '.'));
-        if (b) v /= parseFloat(b);
-        return dinhDang(v * n);
+        const v = parseFloat(a.replace(',', '.'));
+        if (b && Number.isInteger(v)) return phanSo(v * n, Number(b));
+        return dinhDang((b ? v / parseFloat(b) : v) * n);
       });
 
-    // Lượng nằm trong tên nguyên liệu ("khoảng 2 quả", "hoặc 5–10 ml syrup", "thêm 1 nhánh") cũng phải nhân theo số ly.
-    // Chỉ nhân số đứng ngay trước đơn vị, nên "100% agave" hay "tỉ lệ 1:1" giữ nguyên.
+    // Lượng nằm trong tên nguyên liệu ("khoảng 2 quả", "khoảng 1/3 quả", "hoặc 5–10 ml syrup") cũng phải nhân theo số ly.
+    // Chỉ nhân số (kể cả phân số, khoảng) đứng ngay trước đơn vị, nên "100% agave" hay "tỉ lệ 1:1" giữ nguyên.
     const SO_KEM_DON_VI =
-      /\d+(?:[.,]\d+)?(?:\s?[–-]\s?\d+(?:[.,]\d+)?)?(?=\s?(?:ml|g|quả|thìa|miếng|nhánh|lá|lát|giọt|viên)(?![\p{L}]))/gu;
+      /(?<![\d/.,])\d+(?:[.,]\d+)?(?:\/\d+)?(?:\s?[–-]\s?\d+(?:[.,]\d+)?(?:\/\d+)?)?(?=\s?(?:ml|g|quả|trái|múi|cây|nụ|thìa|muỗng|cốc|chén|miếng|nhánh|lá|lát|giọt|viên|dash)(?![\p{L}]))/gu;
     const chuTrongTen = [];
     for (const ten of khung.querySelectorAll('.ten-nl')) {
       const duyet = document.createTreeWalker(ten, NodeFilter.SHOW_TEXT);

@@ -1,0 +1,53 @@
+{
+  "slug": "white-lady",
+  "anh": "white-lady.jpg",
+  "thu_tu": 52,
+  "ten": "White Lady",
+  "tieu_de_seo": "Cách pha White Lady: gin, rượu mùi cam | Saigon Shake & Stir",
+  "ten_phu": "Gin, rượu mùi cam và chanh vàng lắc lạnh, trắng đục, chua thanh",
+  "mo_ta": "Công thức White Lady: 40 ml gin, 30 ml triple sec, 20 ml nước cốt chanh vàng, lắc với đá rồi lọc vào ly coupe đã làm lạnh. Chua thanh, thơm cam.",
+  "tom_tat": "White Lady gồm **40 ml gin, 30 ml triple sec và 20 ml nước cốt chanh vàng**, lắc mạnh với đá rồi lọc vào ly coupe đã làm lạnh. Ly màu trắng đục nhạt, chua thanh, thơm cam và thảo mộc của gin. Có thể xem đây là [Sidecar](/cong-thuc/sidecar/) dùng gin thay cognac.",
+  "ly": "coupe",
+  "nhom": "sour",
+  "kieu": "lac",
+  "da": "khong_da",
+  "cach_pha": "Lắc (shake)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Gin",
+  "chai": ["gin", "triple_sec"],
+  "trang_tri": [],
+  "nguyen_lieu": [
+    {"luong": "40 ml", "ten": "gin"},
+    {"luong": "30 ml", "ten": "triple sec hoặc Cointreau"},
+    {"luong": "20 ml", "ten": "nước cốt chanh vàng vắt tươi"},
+    {"luong": "Đầy bình", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Làm lạnh ly coupe trong ngăn đá vài phút.",
+    "Cho gin, triple sec và nước cốt chanh vàng vào bình lắc.",
+    "Thêm đá đến khoảng 2/3 bình, đậy chặt và lắc mạnh khoảng 10–15 giây.",
+    "Lọc vào ly coupe đã làm lạnh."
+  ],
+  "meo": [
+    "**Chọn gin khô kiểu London dry** để vị thảo mộc cân với mùi cam ngọt của triple sec.",
+    "**Vắt chanh ngay trước khi pha.** Nước chanh để lâu bị đắng và mất mùi thơm.",
+    "**Tự chỉnh vị:** thấy ngọt quá thì giảm triple sec xuống 25 ml."
+  ],
+  "bien_tau": [
+    {"ten": "White Lady có bọt trứng", "mo_ta": "Thêm khoảng 15 ml lòng trắng trứng đã thanh trùng (hoặc aquafaba), lắc không đá trước rồi lắc với đá. Ly mịn hơn và có lớp bọt trắng trên mặt."}
+  ],
+  "nguon_goc": "Ly này thường được gắn với bartender Harry MacElhone vào đầu thế kỷ 20, nhưng nguồn gốc chính xác vẫn còn tranh cãi.",
+  "so_voi_iba": "Giống công thức IBA: 40 ml gin, 30 ml triple sec và 20 ml nước cốt chanh vàng, lắc với đá rồi lọc vào ly cocktail đã làm lạnh, không trang trí. Bản có bọt trứng chỉ là biến tấu, không có trong công thức IBA.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): White Lady", "url": "https://iba-world.com/iba-cocktail/white-lady/"}
+  ],
+  "faq": [
+    {"hoi": "White Lady khác Sidecar thế nào?", "dap": "Cùng khung rượu, rượu mùi cam và chanh vàng. Sidecar dùng cognac nên ấm và thơm mùi nho; White Lady dùng gin nên khô và thơm thảo mộc hơn. Xem [cách pha Sidecar](/cong-thuc/sidecar/)."},
+    {"hoi": "Không có triple sec thì sao?", "dap": "Ly cần rượu mùi cam để có vị ngọt và mùi cam. Không có thì nên pha ly khác như [Gin Fizz](/cong-thuc/gin-fizz/), chỉ cần gin, chanh, đường và soda."},
+    {"hoi": "White Lady có mạnh không?", "dap": "Có. Một ly có 40 ml gin và 30 ml rượu mùi cam, chỉ 20 ml chanh. Hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha white lady", "cocktail gin triple sec", "white lady cocktail", "cocktail gin chanh vàng"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

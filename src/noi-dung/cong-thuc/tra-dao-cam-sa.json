@@ -1,0 +1,53 @@
+{
+  "slug": "tra-dao-cam-sa",
+  "anh": "tra-dao-cam-sa.jpg",
+  "thu_tu": 97,
+  "ten": "Trà đào cam sả (không cồn)",
+  "tieu_de_seo": "Cách làm trà đào cam sả tại nhà | Saigon Shake & Stir",
+  "ten_phu": "Trà đen hãm cùng sả, nước đào ngâm và nước cam lắc với đá, thơm mát, không có rượu",
+  "mo_ta": "Cách làm trà đào cam sả: 120 ml trà đen hãm cùng sả, 30 ml nước đào ngâm, 30 ml nước cam vắt, lắc với đá rồi rót vào ly cao, thêm miếng đào và lát cam.",
+  "tom_tat": "Trà đào cam sả gồm **120 ml trà đen hãm cùng sả, 30 ml nước đào ngâm và 30 ml nước cam vắt**, lắc với đá rồi rót cả đá vào ly highball, thả thêm miếng đào và lát cam. Ly thơm trà và sả, ngọt mùi đào, chua nhẹ của cam, không có cồn.",
+  "khong_con": true,
+  "ly": "highball",
+  "nhom": "highball",
+  "kieu": "lac",
+  "da": "vien",
+  "cach_pha": "Lắc (shake), rót cả đá",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 8,
+  "ruou_nen": "Không cồn",
+  "chai": [],
+  "trang_tri": ["trai_cay", "lat_cam_chanh"],
+  "nguyen_lieu": [
+    {"luong": "120 ml", "ten": "trà đen hãm cùng 1 cây sả đập dập, để nguội"},
+    {"luong": "30 ml", "ten": "nước đào ngâm (siro trong hộp đào)"},
+    {"luong": "30 ml", "ten": "nước cam vắt tươi"},
+    {"luong": "2–3 miếng", "ten": "đào ngâm để trang trí"},
+    {"luong": "1 lát", "ten": "cam để trang trí"},
+    {"luong": "Đầy bình", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Hãm trà: cho 1 túi trà đen và 1 cây sả đập dập vào khoảng 150 ml nước sôi, đậy 5 phút, bỏ túi trà và sả, để nguội.",
+    "Cho trà, nước đào ngâm và nước cam vào bình lắc, thêm đá đến khoảng 2/3 bình.",
+    "Đậy chặt, lắc khoảng 10 giây cho trà lạnh và nổi bọt nhẹ.",
+    "Rót cả đá vào ly highball, thả miếng đào và lát cam vào ly."
+  ],
+  "meo": [
+    "**Lắc cho trà nổi bọt nhẹ**, giống cách các quán trà pha, ly sẽ thơm và mát hơn.",
+    "**Nước đào ngâm đã ngọt.** Nếm trước khi thêm đường; thích ngọt hơn thì thêm 10 ml syrup.",
+    "**Pha trà đậm**, vì đá tan sẽ làm loãng ly."
+  ],
+  "bien_tau": [
+    {"ten": "Trà đào có rượu", "mo_ta": "Thêm 45 ml bourbon và giảm trà còn 90 ml. Xem [Whiskey trà đào](/cong-thuc/whiskey-tra-dao/)."}
+  ],
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên ly trà đào cam sả rất phổ biến ở các quán cà phê và quán trà Việt Nam.",
+  "so_voi_iba": "Đồ uống không cồn này không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir.",
+  "faq": [
+    {"hoi": "Dùng trà túi lọc được không?", "dap": "Được. Trà đen túi lọc thông thường là đủ; chỉ cần hãm đậm hơn một chút."},
+    {"hoi": "Không có bình lắc thì sao?", "dap": "Khuấy đều các nguyên liệu trong ly có đá là được. Ly sẽ không có lớp bọt nhẹ nhưng vị như nhau."},
+    {"hoi": "Trà đào cam sả có cồn không?", "dap": "Không có cồn, nhưng có caffeine vì dùng trà đen. Người nhạy cảm với caffeine nên uống trước buổi chiều, hoặc dùng trà đã khử caffeine."}
+  ],
+  "tu_khoa": ["trà đào cam sả", "cách làm trà đào", "đồ uống không cồn", "mocktail trà đào"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

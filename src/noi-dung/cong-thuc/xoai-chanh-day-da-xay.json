@@ -1,0 +1,53 @@
+{
+  "slug": "xoai-chanh-day-da-xay",
+  "anh": "xoai-chanh-day-da-xay.jpg",
+  "thu_tu": 101,
+  "ten": "Xoài chanh dây đá xay (không cồn)",
+  "tieu_de_seo": "Cách làm xoài chanh dây đá xay | Saigon Shake & Stir",
+  "ten_phu": "Xoài chín, ruột chanh dây và chút đường xay mịn với đá, sánh mát, chua ngọt, không có rượu",
+  "mo_ta": "Cách làm xoài chanh dây đá xay không cồn: xay 100 g xoài chín, 30 ml ruột chanh dây, 15 ml syrup đường, 60 ml nước lọc với 1 cốc đá, rót vào ly cao.",
+  "tom_tat": "Xoài chanh dây đá xay gồm **100 g xoài chín, 30 ml ruột chanh dây, 15 ml syrup đường và 60 ml nước lọc**, xay mịn với khoảng 1 cốc đá rồi rót vào ly highball, thả nửa quả chanh dây lên mặt. Ly vàng cam, sánh mịn, ngọt thơm mùi xoài, chua nhẹ của chanh dây và không có cồn.",
+  "khong_con": true,
+  "ly": "highball",
+  "nhom": "trang_mieng",
+  "kieu": "xay",
+  "da": "xay",
+  "cach_pha": "Xay (blend)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 5,
+  "ruou_nen": "Không cồn",
+  "chai": [],
+  "trang_tri": ["trai_cay"],
+  "nguyen_lieu": [
+    {"luong": "100 g", "ten": "xoài chín cắt miếng (khoảng nửa trái)"},
+    {"luong": "30 ml", "ten": "ruột chanh dây (khoảng 2 quả)"},
+    {"luong": "15 ml", "ten": "syrup đường"},
+    {"luong": "60 ml", "ten": "nước lọc lạnh"},
+    {"luong": "1/2 quả", "ten": "chanh dây để trang trí"},
+    {"luong": "1 cốc", "ten": "đá viên (khoảng 150 g)"}
+  ],
+  "cac_buoc": [
+    "Gọt xoài, cắt miếng. Bổ chanh dây, nạo lấy ruột; giữ lại nửa quả để trang trí.",
+    "Cho xoài, ruột chanh dây, syrup, nước lọc và đá vào máy xay.",
+    "Xay đến khi mịn và sánh, khoảng 20–30 giây.",
+    "Rót vào ly highball, thả nửa quả chanh dây lên mặt."
+  ],
+  "meo": [
+    "**Xoài cát chín** thơm và ít xơ, xay rất mịn.",
+    "**Dùng xoài cắt miếng để đông lạnh** thay một phần đá; ly sẽ sánh và đậm vị hơn.",
+    "**Nếm trước khi xay.** Xoài chín ngọt thì giảm syrup còn 5–10 ml."
+  ],
+  "bien_tau": [
+    {"ten": "Daiquiri xoài", "mo_ta": "Bản có cồn với rum trắng; xem [Daiquiri xoài](/cong-thuc/daiquiri-xoai/)."}
+  ],
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, kết hợp xoài và chanh dây, hai loại quả nhiệt đới dễ mua ở Việt Nam.",
+  "so_voi_iba": "Đồ uống không cồn này không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir.",
+  "faq": [
+    {"hoi": "Không có máy xay thì sao?", "dap": "Dầm thật nhuyễn xoài, trộn đều với chanh dây, syrup và nước, rồi rót vào ly đầy đá. Ly sẽ không sánh như bản xay."},
+    {"hoi": "Thêm sữa chua được không?", "dap": "Được. Thay nước lọc bằng 60 ml sữa chua không đường; ly béo và chua dịu hơn, giống sinh tố."},
+    {"hoi": "Xoài chanh dây đá xay có cồn không?", "dap": "Không. Ly chỉ có trái cây, đường, nước và đá, hợp cho cả nhà và người không uống rượu."}
+  ],
+  "tu_khoa": ["xoài chanh dây đá xay", "sinh tố xoài chanh dây", "mocktail xoài", "đồ uống không cồn"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

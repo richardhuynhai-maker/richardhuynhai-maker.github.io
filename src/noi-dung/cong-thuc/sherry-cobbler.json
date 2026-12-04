@@ -1,0 +1,57 @@
+{
+  "slug": "sherry-cobbler",
+  "anh": "sherry-cobbler.jpg",
+  "thu_tu": 138,
+  "ten": "Sherry Cobbler",
+  "tieu_de_seo": "Cách pha Sherry Cobbler trên đá vụn | Saigon Shake & Stir",
+  "ten_phu": "Hai loại sherry, đường và miếng cam chanh lắc lạnh, rót trên đá vụn, trang trí quả mọng, nhẹ và mát",
+  "mo_ta": "Công thức Sherry Cobbler: lắc 45 ml sherry Amontillado, 45 ml sherry Palo Cortado, 1 thìa cà phê đường, miếng cam và chanh, lọc vào ly đầy đá vụn, quả mọng.",
+  "tom_tat": "Sherry Cobbler gồm **45 ml sherry Amontillado, 45 ml sherry Palo Cortado, 1 thìa cà phê đường, nửa lát cam và nửa lát chanh vàng**. Lắc sherry, đường và các miếng cam chanh với đá, lọc vào ly đầy đá vụn, trang trí quả mọng và miếng cam chanh, uống bằng ống hút. Ly màu hổ phách nhạt, vị hạt và trái cây khô, nhẹ độ, rất mát.",
+  "ly": "rocks",
+  "nhom": "highball",
+  "kieu": "lac",
+  "da": "vun",
+  "cach_pha": "Lắc (shake), rót trên đá vụn",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Vang",
+  "chai": ["sherry"],
+  "trang_tri": ["lat_cam_chanh","trai_cay"],
+  "nguyen_lieu": [
+    {"luong":"45 ml","ten":"sherry Amontillado"},
+    {"luong":"45 ml","ten":"sherry Palo Cortado"},
+    {"luong":"1 thìa cà phê","ten":"đường cát mịn"},
+    {"luong":"1/2","ten":"lát cam, cắt làm hai miếng"},
+    {"luong":"1/2","ten":"lát chanh vàng, cắt làm hai miếng"},
+    {"luong":"Vài quả","ten":"mâm xôi hoặc việt quất, 1 miếng cam và 1 miếng chanh để trang trí"},
+    {"luong":"Đầy ly","ten":"đá vụn, thêm đá viên để lắc"}
+  ],
+  "cac_buoc": [
+    "Cho đá vụn đầy ly rocks.",
+    "Cho sherry, đường và các miếng cam chanh vào bình lắc có đá viên.",
+    "Đậy chặt và lắc nhanh, mạnh khoảng 10 giây.",
+    "Lọc vào ly đá vụn.",
+    "Trang trí vài quả mọng cùng miếng cam và chanh, cắm ống hút."
+  ],
+  "meo": [
+    "**Không có Palo Cortado** thì dùng 90 ml Amontillado; ly vẫn đúng tinh thần cobbler.",
+    "**Sherry mở nắp nên cất tủ lạnh** và dùng trong vài tuần vì là vang.",
+    "**Uống bằng ống hút** để không vướng đá vụn và trái cây."
+  ],
+  "bien_tau": [
+    {"ten":"Cobbler vang trắng","mo_ta":"Thay sherry bằng vang trắng khô, giữ đường, cam chanh và đá vụn. Ly nhẹ và chua hơn."}
+  ],
+  "nguon_goc": "Theo các tài liệu thường được dẫn, Sherry Cobbler rất phổ biến ở Mỹ vào thế kỷ 19, góp phần làm đá vụn và ống hút trở nên quen thuộc trong quầy bar.",
+  "so_voi_iba": "Giống công thức IBA: 45 ml sherry Amontillado, 45 ml Palo Cortado, 1 thìa cà phê đường mịn, 2 miếng cam và 2 miếng chanh vàng (từ nửa lát mỗi loại), lắc với đá, lọc vào cốc julep đầy đá vụn; ở đây dùng ly rocks. Trang trí quả mọng, miếng cam và chanh, uống bằng ống hút.",
+  "nguon": [
+    {"ten":"IBA (Hiệp hội Bartender Quốc tế): Sherry Cobbler","url":"https://iba-world.com/iba-cocktail/sherry-cobbler/"}
+  ],
+  "faq": [
+    {"hoi":"Sherry là gì?","dap":"Là vang cường hóa (thêm rượu mạnh) của vùng Jerez, Tây Ban Nha. Amontillado và Palo Cortado là hai kiểu sherry khô, màu hổ phách, mùi hạt và trái cây khô."},
+    {"hoi":"Dùng sherry ngọt được không?","dap":"Được, nhưng nên bỏ đường vì sherry ngọt như Cream hay Pedro Ximénez đã rất ngọt."},
+    {"hoi":"Sherry Cobbler có mạnh không?","dap":"Nhẹ hơn cocktail pha rượu mạnh: 90 ml sherry, loại vang cường hóa mạnh hơn vang thường, pha với nhiều đá vụn. Ly mát và dễ uống, nên vẫn hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["sherry cobbler","cocktail sherry","cocktail đá vụn","cobbler cocktail"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

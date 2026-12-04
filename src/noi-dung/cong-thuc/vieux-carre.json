@@ -1,0 +1,57 @@
+{
+  "slug": "vieux-carre",
+  "anh": "vieux-carre.jpg",
+  "thu_tu": 122,
+  "ten": "Vieux Carré",
+  "tieu_de_seo": "Cách pha Vieux Carré: rye và cognac | Saigon Shake & Stir",
+  "ten_phu": "Rye whiskey, cognac và vermouth đỏ bằng nhau, thêm Bénédictine và Peychaud's bitters, khuấy lạnh, êm và đậm",
+  "mo_ta": "Công thức Vieux Carré: 30 ml rye whiskey, 30 ml cognac, 30 ml vermouth đỏ, 1 thìa pha chế Bénédictine, 2 dash Peychaud's, khuấy với đá, lọc vào ly coupe.",
+  "tom_tat": "Vieux Carré gồm **30 ml rye whiskey, 30 ml cognac, 30 ml vermouth đỏ ngọt, 1 thìa pha chế Bénédictine và 2 dash Peychaud's bitters**, khuấy với đá rồi lọc vào ly coupe đã làm lạnh, trang trí vỏ cam và cherry. Ly đỏ nâu, êm và đậm, vị cay của rye, ngọt quả của cognac và mật ong thảo mộc của Bénédictine.",
+  "ly": "coupe",
+  "nhom": "khuay",
+  "kieu": "khuay",
+  "da": "khong_da",
+  "cach_pha": "Khuấy (stir)",
+  "do_kho": "Trung bình",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Nhiều loại rượu",
+  "chai": ["whiskey","brandy","vermouth_do","benedictine","peychaud"],
+  "trang_tri": ["vo_cam_chanh","cherry_o_liu"],
+  "chai_thay": {"peychaud":["bitters"]},
+  "nguyen_lieu": [
+    {"luong":"30 ml","ten":"whiskey rye"},
+    {"luong":"30 ml","ten":"cognac"},
+    {"luong":"30 ml","ten":"vermouth đỏ ngọt"},
+    {"luong":"1 thìa pha chế (khoảng 5 ml)","ten":"Bénédictine"},
+    {"luong":"2 dash","ten":"bitters Peychaud"},
+    {"luong":"1 miếng","ten":"vỏ cam và 1 quả cherry ngâm siro để trang trí"},
+    {"luong":"Đầy ly khuấy","ten":"đá viên"}
+  ],
+  "cac_buoc": [
+    "Làm lạnh ly coupe trong ngăn đá vài phút.",
+    "Cho đá đầy ly khuấy, rót whiskey, cognac, vermouth, Bénédictine và bitters vào.",
+    "Khuấy đều khoảng 20–30 giây.",
+    "Lọc vào ly coupe, bóp tinh dầu vỏ cam lên mặt ly, thả cherry vào ly."
+  ],
+  "meo": [
+    "**Bénédictine chỉ một thìa** nhưng làm ly tròn vị; đong đúng lượng.",
+    "**Nhiều quầy bar phục vụ ly này trên một viên đá lớn** trong ly rocks; IBA lọc vào ly cocktail không đá.",
+    "**Khuấy, không lắc**, để ly trong và mượt."
+  ],
+  "bien_tau": [
+    {"ten":"Manhattan","mo_ta":"Chỉ whiskey, vermouth đỏ và bitters. Xem [Manhattan](/cong-thuc/manhattan/)."}
+  ],
+  "nguon_goc": "Theo các tài liệu thường được dẫn, Vieux Carré do bartender Walter Bergeron tạo ra ở khách sạn Monteleone, New Orleans, vào thập niên 1930. Tên là tiếng Pháp chỉ khu Phố Pháp của thành phố.",
+  "so_voi_iba": "Giống công thức IBA: 30 ml rye whiskey, 30 ml cognac, 30 ml vermouth đỏ ngọt, 1 thìa pha chế Bénédictine và 2 dash Peychaud's bitters, khuấy với đá, lọc vào ly cocktail đã làm lạnh, trang trí vỏ cam và cherry.",
+  "nguon": [
+    {"ten":"IBA (Hiệp hội Bartender Quốc tế): Vieux Carré","url":"https://iba-world.com/iba-cocktail/vieux-carre/"}
+  ],
+  "faq": [
+    {"hoi":"Vieux Carré đọc thế nào?","dap":"Đọc gần như \"viu ca-rê\". Tên tiếng Pháp nghĩa là \"khu phố cổ\", chỉ Phố Pháp ở New Orleans."},
+    {"hoi":"Không có Peychaud's bitters thì sao?","dap":"Dùng Angostura bitters với cùng lượng. Ly sẽ thơm quế, đinh hương hơn và mất chút mùi hồi, hoa của Peychaud's."},
+    {"hoi":"Vieux Carré có mạnh không?","dap":"Rất mạnh. Ly chỉ có rượu: whiskey, cognac, vermouth và Bénédictine, không có nước ép. Hãy uống chậm, uống có chừng mực và không lái xe sau khi uống."}
+  ],
+  "tu_khoa": ["cách pha vieux carre","vieux carré","cocktail rye cognac","cocktail new orleans"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

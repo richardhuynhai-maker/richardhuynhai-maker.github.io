@@ -16,6 +16,7 @@
   "thoi_gian_phut": 2,
   "ruou_nen": "Aperol",
   "chai": ["vang_no", "aperol"],
+  "trang_tri": ["lat_cam_chanh"],
   "nguyen_lieu": [
     {"luong": "90 ml", "ten": "vang sủi prosecco (hoặc vang sủi khô khác), để lạnh"},
     {"luong": "60 ml", "ten": "Aperol"},

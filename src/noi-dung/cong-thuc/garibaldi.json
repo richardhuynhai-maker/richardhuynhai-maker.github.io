@@ -1,0 +1,55 @@
+{
+  "slug": "garibaldi",
+  "anh": "garibaldi.jpg",
+  "thu_tu": 39,
+  "ten": "Garibaldi",
+  "tieu_de_seo": "Cách pha Garibaldi: Campari, nước cam | Saigon Shake & Stir",
+  "ten_phu": "Campari và nước cam vắt tươi, ly khai vị chỉ hai thành phần",
+  "mo_ta": "Công thức Garibaldi: 45 ml Campari và 120 ml nước cam vắt tươi, rót thẳng vào ly cao đầy đá. Đắng nhẹ, thơm cam, là cocktail Campari dễ pha nhất.",
+  "tom_tat": "Garibaldi chỉ có hai thành phần: **45 ml Campari và 120 ml nước cam vắt tươi**, rót thẳng vào ly highball đầy đá, cài miếng cam lên miệng ly. Vị cam ngọt mát đi trước, vị đắng thảo mộc của Campari theo sau. Muốn ly mịn hơn, lắc hoặc xay nhanh nước cam cho bông xốp trước khi rót.",
+  "ly": "highball",
+  "nhom": "highball",
+  "kieu": "rot",
+  "da": "vien",
+  "cach_pha": "Rót thẳng (build)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 3,
+  "ruou_nen": "Campari",
+  "chai": ["campari"],
+  "chai_thay": {"campari": ["aperol"]},
+  "trang_tri": ["lat_cam_chanh"],
+  "nguyen_lieu": [
+    {"luong": "45 ml", "ten": "Campari"},
+    {"luong": "120 ml", "ten": "nước cam vắt tươi, để lạnh"},
+    {"luong": "1 miếng", "ten": "cam để trang trí"},
+    {"luong": "Đầy ly", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Vắt cam, lọc bỏ hạt. Nếu muốn nước cam bông xốp, cho nước cam vào bình lắc với vài viên đá, lắc mạnh khoảng 5 giây rồi lọc ra.",
+    "Cho đá đầy ly highball.",
+    "Rót Campari vào ly, rồi rót nước cam lên trên.",
+    "Khuấy nhẹ một hai vòng cho đều màu. Cài miếng cam lên miệng ly."
+  ],
+  "meo": [
+    "**Nước cam phải vắt tươi.** Nước cam đóng hộp thường ngọt hơn và kém thơm, dễ làm ly ngọt gắt, át vị đắng của Campari.",
+    "**Nước cam bông xốp** có nhiều bọt khí li ti nên ly nhẹ và mịn hơn. Ngoài cách lắc với đá, có thể xay nước cam vài giây bằng máy xay sinh tố rồi rót ngay.",
+    "**Cam sành hay cam xoàn đều dùng được.** Nước cam càng ngọt thì vị đắng của Campari càng dịu; nếm nước cam trước để biết ly sẽ ngọt hay đắng."
+  ],
+  "bien_tau": [
+    {"ten": "Garibaldi Aperol", "mo_ta": "Thay Campari bằng Aperol. Ly ngọt hơn, ít đắng hơn và màu cam sáng hơn."},
+    {"ten": "Garibaldi bưởi", "mo_ta": "Thay nước cam bằng nước bưởi vắt tươi. Vị chua và đắng nhẹ hơn, hợp với người thích vị the của bưởi."}
+  ],
+  "nguon_goc": "Ly này mang tên Giuseppe Garibaldi, vị tướng gắn với công cuộc thống nhất nước Ý ở thế kỷ 19. Theo cách giải thích phổ biến, Campari của Milano ở miền Bắc pha với cam của miền Nam nước Ý tượng trưng cho sự thống nhất hai miền. Ly này còn được gọi đơn giản là Campari Orange.",
+  "so_voi_iba": "Giống công thức IBA: 45 ml Campari và 120 ml nước cam vắt tươi, rót thẳng vào ly highball đầy đá, trang trí bằng miếng cam. Cách đánh nước cam cho bông xốp là thêm, không có trong công thức IBA.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Garibaldi", "url": "https://iba-world.com/iba-cocktail/garibaldi/"}
+  ],
+  "faq": [
+    {"hoi": "Thay Campari bằng Aperol được không?", "dap": "Được. Aperol ngọt hơn, ít đắng hơn và nhẹ cồn hơn Campari, nên ly sẽ dịu hơn và không còn đúng vị Garibaldi gốc."},
+    {"hoi": "Garibaldi có đắng không?", "dap": "Có vị đắng nhẹ của Campari, nhưng nước cam làm dịu đi nhiều. Đây là ly dễ uống nhất để làm quen với Campari trước khi thử [Americano](/cong-thuc/americano/) hay [Negroni](/cong-thuc/negroni/)."},
+    {"hoi": "Garibaldi có mạnh không?", "dap": "Nhẹ hơn nhiều cocktail khác vì chỉ có 45 ml Campari và nhiều nước cam. Nhưng ly vẫn có cồn, và vị cam dễ uống nên càng dễ uống nhanh. Hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha garibaldi", "cocktail campari nước cam", "campari orange", "garibaldi cocktail"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

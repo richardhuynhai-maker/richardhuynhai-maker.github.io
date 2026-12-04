@@ -1,0 +1,56 @@
+{
+  "slug": "margarita-dua-hau",
+  "anh": "margarita-dua-hau.jpg",
+  "thu_tu": 76,
+  "ten": "Margarita dưa hấu muối ớt",
+  "tieu_de_seo": "Cách pha Margarita dưa hấu muối ớt | Saigon Shake & Stir",
+  "ten_phu": "Tequila, rượu mùi cam, chanh và nước dưa hấu, viền muối ớt như dưa hấu chấm muối",
+  "mo_ta": "Công thức Margarita dưa hấu: 45 ml tequila, 20 ml triple sec, 20 ml nước cốt chanh, 60 ml nước dưa hấu, lắc rồi lọc vào ly rocks viền muối ớt có đá.",
+  "tom_tat": "Margarita dưa hấu muối ớt gồm **45 ml tequila, 20 ml triple sec, 20 ml nước cốt chanh xanh và 60 ml nước dưa hấu ép**, lắc với đá rồi lọc vào ly rocks có đá, viền ly bằng muối trộn ớt bột. Ly màu hồng đỏ, mát, ngọt dịu và mặn cay nhẹ ở viền, gợi vị dưa hấu chấm muối ớt.",
+  "ly": "rocks",
+  "nhom": "sour",
+  "kieu": "lac",
+  "da": "vien",
+  "cach_pha": "Lắc (shake)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 5,
+  "ruou_nen": "Tequila",
+  "chai": ["tequila", "triple_sec"],
+  "chai_thay": {"triple_sec": ["khong_can_chai"]},
+  "trang_tri": ["vien_ly", "trai_cay"],
+  "nguyen_lieu": [
+    {"luong": "45 ml", "ten": "tequila, nên chọn loại 100% agave"},
+    {"luong": "20 ml", "ten": "triple sec hoặc Cointreau"},
+    {"luong": "20 ml", "ten": "nước cốt chanh xanh vắt tươi"},
+    {"luong": "60 ml", "ten": "nước dưa hấu ép, lọc bỏ hạt và xác"},
+    {"luong": "Vài nhúm", "ten": "muối hạt nhỏ trộn chút ớt bột để làm viền ly"},
+    {"luong": "1 miếng", "ten": "dưa hấu nhỏ để trang trí"},
+    {"luong": "Đầy bình", "ten": "đá viên để lắc, cùng đá viên đầy ly để phục vụ"}
+  ],
+  "cac_buoc": [
+    "Trộn muối với ớt bột theo tỉ lệ khoảng 3:1, trải ra đĩa.",
+    "Xoa miếng chanh quanh nửa vòng ngoài miệng ly rocks, rồi lăn phần đó vào đĩa muối ớt. Cho đá vào ly.",
+    "Cho tequila, triple sec, nước cốt chanh và nước dưa hấu vào bình lắc, thêm đá đến khoảng 2/3 bình.",
+    "Đậy chặt, lắc mạnh khoảng 10–15 giây, rồi lọc vào ly.",
+    "Khứa một đường ở miếng dưa hấu rồi cài lên miệng ly."
+  ],
+  "meo": [
+    "**Ép dưa hấu ngay trước khi pha.** Nước dưa hấu để lâu bị tách lớp và mất mùi thơm.",
+    "**Chỉ viền nửa vòng ly** để người uống chọn ngụm có muối ớt hay không.",
+    "**Dùng ớt bột không quá cay**; muốn cay hơn thì trộn thêm chút ớt khô xay."
+  ],
+  "bien_tau": [
+    {"ten": "Margarita dưa hấu đá xay", "mo_ta": "Thay nước dưa hấu bằng 100 g dưa hấu cắt khối để đông, xay với các nguyên liệu khác và một ít đá."},
+    {"ten": "Margarita dưa hấu không viền ớt", "mo_ta": "Chỉ dùng muối hạt nhỏ để làm viền, hoặc bỏ hẳn viền nếu không thích vị mặn."}
+  ],
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên khung của Margarita và lấy ý từ món dưa hấu chấm muối ớt quen thuộc ở Việt Nam.",
+  "so_voi_iba": "Margarita dưa hấu muối ớt không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir, dựa trên khung tequila, rượu mùi cam và chanh của [Margarita](/cong-thuc/margarita/), thêm nước dưa hấu và viền muối ớt.",
+  "faq": [
+    {"hoi": "Không có triple sec thì sao?", "dap": "Bỏ triple sec và thêm 15 ml syrup đường. Ly sẽ mất mùi cam nhưng vẫn cân bằng chua ngọt."},
+    {"hoi": "Pha cho tiệc được không?", "dap": "Được. Trộn sẵn tequila, triple sec, chanh và nước dưa hấu theo tỉ lệ trên, để lạnh; khi phục vụ chỉ cần lắc từng ly với đá. Làm viền muối ớt ngay trước khi rót."},
+    {"hoi": "Margarita dưa hấu có mạnh không?", "dap": "Vừa phải: 45 ml tequila và 20 ml rượu mùi, pha với nhiều nước dưa hấu. Vị mát ngọt rất dễ uống, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["margarita dưa hấu", "cocktail dưa hấu", "cocktail muối ớt", "cách pha margarita dưa hấu"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

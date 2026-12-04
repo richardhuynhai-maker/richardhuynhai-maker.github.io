@@ -1,0 +1,57 @@
+{
+  "slug": "pisco-punch",
+  "anh": "pisco-punch.jpg",
+  "thu_tu": 132,
+  "ten": "Pisco Punch",
+  "tieu_de_seo": "Cách pha Pisco Punch với dứa và vang | Saigon Shake & Stir",
+  "ten_phu": "Pisco, nước dứa, chanh vàng và syrup dầm đinh hương, lắc lạnh, thêm chút vang trắng khô, thơm gia vị",
+  "mo_ta": "Công thức Pisco Punch: dầm 3 nụ đinh hương với 15 ml syrup, lắc với 60 ml pisco, 22,5 ml nước dứa, 15 ml chanh vàng, lọc vào ly vang, thêm 30 ml vang trắng.",
+  "tom_tat": "Pisco Punch gồm **60 ml pisco, 22,5 ml nước dứa ép tươi, 15 ml syrup đường, 15 ml nước cốt chanh vàng, 3 nụ đinh hương và 30 ml vang trắng khô**. Dầm nhẹ đinh hương với syrup, lắc cùng pisco, nước dứa và chanh, lọc hai lần vào ly vang lớn rồi rót vang trắng lên trên, khuấy nhẹ. Ly vàng nhạt, chua ngọt mùi dứa, thơm đinh hương.",
+  "ly": "vang",
+  "nhom": "sour",
+  "kieu": "lac",
+  "da": "khong_da",
+  "cach_pha": "Lắc (shake), thêm vang trắng",
+  "do_kho": "Trung bình",
+  "thoi_gian_phut": 5,
+  "ruou_nen": "Pisco",
+  "chai": ["pisco","vang_trang"],
+  "chai_thay": {"vang_trang": ["khong_can_chai"]},
+  "trang_tri": [],
+  "nguyen_lieu": [
+    {"luong":"60 ml","ten":"pisco"},
+    {"luong":"22,5 ml","ten":"nước dứa ép tươi"},
+    {"luong":"15 ml","ten":"syrup đường"},
+    {"luong":"15 ml","ten":"nước cốt chanh vàng vắt tươi"},
+    {"luong":"30 ml","ten":"vang trắng khô, để lạnh"},
+    {"luong":"3 nụ","ten":"đinh hương"},
+    {"luong":"Đầy bình","ten":"đá viên"}
+  ],
+  "cac_buoc": [
+    "Cho syrup và đinh hương vào bình lắc, dầm nhẹ cho dậy mùi.",
+    "Thêm pisco, nước dứa, nước cốt chanh và đá, đậy chặt, lắc mạnh khoảng 15 giây.",
+    "Lọc hai lần (qua lưới lọc của bình và rây nhỏ) vào ly vang lớn để bỏ vụn đinh hương.",
+    "Rót vang trắng lên trên, khuấy nhẹ một vòng."
+  ],
+  "meo": [
+    "**Đinh hương rất thơm**, chỉ dầm nhẹ; dầm nát sẽ làm ly hăng và đắng.",
+    "**Chọn vang trắng khô, không ngọt**, để thật lạnh.",
+    "**Lọc hai lần** để không còn vụn đinh hương trong ly."
+  ],
+  "bien_tau": [
+    {"ten":"Pisco Punch theo bình","mo_ta":"Nhân định lượng theo số người, dầm đinh hương với syrup rồi trộn sẵn pisco, nước dứa và chanh; khi phục vụ lắc từng ly với đá rồi thêm vang."}
+  ],
+  "nguon_goc": "Theo các tài liệu thường được dẫn, Pisco Punch nổi tiếng ở San Francisco (Mỹ) vào cuối thế kỷ 19, khi pisco được chở từ Nam Mỹ tới bằng đường biển.",
+  "so_voi_iba": "Giống công thức IBA: dầm nhẹ 3 nụ đinh hương với 15 ml syrup đường, thêm 60 ml pisco, 22,5 ml nước dứa và 15 ml chanh vàng, lắc mạnh, lọc hai lần vào ly goblet lớn, rót 30 ml vang trắng khô lên trên và khuấy nhẹ; ở đây dùng ly vang lớn. Không trang trí.",
+  "nguon": [
+    {"ten":"IBA (Hiệp hội Bartender Quốc tế): Pisco Punch","url":"https://iba-world.com/iba-cocktail/pisco-punch/"}
+  ],
+  "faq": [
+    {"hoi":"Vì sao gọi là punch?","dap":"Punch là kiểu đồ uống trộn rượu với nước trái cây, đường và gia vị, thường pha theo bình. Pisco Punch giữ cách kết hợp đó nhưng pha từng ly."},
+    {"hoi":"Không có vang trắng thì sao?","dap":"Có thể thay bằng 30 ml soda không đường; ly nhẹ hơn và có ga, mất chút vị vang."},
+    {"hoi":"Pisco Punch có mạnh không?","dap":"Khá mạnh: 60 ml pisco cộng thêm vang trắng. Vị trái cây dễ uống, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["pisco punch","cách pha pisco punch","cocktail pisco dứa","cocktail đinh hương"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}
