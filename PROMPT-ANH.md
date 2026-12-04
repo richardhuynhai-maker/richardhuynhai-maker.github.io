@@ -77,6 +77,12 @@ Photorealistic editorial cocktail photograph, landscape 3:2. One single drink ce
 - **rusty-nail**: A heavy rocks glass with one large clear ice cube, a clear deep amber-gold drink, a thin lemon peel twist in the glass.
 - **french-connection**: A heavy rocks glass filled with ice cubes, a clear warm amber-brown drink, no garnish, a few whole almonds slightly out of focus on the bar counter beside the glass.
 - **grand-margarita**: A heavy rocks glass filled with ice cubes, half of the rim coated with coarse white sea salt, a pale yellow-gold slightly cloudy drink, a thin lime wheel on the rim.
+- **kir**: A stemmed white wine glass with no ice, a clear pale rosy-pink chilled wine drink with light condensation on the glass, no garnish.
+- **russian-spring-punch**: A tall highball glass filled with ice, a bright magenta-pink sparkling drink with fine rising bubbles, three fresh blackberries floating on top and a thin lemon slice on the rim.
+- **alexander**: A chilled coupe glass served straight up with no ice in the glass, a smooth creamy light-brown drink with a fine velvety surface, a light dusting of freshly grated nutmeg on top.
+- **grasshopper**: A chilled coupe glass served straight up with no ice in the glass, a smooth creamy pale mint-green drink with a fine velvety surface, one small fresh mint leaf floating on top.
+- **stinger**: A chilled martini glass served straight up with no ice in the glass, a clear pale amber drink, one small fresh mint leaf floating on top.
+- **spicy-fifty**: A chilled coupe glass served straight up with no ice in the glass, a pale straw-yellow slightly cloudy drink with fine froth on the surface, one small fresh red chili pepper resting on the rim.
 
 Mẹo: mỗi ảnh nên tạo trong một cuộc trò chuyện mới. Tạo nhiều ảnh trong cùng một cuộc trò chuyện, ChatGPT có thể ngừng trả lời.
 

@@ -1,0 +1,55 @@
+{
+  "slug": "russian-spring-punch",
+  "thu_tu": 70,
+  "ten": "Russian Spring Punch",
+  "tieu_de_seo": "Cách pha Russian Spring Punch | Saigon Shake & Stir",
+  "ten_phu": "Vodka, chanh vàng và rượu mùi lý chua đen lắc lạnh, rót đầy vang nổ trên đá",
+  "mo_ta": "Công thức Russian Spring Punch: 25 ml vodka, 25 ml chanh vàng, 15 ml crème de cassis, 10 ml syrup đường, lắc rồi lọc vào ly cao có đá, rót đầy vang nổ.",
+  "tom_tat": "Russian Spring Punch gồm **25 ml vodka, 25 ml nước cốt chanh vàng, 15 ml crème de cassis và 10 ml syrup đường**, lắc với đá rồi lọc vào ly highball đầy đá, sau đó rót vang nổ cho đầy ly. Ly màu hồng tím, chua ngọt vị quả mọng, sủi bọt nhẹ, trang trí vài quả mâm xôi đen.",
+  "ly": "highball",
+  "nhom": "sour",
+  "kieu": "lac",
+  "da": "vien",
+  "cach_pha": "Lắc (shake), thêm vang nổ",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Vodka",
+  "chai": ["vodka", "creme_de_cassis", "vang_no"],
+  "trang_tri": ["trai_cay", "lat_cam_chanh"],
+  "nguyen_lieu": [
+    {"luong": "25 ml", "ten": "vodka"},
+    {"luong": "25 ml", "ten": "nước cốt chanh vàng vắt tươi"},
+    {"luong": "15 ml", "ten": "crème de cassis (rượu mùi lý chua đen)"},
+    {"luong": "10 ml", "ten": "syrup đường (đường và nước tỉ lệ 1:1)"},
+    {"luong": "Khoảng 60 ml", "ten": "vang nổ khô (brut), để lạnh"},
+    {"luong": "Vài quả", "ten": "mâm xôi đen (blackberry) để trang trí"},
+    {"luong": "1 lát", "ten": "chanh vàng để trang trí (tùy thích)"},
+    {"luong": "Đầy bình", "ten": "đá viên để lắc, cùng đá viên đầy ly để phục vụ"}
+  ],
+  "cac_buoc": [
+    "Cho đá đầy ly highball.",
+    "Cho vodka, nước cốt chanh, crème de cassis và syrup đường vào bình lắc, thêm đá đến khoảng 2/3 bình.",
+    "Đậy chặt, lắc mạnh khoảng 10 giây, rồi lọc vào ly highball đầy đá.",
+    "Rót vang nổ từ từ cho đầy ly, khuấy nhẹ một vòng.",
+    "Thả vài quả mâm xôi đen lên mặt ly; thích thì cài thêm lát chanh vàng."
+  ],
+  "meo": [
+    "**Rót vang sau cùng** và chỉ khuấy nhẹ để giữ ga.",
+    "**Mâm xôi đen khó tìm** thì dùng mâm xôi đỏ hoặc việt quất tươi để trang trí; vị ly không đổi.",
+    "**Pha cho tiệc:** trộn sẵn phần vodka, chanh, cassis và syrup theo tỉ lệ trên, để lạnh; khi khách tới chỉ cần lắc từng ly hoặc rót ra ly đá rồi thêm vang."
+  ],
+  "bien_tau": [],
+  "nguon_goc": "Theo các tài liệu thường được dẫn, bartender Dick Bradsell tạo ra Russian Spring Punch ở London (Anh) vào những năm 1980.",
+  "so_voi_iba": "Giống công thức IBA: 25 ml vodka, 25 ml nước cốt chanh vàng, 15 ml crème de cassis, 10 ml syrup đường, lắc với đá trừ vang rồi lọc vào ly cao đầy đá, rót đầy vang nổ, trang trí mâm xôi đen và lát chanh không bắt buộc. IBA không ghi lượng vang; ở đây ghi khoảng 60 ml.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Russian Spring Punch", "url": "https://iba-world.com/iba-cocktail/russian-spring-punch/"}
+  ],
+  "faq": [
+    {"hoi": "Không có crème de cassis thì dùng gì?", "dap": "Có thể dùng siro mâm xôi hoặc siro quả mọng, khoảng 10–15 ml, và bỏ syrup đường. Ly sẽ nhẹ cồn hơn và vị hơi khác bản gốc."},
+    {"hoi": "Dùng prosecco được không?", "dap": "Được. Prosecco thơm trái cây và hơi ngọt hơn champagne; có thể bớt syrup đường xuống 5 ml."},
+    {"hoi": "Russian Spring Punch có mạnh không?", "dap": "Vừa phải: 25 ml vodka, chút rượu mùi và vang nổ. Ga trong vang làm cồn ngấm nhanh hơn, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha russian spring punch", "cocktail vodka vang nổ", "cocktail crème de cassis", "russian spring punch"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

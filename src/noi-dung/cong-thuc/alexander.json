@@ -1,0 +1,54 @@
+{
+  "slug": "alexander",
+  "thu_tu": 71,
+  "ten": "Alexander",
+  "tieu_de_seo": "Cách pha Brandy Alexander với cognac | Saigon Shake & Stir",
+  "ten_phu": "Cognac, rượu mùi ca cao và kem tươi lắc lạnh, rắc nhục đậu khấu, ly tráng miệng béo ngậy",
+  "mo_ta": "Công thức Alexander (Brandy Alexander): 30 ml cognac, 30 ml crème de cacao nâu, 30 ml kem tươi, lắc với đá, lọc vào ly coupe lạnh, rắc nhục đậu khấu.",
+  "tom_tat": "Alexander, thường gọi là Brandy Alexander, gồm **30 ml cognac, 30 ml crème de cacao nâu (rượu mùi ca cao) và 30 ml kem tươi**, lắc với đá rồi lọc vào ly coupe đã làm lạnh, rắc chút nhục đậu khấu nạo lên mặt. Ly béo, ngọt vị sô-cô-la, thơm rượu nho, hợp làm món tráng miệng.",
+  "ly": "coupe",
+  "nhom": "trang_mieng",
+  "kieu": "lac",
+  "da": "khong_da",
+  "cach_pha": "Lắc (shake)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Brandy",
+  "chai": ["brandy", "creme_de_cacao"],
+  "trang_tri": ["gia_vi"],
+  "nguyen_lieu": [
+    {"luong": "30 ml", "ten": "cognac hoặc brandy"},
+    {"luong": "30 ml", "ten": "crème de cacao nâu (rượu mùi ca cao)"},
+    {"luong": "30 ml", "ten": "kem tươi (whipping cream), để lạnh"},
+    {"luong": "1 nhúm", "ten": "nhục đậu khấu nạo tươi để trang trí"},
+    {"luong": "Đầy bình", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Làm lạnh ly coupe trong ngăn đá vài phút.",
+    "Cho cognac, crème de cacao và kem tươi vào bình lắc, thêm đá đến khoảng 2/3 bình.",
+    "Đậy chặt, lắc mạnh khoảng 15 giây cho kem lạnh và hơi nổi bọt.",
+    "Lọc vào ly coupe đã làm lạnh.",
+    "Nạo thật ít nhục đậu khấu lên mặt ly."
+  ],
+  "meo": [
+    "**Kem tươi phải còn lạnh và mới mở.** Kem để lâu ở nhiệt độ phòng dễ tách và có vị chua.",
+    "**Nhục đậu khấu chỉ cần chút xíu.** Nạo tươi thơm hơn bột xay sẵn; rắc nhiều sẽ át mùi rượu.",
+    "**Crème de cacao nâu và trắng** cùng vị ca cao. Loại nâu cho ly màu nâu nhạt như bản IBA; loại trắng cho ly màu kem."
+  ],
+  "bien_tau": [
+    {"ten": "Alexander gin", "mo_ta": "Dùng gin thay cognac, như các bản Alexander đầu tiên. Ly nhẹ và thơm thảo mộc hơn."}
+  ],
+  "nguon_goc": "Theo các tài liệu thường được dẫn, Alexander xuất hiện ở Mỹ vào đầu thế kỷ 20. Các bản đầu tiên dùng gin; về sau bản dùng cognac, gọi là Brandy Alexander, phổ biến hơn.",
+  "so_voi_iba": "Giống công thức IBA: 30 ml cognac, 30 ml crème de cacao nâu và 30 ml kem tươi, lắc với đá rồi lọc vào ly cocktail đã làm lạnh, rắc nhục đậu khấu xay tươi lên mặt. Ở đây dùng ly coupe.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Alexander", "url": "https://iba-world.com/iba-cocktail/alexander/"}
+  ],
+  "faq": [
+    {"hoi": "Dùng sữa tươi thay kem được không?", "dap": "Được, nhưng ly sẽ loãng và kém béo hơn nhiều. Nếu dùng, chọn sữa nguyên kem và giảm xuống 20 ml."},
+    {"hoi": "Không có nhục đậu khấu thì sao?", "dap": "Có thể bỏ, hoặc rắc chút bột quế. Vị ly không đổi nhiều; nhục đậu khấu chủ yếu tạo mùi thơm đầu tiên."},
+    {"hoi": "Alexander có mạnh không?", "dap": "Có. Ly có 30 ml cognac và 30 ml rượu mùi, dù kem làm vị rất dịu. Vị ngọt béo dễ uống, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha brandy alexander", "cocktail cognac kem", "alexander cocktail", "cocktail tráng miệng"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

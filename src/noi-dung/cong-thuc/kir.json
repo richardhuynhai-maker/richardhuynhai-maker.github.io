@@ -1,0 +1,50 @@
+{
+  "slug": "kir",
+  "thu_tu": 69,
+  "ten": "Kir",
+  "tieu_de_seo": "Cách pha Kir: vang trắng và cassis | Saigon Shake & Stir",
+  "ten_phu": "Vang trắng khô với một chút rượu mùi lý chua đen, ly khai vị hồng tím nhẹ nhàng",
+  "mo_ta": "Công thức Kir: 10 ml crème de cassis và 90 ml vang trắng khô lạnh, rót thẳng vào ly vang. Thay vang trắng bằng champagne là thành Kir Royal.",
+  "tom_tat": "Kir gồm **10 ml crème de cassis (rượu mùi lý chua đen) và 90 ml vang trắng khô**: rót cassis vào ly trước, rồi rót vang lạnh lên trên. Ly màu hồng tím nhạt, chua nhẹ, thơm quả mọng, hợp để uống trước bữa ăn. Dùng champagne thay vang trắng là thành Kir Royal.",
+  "ly": "vang",
+  "nhom": "highball",
+  "kieu": "rot",
+  "da": "khong_da",
+  "cach_pha": "Rót thẳng (build), không đá",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 1,
+  "ruou_nen": "Vang",
+  "chai": ["vang_trang", "creme_de_cassis"],
+  "trang_tri": [],
+  "nguyen_lieu": [
+    {"luong": "10 ml", "ten": "crème de cassis (rượu mùi lý chua đen)"},
+    {"luong": "90 ml", "ten": "vang trắng khô, để thật lạnh"}
+  ],
+  "cac_buoc": [
+    "Để vang trắng trong ngăn mát ít nhất vài giờ cho thật lạnh.",
+    "Rót crème de cassis vào ly vang.",
+    "Rót vang trắng lên trên; vang tự hòa với cassis, không cần khuấy mạnh."
+  ],
+  "meo": [
+    "**Chọn vang trắng khô, chua thanh.** Vang ngọt cộng với cassis sẽ ngấy.",
+    "**Cassis rất đậm.** 10 ml cho màu hồng nhạt; thích ngọt và đậm màu hơn thì tăng lên 15 ml.",
+    "**Không cho đá.** Ly ngon nhất khi vang đã lạnh sẵn; đá tan sẽ làm nhạt vị vang."
+  ],
+  "bien_tau": [
+    {"ten": "Kir Royal", "mo_ta": "Dùng champagne thay vang trắng. IBA ghi biến tấu này ngay trong công thức Kir."},
+    {"ten": "Kir với vang đỏ", "mo_ta": "Dùng vang đỏ nhẹ thay vang trắng. Ly đậm màu và chát hơn."}
+  ],
+  "nguon_goc": "Ly mang tên Félix Kir, thị trưởng thành phố Dijon ở vùng Burgundy (Pháp) sau Thế chiến thứ hai, người được cho là hay mời khách thức uống này.",
+  "so_voi_iba": "Giống công thức IBA: 10 ml crème de cassis rót vào ly trước, rồi rót 90 ml vang trắng khô, không trang trí. Cách làm Kir Royal lấy theo ghi chú trong chính công thức IBA. IBA không ghi kiểu ly; ở đây dùng ly vang.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Kir", "url": "https://iba-world.com/iba-cocktail/kir/"}
+  ],
+  "faq": [
+    {"hoi": "Kir khác Kir Royal thế nào?", "dap": "Kir dùng vang trắng khô; Kir Royal dùng champagne nên có ga, khô và sang hơn. Lượng cassis giống nhau."},
+    {"hoi": "Crème de cassis là gì?", "dap": "Là rượu mùi làm từ quả lý chua đen (blackcurrant), rất ngọt, màu tím đậm. Chỉ cần một chút để tạo màu và vị quả mọng."},
+    {"hoi": "Kir có mạnh không?", "dap": "Nhẹ, gần như uống một ly vang. Nhưng vẫn là đồ uống có cồn; hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha kir", "kir royal", "cocktail vang trắng", "crème de cassis"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}
