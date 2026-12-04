@@ -1,0 +1,57 @@
+{
+  "slug": "horses-neck",
+  "thu_tu": 43,
+  "ten": "Horse's Neck",
+  "tieu_de_seo": "Cách pha Horse's Neck với ginger ale | Saigon Shake & Stir",
+  "ten_phu": "Cognac và ginger ale trong ly cao, một dải vỏ chanh vàng dài vắt qua miệng ly",
+  "mo_ta": "Công thức Horse's Neck: 40 ml cognac, 120 ml ginger ale, vài giọt bitters nếu thích, rót thẳng vào ly cao đầy đá, trang trí bằng dải vỏ chanh vàng dài.",
+  "tom_tat": "Horse's Neck gồm **40 ml cognac (hoặc brandy) và 120 ml ginger ale**, rót thẳng vào ly highball đầy đá, thêm vài giọt Angostura bitters nếu thích. Điểm nhận diện là **một dải vỏ chanh vàng gọt xoắn ốc thật dài**, cuộn trong ly và vắt qua miệng ly. Vị gừng ngọt nhẹ, thơm rượu nho và vỏ chanh, dễ uống.",
+  "ly": "highball",
+  "nhom": "highball",
+  "kieu": "rot",
+  "da": "vien",
+  "cach_pha": "Rót thẳng (build)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Brandy",
+  "chai": ["brandy"],
+  "chai_tuy_chon": ["bitters"],
+  "chai_thay": {"brandy": ["whiskey"]},
+  "trang_tri": ["vo_cam_chanh"],
+  "nguyen_lieu": [
+    {"luong": "40 ml", "ten": "cognac hoặc brandy"},
+    {"luong": "120 ml", "ten": "ginger ale (nước ngọt có ga vị gừng), để lạnh"},
+    {"luong": "Vài giọt", "ten": "Angostura bitters (tùy chọn)"},
+    {"luong": "1 dải", "ten": "vỏ chanh vàng thật dài, gọt xoắn ốc quanh quả, để trang trí"},
+    {"luong": "Đầy ly", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Rửa sạch quả chanh vàng. Dùng dao bào rau củ gọt vòng quanh quả từ đầu này sang đầu kia thành một dải vỏ dài liền, lấy mỏng, ít cùi trắng.",
+    "Đặt dải vỏ vào ly highball, một đầu vắt qua miệng ly, phần còn lại cuộn dọc theo thành ly bên trong.",
+    "Cho đá đầy ly, giữ dải vỏ nằm sát thành ly.",
+    "Rót cognac, rồi rót ginger ale lên trên. Khuấy nhẹ một vòng.",
+    "Nếu thích, nhỏ vài giọt bitters lên mặt ly."
+  ],
+  "meo": [
+    "**Dải vỏ chanh là điểm nhận diện của ly.** Gọt chậm và đều tay để dải vỏ không bị đứt; đứt thì dùng đoạn dài nhất.",
+    "**Ginger ale khác bia gừng (ginger beer).** Ginger ale nhẹ, ngọt và ít cay hơn. Bia gừng cay nồng hơn, là thứ dùng cho [Moscow Mule](/cong-thuc/moscow-mule/) và [Dark 'n' Stormy](/cong-thuc/dark-n-stormy/). Dùng bia gừng thì ly sẽ cay hơn bản gốc.",
+    "**Ginger ale phải lạnh và mới mở** để ly còn ga và không nhanh nhạt."
+  ],
+  "bien_tau": [
+    {"ten": "Horse's Neck không cồn", "mo_ta": "Bỏ cognac và bitters, chỉ giữ ginger ale, đá và dải vỏ chanh vàng. Đây là dạng ban đầu của ly này."},
+    {"ten": "Horse's Neck bourbon", "mo_ta": "Thay cognac bằng bourbon. Vị vani và gỗ rõ hơn, hợp với vị gừng."}
+  ],
+  "nguon_goc": "Theo các tài liệu thường được dẫn, Horse's Neck xuất hiện ở Mỹ vào cuối thế kỷ 19, ban đầu là đồ uống không cồn gồm ginger ale và một dải vỏ chanh dài. Về sau người ta thêm brandy hoặc bourbon. Cái tên được cho là gợi hình dải vỏ chanh vắt qua miệng ly như chiếc cổ ngựa.",
+  "so_voi_iba": "Giống công thức IBA: 40 ml cognac và 120 ml ginger ale rót thẳng vào ly highball có đá, khuấy nhẹ, Angostura bitters không bắt buộc, trang trí bằng một dải vỏ chanh vàng xoắn ốc.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Horse's Neck", "url": "https://iba-world.com/iba-cocktail/horses-neck/"}
+  ],
+  "faq": [
+    {"hoi": "Dùng bourbon thay cognac được không?", "dap": "Được. Nhiều nơi pha Horse's Neck bằng bourbon. Ly sẽ có vị vani và gỗ rõ hơn, bớt mùi trái cây của rượu nho."},
+    {"hoi": "Không có ginger ale thì dùng gì?", "dap": "Có thể dùng bia gừng (ginger beer). Ly sẽ cay nồng hơn và không còn đúng vị Horse's Neck gốc."},
+    {"hoi": "Horse's Neck có mạnh không?", "dap": "Nhẹ hơn nhiều cocktail khác vì chỉ có 40 ml cognac pha với nhiều ginger ale. Nhưng ly vẫn có cồn và vị ngọt dễ uống, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha horse's neck", "cocktail cognac ginger ale", "horse's neck cocktail", "cocktail brandy dễ pha"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "tommys-margarita",
+  "thu_tu": 41,
+  "ten": "Tommy's Margarita",
+  "tieu_de_seo": "Cách pha Tommy's Margarita với agave | Saigon Shake & Stir",
+  "ten_phu": "Tequila, chanh xanh và siro agave, Margarita không cần rượu mùi cam",
+  "mo_ta": "Công thức Tommy's Margarita: 60 ml tequila 100% agave, 30 ml nước cốt chanh xanh, 30 ml siro agave, lắc với đá, lọc vào ly rocks đầy đá. Không cần triple sec.",
+  "tom_tat": "Tommy's Margarita gồm **60 ml tequila 100% agave, 30 ml nước cốt chanh xanh và 30 ml siro agave**, lắc với đá rồi lọc vào ly rocks đầy đá, cài lát chanh lên miệng ly. Ly này bỏ triple sec và dùng siro agave thay vào, nên vị tequila rõ hơn Margarita cổ điển và chỉ cần một chai rượu.",
+  "ly": "rocks",
+  "nhom": "sour",
+  "kieu": "lac",
+  "da": "vien",
+  "cach_pha": "Lắc (shake)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Tequila",
+  "chai": ["tequila"],
+  "trang_tri": ["lat_cam_chanh"],
+  "nguyen_lieu": [
+    {"luong": "60 ml", "ten": "tequila, nên chọn loại ghi \"100% agave\" trên nhãn"},
+    {"luong": "30 ml", "ten": "nước cốt chanh xanh vắt tươi"},
+    {"luong": "30 ml", "ten": "siro agave (mật agave pha với nước ấm tỉ lệ 1:1)"},
+    {"luong": "1 lát", "ten": "chanh để trang trí"},
+    {"luong": "Đầy bình", "ten": "đá viên để lắc, cùng đá viên đầy ly để phục vụ"}
+  ],
+  "cac_buoc": [
+    "Làm siro agave: khuấy mật agave với nước ấm theo tỉ lệ 1:1 cho tan đều, để nguội.",
+    "Cho đá đầy ly rocks.",
+    "Cho tequila, nước cốt chanh và siro agave vào bình lắc, thêm đá đến khoảng 2/3 bình.",
+    "Đậy chặt, lắc mạnh khoảng 10–15 giây, rồi lọc vào ly rocks đầy đá.",
+    "Cài lát chanh lên miệng ly."
+  ],
+  "meo": [
+    "**Mật agave** (agave nectar, agave syrup) làm từ cùng loại cây với tequila, thường có ở cửa hàng nguyên liệu làm bánh hoặc đồ nhập khẩu. Mật nguyên chất rất ngọt và sánh, nên pha loãng với nước trước cho dễ đong và dễ tan.",
+    "**Chọn tequila 100% agave.** Ly này không có rượu mùi cam, nên vị tequila lộ rõ hơn hẳn Margarita thường.",
+    "**Viền muối là tùy chọn.** Muốn có, làm viền muối ở nửa vòng ngoài miệng ly như cách làm [Margarita](/cong-thuc/margarita/), trước khi cho đá vào ly."
+  ],
+  "bien_tau": [
+    {"ten": "Tommy's mật ong", "mo_ta": "Thay siro agave bằng 30 ml syrup mật ong (mật ong pha nước ấm tỉ lệ 1:1). Thơm mùi mật ong, vị tròn hơn."},
+    {"ten": "Tommy's khói", "mo_ta": "Thay 15 ml tequila bằng 15 ml mezcal. Ly có thêm mùi khói đặc trưng của mezcal."}
+  ],
+  "nguon_goc": "Julio Bermejo pha ly này ở Tommy's Mexican Restaurant, nhà hàng của gia đình ông tại San Francisco (Mỹ), vào khoảng đầu những năm 1990. Ông bỏ rượu mùi cam và dùng mật agave để vị tequila nổi bật hơn.",
+  "so_voi_iba": "Tequila và chanh giống công thức IBA (60 ml và 30 ml), lắc với đá rồi lọc vào ly rocks có đá, trang trí lát chanh. IBA ghi 30 ml agave nectar (mật agave). Mật nguyên chất rất ngọt và sánh, nên ở đây pha loãng với nước 1:1 rồi mới đong 30 ml; ly sẽ bớt ngọt hơn so với dùng mật nguyên chất.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Tommy's Margarita", "url": "https://iba-world.com/iba-cocktail/tommys-margarita/"}
+  ],
+  "faq": [
+    {"hoi": "Tommy's Margarita khác Margarita thế nào?", "dap": "Margarita cổ điển có tequila, triple sec và chanh, thường lọc vào ly không đá và có viền muối. Tommy's Margarita bỏ triple sec, dùng siro agave để tạo vị ngọt, và phục vụ trong ly rocks có đá. Xem [cách pha Margarita](/cong-thuc/margarita/)."},
+    {"hoi": "Không có mật agave thì thay bằng gì?", "dap": "Dùng syrup mật ong hoặc syrup đường, cùng lượng 30 ml. Vị sẽ khác bản gốc một chút nhưng vẫn cân bằng chua ngọt; nếm rồi chỉnh thêm hoặc bớt 5 ml."},
+    {"hoi": "Tommy's Margarita có mạnh không?", "dap": "Có. Một ly chứa 60 ml tequila, nhiều hơn Margarita cổ điển. Hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha tommy's margarita", "tommy's margarita", "margarita không triple sec", "cocktail tequila agave"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

@@ -49,6 +49,10 @@ Photorealistic editorial cocktail photograph, landscape 3:2. One single drink ce
 - **mint-julep**: A heavy rocks glass packed to a dome with finely crushed ice, frosty condensation on the outside of the glass, amber bourbon visible through the ice, a lush fresh mint sprig standing next to a short straw.
 - **garibaldi**: A tall highball glass filled with ice, vivid red-orange drink with a light, airy foam layer on top from freshly whipped orange juice, an orange wedge on the rim.
 - **bloody-mary**: A tall highball glass filled with ice, thick deep tomato-red drink, a lemon wedge on the rim, a little cracked black pepper on top, a fresh celery stalk slightly out of focus beside the glass.
+- **tommys-margarita**: A heavy rocks glass filled with ice cubes, pale yellow-green slightly cloudy drink, a thin lime wheel on the rim, no salt on the rim.
+- **gin-basil-smash**: A chilled coupe glass served straight up with no ice in the glass, a vivid pale-green, slightly cloudy drink with a thin layer of fine froth, no garnish in the glass, a few fresh Italian basil leaves on the bar counter beside the glass.
+- **horses-neck**: A tall highball glass filled with ice, pale golden sparkling ginger ale drink with fine bubbles, one very long continuous spiral of lemon peel coiled inside the glass along the wall, with one end hanging over the rim.
+- **bellini**: A tall champagne flute with no ice in the glass, a soft pale peach-pink lightly sparkling drink with fine bubbles and a thin delicate foam on top, no garnish, half a ripe white peach slightly out of focus beside the glass.
 
 Mẹo: mỗi ảnh nên tạo trong một cuộc trò chuyện mới. Tạo nhiều ảnh trong cùng một cuộc trò chuyện, ChatGPT có thể ngừng trả lời.
 
