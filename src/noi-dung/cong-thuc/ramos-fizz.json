@@ -1,0 +1,59 @@
+{
+  "slug": "ramos-fizz",
+  "thu_tu": 111,
+  "ten": "Ramos Gin Fizz",
+  "tieu_de_seo": "Cách pha Ramos Gin Fizz bọt cao | Saigon Shake & Stir",
+  "ten_phu": "Gin, chanh, kem tươi, lòng trắng trứng và nước hoa cam lắc thật lâu, thêm soda cho lớp bọt trắng dâng cao",
+  "mo_ta": "Công thức Ramos Gin Fizz: gin, chanh xanh, chanh vàng, syrup, kem tươi, lòng trắng trứng, nước hoa cam và vani, lắc với đá rồi lắc khô, rót ly cao, thêm soda.",
+  "tom_tat": "Ramos Gin Fizz gồm **45 ml gin, 15 ml nước cốt chanh xanh, 15 ml nước cốt chanh vàng, 30 ml syrup đường, 60 ml kem tươi, 30 ml lòng trắng trứng, 3 dash nước hoa cam, 2 giọt tinh chất vani và soda**. Lắc với đá khoảng 2 phút, lọc bỏ đá, lắc khô thêm 1 phút rồi rót vào ly highball và thêm soda. Ly trắng mịn như kem, thơm hoa cam, lớp bọt dày dâng lên miệng ly.",
+  "ly": "highball",
+  "nhom": "sour",
+  "kieu": "lac",
+  "da": "khong_da",
+  "cach_pha": "Lắc (shake), lắc khô, thêm soda",
+  "do_kho": "Khó",
+  "thoi_gian_phut": 8,
+  "ruou_nen": "Gin",
+  "chai": ["gin"],
+  "trang_tri": [],
+  "nguyen_lieu": [
+    {"luong":"45 ml","ten":"gin"},
+    {"luong":"15 ml","ten":"nước cốt chanh xanh vắt tươi"},
+    {"luong":"15 ml","ten":"nước cốt chanh vàng vắt tươi"},
+    {"luong":"30 ml","ten":"syrup đường"},
+    {"luong":"60 ml","ten":"kem tươi (whipping cream)"},
+    {"luong":"30 ml","ten":"lòng trắng trứng (khoảng 1 quả)"},
+    {"luong":"3 dash","ten":"nước hoa cam (orange flower water)"},
+    {"luong":"2 giọt","ten":"tinh chất vani"},
+    {"luong":"Khoảng 30–60 ml","ten":"soda không đường, để lạnh"},
+    {"luong":"Đầy bình","ten":"đá viên"}
+  ],
+  "cac_buoc": [
+    "Cho tất cả nguyên liệu trừ soda vào bình lắc có đá, đậy chặt và lắc khoảng 2 phút.",
+    "Lọc hai lần (qua lưới lọc của bình và rây nhỏ) để bỏ hết đá, rồi đổ hỗn hợp lại vào bình lắc không có đá.",
+    "Lắc khô thêm khoảng 1 phút cho bọt thật mịn.",
+    "Rót vào ly highball, để yên vài giây cho bọt ổn định.",
+    "Rót soda từ từ vào giữa ly để lớp bọt dâng lên trên miệng ly."
+  ],
+  "meo": [
+    "**Lắc lâu là bí quyết.** Lớp bọt dày đến từ kem và lòng trắng trứng được đánh kỹ; lắc ít thì ly loãng và bọt thấp.",
+    "**Nước hoa cam rất thơm**, chỉ cần vài dash; cho nhiều ly sẽ có mùi như nước hoa.",
+    "**Làm lạnh ly highball trước** để bọt đứng lâu hơn."
+  ],
+  "bien_tau": [
+    {"ten":"Gin Fizz","mo_ta":"Bỏ kem, lòng trắng trứng và nước hoa cam: chỉ còn gin, chanh, đường và soda. Xem [Gin Fizz](/cong-thuc/gin-fizz/)."}
+  ],
+  "nguon_goc": "Theo ghi chú của IBA, Henry Ramos tạo ra ly này năm 1888 tại quầy bar của ông ở New Orleans (Mỹ). Ly nổi tiếng vì phải lắc rất lâu.",
+  "so_voi_iba": "Giống công thức IBA: 45 ml gin, 15 ml chanh xanh, 15 ml chanh vàng, 30 ml syrup đường, 60 ml kem tươi, 30 ml lòng trắng trứng, 3 dash nước hoa cam, 2 giọt tinh chất vani, lắc với đá 2 phút, lọc, lắc khô 1 phút, rót vào ly highball và thêm soda; không trang trí.",
+  "nguon": [
+    {"ten":"IBA (Hiệp hội Bartender Quốc tế): Ramos Fizz","url":"https://iba-world.com/iba-cocktail/ramos-fizz/"}
+  ],
+  "faq": [
+    {"hoi":"Nước hoa cam là gì, mua ở đâu?","dap":"Là nước cất từ hoa cam đắng, không cồn, dùng nhiều trong bánh ngọt Trung Đông và Pháp. Có thể tìm ở cửa hàng nguyên liệu làm bánh."},
+    {"hoi":"Uống trứng sống trong cocktail có an toàn không?","dap":"Trứng sống luôn có một rủi ro nhỏ nhiễm khuẩn. Hãy dùng trứng tươi, vỏ sạch. Phụ nữ mang thai, trẻ nhỏ, người lớn tuổi hoặc có sức đề kháng yếu nên dùng aquafaba (nước luộc đậu gà) hoặc bỏ trứng."},
+    {"hoi":"Ramos Gin Fizz có mạnh không?","dap":"Vừa phải: 45 ml gin trong một ly lớn có kem, trứng và soda. Vị béo ngọt rất dễ uống, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["ramos gin fizz","cách pha ramos fizz","cocktail gin kem trứng","cocktail bọt cao"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

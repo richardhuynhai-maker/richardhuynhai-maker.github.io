@@ -1,0 +1,56 @@
+{
+  "slug": "porn-star-martini",
+  "thu_tu": 117,
+  "ten": "Porn Star Martini",
+  "tieu_de_seo": "Cách pha Porn Star Martini theo IBA | Saigon Shake & Stir",
+  "ten_phu": "Vodka vani, rượu mùi chanh dây và chanh dây xay lắc lạnh, kèm một ly nhỏ vang nổ để bên cạnh",
+  "mo_ta": "Công thức Porn Star Martini: 50 ml vodka vani, 20 ml rượu mùi chanh dây, 50 ml chanh dây xay, 2 thìa đường vani, lắc, lọc vào ly coupe, 50 ml champagne để bên.",
+  "tom_tat": "Porn Star Martini gồm **50 ml vodka hương vani, 20 ml rượu mùi chanh dây, 50 ml chanh dây xay nhuyễn và 2 thìa pha chế đường vani**, lắc với đá rồi lọc hai lần vào ly coupe lớn đã làm lạnh, kèm **50 ml champagne** rót ly nhỏ để bên cạnh. Ly vàng cam, chua ngọt thơm chanh dây và vani.",
+  "ly": "coupe",
+  "nhom": "sour",
+  "kieu": "lac",
+  "da": "khong_da",
+  "cach_pha": "Lắc (shake), lọc hai lần",
+  "do_kho": "Trung bình",
+  "thoi_gian_phut": 5,
+  "ruou_nen": "Vodka",
+  "chai": ["vodka","ruou_mui_chanh_day","vang_no"],
+  "trang_tri": ["trai_cay"],
+  "nguyen_lieu": [
+    {"luong":"50 ml","ten":"vodka hương vani"},
+    {"luong":"20 ml","ten":"rượu mùi chanh dây"},
+    {"luong":"50 ml","ten":"chanh dây xay nhuyễn, lọc bỏ hạt (khoảng 3 quả)"},
+    {"luong":"2 thìa pha chế (khoảng 10 g)","ten":"đường vani"},
+    {"luong":"50 ml","ten":"champagne hoặc vang nổ khô, để lạnh, rót ly nhỏ để bên cạnh"},
+    {"luong":"1/2 quả","ten":"chanh dây rắc chút đường để trang trí"},
+    {"luong":"Đầy bình","ten":"đá viên"}
+  ],
+  "cac_buoc": [
+    "Làm lạnh ly coupe trong ngăn đá vài phút.",
+    "Cho vodka, rượu mùi chanh dây, chanh dây xay và đường vani vào bình lắc, khuấy cho đường tan bớt.",
+    "Thêm đá, đậy chặt và lắc mạnh khoảng 15 giây.",
+    "Lọc hai lần (qua lưới lọc của bình và rây nhỏ) vào ly coupe.",
+    "Thả nửa quả chanh dây lên mặt ly; rót champagne vào ly nhỏ đặt bên cạnh."
+  ],
+  "meo": [
+    "**Lọc hai lần** để bỏ hết hạt và xơ chanh dây, ly sẽ mịn.",
+    "**Champagne uống xen kẽ hoặc rót vào ly**, tùy thích; IBA để riêng bên cạnh.",
+    "**Không có đường vani** thì dùng 10 ml syrup đường và 1 giọt tinh chất vani."
+  ],
+  "bien_tau": [
+    {"ten":"Martini chanh dây","mo_ta":"Bản dùng chanh dây tươi, syrup vani và chút chanh xanh, vang nổ không bắt buộc. Xem [Martini chanh dây](/cong-thuc/martini-chanh-day/)."}
+  ],
+  "nguon_goc": "Theo các tài liệu thường được dẫn, ly này do bartender Douglas Ankrah tạo ra ở London vào đầu những năm 2000.",
+  "so_voi_iba": "Giống công thức IBA: 50 ml vodka vani, 20 ml rượu mùi chanh dây, 50 ml chanh dây xay nhuyễn, 2 thìa pha chế đường vani, lắc với đá, lọc hai lần vào ly cocktail lớn đã làm lạnh, kèm 50 ml champagne để bên cạnh; trang trí nửa quả chanh dây và đường.",
+  "nguon": [
+    {"ten":"IBA (Hiệp hội Bartender Quốc tế): Porn Star Martini","url":"https://iba-world.com/iba-cocktail/porn-star-martini/"}
+  ],
+  "faq": [
+    {"hoi":"Porn Star Martini khác Martini chanh dây trên website thế nào?","dap":"Bản này theo đúng IBA: vodka vani, rượu mùi chanh dây, chanh dây xay, đường vani và champagne để riêng. Martini chanh dây là bản điều chỉnh với chanh dây tươi, syrup vani và chút chanh xanh."},
+    {"hoi":"Không có vodka vani thì sao?","dap":"Dùng vodka thường và thêm 1–2 giọt tinh chất vani vào bình lắc."},
+    {"hoi":"Porn Star Martini có mạnh không?","dap":"Khá mạnh: 50 ml vodka, 20 ml rượu mùi, cộng thêm 50 ml champagne nếu uống kèm. Vị chua ngọt rất dễ uống, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["porn star martini","cách pha porn star martini","cocktail chanh dây vani","passion fruit martini"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

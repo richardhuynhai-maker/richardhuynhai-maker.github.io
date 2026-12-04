@@ -91,6 +91,13 @@ Photorealistic editorial cocktail photograph, landscape 3:2. One single drink ce
 - **monkey-gland**: A chilled coupe glass served straight up with no ice in the glass, a cloudy orange-pink drink with a thin layer of fine foam, no garnish.
 - **paradise**: A small chilled coupe glass served straight up with no ice in the glass, a cloudy golden-orange drink, no garnish.
 - **angel-face**: A chilled coupe glass served straight up with no ice in the glass, a clear warm amber drink, no garnish.
+- **ramos-fizz**: A tall highball glass with no ice, a creamy opaque white drink with a very thick, smooth white foam head rising just above the rim of the glass, no garnish.
+- **singapore-sling**: A tall highball glass, a cloudy pinkish-coral drink with a thin layer of fine foam on top, a wedge of fresh pineapple and a dark red cocktail cherry on the rim.
+- **tuxedo**: A chilled martini glass served straight up with no ice in the glass, a clear pale straw-colored drink, a dark cocktail cherry at the bottom and a thin strip of lemon peel on the rim.
+- **vesper**: A chilled martini glass served straight up with no ice in the glass, a crystal-clear, very slightly cloudy pale drink, a long thin strip of lemon peel in the glass.
+- **french-martini**: A chilled martini glass served straight up with no ice in the glass, a deep pinkish-purple drink with a thin layer of pale pink foam on top, a small strip of lemon peel on the rim.
+- **espresso-martini**: A chilled coupe glass served straight up with no ice in the glass, a very dark coffee-brown drink with a smooth creamy tan foam on top, three roasted coffee beans resting in the center of the foam.
+- **porn-star-martini**: A large chilled coupe glass served straight up with no ice in the glass, a cloudy golden-yellow drink, half a purple passion fruit with yellow pulp floating on top, a small shot glass of sparkling wine beside the coupe.
 - **daiquiri-xoai**: A chilled coupe glass served straight up with no ice in the glass, a vivid golden-yellow smooth mango drink with a thin layer of fine froth, a small fresh mango slice notched onto the rim, a halved ripe yellow mango slightly out of focus beside the glass.
 - **margarita-dua-hau**: A heavy rocks glass filled with ice cubes, half of the rim coated with coarse salt mixed with red chili powder, a bright watermelon-pink drink, a small triangle of fresh watermelon with green rind notched onto the rim.
 - **gin-tonic-sa-gung**: A tall highball glass filled with ice, a clear sparkling drink with fine bubbles, a bruised fresh lemongrass stalk standing in the glass and two thin slices of fresh ginger visible among the ice, a thin lime wheel on the rim.

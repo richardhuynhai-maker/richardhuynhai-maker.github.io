@@ -1,0 +1,55 @@
+{
+  "slug": "espresso-martini",
+  "thu_tu": 116,
+  "ten": "Espresso Martini",
+  "tieu_de_seo": "Cách pha Espresso Martini theo IBA | Saigon Shake & Stir",
+  "ten_phu": "Vodka, rượu mùi cà phê, syrup và một shot espresso lắc mạnh, nâu sẫm với lớp bọt màu kem",
+  "mo_ta": "Công thức Espresso Martini theo IBA: 50 ml vodka, 30 ml rượu mùi cà phê, 10 ml syrup đường, 1 shot espresso, lắc mạnh với đá, lọc vào ly coupe, 3 hạt cà phê.",
+  "tom_tat": "Espresso Martini gồm **50 ml vodka, 30 ml rượu mùi cà phê (như Kahlúa), 10 ml syrup đường và 1 shot espresso đậm (khoảng 30 ml)**, lắc thật mạnh với đá rồi lọc vào ly coupe đã làm lạnh, đặt 3 hạt cà phê lên lớp bọt. Ly nâu sẫm, đắng thơm cà phê, ngọt vừa, lớp bọt màu kem mịn trên mặt.",
+  "ly": "coupe",
+  "nhom": "trang_mieng",
+  "kieu": "lac",
+  "da": "khong_da",
+  "cach_pha": "Lắc (shake)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 5,
+  "ruou_nen": "Vodka",
+  "chai": ["vodka","ruou_mui_ca_phe"],
+  "trang_tri": ["tren_bot"],
+  "nguyen_lieu": [
+    {"luong":"50 ml","ten":"vodka"},
+    {"luong":"30 ml","ten":"rượu mùi cà phê (coffee liqueur, như Kahlúa)"},
+    {"luong":"10 ml","ten":"syrup đường"},
+    {"luong":"1 shot (khoảng 30 ml)","ten":"espresso đậm, pha xong để nguội bớt"},
+    {"luong":"3 hạt","ten":"cà phê rang để trang trí"},
+    {"luong":"Đầy bình","ten":"đá viên"}
+  ],
+  "cac_buoc": [
+    "Pha một shot espresso đậm, để nguội bớt vài phút.",
+    "Làm lạnh ly coupe trong ngăn đá vài phút.",
+    "Cho vodka, rượu mùi cà phê, syrup và espresso vào bình lắc, thêm đá.",
+    "Đậy chặt và lắc thật mạnh khoảng 15 giây để tạo bọt.",
+    "Lọc vào ly coupe, chờ vài giây cho bọt ổn định rồi đặt 3 hạt cà phê lên giữa."
+  ],
+  "meo": [
+    "**Espresso mới pha cho bọt đẹp nhất**, vì dầu và khí trong cà phê giúp tạo bọt. Để nguội bớt để đá không tan quá nhanh.",
+    "**Lắc thật mạnh**: lớp bọt kem là điểm đặc trưng của ly này.",
+    "**Không có máy espresso** thì dùng bình moka hoặc cà phê phin pha thật đậm; xem bản [Espresso Martini cà phê phin](/cong-thuc/espresso-martini-ca-phe-phin/)."
+  ],
+  "bien_tau": [
+    {"ten":"Espresso Martini cà phê phin","mo_ta":"Thay espresso bằng 30 ml cà phê phin robusta pha đậm. Xem [Espresso Martini cà phê phin](/cong-thuc/espresso-martini-ca-phe-phin/)."}
+  ],
+  "nguon_goc": "Theo các tài liệu thường được dẫn, Espresso Martini do bartender Dick Bradsell tạo ra ở London vào thập niên 1980.",
+  "so_voi_iba": "Giống công thức IBA: 50 ml vodka, 30 ml Kahlúa (rượu mùi cà phê), 10 ml syrup đường và 1 shot espresso đậm, lắc với đá, lọc vào ly cocktail đã làm lạnh, trang trí 3 hạt cà phê.",
+  "nguon": [
+    {"ten":"IBA (Hiệp hội Bartender Quốc tế): Espresso Martini","url":"https://iba-world.com/iba-cocktail/espresso-martini/"}
+  ],
+  "faq": [
+    {"hoi":"Uống Espresso Martini buổi tối có mất ngủ không?","dap":"Có thể, vì ly có một shot espresso thật. Người nhạy cảm với caffeine nên uống sớm hoặc dùng cà phê ít caffeine."},
+    {"hoi":"Vì sao ly của tôi không có bọt?","dap":"Thường do cà phê đã nguội lâu hoặc lắc chưa đủ mạnh. Dùng espresso mới pha, đổ đầy đá và lắc mạnh ít nhất 15 giây."},
+    {"hoi":"Espresso Martini có mạnh không?","dap":"Có. Ly có 50 ml vodka và 30 ml rượu mùi; cà phê làm vị dịu và khiến người uống tỉnh táo nhưng không làm giảm lượng cồn. Hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha espresso martini","espresso martini","cocktail cà phê","espresso martini iba"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}
