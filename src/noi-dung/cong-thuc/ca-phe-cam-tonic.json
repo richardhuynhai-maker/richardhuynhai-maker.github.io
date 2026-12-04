@@ -1,0 +1,51 @@
+{
+  "slug": "ca-phe-cam-tonic",
+  "thu_tu": 100,
+  "ten": "Cà phê cam tonic (không cồn)",
+  "tieu_de_seo": "Cách pha cà phê cam tonic không cồn | Saigon Shake & Stir",
+  "ten_phu": "Nước cam, tonic và cà phê phin rót nhẹ thành ba tầng trên đá, đắng thơm, chua ngọt, không có rượu",
+  "mo_ta": "Cách pha cà phê cam tonic không cồn: rót 60 ml nước cam vào ly đá, thêm 120 ml tonic, rồi rót nhẹ 40 ml cà phê phin lên trên cho thành ba tầng.",
+  "tom_tat": "Cà phê cam tonic gồm **60 ml nước cam, 120 ml nước tonic và 40 ml cà phê phin đậm đã nguội**. Rót nước cam vào ly đầy đá, thêm tonic, rồi rót cà phê thật nhẹ lên lưng thìa để nổi thành tầng nâu trên cùng. Ly ba tầng cam, trong và nâu, đắng thơm cà phê, chua ngọt mùi cam, sủi bọt và không có cồn.",
+  "khong_con": true,
+  "ly": "highball",
+  "nhom": "highball",
+  "kieu": "rot",
+  "da": "vien",
+  "cach_pha": "Rót thành tầng",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Không cồn",
+  "chai": [],
+  "trang_tri": ["lat_cam_chanh"],
+  "nguyen_lieu": [
+    {"luong": "60 ml", "ten": "nước cam vắt tươi"},
+    {"luong": "120 ml", "ten": "nước tonic, để lạnh"},
+    {"luong": "40 ml", "ten": "cà phê phin pha đậm, để nguội"},
+    {"luong": "1 lát", "ten": "cam mỏng để trang trí"},
+    {"luong": "Đầy ly", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Cho đá đầy ly highball, cài lát cam vào thành ly.",
+    "Rót nước cam vào ly.",
+    "Rót tonic từ từ theo thành ly để giữ ga.",
+    "Rót cà phê thật chậm lên lưng một chiếc thìa đặt sát mặt ly để cà phê nổi thành lớp trên cùng. Khuấy trước khi uống."
+  ],
+  "meo": [
+    "**Cà phê phải nguội hẳn**, nếu nóng sẽ làm đá tan và tonic mất ga.",
+    "**Thích ngọt hơn** thì thêm 10 ml syrup đường vào nước cam trước khi rót.",
+    "**Dùng espresso** thay cà phê phin cũng được; một shot khoảng 30 ml là đủ."
+  ],
+  "bien_tau": [
+    {"ten": "Cà phê tonic", "mo_ta": "Bỏ nước cam, dùng 150 ml tonic và 40 ml cà phê. Ly đắng và khô hơn."}
+  ],
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dùng cà phê phin cho kiểu cà phê pha tonic có ở nhiều quán cà phê hiện nay, thêm nước cam cho vị chua ngọt.",
+  "so_voi_iba": "Đồ uống không cồn này không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir.",
+  "faq": [
+    {"hoi": "Vì sao cà phê nổi lên trên?", "dap": "Nước cam có đường nên nặng hơn; cà phê đen không đường nhẹ hơn nên nổi trên cùng nếu rót chậm qua lưng thìa."},
+    {"hoi": "Uống buổi tối có mất ngủ không?", "dap": "Có thể, vì ly có cà phê thật. Người nhạy cảm với caffeine nên dùng cà phê ít caffeine hoặc uống sớm."},
+    {"hoi": "Cà phê cam tonic có cồn không?", "dap": "Không. Ly chỉ có nước cam, tonic và cà phê, hợp cho người không uống rượu hoặc phải lái xe."}
+  ],
+  "tu_khoa": ["cà phê cam tonic", "cà phê tonic", "cà phê cam", "mocktail cà phê"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

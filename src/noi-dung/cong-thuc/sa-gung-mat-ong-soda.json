@@ -1,0 +1,52 @@
+{
+  "slug": "sa-gung-mat-ong-soda",
+  "thu_tu": 102,
+  "ten": "Sả gừng mật ong soda (không cồn)",
+  "tieu_de_seo": "Cách làm sả gừng mật ong soda | Saigon Shake & Stir",
+  "ten_phu": "Nước sả gừng nấu sẵn, mật ong, chanh và soda trên đá, thơm sả, ấm gừng, không có rượu",
+  "mo_ta": "Cách làm sả gừng mật ong soda không cồn: khuấy 60 ml nước sả gừng với 20 ml mật ong và 15 ml chanh, rót vào ly đầy đá, thêm 100 ml soda, cài lát chanh.",
+  "tom_tat": "Sả gừng mật ong soda gồm **60 ml nước sả gừng nấu sẵn, 20 ml mật ong, 15 ml nước cốt chanh xanh và 100 ml soda**. Khuấy mật ong tan trong nước sả gừng và chanh, rót vào ly highball đầy đá, thêm soda và cài một lát chanh. Ly vàng nhạt, thơm sả, cay ấm gừng, ngọt dịu mật ong, sủi bọt và không có cồn.",
+  "khong_con": true,
+  "ly": "highball",
+  "nhom": "highball",
+  "kieu": "rot",
+  "da": "vien",
+  "cach_pha": "Rót thẳng (build)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 20,
+  "ruou_nen": "Không cồn",
+  "chai": [],
+  "trang_tri": ["lat_cam_chanh"],
+  "nguyen_lieu": [
+    {"luong": "60 ml", "ten": "nước sả gừng nấu sẵn, để nguội (cách làm ở bước 1)"},
+    {"luong": "20 ml", "ten": "mật ong"},
+    {"luong": "15 ml", "ten": "nước cốt chanh xanh vắt tươi"},
+    {"luong": "100 ml", "ten": "soda không đường, để lạnh"},
+    {"luong": "1 lát", "ten": "chanh để trang trí"},
+    {"luong": "Đầy ly", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Làm nước sả gừng: đập dập 2 cây sả và cắt khúc, thái 5–6 lát gừng, đun với 300 ml nước khoảng 10 phút, lọc bỏ bã rồi để nguội. Phần dư cất ngăn mát.",
+    "Cho nước sả gừng, mật ong và nước cốt chanh vào ly highball, khuấy cho mật ong tan hết.",
+    "Cho đá đầy ly, rót soda từ từ theo thành ly.",
+    "Khuấy nhẹ một vòng, cài lát chanh lên miệng ly."
+  ],
+  "meo": [
+    "**Khuấy mật ong trước khi thêm đá**, vì mật ong gặp lạnh sẽ đặc lại và khó tan.",
+    "**Nấu một lần dùng nhiều ngày.** Nước sả gừng để ngăn mát được khoảng 3–4 ngày.",
+    "**Thích cay hơn** thì tăng gừng lên 8–10 lát khi đun."
+  ],
+  "bien_tau": [
+    {"ten": "Mule sả gừng", "mo_ta": "Bản có cồn với vodka và bia gừng; xem [Mule sả gừng](/cong-thuc/mule-sa-gung/)."}
+  ],
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, lấy ý từ nước sả gừng mật ong quen thuộc trong nhiều gia đình Việt, thêm soda và đá cho mát.",
+  "so_voi_iba": "Đồ uống không cồn này không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir.",
+  "faq": [
+    {"hoi": "Uống nóng được không?", "dap": "Được. Bỏ đá và soda, pha 150 ml nước sả gừng còn ấm với mật ong và chanh; ly ấm, hợp ngày mưa."},
+    {"hoi": "Trẻ em uống được không?", "dap": "Không có cồn nên uống được. Không cho trẻ dưới 1 tuổi dùng mật ong."},
+    {"hoi": "Sả gừng mật ong soda có cồn không?", "dap": "Không. Ly chỉ có sả, gừng, mật ong, chanh và soda, hợp cho người không uống rượu hoặc phải lái xe."}
+  ],
+  "tu_khoa": ["sả gừng mật ong", "nước sả gừng", "mocktail sả gừng", "đồ uống không cồn việt nam"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "dua-gung-soda",
+  "thu_tu": 98,
+  "ten": "Dứa gừng soda (không cồn)",
+  "tieu_de_seo": "Cách làm dứa gừng soda không cồn | Saigon Shake & Stir",
+  "ten_phu": "Nước dứa, gừng tươi dầm, chanh và soda trên đá, chua ngọt, ấm gừng, không có rượu",
+  "mo_ta": "Cách làm dứa gừng soda không cồn: dầm 3 lát gừng với 15 ml syrup, lắc với 90 ml nước dứa và 15 ml chanh, lọc vào ly đá, thêm 60 ml soda.",
+  "tom_tat": "Dứa gừng soda gồm **90 ml nước dứa, 15 ml nước cốt chanh xanh, 15 ml syrup đường, 3 lát gừng tươi và 60 ml soda**. Dầm gừng với syrup, lắc cùng nước dứa và chanh, lọc vào ly highball đầy đá rồi rót soda. Ly vàng nhạt, chua ngọt mùi dứa, cay ấm nhẹ của gừng, sủi bọt và không có cồn.",
+  "khong_con": true,
+  "ly": "highball",
+  "nhom": "highball",
+  "kieu": "lac",
+  "da": "vien",
+  "cach_pha": "Dầm gừng, lắc, thêm soda",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Không cồn",
+  "chai": [],
+  "trang_tri": ["trai_cay"],
+  "nguyen_lieu": [
+    {"luong": "90 ml", "ten": "nước dứa (thơm) ép tươi hoặc đóng hộp không đường"},
+    {"luong": "15 ml", "ten": "nước cốt chanh xanh vắt tươi"},
+    {"luong": "15 ml", "ten": "syrup đường"},
+    {"luong": "3 lát", "ten": "gừng tươi mỏng"},
+    {"luong": "60 ml", "ten": "soda không đường, để lạnh"},
+    {"luong": "1 miếng", "ten": "dứa để trang trí"},
+    {"luong": "Đầy ly", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Cho gừng và syrup vào bình lắc, dầm cho gừng dập và ra mùi.",
+    "Thêm nước dứa, nước cốt chanh và đá, đậy chặt, lắc khoảng 10 giây.",
+    "Cho đá đầy ly highball, lọc hỗn hợp vào ly.",
+    "Rót soda lên trên, khuấy nhẹ một vòng, cài miếng dứa lên miệng ly."
+  ],
+  "meo": [
+    "**Thích cay hơn** thì dầm 4–5 lát gừng, hoặc dùng gừng già.",
+    "**Nước dứa ép tươi** thơm và có bọt đẹp hơn loại đóng hộp.",
+    "**Không có bình lắc?** Dầm gừng trong ly, thêm nước dứa, chanh và đá, khuấy đều rồi rót soda."
+  ],
+  "bien_tau": [
+    {"ten": "Dứa gừng bia gừng", "mo_ta": "Thay soda và syrup bằng 90 ml bia gừng không cồn. Ly cay và ngọt hơn."}
+  ],
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, kết hợp dứa và gừng, hai nguyên liệu quen thuộc trong bếp Việt.",
+  "so_voi_iba": "Đồ uống không cồn này không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir.",
+  "faq": [
+    {"hoi": "Pha sẵn cho nhiều người được không?", "dap": "Được. Dầm gừng với syrup, trộn với nước dứa và chanh trong bình, để ngăn mát; khi phục vụ mới rót ra ly đá và thêm soda."},
+    {"hoi": "Trẻ em uống được không?", "dap": "Không có cồn nên uống được, nhưng gừng có vị cay; với trẻ nhỏ nên dùng 1–2 lát gừng."},
+    {"hoi": "Dứa gừng soda có cồn không?", "dap": "Không. Ly chỉ có nước dứa, chanh, gừng, đường và soda, hợp cho người không uống rượu hoặc phải lái xe."}
+  ],
+  "tu_khoa": ["dứa gừng soda", "mocktail dứa", "nước dứa gừng", "đồ uống không cồn"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

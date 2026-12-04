@@ -106,6 +106,11 @@ Photorealistic editorial cocktail photograph, landscape 3:2. One single drink ce
 - **sangria-nhiet-doi**: A large stemmed wine glass filled with ice, a deep ruby-red drink with small cubes of yellow mango and pineapple and thin orange slices visible among the ice.
 - **soda-tac-xi-muoi**: A tall highball glass filled with ice, a pale yellow sparkling non-alcoholic drink with fine bubbles, a dark preserved salted plum at the bottom of the glass, a halved small green calamansi floating on top.
 - **tra-dao-cam-sa**: A tall highball glass filled with ice, an amber iced tea with a thin layer of light foam on top, golden canned peach slices and a thin orange slice in the glass, a short bruised lemongrass stalk in the glass.
+- **dua-gung-soda**: A tall highball glass filled with ice, a pale golden sparkling drink with fine bubbles and a thin foam line on top, a wedge of fresh pineapple notched onto the rim, two thin slices of fresh ginger on the bar counter beside the glass.
+- **soda-chanh-muoi**: A tall highball glass filled with ice, a pale, very slightly cloudy sparkling drink with fine bubbles, a crushed preserved lime with dark yellow skin visible at the bottom of the glass, a thin fresh lime wheel on the rim.
+- **ca-phe-cam-tonic**: A tall highball glass filled with ice, a clearly layered drink with bright orange juice at the bottom, clear sparkling tonic in the middle and a dark coffee layer on top, a thin orange slice tucked inside the glass.
+- **xoai-chanh-day-da-xay**: A tall highball glass filled to the top with a thick smooth golden-orange frozen blended drink, half a purple passion fruit with yellow pulp and black seeds resting on top.
+- **sa-gung-mat-ong-soda**: A tall highball glass filled with ice, a pale golden sparkling drink with fine bubbles, a thin lime wheel on the rim, a bruised fresh lemongrass stalk and a small jar of honey slightly out of focus beside the glass.
 
 Mẹo: mỗi ảnh nên tạo trong một cuộc trò chuyện mới. Tạo nhiều ảnh trong cùng một cuộc trò chuyện, ChatGPT có thể ngừng trả lời.
 
