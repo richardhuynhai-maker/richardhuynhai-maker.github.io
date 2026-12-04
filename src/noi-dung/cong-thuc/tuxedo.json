@@ -21,9 +21,10 @@
     {"luong":"30 ml","ten":"gin Old Tom (loại gin hơi ngọt; không có thì dùng London dry gin)"},
     {"luong":"30 ml","ten":"vermouth khô"},
     {"luong":"1/2 thìa pha chế (khoảng 2,5 ml)","ten":"maraschino (rượu mùi anh đào)"},
-    {"luong":"1/4 thìa pha chế (vài giọt)","ten":"absinthe"},
+    {"luong":"1/4 thìa pha chế (khoảng 1,25 ml)","ten":"absinthe"},
     {"luong":"3 dash","ten":"orange bitters (bitters cam)"},
-    {"luong":"1 quả","ten":"cherry ngâm siro và 1 miếng vỏ chanh vàng để trang trí"},
+    {"luong":"1 quả","ten":"cherry ngâm siro để trang trí"},
+    {"luong":"1 miếng","ten":"vỏ chanh vàng để trang trí"},
     {"luong":"Đầy ly khuấy","ten":"đá viên"}
   ],
   "cac_buoc": [
@@ -35,13 +36,13 @@
   "meo": [
     "**Gin Old Tom hơi ngọt hơn London dry gin.** Dùng London dry gin thì ly khô hơn; có thể tăng maraschino lên một chút.",
     "**Vermouth khô đã mở nắp phải cất tủ lạnh**; vermouth cũ làm ly nhạt và chua.",
-    "**Absinthe chỉ vài giọt**, đủ để thoảng mùi hồi."
+    "**Absinthe chỉ 1/4 thìa pha chế** (khoảng 1,25 ml), đủ để thoảng mùi hồi."
   ],
   "bien_tau": [
     {"ten":"Dry Martini","mo_ta":"Bỏ maraschino, absinthe và bitters, tăng gin. Xem [Dry Martini](/cong-thuc/dry-martini/)."}
   ],
   "nguon_goc": "Tuxedo xuất hiện trong các sách pha chế Mỹ cuối thế kỷ 19; tên thường được gắn với câu lạc bộ ở Tuxedo Park (New York), nhưng nguồn gốc chính xác không rõ.",
-  "so_voi_iba": "Giống công thức IBA: 30 ml gin Old Tom, 30 ml vermouth khô, 1/2 thìa pha chế maraschino, 1/4 thìa pha chế absinthe và 3 dash orange bitters, khuấy với đá, lọc vào ly martini đã làm lạnh, trang trí cherry và vỏ chanh vàng.",
+  "so_voi_iba": "Giống công thức IBA: 30 ml gin Old Tom, 30 ml vermouth khô, 1/2 thìa pha chế maraschino, 1/4 thìa pha chế absinthe và 3 dash orange bitters, khuấy với đá, lọc vào ly martini đã làm lạnh, trang trí cherry và vỏ chanh vàng. Khác IBA ở một điểm: không có gin Old Tom thì dùng London dry gin, ly sẽ khô hơn.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Tuxedo","url":"https://iba-world.com/iba-cocktail/tuxedo/"}
   ],
@@ -49,7 +50,7 @@
   "faq": [
     {"hoi":"Không có orange bitters thì sao?","dap":"Dùng 1–2 dash Angostura bitters. Ly sẽ thơm gia vị hơn và hơi đậm màu, mất chút mùi vỏ cam."},
     {"hoi":"Tuxedo khác Dry Martini thế nào?","dap":"Tuxedo dùng gin và vermouth khô bằng nhau, thêm maraschino, absinthe và bitters, nên mềm và thơm hơn. Dry Martini nhiều gin hơn và khô hơn."},
-    {"hoi":"Tuxedo có mạnh không?","dap":"Có. Ly chỉ có rượu: gin, vermouth và vài giọt rượu mùi, không có nước ép. Hãy uống chậm và uống có chừng mực."}
+    {"hoi":"Tuxedo có mạnh không?","dap":"Có. Ly chỉ có rượu: gin, vermouth, một chút maraschino và absinthe, không có nước ép. Hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["cách pha tuxedo","tuxedo cocktail","cocktail gin vermouth khô","cocktail old tom gin"],
   "ngay_dang": "2026-12-04",

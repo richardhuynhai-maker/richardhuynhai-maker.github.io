@@ -3,7 +3,7 @@ thu_tu: 9
 tieu_de: "Trang trí cocktail: 8 kiểu cơ bản và cách làm tại nhà"
 tieu_de_seo: "Trang trí cocktail: 8 kiểu dễ làm | Saigon Shake & Stir"
 mo_ta: "8 kiểu trang trí cocktail làm được ở nhà: vỏ cam chanh bóp tinh dầu, lát chanh, viền muối, bạc hà, cherry, trái cây, trên bọt, gia vị, kèm món dùng từng kiểu."
-tom_tat: "**Trang trí làm ly cocktail đẹp hơn, và vài kiểu còn đổi mùi vị:** vỏ cam chanh bóp tinh dầu lên mặt ly cho mùi thơm đầu tiên, viền muối hoặc đường thêm vị mặn, ngọt ở mỗi ngụm. Các kiểu khác như lát cam, cherry hay miếng trái cây chủ yếu thêm màu sắc và chút mùi thơm; không có thì ly rượu vẫn đúng vị. Bài này hướng dẫn 8 kiểu cơ bản làm được ở nhà, kèm các công thức trên website dùng từng kiểu."
+tom_tat: "**Trang trí làm ly cocktail đẹp hơn, và vài kiểu còn đổi mùi vị:** vỏ cam chanh bóp tinh dầu lên mặt ly cho mùi thơm đầu tiên, viền muối hoặc đường thêm vị mặn, ngọt ở những ngụm chạm viền. Các kiểu khác như lát cam, cherry hay miếng trái cây chủ yếu thêm màu sắc và chút mùi thơm; không có thì ly rượu vẫn đúng vị. Bài này hướng dẫn 8 kiểu cơ bản làm được ở nhà, kèm các công thức trên website dùng từng kiểu."
 thoi_gian_doc: 5
 ngay_dang: 2026-12-04
 ngay_cap_nhat: 2026-12-04
@@ -43,7 +43,7 @@ faq:
     dap: "Dao bào rau củ dễ lấy miếng vỏ mỏng, ít cùi trắng nhất. Dao nhỏ sắc cũng được: đặt quả chắc trên thớt và gọt hướng ra xa tay đang giữ quả."
 ---
 
-Trang trí là bước cuối, làm khi rượu đã ở trong ly. Riêng viền muối hoặc viền đường thì làm trước, lúc ly còn trống. Ở nhà bạn không cần nhiều đồ: vài quả cam, chanh, một nhánh bạc hà và một con dao nhỏ là đủ cho phần lớn công thức trên website.
+Trang trí là bước cuối, làm khi rượu đã ở trong ly. Riêng viền muối hoặc viền đường thì làm trước, lúc ly còn trống; dải vỏ dài của Horse's Neck và Brandy Crusta cũng đặt vào ly trước khi rót. Ở nhà bạn không cần nhiều đồ: vài quả cam, chanh, một nhánh bạc hà và một con dao nhỏ là đủ cho phần lớn công thức trên website.
 
 ## Kiểu nào đổi mùi vị, kiểu nào chủ yếu để nhìn
 

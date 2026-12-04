@@ -39,7 +39,7 @@ Hook thử A/B: (A) "Whiskey Sour: 6 nguyên liệu, 5 phút" · (B) "Pha Whiske
    5. Nhỏ vài giọt bitters lên lớp bọt để trang trí.
 4. **Mẹo:**
    - Lắc không đá trước giúp lòng trắng trứng nở đều, cho lớp bọt dày và mịn hơn hẳn.
-   - Dùng trứng thật tươi và rửa sạch vỏ. Nếu ngại trứng sống, thay bằng 20 ml nước luộc đậu gà (aquafaba); loại nước này…
+   - Trứng tươi hay rửa sạch vỏ cũng không loại được nguy cơ Salmonella: nên dùng lòng trắng trứng đã thanh trùng, hoặc thay bằng 20 ml nước luộc đậu gà (aquafaba); loại nước này…
 5. **Biến tấu: New York Sour.** Rót nhẹ khoảng 15–20 ml rượu vang đỏ lên mặt ly để tạo một lớp màu đỏ nổi bên trên.
 6. **Cuối:** "Công thức đầy đủ, tính cho nhiều ly và sao chép danh sách nguyên liệu: link ở bio." Logo Saigon Shake & Stir. Dòng nhỏ: "Ảnh minh họa tạo bằng AI".
 

@@ -16,6 +16,7 @@
   "thoi_gian_phut": 3,
   "ruou_nen": "Whiskey",
   "chai": ["whiskey_ireland","vermouth_do","chartreuse_xanh","bitters"],
+  "chai_thay": {"whiskey_ireland":["whiskey"]},
   "trang_tri": ["lat_cam_chanh"],
   "nguyen_lieu": [
     {"luong":"50 ml","ten":"Irish whiskey"},

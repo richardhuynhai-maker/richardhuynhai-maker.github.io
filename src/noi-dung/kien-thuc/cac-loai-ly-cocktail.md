@@ -24,13 +24,13 @@ cac_ly:
     mo_ta: "Ly hoặc cốc thủy tinh **chịu nhiệt**, thường có chân hoặc quai, dùng cho cocktail nóng như [Irish Coffee](/cong-thuc/irish-coffee/). Ly thủy tinh mỏng thông thường có thể nứt khi gặp nước nóng, nên đừng rót đồ uống nóng vào ly coupe hay ly vang. Tráng ly bằng nước nóng trước khi rót để ly ấm sẵn và giữ nhiệt lâu hơn. Không có ly chuyên dùng thì dùng cốc sứ hoặc cốc thủy tinh ghi rõ chịu nhiệt."
 faq:
   - hoi: "Nhà không có đúng loại ly thì làm sao?"
-    dap: "Chọn ly có dáng gần nhất. Cocktail có đá và nhiều soda: cốc cao nào cũng được. Cocktail có đá nhưng ít nước pha: cốc thấp. Cocktail uống không đá: ly nhỏ có chân, hoặc ly nhỏ đã để trong ngăn đá. Vẫn pha theo cùng công thức, chỉ là đồ uống có thể nhanh ấm hoặc nhanh mất ga hơn một chút."
+    dap: "Chọn ly có dáng gần nhất. Cocktail có đá và nhiều soda: cốc cao nào cũng được. Cocktail có đá nhưng ít nước pha: cốc thấp. Cocktail lạnh uống không đá: ly nhỏ có chân, hoặc ly nhỏ đã để trong ngăn đá. Cocktail nóng như Irish Coffee thì chỉ dùng cốc sứ hoặc ly ghi rõ chịu nhiệt, tráng nước nóng trước; không dùng ly vừa lấy khỏi ngăn đá. Vẫn pha theo cùng công thức, chỉ là đồ uống có thể nhanh ấm hoặc nhanh mất ga hơn một chút."
   - hoi: "Mới bắt đầu nên mua những loại ly nào?"
     dap: "Ba loại highball, rocks và coupe đủ cho phần lớn công thức trên website. Nếu chỉ mua một loại, hãy chọn theo món bạn hay pha: hay pha Gin Tonic, Mojito thì chọn highball; thích Negroni, Old Fashioned thì chọn rocks; thích Margarita, Daiquiri thì chọn coupe."
   - hoi: "Ly coupe và ly martini khác nhau thế nào?"
     dap: "Cả hai đều có chân và dùng cho cocktail uống không đá. Ly coupe lòng tròn và nông, đồ uống ít bị tràn khi bưng. Ly martini lòng hình chữ V, đồ uống dễ tràn khi cầm đi lại. Hai loại dùng thay cho nhau được."
   - hoi: "Vì sao nên làm lạnh ly trước khi rót?"
-    dap: "Cocktail uống không đá ấm lên khá nhanh. Ly đã lạnh giúp rượu giữ lạnh lâu hơn. Cách làm: cho đá và nước vào ly trong lúc pha rồi đổ bỏ ngay trước khi lọc rượu vào, hoặc để ly trong ngăn đá vài phút."
+    dap: "Cocktail lạnh uống không đá ấm lên khá nhanh. Ly đã lạnh giúp rượu giữ lạnh lâu hơn. Cách làm: cho đá và nước vào ly trong lúc pha rồi đổ bỏ ngay trước khi lọc rượu vào, hoặc để ly trong ngăn đá vài phút. Đồ uống nóng thì ngược lại: tráng ly chịu nhiệt bằng nước nóng cho ấm, không làm lạnh ly."
   - hoi: "Ly highball và ly Collins có khác nhau không?"
     dap: "Ly Collins thường cao và hẹp hơn ly highball một chút. Ở nhà, dùng chung một loại ly cao cho cả hai là được."
 ---
@@ -53,6 +53,6 @@ Bảng dưới là gợi ý thường gặp. Có món hợp với hai kiểu ly;
   </tbody>
 </table></div>
 
-Quy tắc chung: **uống không đá thì chọn ly có chân**, để cầm ở chân ly và tay không làm ấm rượu. Có đá thì không cần chân ly, vì đá đã giữ lạnh.
+Quy tắc chung: **cocktail lạnh uống không đá thì chọn ly có chân**, để cầm ở chân ly và tay không làm ấm rượu. Có đá thì không cần chân ly, vì đá đã giữ lạnh.
 
 Mỗi công thức trên website đều ghi loại ly ở bảng thông tin đầu trang. Dưới đây là từng kiểu ly, kèm danh sách công thức đang dùng kiểu ly đó. Muốn biết nên mua dụng cụ gì trước, xem bài [Dụng cụ pha chế cơ bản](/kien-thuc/dung-cu-pha-che-co-ban/).

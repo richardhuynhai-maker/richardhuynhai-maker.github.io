@@ -292,12 +292,15 @@ function chay() {
       const khopDai = moiKhop.filter((x) => !moiKhop.some((y) => y.ma !== x.ma && nam(x.vt, y.vt) && doDai(y) > doDai(x)));
       // Cụm được bỏ qua ("bia gừng", "cherry maraschino") không tính là đồ uống có cồn, trừ khi ngay sau ghi "có cồn".
       // "không cồn" chỉ áp cho cụm đứng ngay trước nó: "gin không cồn" không phải gin, nhưng "sake pha với bia gừng không cồn" vẫn có sake.
-      const boQua = khongTinh.flatMap((t) => timCum(coDau, t, true)).filter(([, cuoi]) => !coDau.startsWith(' có cồn', cuoi));
+      const boQua = khongTinh.flatMap((t) => timCum(coDau, t, true)).filter(([, cuoi]) => !/^ \(?có cồn/u.test(coDau.slice(cuoi)));
       const tuCon = tuCoCon.flatMap((t) => timCum(coDau, t, true).map((vt) => ({ t, vt })));
       const vungKhongCon = [];
       for (const [dau, cuoi] of dongKhongCon.flatMap((t) => timCum(coDau, t, true))) {
         const truoc = [...khopDai.map((x) => x.vt), ...boQua, ...tuCon.map((x) => x.vt)].filter((vt) => vt[1] + 1 === dau && coDau[vt[1]] === ' ');
-        if (truoc.length) vungKhongCon.push([Math.min(...truoc.map((vt) => vt[0])), cuoi]);
+        if (!truoc.length) continue;
+        const dau0 = Math.min(...truoc.map((vt) => vt[0]));
+        const chuRuou = tuCon.find((x) => x.t === 'rượu' && x.vt[1] + 1 === dau0 && coDau[x.vt[1]] === ' ');
+        vungKhongCon.push([chuRuou ? chuRuou.vt[0] : dau0, cuoi]);
       }
       const coCon = (vt) => !boQua.some((b) => nam(vt, b)) && !vungKhongCon.some((v) => nam(vt, v));
       const cacKhop = khopDai.filter((x) => coCon(x.vt));
@@ -329,10 +332,15 @@ function chay() {
     if (!laDoiTuong(duLieu.chai_thay)) return;
     // Mỗi cách thay phải có ít nhất một mục Mẹo hoặc một câu Hỏi đáp nhắc cùng lúc chai bị thay và chai thay thế;
     // với "khong_can_chai" là chai bị thay cùng chữ "bỏ", "không có", "không cần", "thiếu" hoặc "thay".
-    const cacMuc = [...(Array.isArray(duLieu.meo) ? duLieu.meo : []), ...(Array.isArray(duLieu.faq) ? duLieu.faq.map((f) => `${f?.hoi} ${f?.dap}`) : [])]
-      .filter((x) => typeof x === 'string').map(chuanHoa);
+    const mucGoc = [...(Array.isArray(duLieu.meo) ? duLieu.meo : []), ...(Array.isArray(duLieu.faq) ? duLieu.faq.map((f) => `${f?.hoi} ${f?.dap}`) : [])]
+      .filter((x) => typeof x === 'string');
+    const cacMuc = mucGoc.map(chuanHoa);
+    const cacMucCoDau = mucGoc.map((x) => kyTu(x).join(''));
     const nhac = (muc, ma) => [...tuKhopChai].some(([k, m]) => m === ma && timCum(muc, k).length);
-    const BO_CHAI = /(?<![a-z0-9])(bo|khong co|khong can|thieu|thay)(?![a-z0-9])/;
+    const BO_CHAI = /(?<![a-z0-9])(bo|khong co|khong can|thieu|thay)(?![a-z0-9])/g;
+    // Chữ bỏ/thay đứng sau phủ định ("không được bỏ", "đừng thay") không phải căn cứ; xét trên bản có dấu cùng vị trí.
+    const PHU_DINH = /(?:không được|không nên|không thể|đừng|chớ|chưa|cấm) $/u;
+    const choBo = (j) => [...cacMuc[j].matchAll(BO_CHAI)].some((m) => !PHU_DINH.test(cacMucCoDau[j].slice(Math.max(0, m.index - 12), m.index)));
     const nenCuaMon = Array.isArray(dsChai.ruou_nen[duLieu.ruou_nen]) ? dsChai.ruou_nen[duLieu.ruou_nen] : [];
     for (const [ma, cacThay] of Object.entries(duLieu.chai_thay)) {
       if (!bat.includes(ma)) { baoLoi(tep, `chai_thay.${ma}: chỉ ghi cách thay cho chai trong "chai"`); continue; }
@@ -343,7 +351,7 @@ function chay() {
         else if (cacThay.indexOf(x) !== i) baoLoi(tep, `chai_thay.${ma}[${i}] bị lặp: ${x}`);
         else if (x === KHONG_CAN_CHAI && nenCuaMon.includes(ma) && !bat.some((b) => b !== ma && nenCuaMon.includes(b))) {
           baoLoi(tep, `chai_thay.${ma}[${i}]: không thể bỏ ${tenChai.get(ma)}, chai rượu nền duy nhất của món`);
-        } else if (x === KHONG_CAN_CHAI && !cacMuc.some((muc) => nhac(muc, ma) && BO_CHAI.test(muc))) {
+        } else if (x === KHONG_CAN_CHAI && !cacMuc.some((muc, j) => nhac(muc, ma) && choBo(j))) {
           baoLoi(tep, `chai_thay.${ma}[${i}]: không mục Mẹo hay câu Hỏi đáp nào nói pha được khi không có ${tenChai.get(ma)}`);
         } else if (x !== KHONG_CAN_CHAI && !cacMuc.some((muc) => nhac(muc, ma) && nhac(muc, x))) {
           baoLoi(tep, `chai_thay.${ma}[${i}]: không mục Mẹo hay câu Hỏi đáp nào nhắc cùng lúc ${tenChai.get(ma)} và ${tenChai.get(x)}`);
@@ -389,7 +397,7 @@ function chay() {
     const rieng = cacMa.filter((m) => caDongTT.has(m));
     return rieng.length ? rieng : cacMa;
   };
-  const DE_DAM = /(?<![\p{L}])dầm(?![\p{L}])/u;
+  const DE_DAM = /(?<![\p{L}])(?:dầm|xay)(?![\p{L}])/u;
   // Mỗi dòng nguyên liệu khớp kiểu nào thì công thức phải ghi kiểu đó; kiểu "ca_dong" (như viền ly) chiếm cả dòng,
   // nên "1 lát chanh, để chà viền ly" chỉ tính là viền ly. Dòng ghi "trang trí" phải khớp ít nhất một kiểu.
   // Ngược lại, mỗi kiểu ghi trong trang_tri phải có trong nguyên liệu hoặc các bước pha.
@@ -413,7 +421,12 @@ function chay() {
     });
     // Trong bước pha, xét từng vế: "chà lát chanh quanh viền ly, ... cài lát chanh lên miệng ly" có cả viền ly lẫn lát chanh.
     for (const b of Array.isArray(duLieu.cac_buoc) ? duLieu.cac_buoc : []) {
-      if (typeof b === 'string') for (const ve of b.split(/[.;,:]/)) maRieng(lamTT(ve)).forEach((m) => coNhac.add(m));
+      if (typeof b !== 'string') continue;
+      for (const ve of b.split(/[.;,:]/)) {
+        const v = lamTT(ve);
+        if (DE_DAM.test(v) && !timCum(v, dongTT, true).length) continue;
+        maRieng(v).forEach((m) => coNhac.add(m));
+      }
     }
     for (const m of new Set(ds)) if (khopTT.has(m) && !coNhac.has(m)) baoLoi(tep, `trang_tri ${m}: nguyên liệu và các bước pha không nhắc tới kiểu này`);
   }

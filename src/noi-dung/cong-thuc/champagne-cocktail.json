@@ -24,7 +24,8 @@
     {"luong": "10 ml", "ten": "cognac"},
     {"luong": "Vài giọt", "ten": "Grand Marnier (tùy chọn)"},
     {"luong": "90 ml", "ten": "champagne hoặc vang nổ khô khác, để thật lạnh"},
-    {"luong": "1 dải", "ten": "vỏ cam và 1 quả cherry để trang trí"}
+    {"luong": "1 dải", "ten": "vỏ cam để trang trí"},
+    {"luong": "1 quả", "ten": "cherry để trang trí"}
   ],
   "cac_buoc": [
     "Làm lạnh ly flute trong ngăn đá vài phút.",

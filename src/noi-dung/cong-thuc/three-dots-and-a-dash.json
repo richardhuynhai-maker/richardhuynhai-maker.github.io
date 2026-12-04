@@ -15,10 +15,10 @@
   "do_kho": "Trung bình",
   "thoi_gian_phut": 6,
   "ruou_nen": "Rum",
-  "chai": ["rum_vang","falernum","allspice_dram","bitters"],
+  "chai": ["rhum_agricole","rum_vang","falernum","allspice_dram","bitters"],
   "trang_tri": ["cherry_o_liu","trai_cay"],
   "nguyen_lieu": [
-    {"luong":"45 ml","ten":"rum Martinique (rhum agricole, chưng cất từ nước mía)"},
+    {"luong":"45 ml","ten":"rhum agricole Martinique (chưng cất từ nước mía)"},
     {"luong":"15 ml","ten":"rum vàng pha trộn (blended aged rum)"},
     {"luong":"7,5 ml","ten":"falernum"},
     {"luong":"7,5 ml","ten":"allspice dram (rượu mùi tiêu Jamaica)"},
@@ -26,7 +26,8 @@
     {"luong":"15 ml","ten":"nước cam vắt tươi"},
     {"luong":"15 ml","ten":"syrup mật ong (mật ong và nước tỉ lệ 1:1)"},
     {"luong":"2 dash","ten":"Angostura bitters"},
-    {"luong":"3 quả","ten":"cherry ngâm siro và 1 miếng dứa dài để trang trí"},
+    {"luong":"3 quả","ten":"cherry ngâm siro để trang trí"},
+    {"luong":"1 miếng","ten":"dứa dài để trang trí"},
     {"luong":"Khoảng 340 g","ten":"đá vụn, thêm để đổ đầy ly"}
   ],
   "cac_buoc": [
@@ -44,7 +45,7 @@
     {"ten":"Zombie","mo_ta":"Một ly tiki khác dùng ba loại rum và falernum, mạnh hơn nhiều. Xem [Zombie](/cong-thuc/zombie/)."}
   ],
   "nguon_goc": "Theo các tài liệu thường được dẫn, ly này do Donn Beach (Don the Beachcomber) tạo ra vào thập niên 1940; tên là chữ V trong mã Morse (ba chấm, một gạch), ý chỉ chiến thắng, và cách trang trí mô phỏng ký hiệu đó.",
-  "so_voi_iba": "Giống công thức IBA: 45 ml rhum agricole Martinique, 15 ml rum vàng pha trộn, 7,5 ml falernum, 7,5 ml allspice dram, 15 ml chanh xanh, 15 ml nước cam, 15 ml syrup mật ong và 2 dash Angostura, xay nhanh với đá vụn, rót vào ly có chân rồi thêm đá vụn; ở đây dùng ly cao. Trang trí ba quả cherry và một miếng dứa.",
+  "so_voi_iba": "Giống công thức IBA: 45 ml rhum agricole Martinique, 15 ml rum vàng pha trộn, 7,5 ml falernum, 7,5 ml allspice dram, 15 ml chanh xanh, 15 ml nước cam, 15 ml syrup mật ong và 2 dash Angostura, xay nhanh với đá vụn, rót vào ly có chân rồi thêm đá vụn; ở đây dùng ly cao. Trang trí ba quả cherry và một miếng dứa. IBA ghi 12 ounce đá vụn mà không nói theo khối lượng hay thể tích; ở đây quy theo khối lượng thành khoảng 340 g.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Three Dots and a Dash","url":"https://iba-world.com/iba-cocktail/three-dots-and-a-dash/"}
   ],

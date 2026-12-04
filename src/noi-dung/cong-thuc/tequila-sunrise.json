@@ -21,7 +21,8 @@
     {"luong": "45 ml", "ten": "tequila trắng (blanco)"},
     {"luong": "90 ml", "ten": "nước cam vắt tươi, đã lọc bỏ tép"},
     {"luong": "15 ml", "ten": "siro lựu (grenadine)"},
-    {"luong": "1 lát", "ten": "cam và 1 quả cherry để trang trí"},
+    {"luong": "1 lát", "ten": "cam để trang trí"},
+    {"luong": "1 quả", "ten": "cherry để trang trí"},
     {"luong": "Đầy ly", "ten": "đá viên"}
   ],
   "cac_buoc": [

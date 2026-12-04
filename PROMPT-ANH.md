@@ -5,7 +5,7 @@ Dán từng câu lệnh vào ChatGPT để tạo ảnh. Mỗi câu = phần riê
 
 ## Phần chung (thêm vào cuối mỗi câu)
 
-Photorealistic editorial cocktail photograph, landscape 3:2. One single drink centered on a dark walnut bar counter, deep bottle-green wall behind, softly blurred with a few warm golden bokeh lights. Warm side light from the left, gentle rim light on the glass, visible condensation, natural reflections. Shot on an 85mm lens, shallow depth of field. No people, no hands, no text, no logos, no labelled bottles.
+Photorealistic editorial cocktail photograph, landscape 3:2. The drink centered on a dark walnut bar counter, deep bottle-green wall behind, softly blurred with a few warm golden bokeh lights. Warm side light from the left, gentle rim light on the glass, visible condensation on chilled glasses, natural reflections. Shot on an 85mm lens, shallow depth of field. No people, no hands, no text, no logos, no labelled bottles.
 
 ## Từng ly
 
@@ -90,15 +90,15 @@ Photorealistic editorial cocktail photograph, landscape 3:2. One single drink ce
 - **last-word**: A chilled coupe glass served straight up with no ice in the glass, a pale, slightly cloudy chartreuse-green drink, no garnish.
 - **monkey-gland**: A chilled coupe glass served straight up with no ice in the glass, a cloudy orange-pink drink with a thin layer of fine foam, no garnish.
 - **paradise**: A small chilled coupe glass served straight up with no ice in the glass, a cloudy golden-orange drink, no garnish.
-- **angel-face**: A chilled coupe glass served straight up with no ice in the glass, a clear warm amber drink, no garnish.
+- **angel-face**: A chilled coupe glass served straight up with no ice in the glass, a warm amber drink, very slightly hazy from shaking, no garnish.
 - **ramos-fizz**: A tall highball glass with no ice, a creamy opaque white drink with a very thick, smooth white foam head rising just above the rim of the glass, no garnish.
 - **singapore-sling**: A tall highball glass with no ice, a cloudy pinkish-coral drink with a thin layer of fine foam on top, a wedge of fresh pineapple and a dark red cocktail cherry on the rim.
 - **tuxedo**: A chilled martini glass served straight up with no ice in the glass, a clear pale straw-colored drink, a dark cocktail cherry at the bottom and a thin strip of lemon peel on the rim.
-- **vesper**: A chilled martini glass served straight up with no ice in the glass, a crystal-clear, very slightly cloudy pale drink, a long thin strip of lemon peel in the glass.
-- **french-martini**: A chilled martini glass served straight up with no ice in the glass, a deep pinkish-purple drink with a thin layer of pale pink foam on top, a small strip of lemon peel on the rim.
+- **vesper**: A chilled martini glass served straight up with no ice in the glass, a pale, very slightly cloudy drink from shaking, a long thin strip of lemon peel in the glass.
+- **french-martini**: A chilled martini glass served straight up with no ice in the glass, a deep pinkish-purple drink with a thin layer of pale pink foam on top, no garnish in the glass (lemon peel oils only expressed over the top).
 - **espresso-martini**: A chilled coupe glass served straight up with no ice in the glass, a very dark coffee-brown drink with a smooth creamy tan foam on top, three roasted coffee beans resting in the center of the foam.
 - **porn-star-martini**: A large chilled coupe glass served straight up with no ice in the glass, a cloudy golden-yellow drink, half a purple passion fruit with yellow pulp floating on top, a small shot glass of sparkling wine beside the coupe.
-- **irish-coffee**: A stemmed heat-proof Irish coffee glass with a small handle, dark hot coffee filling most of the glass with a thick, clean layer of white cream floating on top, a faint wisp of steam, no garnish.
+- **irish-coffee**: A stemmed heat-proof Irish coffee glass with a small handle, dark hot coffee filling most of the glass with a thick, clean layer of white cream floating on top, a faint wisp of steam, no condensation on the warm glass, no garnish.
 - **tipperary**: A chilled martini glass served straight up with no ice in the glass, a clear deep amber drink, a thin orange slice notched onto the rim.
 - **remember-the-maine**: A chilled coupe glass served straight up with no ice in the glass, a clear deep reddish-amber drink, a small strip of lemon peel resting on the rim.
 - **sazerac**: A heavy rocks glass with no ice, a clear amber drink with a slight rosy tint filling the lower third of the glass, a strip of lemon peel resting on the rim.

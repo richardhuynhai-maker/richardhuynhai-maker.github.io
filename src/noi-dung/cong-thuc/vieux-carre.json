@@ -11,6 +11,7 @@
   "nhom": "khuay",
   "kieu": "khuay",
   "da": "khong_da",
+  "da_thay": ["vien_lon"],
   "cach_pha": "Khuấy (stir)",
   "do_kho": "Trung bình",
   "thoi_gian_phut": 4,
@@ -24,7 +25,8 @@
     {"luong":"30 ml","ten":"vermouth đỏ ngọt"},
     {"luong":"1 thìa pha chế (khoảng 5 ml)","ten":"Bénédictine"},
     {"luong":"2 dash","ten":"bitters Peychaud"},
-    {"luong":"1 miếng","ten":"vỏ cam và 1 quả cherry ngâm siro để trang trí"},
+    {"luong":"1 miếng","ten":"vỏ cam để trang trí"},
+    {"luong":"1 quả","ten":"cherry ngâm siro để trang trí"},
     {"luong":"Đầy ly khuấy","ten":"đá viên"}
   ],
   "cac_buoc": [
