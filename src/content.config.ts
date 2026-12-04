@@ -8,7 +8,7 @@ import dsTrangTri from './trang-tri.json';
 
 const hoiDap = z.array(z.object({ hoi: z.string(), dap: z.string() })).default([]);
 // Kiểu ly: dùng chung cho công thức và bài Các loại ly (scripts/kiem-tra-nguon.mjs đọc danh sách này).
-const ly = z.enum(['highball', 'rocks', 'coupe', 'vang', 'martini', 'flute']);
+const ly = z.enum(['highball', 'rocks', 'coupe', 'vang', 'martini', 'flute', 'coc_nong']);
 // Nhóm cocktail (khung công thức): dùng chung cho công thức và bài 4 nhóm cocktail cơ bản.
 const nhom = z.enum(['sour', 'highball', 'khuay', 'trang_mieng']);
 // Cách pha: dùng chung cho công thức và bài Thuật ngữ pha chế (nhãn hiển thị là KIEU trong src/lib/site.ts).

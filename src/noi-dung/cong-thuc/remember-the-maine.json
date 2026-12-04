@@ -1,0 +1,54 @@
+{
+  "slug": "remember-the-maine",
+  "thu_tu": 120,
+  "ten": "Remember the Maine",
+  "tieu_de_seo": "Cách pha Remember the Maine | Saigon Shake & Stir",
+  "ten_phu": "Rye whiskey, vermouth đỏ và rượu mùi cherry khuấy lạnh, rót vào ly đã tráng absinthe, đậm và thơm anh đào",
+  "mo_ta": "Công thức Remember the Maine: tráng ly coupe bằng absinthe, khuấy 60 ml rye whiskey, 22,5 ml vermouth đỏ, 15 ml rượu mùi cherry với đá, lọc vào ly, vỏ chanh.",
+  "tom_tat": "Remember the Maine gồm **60 ml rye whiskey, 22,5 ml vermouth đỏ ngọt, 15 ml rượu mùi cherry và 7,5 ml absinthe để tráng ly**. Tráng ly coupe bằng absinthe rồi đổ bỏ, khuấy các thứ còn lại với đá, lọc vào ly đã tráng và bóp vỏ chanh vàng. Ly đỏ nâu, đậm whiskey, ngọt mùi anh đào, thoảng hồi.",
+  "ly": "coupe",
+  "nhom": "khuay",
+  "kieu": "khuay",
+  "da": "khong_da",
+  "cach_pha": "Khuấy (stir), tráng ly absinthe",
+  "do_kho": "Trung bình",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Whiskey",
+  "chai": ["whiskey","vermouth_do","ruou_mui_cherry","absinthe"],
+  "trang_tri": ["vo_cam_chanh"],
+  "nguyen_lieu": [
+    {"luong":"60 ml","ten":"whiskey rye"},
+    {"luong":"22,5 ml","ten":"vermouth đỏ ngọt"},
+    {"luong":"15 ml","ten":"rượu mùi cherry (cherry brandy, như Luxardo Sangue Morlacco hoặc Cherry Heering)"},
+    {"luong":"7,5 ml","ten":"absinthe để tráng ly (đổ bỏ phần thừa)"},
+    {"luong":"1 miếng","ten":"vỏ chanh vàng để trang trí"},
+    {"luong":"Đầy ly khuấy","ten":"đá viên"}
+  ],
+  "cac_buoc": [
+    "Rót absinthe vào ly coupe, xoay ly cho absinthe phủ khắp lòng ly, đổ bỏ phần thừa.",
+    "Cho đá đầy ly khuấy (khoảng 3/4), rót whiskey, vermouth và rượu mùi cherry vào.",
+    "Khuấy đến khi thật lạnh, khoảng 20–30 giây.",
+    "Lọc vào ly đã tráng absinthe, bóp tinh dầu vỏ chanh lên mặt ly."
+  ],
+  "meo": [
+    "**Tráng ly chứ không pha absinthe vào**: chỉ lớp mỏng bám thành ly là đủ thơm.",
+    "**Rye cho vị cay và khô hơn bourbon**; dùng bourbon thì ly ngọt hơn.",
+    "**Phần absinthe đổ ra** có thể giữ lại để tráng ly lần sau."
+  ],
+  "bien_tau": [
+    {"ten":"Manhattan","mo_ta":"Bỏ rượu mùi cherry và absinthe, thêm bitters. Xem [Manhattan](/cong-thuc/manhattan/)."}
+  ],
+  "nguon_goc": "Theo các tài liệu thường được dẫn, công thức có trong sách The Gentleman's Companion (1939) của Charles H. Baker Jr.; tên nhắc tới chiến hạm USS Maine của Mỹ bị chìm năm 1898.",
+  "so_voi_iba": "Giống công thức IBA: tráng ly coupe bằng 7,5 ml absinthe rồi đổ bỏ; khuấy 60 ml rye whiskey, 22,5 ml vermouth đỏ ngọt và 15 ml cherry brandy (IBA ghi Luxardo) với đá, lọc vào ly đã tráng, trang trí vỏ chanh vàng.",
+  "nguon": [
+    {"ten":"IBA (Hiệp hội Bartender Quốc tế): Remember the Maine","url":"https://iba-world.com/iba-cocktail/remember-the-maine/"}
+  ],
+  "faq": [
+    {"hoi":"Tráng ly absinthe để làm gì?","dap":"Để ly có mùi hồi và thảo mộc nhẹ mà không làm vị absinthe át cả ly. Lớp absinthe mỏng bám thành ly bay mùi lên khi uống."},
+    {"hoi":"Rượu mùi cherry khác maraschino thế nào?","dap":"Rượu mùi cherry như Cherry Heering đỏ sẫm, ngọt và đậm vị anh đào chín. Maraschino trong suốt, mùi khác hẳn. Hai chai không thay cho nhau được."},
+    {"hoi":"Remember the Maine có mạnh không?","dap":"Rất mạnh. Ly chỉ có rượu: 60 ml whiskey, vermouth và rượu mùi. Hãy uống chậm, uống có chừng mực và không lái xe sau khi uống."}
+  ],
+  "tu_khoa": ["remember the maine","cocktail rye whiskey","cocktail absinthe","cocktail cherry"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

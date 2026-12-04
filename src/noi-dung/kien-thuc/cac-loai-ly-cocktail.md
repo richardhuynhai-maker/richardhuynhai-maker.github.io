@@ -1,12 +1,12 @@
 ---
 thu_tu: 4
-tieu_de: "Các loại ly cocktail: 6 kiểu ly cơ bản và cách chọn ly cho từng món"
-tieu_de_seo: "6 loại ly cocktail cơ bản và cách chọn | Saigon Shake & Stir"
-mo_ta: "Highball, rocks, coupe, martini, ly vang, flute: công dụng từng kiểu ly cocktail, món nào dùng ly nào, và ly nào dùng thay được khi nhà không đủ ly."
-tom_tat: "**Có đá và nhiều soda hoặc nước trái cây thường dùng ly cao (highball). Có đá nhưng ít nước pha thường dùng ly thấp (rocks). Lọc ra uống không đá thường dùng ly có chân (coupe hoặc martini)** để tay không làm ấm rượu. Nếu rót thêm vang nổ, như French 75 hay Mimosa, thì dùng ly flute. Không có đúng loại ly thì chọn ly có dáng gần nhất và vẫn pha theo cùng công thức."
+tieu_de: "Các loại ly cocktail: 7 kiểu ly cơ bản và cách chọn ly cho từng món"
+tieu_de_seo: "7 loại ly cocktail cơ bản và cách chọn | Saigon Shake & Stir"
+mo_ta: "Highball, rocks, coupe, martini, ly vang, flute, ly chịu nhiệt: công dụng từng kiểu ly, món nào dùng ly nào, ly nào thay được khi nhà không đủ ly."
+tom_tat: "**Có đá và nhiều soda hoặc nước trái cây thường dùng ly cao (highball). Có đá nhưng ít nước pha thường dùng ly thấp (rocks). Lọc ra uống không đá thường dùng ly có chân (coupe hoặc martini)** để tay không làm ấm rượu. Nếu rót thêm vang nổ, như French 75 hay Mimosa, thì dùng ly flute. Cocktail nóng như Irish Coffee cần ly chịu nhiệt. Không có đúng loại ly thì chọn ly có dáng gần nhất và vẫn pha theo cùng công thức."
 thoi_gian_doc: 5
 ngay_dang: 2026-12-03
-ngay_cap_nhat: 2026-12-03
+ngay_cap_nhat: 2026-12-04
 cac_ly:
   - ly: highball
     mo_ta: "Ly cao, thành thẳng, đủ chỗ cho nhiều đá cùng soda, tonic, nước ngọt hoặc nước trái cây. Dáng cao và hẹp giúp đồ uống có ga giữ ga lâu hơn so với ly miệng rộng. Ly **Collins** cao và hẹp hơn một chút, nhưng ở nhà dùng chung một loại là đủ. Hợp với cocktail **có đá và nhiều nước pha**, phần lớn rót thẳng vào ly."
@@ -20,6 +20,8 @@ cac_ly:
     mo_ta: "Ly có chân, lòng ly to, miệng rộng. Ngoài uống vang, ly này hợp với đồ uống **nhiều đá** kiểu spritz, thường có thêm vang nổ hoặc soda: lòng ly to đủ chứa đá và nước pha, nhìn cũng đẹp mắt."
   - ly: flute
     mo_ta: "Ly có chân, cao và hẹp, vốn dùng cho vang nổ (sâm panh, prosecco). Dáng hẹp làm mặt thoáng nhỏ nên ga thoát chậm hơn. Hợp với cocktail **có vang nổ và uống không đá**. Khi rót vang nổ, nghiêng ly và rót thật chậm để bọt không trào."
+  - ly: coc_nong
+    mo_ta: "Ly hoặc cốc thủy tinh **chịu nhiệt**, thường có chân hoặc quai, dùng cho cocktail nóng như [Irish Coffee](/cong-thuc/irish-coffee/). Ly thủy tinh mỏng thông thường có thể nứt khi gặp nước nóng, nên đừng rót đồ uống nóng vào ly coupe hay ly vang. Tráng ly bằng nước nóng trước khi rót để ly ấm sẵn và giữ nhiệt lâu hơn. Không có ly chuyên dùng thì dùng cốc sứ hoặc cốc thủy tinh ghi rõ chịu nhiệt."
 faq:
   - hoi: "Nhà không có đúng loại ly thì làm sao?"
     dap: "Chọn ly có dáng gần nhất. Cocktail có đá và nhiều soda: cốc cao nào cũng được. Cocktail có đá nhưng ít nước pha: cốc thấp. Cocktail uống không đá: ly nhỏ có chân, hoặc ly nhỏ đã để trong ngăn đá. Vẫn pha theo cùng công thức, chỉ là đồ uống có thể nhanh ấm hoặc nhanh mất ga hơn một chút."
@@ -33,7 +35,7 @@ faq:
     dap: "Ly Collins thường cao và hẹp hơn ly highball một chút. Ở nhà, dùng chung một loại ly cao cho cả hai là được."
 ---
 
-Ly không làm thay đổi công thức, nhưng ảnh hưởng đến việc ly cocktail giữ lạnh được bao lâu, còn ga hay không, và cầm có dễ không. Tin vui là bạn không cần cả tủ ly: 6 kiểu dưới đây đủ cho mọi công thức trên website, và kiểu nào cũng có thể tạm thay bằng một ly có dáng gần giống.
+Ly không làm thay đổi công thức, nhưng ảnh hưởng đến việc ly cocktail giữ lạnh được bao lâu, còn ga hay không, và cầm có dễ không. Tin vui là bạn không cần cả tủ ly: 7 kiểu dưới đây đủ cho mọi công thức trên website, và kiểu nào cũng có thể tạm thay bằng một ly có dáng gần giống.
 
 ## Chọn ly nhanh
 
@@ -47,6 +49,7 @@ Bảng dưới là gợi ý thường gặp. Có món hợp với hai kiểu ly;
     <tr><th scope="row">Lọc ra, uống không đá, không thêm vang nổ</th><td data-label="Chọn ly"><a href="#ly-coupe">Coupe</a> hoặc <a href="#ly-martini">ly martini</a></td></tr>
     <tr><th scope="row">Có vang nổ, không đá</th><td data-label="Chọn ly"><a href="#ly-flute">Flute</a></td></tr>
     <tr><th scope="row">Spritz hoặc mocktail nhiều đá, muốn ly to cho đẹp mắt</th><td data-label="Chọn ly"><a href="#ly-vang">Ly vang</a></td></tr>
+    <tr><th scope="row">Cocktail nóng, như cà phê có rượu</th><td data-label="Chọn ly"><a href="#ly-coc_nong">Ly chịu nhiệt</a></td></tr>
   </tbody>
 </table></div>
 

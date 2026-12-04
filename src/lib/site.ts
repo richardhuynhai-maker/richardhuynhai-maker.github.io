@@ -63,6 +63,7 @@ export const TEN_LY = {
   vang: 'Ly vang (chân cao, miệng rộng)',
   martini: 'Ly martini (miệng chữ V)',
   flute: 'Ly flute (ly sâm panh cao)',
+  coc_nong: 'Ly chịu nhiệt (đồ uống nóng)',
 } as const;
 /** Bài Đá trong cocktail; mỗi loại đá có mục #da-<khóa>. */
 export const BAI_DA_ID = 'da-trong-cocktail';
