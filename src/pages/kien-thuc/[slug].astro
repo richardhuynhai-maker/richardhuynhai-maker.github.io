@@ -150,7 +150,7 @@ const duLieu = {
               <DsCongThuc ds={x.ds} nhan="Công thức trên website phục vụ theo cách này" rong="Chưa có công thức nào trên website phục vụ theo cách này." />
               {x.thay.length > 0 && (
                 <p class="ds-nhan">
-                  Dùng được loại đá này thay thế:{' '}
+                  Cũng có thể phục vụ theo cách này:{' '}
                   {x.thay.map((r, i) => <>{i > 0 && ', '}<a href={`/cong-thuc/${r.id}/`}>{r.data.ten}</a></>)}.
                 </p>
               )}

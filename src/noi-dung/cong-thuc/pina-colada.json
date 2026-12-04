@@ -11,6 +11,7 @@
   "nhom": "trang_mieng",
   "kieu": "xay",
   "da": "xay",
+  "da_thay": ["vien"],
   "cach_pha": "Xay (blend)",
   "do_kho": "Dễ",
   "thoi_gian_phut": 5,

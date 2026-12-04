@@ -3,7 +3,7 @@ thu_tu: 8
 tieu_de: "Đá trong cocktail: chọn loại đá, dùng bao nhiêu và cách làm lạnh ly"
 tieu_de_seo: "Đá trong cocktail cho người mới | Saigon Shake & Stir"
 mo_ta: "Đá viên, viên đá lớn, đá bào hay lọc ra không đá: món nào dùng loại đá nào, vì sao cần đủ đá, cách làm lạnh ly và chọn đá sạch khi pha tại nhà."
-tom_tat: "**Đá vừa làm lạnh vừa pha loãng cocktail, nên hãy dùng đủ đá như công thức ghi**: ly khuấy và ly uống có đá thường cho gần đầy, bình lắc khoảng 2/3 bình. Phần lớn món dùng đá viên thường. Ly gần như toàn rượu, uống chậm hợp với một viên đá lớn; ly chua ngọt uống bằng ống hút hợp với đá bào. Món uống không đá thì làm lạnh ly trước. Đá đã dùng để lắc hoặc khuấy thì bỏ đi, ly uống dùng đá mới. Mọi loại đá chạm vào đồ uống đều phải làm từ nước uống được."
+tom_tat: "**Đá vừa làm lạnh vừa pha loãng cocktail, nên hãy dùng đủ đá như công thức ghi**: ly khuấy và ly uống có đá thường cho gần đầy, bình lắc khoảng 2/3 bình. Phần lớn món dùng đá viên thường. Ly gần như toàn rượu, uống chậm hợp với một viên đá lớn; ly chua ngọt uống bằng ống hút hợp với đá bào. Món uống không đá thì làm lạnh ly trước. Đá đã lắc trong bình hoặc khuấy trong ly khuấy riêng thì bỏ đi sau khi lọc, ly uống dùng đá mới. Mọi loại đá chạm vào đồ uống đều phải làm từ nước uống được."
 thoi_gian_doc: 5
 ngay_dang: 2026-12-04
 ngay_cap_nhat: 2026-12-04
@@ -20,11 +20,11 @@ cac_loai_da:
     mo_ta: "Đá được xay cùng các nguyên liệu khác trong máy xay sinh tố đến khi mịn. Lúc này đá là một nguyên liệu, nên hãy đong đúng lượng trong công thức: ít đá thì đồ uống lỏng, nhiều đá thì đặc và nhạt vị."
 faq:
   - hoi: "Vì sao cocktail của tôi bị nhạt?"
-    dap: "Thường do lắc hoặc khuấy quá lâu, dùng đá đã tan ướt, hoặc ly uống có quá ít đá nên đá tan nhanh. Dùng đá lấy thẳng từ ngăn đá, cho đá theo đúng mức trong công thức, và lắc hoặc khuấy đúng thời gian công thức ghi: món lắc thường khoảng 10–15 giây, món khuấy cho lạnh thường khoảng 20–30 giây. Ly có ga chỉ đảo nhẹ một hai vòng, không khuấy lâu."
+    dap: "Thường do lắc hoặc khuấy quá lâu, dùng đá đã tan ướt, hoặc ly uống có quá ít đá nên đá tan nhanh. Dùng đá lấy thẳng từ ngăn đá, cho đá theo đúng mức trong công thức, và lắc hoặc khuấy đúng thời gian công thức ghi: món lắc thường khoảng 10–15 giây, món khuấy cho lạnh thường khoảng 20–30 giây. Ly có ga, nếu công thức dặn đảo, chỉ đảo nhẹ một hai vòng, không khuấy lâu; món tạo lớp thì không khuấy."
   - hoi: "Có dùng lại đá trong bình lắc để cho vào ly không?"
     dap: "Không nên. Đá trong bình đã vỡ vụn và tan một phần, cho vào ly sẽ làm đồ uống loãng nhanh. Lọc rượu ra rồi bỏ đá đó, dùng đá mới cho ly uống."
   - hoi: "Không có khuôn đá viên lớn thì sao?"
-    dap: "Dùng vài viên đá thường, như công thức [Old Fashioned](/cong-thuc/old-fashioned/) cũng ghi. Đá nhỏ tan nhanh hơn, nên ly sẽ loãng nhanh hơn một chút so với dùng một viên lớn."
+    dap: "Dùng vài viên đá thường, như công thức [Old Fashioned](/cong-thuc/old-fashioned/) cũng ghi. Với cùng lượng đá, đá nhỏ tan nhanh hơn một viên lớn, nên ly sẽ loãng nhanh hơn một chút."
   - hoi: "Đá đục có làm cocktail kém ngon không?"
     dap: "Đá đục vì có bọt khí bên trong vẫn dùng tốt, miễn là đá làm từ nước uống được và bảo quản sạch, không ám mùi tủ lạnh. Đá trong chủ yếu đẹp hơn khi nhìn."
   - hoi: "Tiệc đông người nên chuẩn bị đá thế nào?"
@@ -39,9 +39,9 @@ Khi lắc hoặc khuấy, đá làm rượu lạnh nhanh và tan ra một phần
 
 ## Dùng đủ đá
 
-Người mới hay bớt đá trong ly uống vì sợ nhạt. Nhưng với ly uống có đá, vài viên đá lẻ loi phải làm lạnh cả ly nên tan nhanh, ly dễ ấm và loãng hơn so với ly đầy đá. Mức đá cụ thể thì theo từng công thức: ly khuấy và ly uống có đá thường ghi **"Đầy ly khuấy"** hoặc **"Đầy ly"**; khi lắc, các bước thường dặn cho đá đến **khoảng 2/3 bình** để còn chỗ cho đá va đập.
+Người mới hay bớt đá trong ly uống vì sợ nhạt. Nhưng với ly uống có đá, vài viên đá lẻ loi phải làm lạnh cả ly nên tan nhanh và có thể tan hết sớm, ly nhanh ấm. Mức đá cụ thể thì theo từng công thức: ly khuấy và ly uống có đá thường ghi **"Đầy ly khuấy"** hoặc **"Đầy ly"**; khi lắc, các bước thường dặn cho đá đến **khoảng 2/3 bình** để còn chỗ cho đá va đập.
 
-Độ loãng còn tùy nhiệt độ nguyên liệu, loại đá và thời gian lắc hoặc khuấy. Dùng đá lấy thẳng từ ngăn đá, khô và cứng; đá để ngoài lâu đã tan ướt bề mặt sẽ đưa thêm nước vào ly ngay từ đầu.
+Độ loãng còn tùy nhiệt độ nguyên liệu, loại đá và thời gian lắc hoặc khuấy. Dùng đá viên lấy thẳng từ ngăn đá, ráo bề mặt và cứng; đá để ngoài lâu đã tan ướt bề mặt sẽ đưa thêm nước vào ly ngay từ đầu.
 
 ## Đá để lắc khác đá để uống
 
@@ -56,7 +56,7 @@ Món uống không đá thường dùng ly có chân như coupe, martini hay flu
 
 ## Đá sạch: mua hay tự làm?
 
-**Mọi loại đá chạm vào đồ uống**, kể cả đá dùng để lắc, khuấy hay xay rồi bỏ đi, đều phải làm từ nước uống trực tiếp được, như nước đun sôi để nguội hoặc nước đóng chai. Đá tan ra là đi vào ly, dù bạn đã lọc bỏ phần đá.
+**Mọi loại đá chạm vào đồ uống**, kể cả đá chỉ dùng để lắc hay khuấy rồi lọc bỏ, và đá xay cùng đồ uống, đều phải làm từ nước uống trực tiếp được, như nước đun sôi để nguội hoặc nước đóng chai. Đá tan ra là đi vào ly, dù bạn đã lọc bỏ phần đá.
 
 - **Mua sẵn:** chọn đá viên đóng túi, có nhãn ghi nơi sản xuất. Đá không rõ nguồn nước chỉ dùng để ướp lạnh bên ngoài chai và thùng, không cho vào bình lắc hay ly.
 - **Tự làm:** khay đá thường cho đá viên; khuôn silicon viên lớn (vuông hoặc tròn) cho món dùng một viên đá lớn.
