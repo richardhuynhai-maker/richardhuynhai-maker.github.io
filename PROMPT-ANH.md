@@ -45,6 +45,10 @@ Photorealistic editorial cocktail photograph, landscape 3:2. One single drink ce
 - **boulevardier**: A chilled coupe glass served straight up with no ice in the glass, a clear deep reddish-amber drink, a wide orange peel twist resting on the rim.
 - **dark-n-stormy**: A tall highball glass filled with ice, pale golden ginger beer in the lower part with a dark brown rum layer floating on top like a storm cloud, a lime wedge on the rim.
 - **bees-knees**: A chilled coupe glass served straight up with no ice in the glass, a pale golden, slightly cloudy drink with a thin layer of fine froth, a thin lemon peel twist on the rim, a small honey dipper slightly out of focus beside the glass.
+- **gin-fizz**: A tall slim highball glass served with no ice in the glass, a pale, slightly cloudy lemon drink with fine rising bubbles and a thin layer of white froth on top, a thin lemon wheel on the rim.
+- **mint-julep**: A heavy rocks glass packed to a dome with finely crushed ice, frosty condensation on the outside of the glass, amber bourbon visible through the ice, a lush fresh mint sprig standing next to a short straw.
+- **garibaldi**: A tall highball glass filled with ice, vivid red-orange drink with a light, airy foam layer on top from freshly whipped orange juice, an orange wedge on the rim.
+- **bloody-mary**: A tall highball glass filled with ice, thick deep tomato-red drink, a lemon wedge on the rim, a little cracked black pepper on top, a fresh celery stalk slightly out of focus beside the glass.
 
 Mẹo: mỗi ảnh nên tạo trong một cuộc trò chuyện mới. Tạo nhiều ảnh trong cùng một cuộc trò chuyện, ChatGPT có thể ngừng trả lời.
 

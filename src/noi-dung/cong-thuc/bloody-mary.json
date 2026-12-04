@@ -1,0 +1,61 @@
+{
+  "slug": "bloody-mary",
+  "thu_tu": 40,
+  "ten": "Bloody Mary",
+  "tieu_de_seo": "Cách pha Bloody Mary: vodka, cà chua | Saigon Shake & Stir",
+  "ten_phu": "Vodka, nước ép cà chua, chanh vàng, sốt Worcestershire và chút cay",
+  "mo_ta": "Công thức Bloody Mary: 45 ml vodka, 90 ml nước ép cà chua, 15 ml nước cốt chanh vàng, sốt Worcestershire, Tabasco, muối, tiêu, khuấy với đá. Mặn, chua, cay.",
+  "tom_tat": "Bloody Mary gồm **45 ml vodka, 90 ml nước ép cà chua, 15 ml nước cốt chanh vàng và 2 dash sốt Worcestershire**, thêm Tabasco, muối và tiêu tùy khẩu vị. Khuấy nhẹ với đá rồi lọc vào ly highball đầy đá. Đây là cocktail mặn, chua và cay, khác hẳn các ly chua ngọt quen thuộc.",
+  "ly": "highball",
+  "nhom": "highball",
+  "kieu": "khuay",
+  "da": "vien",
+  "cach_pha": "Khuấy (stir), lọc vào ly đầy đá",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Vodka",
+  "chai": ["vodka"],
+  "trang_tri": ["lat_cam_chanh"],
+  "nguyen_lieu": [
+    {"luong": "45 ml", "ten": "vodka"},
+    {"luong": "90 ml", "ten": "nước ép cà chua không đường, để lạnh"},
+    {"luong": "15 ml", "ten": "nước cốt chanh vàng vắt tươi"},
+    {"luong": "2 dash (khoảng 2 ml)", "ten": "sốt Worcestershire"},
+    {"luong": "Vài giọt", "ten": "sốt ớt Tabasco, tùy độ cay"},
+    {"luong": "1 nhúm", "ten": "muối cần tây hoặc muối thường, tùy khẩu vị"},
+    {"luong": "1 nhúm", "ten": "tiêu đen xay"},
+    {"luong": "1 miếng", "ten": "chanh vàng để trang trí (tùy thích)"},
+    {"luong": "Đầy ly", "ten": "đá viên để phục vụ, cùng đá viên để khuấy"}
+  ],
+  "cac_buoc": [
+    "Cho đá đầy ly highball.",
+    "Cho vodka, nước ép cà chua, nước cốt chanh, sốt Worcestershire, vài giọt Tabasco, muối và tiêu vào ly khuấy (hoặc một cốc lớn), thêm đá gần đầy.",
+    "Khuấy nhẹ khoảng 10–15 giây cho lạnh và hòa đều. Khuấy thay vì lắc mạnh để nước cà chua giữ được độ sánh.",
+    "Nếm thử. Muốn cay hơn thì thêm Tabasco hoặc tiêu, nhạt thì thêm chút muối.",
+    "Lọc vào ly highball đầy đá. Cài miếng chanh vàng lên miệng ly nếu thích."
+  ],
+  "meo": [
+    "**Nêm theo khẩu vị.** Bloody Mary là ly mặn, chua và cay. Nếm sau khi khuấy rồi mới chỉnh Tabasco, tiêu và muối; mỗi lần thêm một chút.",
+    "**Chọn nước ép cà chua không đường.** Nếu nước ép đóng chai đã có muối, hãy giảm muối khi nêm.",
+    "**Không có muối cần tây** thì dùng muối thường. Nhiều quán còn cắm một cọng cần tây vào ly, vừa để nhìn vừa để khuấy.",
+    "**Sốt Worcestershire** là loại nước sốt đậm vị của Anh, có bán ở siêu thị lớn. Chỉ cần 2 dash, tức khoảng 2 ml."
+  ],
+  "bien_tau": [
+    {"ten": "Bloody Maria", "mo_ta": "Thay vodka bằng tequila. Thơm mùi agave, hợp với vị cay."},
+    {"ten": "Virgin Mary", "mo_ta": "Bỏ vodka, thêm khoảng 45 ml nước ép cà chua, giữ nguyên phần nêm. Đây là ly không cồn."}
+  ],
+  "nguon_goc": "Nguồn gốc Bloody Mary vẫn còn tranh cãi. Câu chuyện hay được nhắc nhất gắn với bartender Fernand Petiot, người kể rằng ông pha món vodka với nước ép cà chua ở Harry's New York Bar tại Paris vào những năm 1920, rồi sau đó nêm thêm gia vị khi làm việc tại New York. Cũng có ý kiến cho rằng diễn viên George Jessel mới là người nghĩ ra món vodka pha nước ép cà chua.",
+  "so_voi_iba": "Định lượng giống công thức IBA: 45 ml vodka, 90 ml nước ép cà chua, 15 ml nước cốt chanh vàng, 2 dash sốt Worcestershire, Tabasco, muối cần tây và tiêu tùy khẩu vị, khuấy với đá. IBA rót vào ly rocks, và chỉ rót vào ly highball có đá khi khách yêu cầu; ở đây chọn cách có đá. IBA trang trí bằng cần tây và miếng chanh vàng (không bắt buộc).",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Bloody Mary", "url": "https://iba-world.com/iba-cocktail/bloody-mary/"}
+  ],
+  "faq": [
+    {"hoi": "Bloody Mary có giúp giải rượu không?", "dap": "Không. Bloody Mary vẫn có vodka, và uống thêm rượu không giúp cơ thể hồi phục sau một đêm uống nhiều. Khi đó hãy uống nước, ăn nhẹ và nghỉ ngơi. Nếu thích vị này, hãy pha bản Virgin Mary không cồn."},
+    {"hoi": "Không có sốt Worcestershire thì sao?", "dap": "Có thể bỏ. Ly sẽ kém đậm đà một chút. Một số người thay bằng vài giọt nước tương, nhưng vị sẽ khác bản gốc."},
+    {"hoi": "Dùng cà chua tươi xay được không?", "dap": "Được. Xay cà chua chín, lọc qua rây lấy nước. Vị sẽ tươi và nhẹ hơn nước ép đóng chai, nên nhớ nêm lại muối và tiêu."},
+    {"hoi": "Bloody Mary có mạnh không?", "dap": "Một ly có 45 ml vodka. Vị mặn, cay của nước cà chua che bớt vị rượu nên dễ uống nhanh hơn bạn nghĩ. Hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha bloody mary", "công thức bloody mary", "cocktail vodka cà chua", "bloody mary tại nhà"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

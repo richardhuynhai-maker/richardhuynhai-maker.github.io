@@ -1,7 +1,7 @@
 {
   "kieu": [
     { "ma": "vo_cam_chanh", "ten": "Vỏ cam, vỏ chanh", "khop": ["vỏ cam", "vỏ chanh"] },
-    { "ma": "lat_cam_chanh", "ten": "Lát hoặc miếng cam chanh", "khop": ["lát chanh", "lát cam", "miếng chanh", "miếng bưởi"] },
+    { "ma": "lat_cam_chanh", "ten": "Lát hoặc miếng cam chanh", "khop": ["lát chanh", "lát cam", "miếng chanh", "miếng cam", "miếng bưởi"] },
     { "ma": "vien_ly", "ten": "Viền muối hoặc viền đường", "khop": ["viền ly", "viền muối", "viền đường"], "ca_dong": true },
     { "ma": "bac_ha", "ten": "Bạc hà", "khop": ["nhánh bạc hà", "lá bạc hà"] },
     { "ma": "cherry_o_liu", "ten": "Cherry hoặc ô liu", "khop": ["cherry", "ô liu"] },
