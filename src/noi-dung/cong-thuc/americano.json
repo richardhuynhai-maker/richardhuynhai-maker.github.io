@@ -15,6 +15,7 @@
   "thoi_gian_phut": 2,
   "ruou_nen": "Campari",
   "chai": ["campari", "vermouth_do"],
+  "chai_thay": {"campari": ["aperol"]},
   "nguyen_lieu": [
     {"luong": "30 ml", "ten": "Campari"},
     {"luong": "30 ml", "ten": "vermouth đỏ ngọt (sweet vermouth / vermouth rosso)"},

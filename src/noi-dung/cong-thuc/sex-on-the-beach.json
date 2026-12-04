@@ -16,6 +16,7 @@
   "thoi_gian_phut": 3,
   "ruou_nen": "Vodka",
   "chai": ["vodka", "ruou_mui_dao"],
+  "chai_thay": {"ruou_mui_dao": ["khong_can_chai"]},
   "nguyen_lieu": [
     {"luong": "40 ml", "ten": "vodka"},
     {"luong": "20 ml", "ten": "rượu mùi đào (peach schnapps)"},

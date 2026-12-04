@@ -16,6 +16,7 @@
   "thoi_gian_phut": 3,
   "ruou_nen": "Vodka",
   "chai": ["vodka", "blue_curacao"],
+  "chai_thay": {"blue_curacao": ["khong_can_chai"]},
   "nguyen_lieu": [
     {"luong": "40 ml", "ten": "vodka"},
     {"luong": "20 ml", "ten": "blue curaçao (rượu mùi vỏ cam màu xanh)"},

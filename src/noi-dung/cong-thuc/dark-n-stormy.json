@@ -15,6 +15,7 @@
   "thoi_gian_phut": 2,
   "ruou_nen": "Rum",
   "chai": ["rum_den"],
+  "chai_thay": {"rum_den": ["rum_vang"]},
   "nguyen_lieu": [
     {"luong": "100 ml", "ten": "bia gừng (ginger beer) để lạnh"},
     {"luong": "60 ml", "ten": "rum đen (dark rum)"},

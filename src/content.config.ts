@@ -43,6 +43,8 @@ const congThuc = defineCollection({
     // Chai rượu bắt buộc phải có để pha (rỗng với mocktail), và chai ghi "không bắt buộc" trong nguyên liệu.
     chai: z.array(chai),
     chai_tuy_chon: z.array(chai).default([]),
+    // Cách thay mà Mẹo hoặc Hỏi đáp của chính công thức cho phép: chai bắt buộc → chai thay thế, hoặc "khong_can_chai" khi có cách pha không cần chai đó.
+    chai_thay: z.record(chai, z.array(z.union([chai, z.literal('khong_can_chai')]))).default({}),
     nguyen_lieu: z.array(z.object({ luong: z.string(), ten: z.string() })),
     cac_buoc: z.array(z.string()),
     meo: z.array(z.string()).default([]),

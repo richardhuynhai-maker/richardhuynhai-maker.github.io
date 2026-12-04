@@ -17,6 +17,7 @@
   "thoi_gian_phut": 4,
   "ruou_nen": "Cachaça",
   "chai": ["cachaca"],
+  "chai_thay": {"cachaca": ["rum_trang", "vodka"]},
   "nguyen_lieu": [
     {"luong": "60 ml", "ten": "cachaça (rượu mía Brazil)"},
     {"luong": "1/2 quả", "ten": "chanh xanh, bỏ lõi trắng ở giữa, cắt 4 miếng"},

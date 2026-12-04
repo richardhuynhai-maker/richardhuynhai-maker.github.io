@@ -16,6 +16,7 @@
   "thoi_gian_phut": 3,
   "ruou_nen": "Rum",
   "chai": ["rum_trang"],
+  "chai_thay": {"rum_trang": ["rum_vang"]},
   "nguyen_lieu": [
     {"luong": "60 ml", "ten": "rum trắng"},
     {"luong": "20 ml", "ten": "nước cốt chanh xanh vắt tươi"},
