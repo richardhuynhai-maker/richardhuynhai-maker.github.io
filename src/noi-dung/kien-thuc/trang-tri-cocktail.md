@@ -1,9 +1,9 @@
 ---
 thu_tu: 9
-tieu_de: "Trang trí cocktail: 7 kiểu cơ bản và cách làm tại nhà"
-tieu_de_seo: "Trang trí cocktail: 7 kiểu dễ làm | Saigon Shake & Stir"
-mo_ta: "7 kiểu trang trí cocktail làm được ở nhà: vỏ cam chanh bóp tinh dầu, lát chanh, viền muối, bạc hà, cherry, trái cây, trang trí trên bọt, kèm món dùng từng kiểu."
-tom_tat: "**Trang trí làm ly cocktail đẹp hơn, và vài kiểu còn đổi mùi vị:** vỏ cam chanh bóp tinh dầu lên mặt ly cho mùi thơm đầu tiên, viền muối hoặc đường thêm vị mặn, ngọt ở mỗi ngụm. Các kiểu khác như lát cam, cherry hay miếng trái cây chủ yếu thêm màu sắc và chút mùi thơm; không có thì ly rượu vẫn đúng vị. Bài này hướng dẫn 7 kiểu cơ bản làm được ở nhà, kèm các công thức trên website dùng từng kiểu."
+tieu_de: "Trang trí cocktail: 8 kiểu cơ bản và cách làm tại nhà"
+tieu_de_seo: "Trang trí cocktail: 8 kiểu dễ làm | Saigon Shake & Stir"
+mo_ta: "8 kiểu trang trí cocktail làm được ở nhà: vỏ cam chanh bóp tinh dầu, lát chanh, viền muối, bạc hà, cherry, trái cây, trên bọt, gia vị, kèm món dùng từng kiểu."
+tom_tat: "**Trang trí làm ly cocktail đẹp hơn, và vài kiểu còn đổi mùi vị:** vỏ cam chanh bóp tinh dầu lên mặt ly cho mùi thơm đầu tiên, viền muối hoặc đường thêm vị mặn, ngọt ở mỗi ngụm. Các kiểu khác như lát cam, cherry hay miếng trái cây chủ yếu thêm màu sắc và chút mùi thơm; không có thì ly rượu vẫn đúng vị. Bài này hướng dẫn 8 kiểu cơ bản làm được ở nhà, kèm các công thức trên website dùng từng kiểu."
 thoi_gian_doc: 5
 ngay_dang: 2026-12-04
 ngay_cap_nhat: 2026-12-04
@@ -29,6 +29,9 @@ cac_trang_tri:
   - trang_tri: tren_bot
     tieu_de: "Hạt cà phê hoặc giọt bitters trên lớp bọt"
     mo_ta: "Ly lắc mạnh có lớp bọt dày đỡ được vật trang trí nhẹ: Espresso Martini có bọt từ cà phê, Whiskey Sour có bọt khi pha cùng lòng trắng trứng. Lọc rượu vào ly rồi **chờ vài giây cho bọt ổn định**. Với cà phê, đặt nhẹ 3 hạt cà phê rang lên giữa lớp bọt. Với bitters, nhỏ vài giọt lên bọt; muốn tạo hình thì kéo một que tăm qua các giọt."
+  - trang_tri: gia_vi
+    tieu_de: "Gia vị: nhục đậu khấu, mứt gừng, ớt"
+    mo_ta: "Vài ly dùng gia vị để thêm mùi thơm hoặc một điểm nhấn màu. **Nhục đậu khấu:** nạo thật ít lên mặt ly có kem, như Alexander, ngay sau khi rót; nạo tươi thơm hơn bột xay sẵn. **Mứt gừng:** xiên một hai lát mứt gừng (gừng ngâm đường) vào que, đặt ngang miệng ly. **Ớt:** khứa một đường ở thân một quả ớt đỏ nhỏ rồi cài lên miệng ly; ớt chỉ để nhìn và báo trước vị cay, không cần ăn."
 faq:
   - hoi: "Không có đồ trang trí thì có sao không?"
     dap: "Không sao. Với phần lớn công thức, trang trí chỉ làm ly đẹp và thơm hơn một chút, còn vị rượu vẫn đúng. Nếu chỉ giữ được một kiểu, hãy giữ vỏ cam chanh bóp tinh dầu cho các món như Negroni hay Old Fashioned, vì mùi tinh dầu nằm ngay trên mặt ly."
@@ -44,9 +47,9 @@ Trang trí là bước cuối, làm khi rượu đã ở trong ly. Riêng viền
 
 ## Kiểu nào đổi mùi vị, kiểu nào chủ yếu để nhìn
 
-- **Đổi mùi rõ:** vỏ cam, vỏ chanh bóp tinh dầu. Tinh dầu nổi trên mặt ly nên là mùi đầu tiên người uống ngửi thấy. Nhánh bạc hà cắm sát ống hút cũng cho mùi thơm mỗi lần uống.
+- **Đổi mùi rõ:** vỏ cam, vỏ chanh bóp tinh dầu. Tinh dầu nổi trên mặt ly nên là mùi đầu tiên người uống ngửi thấy. Nhánh bạc hà cắm sát ống hút, hay chút nhục đậu khấu nạo trên mặt ly, cũng cho mùi thơm mỗi lần uống.
 - **Đổi vị:** viền muối hoặc viền đường, vì ngụm nào cũng chạm vào viền ly. Lát hoặc miếng chanh cũng vậy nếu người uống vắt vào ly.
-- **Chủ yếu để nhìn:** lát cam, cherry, miếng trái cây, hạt cà phê trên bọt.
+- **Chủ yếu để nhìn:** lát cam, cherry, miếng trái cây, hạt cà phê trên bọt, mứt gừng, quả ớt.
 
 Không có đồ trang trí thì cứ pha theo công thức. Trên mỗi trang công thức, dòng **Trang trí** ghi kiểu trang trí của ly đó và dẫn về đúng mục trong bài này. Công thức nào không cần trang trí, như [Caipirinha](/cong-thuc/caipirinha/), thì ghi "Không cần".
 

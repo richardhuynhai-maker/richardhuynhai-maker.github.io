@@ -69,6 +69,14 @@ Photorealistic editorial cocktail photograph, landscape 3:2. One single drink ce
 - **hemingway-special**: A large chilled coupe glass served straight up with no ice in the glass, a pale pinkish-white slightly cloudy drink with fine froth on the surface, no garnish, half a pink grapefruit slightly out of focus beside the glass.
 - **mary-pickford**: A chilled coupe glass served straight up with no ice in the glass, a soft pale pink drink with a smooth layer of fine pineapple froth on top, no garnish.
 - **dons-special-daiquiri**: A stemmed wine glass filled to a dome with finely crushed ice, a pale yellow-orange blended drink visible through the ice, half a fresh purple passion fruit with its seeds showing resting on top of the ice.
+- **martinez**: A chilled coupe glass served straight up with no ice in the glass, a clear deep amber-red drink, a thin strip of lemon peel resting on the rim.
+- **casino**: A heavy rocks glass filled with ice cubes, a pale, almost clear slightly hazy drink, a thin lemon peel twist and a dark red cocktail cherry on a small pick resting on the rim.
+- **south-side**: A chilled coupe glass served straight up with no ice in the glass, a pale greenish slightly cloudy drink with a thin layer of fine froth, a small fresh mint sprig floating on top.
+- **suffering-bastard**: A tall highball glass filled with ice, a pale golden-amber drink with fine bubbles from ginger beer, a fresh mint sprig standing tall in the glass and a thin orange slice on the rim.
+- **penicillin**: A heavy rocks glass filled with ice cubes, a pale golden-yellow slightly cloudy drink with a slightly darker amber layer floating on top, two slices of candied ginger on a small pick resting across the rim.
+- **rusty-nail**: A heavy rocks glass with one large clear ice cube, a clear deep amber-gold drink, a thin lemon peel twist in the glass.
+- **french-connection**: A heavy rocks glass filled with ice cubes, a clear warm amber-brown drink, no garnish, a few whole almonds slightly out of focus on the bar counter beside the glass.
+- **grand-margarita**: A heavy rocks glass filled with ice cubes, half of the rim coated with coarse white sea salt, a pale yellow-gold slightly cloudy drink, a thin lime wheel on the rim.
 
 Mẹo: mỗi ảnh nên tạo trong một cuộc trò chuyện mới. Tạo nhiều ảnh trong cùng một cuộc trò chuyện, ChatGPT có thể ngừng trả lời.
 

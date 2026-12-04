@@ -1,0 +1,51 @@
+{
+  "slug": "rusty-nail",
+  "thu_tu": 66,
+  "ten": "Rusty Nail",
+  "tieu_de_seo": "Cách pha Rusty Nail với Drambuie | Saigon Shake & Stir",
+  "ten_phu": "Scotch và Drambuie trên đá, ly hổ phách ấm vị mật ong và thảo mộc",
+  "mo_ta": "Công thức Rusty Nail: 45 ml scotch whisky, 25 ml Drambuie, rót thẳng vào ly rocks đầy đá, khuấy nhẹ, trang trí vỏ chanh vàng. Hai nguyên liệu, rất dễ pha.",
+  "tom_tat": "Rusty Nail gồm **45 ml scotch whisky và 25 ml Drambuie**, rót thẳng vào ly rocks đầy đá, khuấy nhẹ và trang trí vỏ chanh vàng. Drambuie là rượu mùi làm từ scotch, mật ong và thảo mộc, nên ly ngọt ấm, thơm mật ong, vẫn giữ vị whisky rõ.",
+  "ly": "rocks",
+  "nhom": "khuay",
+  "kieu": "rot",
+  "da": "vien",
+  "da_thay": ["vien_lon"],
+  "cach_pha": "Rót thẳng (build), khuấy nhẹ",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 2,
+  "ruou_nen": "Whiskey",
+  "chai": ["scotch", "drambuie"],
+  "trang_tri": ["vo_cam_chanh"],
+  "nguyen_lieu": [
+    {"luong": "45 ml", "ten": "scotch whisky"},
+    {"luong": "25 ml", "ten": "Drambuie (rượu mùi whisky mật ong)"},
+    {"luong": "1 dải", "ten": "vỏ chanh vàng để trang trí"},
+    {"luong": "Đầy ly", "ten": "đá viên, hoặc một viên đá lớn"}
+  ],
+  "cac_buoc": [
+    "Cho đá đầy ly rocks, hoặc một viên đá lớn.",
+    "Rót scotch rồi rót Drambuie vào ly.",
+    "Khuấy nhẹ khoảng 10 giây.",
+    "Vặn nhẹ dải vỏ chanh trên mặt ly cho tinh dầu rơi xuống, rồi thả vào ly."
+  ],
+  "meo": [
+    "**Thấy ngọt quá?** Giảm Drambuie xuống 15–20 ml; vị scotch sẽ nổi hơn.",
+    "**Một viên đá lớn** tan chậm, giữ ly không nhạt khi uống chậm.",
+    "**Không cần scotch đắt.** Drambuie có vị rất rõ, nên một chai scotch pha trộn (blended) là đủ."
+  ],
+  "bien_tau": [],
+  "nguon_goc": "Theo các tài liệu thường được dẫn, Rusty Nail trở nên phổ biến ở Mỹ vào khoảng những năm 1960, dù cách pha scotch với Drambuie đã có từ trước đó.",
+  "so_voi_iba": "Giống công thức IBA: 45 ml scotch whisky và 25 ml Drambuie, rót thẳng vào ly old fashioned đầy đá, khuấy nhẹ, trang trí vỏ chanh vàng.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Rusty Nail", "url": "https://iba-world.com/iba-cocktail/rusty-nail/"}
+  ],
+  "faq": [
+    {"hoi": "Drambuie là gì?", "dap": "Drambuie là rượu mùi của Scotland, làm từ scotch whisky, mật ong, thảo mộc và gia vị. Vị ngọt, thơm mật ong, độ cồn thấp hơn whisky."},
+    {"hoi": "Dùng bourbon thay scotch được không?", "dap": "Được, nhưng ly sẽ ngọt vị vani hơn. Drambuie vốn làm từ scotch nên hợp với scotch nhất."},
+    {"hoi": "Rusty Nail có mạnh không?", "dap": "Có. Ly chỉ có rượu: scotch và rượu mùi, không có nước ép pha loãng. Hãy uống chậm, nhâm nhi và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha rusty nail", "cocktail scotch drambuie", "rusty nail cocktail", "cocktail whisky mật ong"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

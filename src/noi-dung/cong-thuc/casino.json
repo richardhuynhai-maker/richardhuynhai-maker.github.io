@@ -1,0 +1,52 @@
+{
+  "slug": "casino",
+  "thu_tu": 62,
+  "ten": "Casino",
+  "tieu_de_seo": "Cách pha Casino: gin và maraschino | Saigon Shake & Stir",
+  "ten_phu": "Gin Old Tom, maraschino, chanh vàng và bitters cam lắc lạnh, rót trên đá",
+  "mo_ta": "Công thức Casino: 40 ml gin Old Tom, 10 ml rượu maraschino, 10 ml nước cốt chanh vàng, 2 dash bitters cam, lắc rồi lọc vào ly rocks có đá.",
+  "tom_tat": "Casino gồm **40 ml gin Old Tom, 10 ml rượu maraschino, 10 ml nước cốt chanh vàng và 2 dash bitters vị cam**, lắc với đá rồi lọc vào ly rocks có đá, trang trí vỏ chanh vàng và một quả cherry. Ly khô, chua nhẹ, thơm mùi anh đào và vỏ cam.",
+  "ly": "rocks",
+  "nhom": "sour",
+  "kieu": "lac",
+  "da": "vien",
+  "cach_pha": "Lắc (shake)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Gin",
+  "chai": ["gin", "maraschino", "bitters"],
+  "trang_tri": ["vo_cam_chanh", "cherry_o_liu"],
+  "nguyen_lieu": [
+    {"luong": "40 ml", "ten": "gin Old Tom (loại gin hơi ngọt)"},
+    {"luong": "10 ml", "ten": "maraschino (rượu mùi anh đào)"},
+    {"luong": "10 ml", "ten": "nước cốt chanh vàng vắt tươi"},
+    {"luong": "2 dash", "ten": "bitters vị cam (orange bitters)"},
+    {"luong": "1 dải", "ten": "vỏ chanh vàng và 1 quả cherry để trang trí"},
+    {"luong": "Đầy bình", "ten": "đá viên để lắc, cùng đá viên đầy ly để phục vụ"}
+  ],
+  "cac_buoc": [
+    "Cho đá đầy ly rocks.",
+    "Cho gin, maraschino, nước cốt chanh và bitters vào bình lắc, thêm đá đến khoảng 2/3 bình.",
+    "Đậy chặt, lắc mạnh khoảng 10–15 giây, rồi lọc vào ly rocks có đá.",
+    "Vặn nhẹ dải vỏ chanh trên mặt ly, rồi cài vỏ chanh và quả cherry lên miệng ly."
+  ],
+  "meo": [
+    "**Gin Old Tom** ngọt hơn gin London dry một chút. Không có thì dùng gin thường và thêm khoảng 5 ml syrup đường.",
+    "**Ly này rất ít chanh.** Vị chủ yếu là gin và maraschino; nếu thích chua hơn, tăng chanh lên 15 ml.",
+    "**Bitters vị cam** không có thì dùng 1 dash Angostura; ly sẽ thơm gia vị hơn."
+  ],
+  "bien_tau": [],
+  "nguon_goc": "Theo các tài liệu thường được dẫn, Casino đã có trong các sách pha chế đầu thế kỷ 20, trong đó có The Savoy Cocktail Book xuất bản ở London năm 1930.",
+  "so_voi_iba": "Giống công thức IBA: 40 ml gin Old Tom, 10 ml maraschino Luxardo, 10 ml nước cốt chanh vàng, 2 dash bitters vị cam, lắc với đá rồi lọc vào ly rocks có đá, trang trí vỏ chanh vàng và cherry maraschino.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Casino", "url": "https://iba-world.com/iba-cocktail/casino/"}
+  ],
+  "faq": [
+    {"hoi": "Casino khác Aviation thế nào?", "dap": "Cả hai đều có gin, maraschino và chanh vàng. Aviation thêm rượu mùi hoa violet nên có màu tím nhạt; Casino dùng bitters cam, ít chanh hơn và phục vụ trên đá."},
+    {"hoi": "Mua gin Old Tom ở đâu?", "dap": "Gin Old Tom ít gặp hơn gin London dry, thường chỉ có ở cửa hàng rượu nhập khẩu lớn. Dùng gin thường cộng chút syrup đường là cách thay dễ nhất."},
+    {"hoi": "Casino có mạnh không?", "dap": "Có. Ly gần như toàn rượu: 40 ml gin và 10 ml maraschino, chỉ 10 ml chanh. Hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha casino cocktail", "cocktail gin maraschino", "casino cocktail", "cocktail gin old tom"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

@@ -20,6 +20,10 @@ const GIOI_THIEU: Record<string, string> = {
     'Tequila là rượu chưng cất từ cây agave xanh, làm ở Mexico. Khi mua, nên chọn chai ghi "100% agave" trên nhãn.',
   Whiskey:
     'Whiskey là rượu chưng cất từ ngũ cốc lên men, thường được ủ trong thùng gỗ. Các ly whiskey cổ điển thường có vị đậm và dùng ít nước ép.',
+  Brandy:
+    'Brandy là rượu chưng cất từ rượu vang hoặc nước trái cây lên men, thường được ủ trong thùng gỗ. Cognac là brandy nho làm ở vùng Cognac (Pháp). Các công thức ở đây dùng cognac hoặc một chai brandy nho bất kỳ.',
+  'Vang nổ':
+    'Vang nổ là rượu vang có ga. Champagne làm ở vùng Champagne (Pháp), prosecco ở Ý, cava ở Tây Ban Nha. Chọn loại ghi brut nếu muốn ly ít ngọt, và để vang thật lạnh trước khi pha.',
   'Không cồn':
     'Mocktail là đồ uống pha theo cách của cocktail nhưng không có rượu, dành cho người không uống rượu hoặc cần lái xe.',
 };

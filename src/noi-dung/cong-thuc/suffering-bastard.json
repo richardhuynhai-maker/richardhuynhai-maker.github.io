@@ -1,0 +1,57 @@
+{
+  "slug": "suffering-bastard",
+  "thu_tu": 64,
+  "ten": "Suffering Bastard",
+  "tieu_de_seo": "Cách pha Suffering Bastard | Saigon Shake & Stir",
+  "ten_phu": "Cognac, gin, chanh xanh và bitters lắc với đá, rót thêm bia gừng trong ly cao",
+  "mo_ta": "Công thức Suffering Bastard: 30 ml cognac, 30 ml gin, 15 ml nước cốt chanh xanh, 2 dash bitters, lắc rồi đổ cả đá vào ly cao, rót đầy bia gừng.",
+  "tom_tat": "Suffering Bastard gồm **30 ml cognac hoặc brandy, 30 ml gin, 15 ml nước cốt chanh xanh và 2 dash Angostura bitters**, lắc với đá rồi đổ cả đá vào ly highball, rót thêm bia gừng cho đầy ly. Ly cay nồng vị gừng, chua nhẹ, thơm cognac, trang trí nhánh bạc hà.",
+  "ly": "highball",
+  "nhom": "highball",
+  "kieu": "lac",
+  "da": "vien",
+  "cach_pha": "Lắc (shake), đổ cả đá, thêm bia gừng",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Nhiều loại rượu",
+  "chai": ["brandy", "gin", "bitters"],
+  "trang_tri": ["bac_ha", "lat_cam_chanh"],
+  "nguyen_lieu": [
+    {"luong": "30 ml", "ten": "cognac hoặc brandy"},
+    {"luong": "30 ml", "ten": "gin"},
+    {"luong": "15 ml", "ten": "nước cốt chanh xanh vắt tươi"},
+    {"luong": "2 dash", "ten": "Angostura bitters"},
+    {"luong": "Khoảng 90 ml", "ten": "bia gừng (ginger beer), để lạnh"},
+    {"luong": "1 nhánh", "ten": "bạc hà để trang trí"},
+    {"luong": "1 lát", "ten": "cam để trang trí (tùy thích)"},
+    {"luong": "Đầy bình", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Cho cognac, gin, nước cốt chanh và bitters vào bình lắc, thêm đá đến khoảng 2/3 bình.",
+    "Đậy chặt, lắc mạnh khoảng 10 giây.",
+    "Đổ cả rượu lẫn đá trong bình vào ly highball, không lọc.",
+    "Rót bia gừng cho đầy ly, khuấy nhẹ một vòng.",
+    "Cắm nhánh bạc hà cạnh miệng ly; thích thì cài thêm lát cam."
+  ],
+  "meo": [
+    "**Đổ cả đá, không lọc.** IBA ghi rót nguyên phần trong bình vào ly, nên ly có sẵn đá đã lắc lạnh.",
+    "**Chọn bia gừng cay.** Bia gừng (ginger beer) cay nồng hơn ginger ale; đây là thứ tạo vị chính của ly.",
+    "**Rót bia gừng sau cùng** và chỉ khuấy nhẹ để giữ ga."
+  ],
+  "bien_tau": [
+    {"ten": "Dying Bastard", "mo_ta": "Thêm một phần bourbon cùng cognac và gin. Ly mạnh hơn nhiều, nên giảm lượng mỗi loại rượu nếu pha."}
+  ],
+  "nguon_goc": "Theo các tài liệu thường được dẫn, bartender Joe Scialom pha ly này ở khách sạn Shepheard's tại Cairo (Ai Cập) vào đầu những năm 1940.",
+  "so_voi_iba": "Giống công thức IBA: 30 ml cognac hoặc brandy, 30 ml gin, 15 ml nước cốt chanh, 2 dash Angostura bitters, lắc với đá trừ bia gừng, đổ cả đá vào ly Collins (ly cao) rồi rót đầy bia gừng, trang trí nhánh bạc hà và lát cam không bắt buộc. IBA không ghi lượng bia gừng; ở đây ghi khoảng 90 ml.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Suffering Bastard", "url": "https://iba-world.com/iba-cocktail/suffering-bastard/"}
+  ],
+  "faq": [
+    {"hoi": "Suffering Bastard khác Moscow Mule thế nào?", "dap": "Cả hai đều có chanh xanh và bia gừng. Moscow Mule chỉ dùng vodka; Suffering Bastard dùng cả cognac và gin, thêm bitters, nên đậm và thơm hơn. Xem [cách pha Moscow Mule](/cong-thuc/moscow-mule/)."},
+    {"hoi": "Dùng ginger ale thay bia gừng được không?", "dap": "Được, nhưng ly sẽ ngọt và kém cay hơn. Muốn giữ vị gừng, chọn loại ginger ale có vị gừng rõ."},
+    {"hoi": "Suffering Bastard có mạnh không?", "dap": "Khá mạnh: 60 ml rượu (cognac và gin), dù được pha với bia gừng. Vị gừng ngọt dễ uống, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha suffering bastard", "cocktail cognac gin bia gừng", "suffering bastard cocktail", "cocktail bia gừng"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

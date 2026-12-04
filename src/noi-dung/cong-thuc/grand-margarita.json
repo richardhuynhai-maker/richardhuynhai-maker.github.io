@@ -1,0 +1,54 @@
+{
+  "slug": "grand-margarita",
+  "thu_tu": 68,
+  "ten": "Grand Margarita",
+  "tieu_de_seo": "Cách pha Grand Margarita | Saigon Shake & Stir",
+  "ten_phu": "Tequila, Grand Marnier và chanh xanh, Margarita đậm vị cam trong ly viền muối biển",
+  "mo_ta": "Công thức Grand Margarita: 45 ml tequila 100% agave, 30 ml Grand Marnier, 15 ml nước cốt chanh xanh, lắc rồi lọc vào ly rocks viền muối có đá.",
+  "tom_tat": "Grand Margarita gồm **45 ml tequila 100% agave, 30 ml Grand Marnier và 15 ml nước cốt chanh xanh**, lắc mạnh với đá rồi lọc vào ly rocks có đá và viền muối biển, cài lát chanh. Grand Marnier là rượu mùi cam ủ, nên ly tròn vị, thơm cam đậm hơn [Margarita](/cong-thuc/margarita/) thường.",
+  "ly": "rocks",
+  "nhom": "sour",
+  "kieu": "lac",
+  "da": "vien",
+  "cach_pha": "Lắc (shake)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 5,
+  "ruou_nen": "Tequila",
+  "chai": ["tequila", "triple_sec"],
+  "trang_tri": ["vien_ly", "lat_cam_chanh"],
+  "nguyen_lieu": [
+    {"luong": "45 ml", "ten": "tequila, chọn loại ghi \"100% agave\" trên nhãn"},
+    {"luong": "30 ml", "ten": "Grand Marnier"},
+    {"luong": "15 ml", "ten": "nước cốt chanh xanh vắt tươi"},
+    {"luong": "Vài nhúm", "ten": "muối biển hạt nhỏ để làm viền ly"},
+    {"luong": "1 lát", "ten": "chanh để trang trí"},
+    {"luong": "Đầy bình", "ten": "đá viên để lắc, cùng đá viên đầy ly để phục vụ"}
+  ],
+  "cac_buoc": [
+    "Làm viền muối: xoa một miếng chanh quanh nửa vòng ngoài miệng ly rocks, rồi lăn phần đó vào đĩa muối biển.",
+    "Cho đá vào ly, cẩn thận không chạm viền muối.",
+    "Cho tequila, Grand Marnier và nước cốt chanh vào bình lắc, thêm đá đến khoảng 2/3 bình.",
+    "Đậy chặt, lắc thật mạnh khoảng 10 giây, rồi lọc vào ly.",
+    "Cài lát chanh lên miệng ly."
+  ],
+  "meo": [
+    "**Chỉ viền nửa vòng ly** để người uống chọn ngụm có muối hay không.",
+    "**Grand Marnier khác triple sec.** Grand Marnier là rượu mùi cam pha với rượu ủ, vị tròn và đậm hơn. Không có thì dùng Cointreau hoặc triple sec; ly sẽ gần với Margarita thường.",
+    "**Muối biển hạt nhỏ** bám viền đẹp và mặn dịu hơn muối tinh."
+  ],
+  "bien_tau": [
+    {"ten": "Grand Margarita không viền muối", "mo_ta": "Bỏ viền muối nếu không thích vị mặn; vị cam của Grand Marnier sẽ nổi hơn."}
+  ],
+  "so_voi_iba": "Giống công thức IBA: 45 ml tequila 100% agave, 30 ml Grand Marnier và 15 ml nước cốt chanh, viền muối biển ly rocks, lắc mạnh khoảng 10 giây rồi lọc vào ly có đá, trang trí lát chanh. Viền nửa vòng ly là gợi ý thêm.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Grand Margarita", "url": "https://iba-world.com/iba-cocktail/grand-margarita/"}
+  ],
+  "faq": [
+    {"hoi": "Grand Margarita khác Margarita thế nào?", "dap": "Margarita dùng triple sec và thường lọc vào ly không đá. Grand Margarita dùng Grand Marnier, nhiều rượu mùi hơn và ít chanh hơn, phục vụ trong ly rocks có đá nên tròn và thơm cam hơn. Xem [cách pha Margarita](/cong-thuc/margarita/)."},
+    {"hoi": "Có bắt buộc viền muối không?", "dap": "Không bắt buộc, nhưng IBA có ghi. Muối làm vị chua ngọt rõ hơn; không thích thì bỏ."},
+    {"hoi": "Grand Margarita có mạnh không?", "dap": "Có. Một ly có 45 ml tequila và 30 ml rượu mùi cam, chỉ 15 ml chanh. Hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha grand margarita", "margarita grand marnier", "cocktail tequila rượu mùi cam", "grand margarita"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

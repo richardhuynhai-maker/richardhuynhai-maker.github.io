@@ -6,7 +6,8 @@
     { "ma": "bac_ha", "ten": "Bạc hà", "khop": ["nhánh bạc hà", "lá bạc hà"] },
     { "ma": "cherry_o_liu", "ten": "Cherry hoặc ô liu", "khop": ["cherry", "ô liu"] },
     { "ma": "trai_cay", "ten": "Miếng trái cây", "khop": ["miếng dứa", "miếng dưa hấu", "quả vải", "quả chanh dây", "quả mâm xôi"] },
-    { "ma": "tren_bot", "ten": "Đặt trên lớp bọt", "khop": ["hạt cà phê", "bitters để trang trí"] }
+    { "ma": "tren_bot", "ten": "Đặt trên lớp bọt", "khop": ["hạt cà phê", "bitters để trang trí"] },
+    { "ma": "gia_vi", "ten": "Gia vị", "khop": ["nhục đậu khấu", "mứt gừng", "quả ớt"] }
   ],
   "bo_qua": ["rượu mùi vỏ cam"],
   "dong_trang_tri": "trang trí"
