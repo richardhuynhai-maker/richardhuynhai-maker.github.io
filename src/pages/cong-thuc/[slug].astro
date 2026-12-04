@@ -31,6 +31,8 @@ const trangNen = nhomRuouNen(ds).find((x) => x.goc === d.ruou_nen);
 const nlLa = (await layMucNguyenLieu()).filter((m) => dungNguyenLieu(r, m.khop));
 // Cách pha của ly này có mục giải thích trong bài Thuật ngữ pha chế (không có bài thì không dẫn).
 const maCachPha = (await layTuTheoKieu()).get(d.kieu);
+// Bước pha có ghi lượng (như "10 ml", "1 thìa") thì khi chọn nhiều ly cần nhắc rằng lượng trong bước là cho 1 ly.
+const buocCoLuong = d.cac_buoc.some((s) => /\d+(?:[.,]\d+)?\s?(?:ml|g|quả|thìa|miếng|nhánh|lá|lát|giọt|viên)(?![\p{L}])/u.test(s));
 // Dòng Ly dẫn sang đúng mục của kiểu ly đó trong bài Các loại ly; dòng Cách pha dẫn sang thuật ngữ tương ứng.
 const thongSo: [string, string, string?][] = [
   ['Ly', TEN_LY[d.ly], `${BAI_LY}#ly-${d.ly}`],
@@ -112,7 +114,7 @@ if (trichDan.length) duLieu.citation = trichDan;
           ))}
         </ol>
       </section>
-      {d.la_bien_tau && <p class="note">Đây là bản biến tấu của {TEN}, không phải công thức gốc. Công thức gốc nằm trong mục Biến tấu bên dưới.</p>}
+      {d.la_bien_tau && <p class="note">Đây là bản biến tấu của {TEN}, không phải công thức gốc. <span class="khong-in">Công thức gốc nằm trong mục Biến tấu bên dưới.</span></p>}
       <p class="updated">Cập nhật ngày {ngayVn(d.ngay_cap_nhat)}</p>
     </div>
     <div class="wrap recipe-grid">
@@ -139,7 +141,11 @@ if (trichDan.length) duLieu.citation = trichDan;
         <a class="cost-link khong-in" href={`/cong-cu/danh-sach-mua/?ct=${r.id}:1`} data-link-mua={r.id}>Lên danh sách mua cho tiệc →</a>
       </aside>
       <div class="recipe-body">
-        <section><h2>Cách pha từng bước</h2><ol class="steps">{d.cac_buoc.map((s) => <li set:html={fmt(s)} />)}</ol></section>
+        <section>
+          <h2>Cách pha từng bước</h2>
+          {buocCoLuong && <p class="note" data-ghi-chu-buoc hidden />}
+          <ol class="steps">{d.cac_buoc.map((s) => <li set:html={fmt(s)} />)}</ol>
+        </section>
         {d.meo.length > 0 && (
           <section><h2>Mẹo để ly {d.ten} ngon hơn</h2><ul class="tips">{d.meo.map((s) => <li set:html={fmt(s)} />)}</ul></section>
         )}
@@ -192,6 +198,7 @@ if (trichDan.length) duLieu.citation = trichDan;
     const luong = [...khung.querySelectorAll('.qty')];
     const laLac = khung.dataset.kieu === 'lac';
     const linkMua = khung.querySelector('[data-link-mua]');
+    const ghiChuBuoc = document.querySelector('[data-ghi-chu-buoc]');
     let soLy = 1;
 
     // Từ 10 trở lên làm tròn tới 0,5 (22,5 ml vẫn giữ nguyên); dưới 10 giữ một chữ số thập phân.
@@ -227,6 +234,11 @@ if (trichDan.length) duLieu.citation = trichDan;
         soLy === 1
           ? 'Định lượng cho 1 ly.'
           : `Định lượng cho ${soLy} ly.` + (laLac && soLy > 2 ? ' Bình lắc thường chỉ đủ chỗ cho 2 ly, hãy lắc thành nhiều mẻ.' : '');
+      // Lượng ghi trong các bước không tự đổi theo số ly, nên nhắc người đọc dùng tổng lượng ở danh sách nguyên liệu.
+      if (ghiChuBuoc) {
+        ghiChuBuoc.hidden = soLy === 1;
+        ghiChuBuoc.textContent = `Lượng ghi trong các bước là cho 1 ly. Pha ${soLy} ly thì dùng tổng lượng ở danh sách nguyên liệu.`;
+      }
     };
 
     boDem.hidden = false;
@@ -257,7 +269,7 @@ if (trichDan.length) duLieu.citation = trichDan;
     }
 
     // In hoặc lưu PDF. Bản in theo @media print trong global.css và giữ đúng số ly đang chọn.
-    const nutIn = khung.querySelector('[data-in]');
+    const nutIn = khung.querySelector<HTMLButtonElement>('[data-in]');
     if (nutIn && typeof window.print === 'function') {
       nutIn.hidden = false;
       nutIn.addEventListener('click', () => window.print());

@@ -1,15 +1,15 @@
 ---
-// Bộ sưu tập "Cocktail không cần bình lắc": công thức rót thẳng hoặc dầm ngay trong ly uống.
-// Mọi con số trên trang (số ly, cách pha, kiểu ly, thời gian) đều tính từ dữ liệu công thức.
-// Phần dụng cụ thay thế khớp với bảng trong bài Dụng cụ pha chế cơ bản.
+// Bộ sưu tập "Cocktail không cần bình lắc": công thức rót thẳng, khuấy hoặc dầm.
+// Mọi con số và danh sách trên trang (số ly, cách pha, kiểu ly, thời gian, món cần dụng cụ nào) đều tính từ dữ liệu công thức.
+// Cột "Thay bằng" của bảng dụng cụ khớp với bảng trong bài Dụng cụ pha chế cơ bản.
 import Goc from '../../layouts/Goc.astro';
 import JsonLd from '../../components/JsonLd.astro';
 import DuongDan from '../../components/DuongDan.astro';
 import TheCongThuc from '../../components/TheCongThuc.astro';
 import { layCongThuc, moiNhat } from '../../lib/du-lieu';
-import { KIEU_KHONG_BINH_LAC, TRANG_KHONG_BINH_LAC, khongCanBinhLac } from '../../lib/khong-binh-lac';
+import { KIEU_KHONG_BINH_LAC, TRANG_KHONG_BINH_LAC, coBuoc, khongCanBinhLac } from '../../lib/khong-binh-lac';
 import { nhomRuouNen } from '../../lib/ruou-nen';
-import { KIEU, TEN, TEN_LY, TIEU_DE_TOI_DA, URL_GOC, ngayIso, doDai } from '../../lib/site';
+import { BAI_LY, KIEU, TEN, TEN_LY, TIEU_DE_TOI_DA, URL_GOC, ngayIso, doDai } from '../../lib/site';
 
 const tatCa = await layCongThuc();
 const ds = khongCanBinhLac(tatCa);
@@ -18,19 +18,26 @@ const theoKieu = KIEU_KHONG_BINH_LAC.map((k) => ({ k, ten: KIEU[k], ds: ds.filte
 const soKhongCon = ds.filter((r) => r.data.khong_con).length;
 const dsLac = tatCa.filter((r) => r.data.kieu === 'lac');
 const viDuLac = dsLac.slice(0, 3);
-const noi = (ten: string[]) => (ten.length > 1 ? `${ten.slice(0, -1).join(', ')} và ${ten.at(-1)}` : ten[0]);
-const nhanhNhat = Math.min(...ds.map((r) => r.data.thoi_gian_phut));
+const noi = (ten: string[]) => (ten.length > 1 ? `${ten.slice(0, -1).join(', ')} và ${ten.at(-1)}` : ten[0] ?? '');
+const tenCua = (cac: typeof ds) => noi(cac.map((r) => r.data.ten));
+const nhanhNhat = so ? Math.min(...ds.map((r) => r.data.thoi_gian_phut)) : 0;
 const dsNhanh = ds.filter((r) => r.data.thoi_gian_phut === nhanhNhat);
-const dsDam = ds.filter((r) => r.data.kieu === 'dam');
+// Dụng cụ riêng, đọc từ các bước pha của từng công thức.
+const dsChayDam = ds.filter((r) => r.data.kieu === 'dam' || coBuoc(r, /chày dầm/i));
+const dsLyKhuay = ds.filter((r) => coBuoc(r, /ly khuấy/i));
+const dsLoc = ds.filter((r) => coBuoc(r, /\blọc\b/i));
+const dsKhuayTrongLy = ds.filter((r) => r.data.kieu === 'khuay' && !dsLyKhuay.includes(r));
 // Kiểu ly cần có, nhiều công thức trước.
-const demLy = new Map<string, number>();
+const demLy = new Map<keyof typeof TEN_LY, number>();
 for (const r of ds) demLy.set(r.data.ly, (demLy.get(r.data.ly) ?? 0) + 1);
-const cacLy = [...demLy.entries()].sort((a, b) => b[1] - a[1]).map(([ly, c]) => `${TEN_LY[ly as keyof typeof TEN_LY]} ${c} món`);
+const cacLy = [...demLy.entries()].sort((a, b) => b[1] - a[1]).map(([ly, c]) => `${TEN_LY[ly]} ${c} món`);
 
 const phanKieu = noi(theoKieu.map((x) => `${x.ds.length} ly ${x.ten.toLowerCase()}`));
 const tieuDeTrang = [`${so} cocktail không cần bình lắc tại nhà | ${TEN}`, `${so} cocktail không cần bình lắc | ${TEN}`]
   .find((t) => doDai(t) <= TIEU_DE_TOI_DA) ?? `Cocktail không cần bình lắc | ${TEN}`;
-const moTa = `${so} công thức cocktail pha thẳng trong ly uống, không cần bình lắc: ${phanKieu}. Định lượng theo ml, hướng dẫn từng bước cho người mới.`;
+const moTa = so
+  ? `${so} công thức cocktail không cần bình lắc: ${phanKieu}. Định lượng theo ml, hướng dẫn từng bước và đồ thay thế dụng cụ cho người mới.`
+  : 'Công thức cocktail pha không cần bình lắc: rót thẳng, khuấy hoặc dầm. Định lượng theo ml, hướng dẫn từng bước cho người mới.';
 const duongDan: [string, string][] = [['Trang chủ', '/'], ['Công thức', '/cong-thuc/'], ['Không cần bình lắc', TRANG_KHONG_BINH_LAC]];
 const duLieu = {
   '@context': 'https://schema.org',
@@ -56,46 +63,74 @@ const trangNen = nhomRuouNen(tatCa);
       <DuongDan muc={duongDan} />
       <p class="eyebrow">/ {so} công thức</p>
       <h1 class="display">Cocktail không cần bình lắc</h1>
-      <p class="kicker">Pha thẳng trong ly uống · chỉ cần ly, dụng cụ đong và thìa khuấy</p>
+      <p class="kicker">Rót thẳng, khuấy hoặc dầm · dụng cụ nào cũng có đồ thay trong bếp</p>
     </div>
   </header>
   <section class="section" style="padding-top:28px">
     <div class="wrap">
-      <div class="answer hub-tom-tat">
-        <p class="label">Tóm tắt nhanh</p>
+      {so > 0 ? (
+        <div class="answer hub-tom-tat">
+          <p class="label">Tóm tắt nhanh</p>
+          <p>
+            Có {so} công thức không cần bình lắc: {phanKieu}{soKhongCon > 0 && `, trong đó ${soKhongCon} ly không cồn`}.
+            Khi nguyên liệu đã sẵn sàng (đã ướp lạnh nếu công thức dặn), ly nhanh nhất chỉ mất khoảng {nhanhNhat} phút thao tác:{' '}
+            {dsNhanh.map((r, i) => <>{i > 0 && (i === dsNhanh.length - 1 ? ' và ' : ', ')}<a href={`/cong-thuc/${r.id}/`}>{r.data.ten}</a></>)}.
+          </p>
+        </div>
+      ) : (
+        <p class="note">Chưa có công thức nào ở đây. Xem <a href="/cong-thuc/">tất cả công thức</a>.</p>
+      )}
+      <div class="hub-intro">
         <p>
-          Có {so} công thức pha thẳng trong ly uống, không cần bình lắc: {phanKieu}{soKhongCon > 0 && `, trong đó ${soKhongCon} ly không cồn`}.
-          Ly nhanh nhất mất khoảng {nhanhNhat} phút:{' '}
-          {dsNhanh.map((r, i) => <>{i > 0 && (i === dsNhanh.length - 1 ? ' và ' : ', ')}<a href={`/cong-thuc/${r.id}/`}>{r.data.ten}</a></>)}.
+          Ly rót thẳng (build) pha ngay trong ly uống: rót từng thứ theo thứ tự của công thức và khuấy ở bước công thức chỉ định.
+          Món tạo lớp màu hoặc lớp kem thì làm đúng theo các bước; muốn giữ lớp thì không khuấy sau lần rót cuối.
+        </p>
+        {dsChayDam.some((r) => r.data.kieu === 'dam') && (
+          <p>Món dầm thì cho bạc hà hoặc chanh cùng đường hay syrup vào đáy ly, dầm trước rồi mới thêm đá và phần còn lại.</p>
+        )}
+        {(dsLyKhuay.length > 0 || dsKhuayTrongLy.length > 0) && (
+          <p>
+            Ly gần như toàn rượu thì khuấy với đá cho lạnh và trong.
+            {dsKhuayTrongLy.length > 0 && ` ${tenCua(dsKhuayTrongLy)} khuấy ngay trong ly uống.`}
+            {dsLyKhuay.length > 0 && ` ${tenCua(dsLyKhuay)} khuấy trong một ly riêng rồi lọc ra ly uống.`}
+          </p>
+        )}
+        <p>
+          Phần có ga như soda, tonic, bia gừng, cola hay vang nổ không cho vào bình lắc, vì lắc làm mất ga. Có ly lắc phần rượu và chanh trước
+          rồi mới thêm soda hoặc vang nổ; những ly đó vẫn cần bình lắc nên không có ở đây. Xem thêm bài
+          <a href="/kien-thuc/khi-nao-lac-khi-nao-khuay/">Khi nào lắc, khi nào khuấy</a>.
         </p>
       </div>
-      <p class="hub-intro">
-        Những ly này được pha theo kiểu build: rót lần lượt từng thứ vào ly rồi khuấy nhẹ. Ly có nước có ga như soda, tonic, bia gừng,
-        cola hay vang nổ thì không lắc, vì lắc làm mất ga. Ly dầm thì dầm bạc hà hoặc chanh ngay dưới đáy ly trước, rồi mới thêm các thứ còn lại.
-        Xem thêm bài <a href="/kien-thuc/khi-nao-lac-khi-nao-khuay/">Khi nào lắc, khi nào khuấy</a>.
-      </p>
     </div>
   </section>
-  <section class="section" style="padding-top:0">
-    <div class="wrap">
-      <h2>Cần những dụng cụ gì?</h2>
-      <div class="bang-cuon">
-        <table class="bang-so-sanh">
-          <caption class="sr-only">Dụng cụ cần cho các cocktail không cần bình lắc và đồ có thể dùng thay</caption>
-          <thead><tr><th scope="col">Dụng cụ</th><th scope="col">Dùng cho</th><th scope="col">Thay bằng</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">Ly</th><td>{cacLy.join(', ')}</td><td>Ly thủy tinh có sẵn trong nhà, cỡ gần bằng</td></tr>
-            <tr><th scope="row">Cốc đong (jigger)</th><td>Cả {so} món</td><td>Thìa canh (khoảng 15 ml), thìa cà phê (khoảng 5 ml)</td></tr>
-            <tr><th scope="row">Thìa khuấy dài</th><td>Cả {so} món</td><td>Đũa dài, thìa cán dài</td></tr>
-            {dsDam.length > 0 && (
-              <tr><th scope="row">Chày dầm</th><td>{noi(dsDam.map((r) => r.data.ten))}</td><td>Chày gỗ giã tỏi hoặc đầu cán thìa gỗ (sạch, không ám mùi)</td></tr>
-            )}
-          </tbody>
-        </table>
+  {so > 0 && (
+    <section class="section" style="padding-top:0">
+      <div class="wrap">
+        <h2>Cần những dụng cụ gì?</h2>
+        <div class="bang-cuon">
+          <table class="bang-so-sanh">
+            <caption class="sr-only">Dụng cụ cần cho các cocktail không cần bình lắc và đồ có thể dùng thay</caption>
+            <thead><tr><th scope="col">Dụng cụ</th><th scope="col">Dùng cho</th><th scope="col">Thay bằng</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Ly</th><td>{cacLy.join(', ')}</td><td>Cách chọn và dùng thay xem bài <a href={BAI_LY}>Các loại ly cocktail</a></td></tr>
+              <tr><th scope="row">Cốc đong (jigger)</th><td>Cả {so} món</td><td>Thìa canh (khoảng 15 ml), thìa cà phê (khoảng 5 ml), cốc đong làm bánh</td></tr>
+              <tr><th scope="row">Thìa khuấy dài</th><td>Cả {so} món</td><td>Đũa dài, thìa cán dài</td></tr>
+              {dsChayDam.length > 0 && (
+                <tr><th scope="row">Chày dầm</th><td>{tenCua(dsChayDam)}</td><td>Chày gỗ giã tỏi hoặc đầu cán thìa gỗ (sạch, không ám mùi)</td></tr>
+              )}
+              {dsLyKhuay.length > 0 && (
+                <tr><th scope="row">Ly khuấy</th><td>{tenCua(dsLyKhuay)}</td><td>Cốc thủy tinh lớn, hoặc dùng luôn hũ thủy tinh</td></tr>
+              )}
+              {dsLoc.length > 0 && (
+                <tr><th scope="row">Dụng cụ lọc đá</th><td>{tenCua(dsLoc)}</td><td>Hé nắp hũ để rót, hoặc rót qua rây</td></tr>
+              )}
+            </tbody>
+          </table>
+        </div>
+        <p class="note">Thìa mỗi nhà to nhỏ khác nhau. Xem cách đong thử và các dụng cụ khác trong bài <a href="/kien-thuc/dung-cu-pha-che-co-ban/">Dụng cụ pha chế cơ bản</a>.</p>
       </div>
-      <p class="note">Thìa mỗi nhà to nhỏ khác nhau. Xem cách đong thử và các dụng cụ khác trong bài <a href="/kien-thuc/dung-cu-pha-che-co-ban/">Dụng cụ pha chế cơ bản</a>.</p>
-    </div>
-  </section>
+    </section>
+  )}
   {theoKieu.map((x) => (
     <section class="section" style="padding-top:0">
       <div class="wrap">
@@ -106,23 +141,27 @@ const trangNen = nhomRuouNen(tatCa);
   ))}
   <section class="section">
     <div class="wrap">
-      <h2>So sánh nhanh</h2>
-      <div class="bang-cuon">
-        <table class="bang-so-sanh">
-          <caption class="sr-only">So sánh cách pha, kiểu ly và thời gian của {so} cocktail không cần bình lắc</caption>
-          <thead><tr><th scope="col">Công thức</th><th scope="col">Cách pha</th><th scope="col">Ly</th><th scope="col">Thời gian</th></tr></thead>
-          <tbody>
-            {ds.map((r) => (
-              <tr>
-                <th scope="row"><a href={`/cong-thuc/${r.id}/`}>{r.data.ten}</a></th>
-                <td>{KIEU[r.data.kieu as keyof typeof KIEU]}</td>
-                <td>{TEN_LY[r.data.ly as keyof typeof TEN_LY]}</td>
-                <td>{r.data.thoi_gian_phut} phút</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      {so > 0 && (
+        <>
+          <h2>So sánh nhanh</h2>
+          <div class="bang-cuon">
+            <table class="bang-so-sanh">
+              <caption class="sr-only">So sánh cách pha, kiểu ly và thời gian của {so} cocktail không cần bình lắc</caption>
+              <thead><tr><th scope="col">Công thức</th><th scope="col">Cách pha</th><th scope="col">Ly</th><th scope="col">Thời gian</th></tr></thead>
+              <tbody>
+                {ds.map((r) => (
+                  <tr>
+                    <th scope="row"><a href={`/cong-thuc/${r.id}/`}>{r.data.ten}</a></th>
+                    <td>{KIEU[r.data.kieu]}</td>
+                    <td>{TEN_LY[r.data.ly]}</td>
+                    <td>{r.data.thoi_gian_phut} phút</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </>
+      )}
       {dsLac.length > 0 && (
         <div class="callout">
           <p>

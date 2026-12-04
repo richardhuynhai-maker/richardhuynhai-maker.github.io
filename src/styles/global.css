@@ -857,7 +857,7 @@ a.card:hover .card-img { transform: scale(1.035); }
   @page { margin: 14mm; }
   body { background: #fff; color: #000; font-size: 11pt; line-height: 1.5; }
   a { color: inherit; text-decoration: none; }
-  .site-header, .skip, .crumbs, .khong-in, .faq, .stage-img, .stage::after, .stage-side, .scaler { display: none !important; }
+  .site-header, .skip, .crumbs, .khong-in, .recipe-body .faq, .stage-img, .stage::after, .stage-side, .scaler { display: none !important; }
   .stage { display: block; min-height: 0 !important; background: none; color: #000; }
   /* Giữ lề ngang của .wrap, chỉ bỏ khoảng trống dành cho ảnh. */
   .stage-body, .stage-ct .stage-body { display: block; padding-top: 0 !important; padding-bottom: 0 !important; }

@@ -8,6 +8,7 @@ import { TRANG_KHONG_BINH_LAC, khongCanBinhLac } from '../lib/khong-binh-lac';
 
 export const GET: APIRoute = async () => {
   const congThuc = await layCongThuc();
+  const dsKhongBinhLac = khongCanBinhLac(congThuc);
   const phan: string[] = [
     `# ${TEN}`,
     '',
@@ -30,10 +31,14 @@ export const GET: APIRoute = async () => {
       (n) => `- [${n.ds.length} công thức ${n.tieuDe}](${URL_GOC}${n.duongDan}): ${n.ds.map((r) => r.data.ten).join(', ')}.`,
     ),
     '',
-    '## Công thức theo dụng cụ',
-    '',
-    `- [${khongCanBinhLac(congThuc).length} cocktail không cần bình lắc](${URL_GOC}${TRANG_KHONG_BINH_LAC}): pha thẳng trong ly uống (rót thẳng hoặc dầm), gồm ${khongCanBinhLac(congThuc).map((r) => r.data.ten).join(', ')}.`,
-    '',
+    ...(dsKhongBinhLac.length
+      ? [
+          '## Công thức theo dụng cụ',
+          '',
+          `- [${dsKhongBinhLac.length} cocktail không cần bình lắc](${URL_GOC}${TRANG_KHONG_BINH_LAC}): rót thẳng, khuấy hoặc dầm, gồm ${dsKhongBinhLac.map((r) => r.data.ten).join(', ')}.`,
+          '',
+        ]
+      : []),
     '## Kiến thức',
     '',
     ...(await layKienThuc()).map((b) => `- [${b.data.tieu_de}](${URL_GOC}/kien-thuc/${b.id}/): ${tron(b.data.mo_ta)}`),

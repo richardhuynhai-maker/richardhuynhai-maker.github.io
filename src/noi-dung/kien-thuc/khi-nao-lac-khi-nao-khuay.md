@@ -58,7 +58,7 @@ Có những cocktail không lắc trong bình, cũng không khuấy trong ly ri�
 
 Cocktail có nhiều nước có ga như [Gin Tonic](/cong-thuc/gin-tonic/), [Moscow Mule](/cong-thuc/moscow-mule/), [Cuba Libre](/cong-thuc/cuba-libre/), [Paloma](/cong-thuc/paloma/) hay [Aperol Spritz](/cong-thuc/aperol-spritz/) cũng pha kiểu này. Lắc sẽ làm mất ga, nên chỉ rót vào ly đầy đá rồi khuấy nhẹ một hai vòng. Với [Tom Collins](/cong-thuc/tom-collins/) hay [French 75](/cong-thuc/french-75/), bạn lắc phần rượu và chanh trước, rồi mới rót soda hoặc vang nổ lên trên.
 
-Danh sách đủ các ly pha thẳng trong ly uống, kèm dụng cụ cần có, nằm ở trang [Cocktail không cần bình lắc](/cong-thuc/khong-can-binh-lac/).
+Các công thức không cần bình lắc (rót thẳng, khuấy hoặc dầm), kèm dụng cụ cần có và đồ thay thế, nằm ở trang [Cocktail không cần bình lắc](/cong-thuc/khong-can-binh-lac/).
 
 Còn [Piña Colada](/cong-thuc/pina-colada/) thì không lắc cũng không khuấy mà **xay** cùng đá trong máy xay sinh tố, cho ly rượu mịn và sánh như sinh tố.
 

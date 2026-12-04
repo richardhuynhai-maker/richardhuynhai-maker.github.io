@@ -159,18 +159,28 @@ function chay() {
     if (!new RegExp(`ly\\s*===\\s*['"]${ten}['"]`).test(hinhLy)) baoLoi(tepLy, `ly ${ten} thiếu hình vẽ`);
   }
 
-  const cacTrang = new Set([
-    ...congThuc.map((tep) => `/cong-thuc/${path.basename(tep, '.json')}/`),
-    ...kienThuc.map((tep) => `/kien-thuc/${path.basename(tep, '.md')}/`),
-    ...trang.map((tep) => `/${path.basename(tep, '.md')}/`),
-  ]);
+  // Mỗi URL chỉ thuộc một nguồn. Ví dụ công thức khong-can-binh-lac.json sẽ trùng URL với trang tĩnh
+  // src/pages/cong-thuc/khong-can-binh-lac.astro; khi build, trang tĩnh che mất công thức, nên báo lỗi ngay ở đây.
+  const cacTrang = new Set();
+  const nguonCuaTrang = new Map();
+  function dangKyTrang(duongDan, tep) {
+    if (nguonCuaTrang.has(duongDan)) {
+      baoLoi(tep, `trùng URL ${duongDan} với ${path.relative(goc, nguonCuaTrang.get(duongDan)).split(path.sep).join('/')}`);
+      return;
+    }
+    nguonCuaTrang.set(duongDan, tep);
+    cacTrang.add(duongDan);
+  }
+  for (const tep of congThuc) dangKyTrang(`/cong-thuc/${path.basename(tep, '.json')}/`, tep);
+  for (const tep of kienThuc) dangKyTrang(`/kien-thuc/${path.basename(tep, '.md')}/`, tep);
+  for (const tep of trang) dangKyTrang(`/${path.basename(tep, '.md')}/`, tep);
   // Lấy cả trang tĩnh (như /cong-cu/); route động đã được suy ra từ nội dung ở trên.
   const thuMucTrang = path.join(goc, 'src/pages');
   for (const tep of lietKeTep(thuMucTrang)) {
     const ten = path.relative(thuMucTrang, tep).split(path.sep).join('/');
     if (ten.includes('[') || !/\.(astro|md|html)$/.test(ten)) continue;
     const duongDan = ten.replace(/\.(astro|md|html)$/, '').replace(/(^|\/)index$/, '$1');
-    cacTrang.add(duongDan === '404' ? '/404.html' : `/${duongDan.replace(/\/$/, '')}${duongDan ? '/' : ''}`);
+    dangKyTrang(duongDan === '404' ? '/404.html' : `/${duongDan.replace(/\/$/, '')}${duongDan ? '/' : ''}`, tep);
   }
 
   const homNay = new Date(Date.now() + 7 * 60 * 60 * 1000).toISOString().slice(0, 10);
