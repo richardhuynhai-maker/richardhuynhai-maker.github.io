@@ -57,7 +57,7 @@ Trang công thức tự có nút đổi số ly (định lượng nhân theo s�
 
 Bản in dùng `@media print` ở cuối `src/styles/global.css`. Phần có class `khong-in` chỉ hiện trên màn hình. Phần có class `chi-in` chỉ hiện trên bản in. Muốn bỏ một mục mới khỏi bản in thì thêm class `khong-in` cho mục đó.
 
-Trang [Cocktail không cần bình lắc](/cong-thuc/khong-can-binh-lac/) tự liệt kê mọi công thức có `"kieu"` là `rot`, `khuay` hoặc `dam` (xem `src/lib/khong-binh-lac.ts`). Thêm một công thức rót thẳng, khuấy hay dầm thì trang tự cập nhật. Các dòng Chày dầm, Ly khuấy và Dụng cụ lọc đá trong bảng dụng cụ chỉ hiện khi có công thức cần, đọc từ chính các bước pha (bước có chữ "chày dầm", "ly khuấy", "lọc"), nên viết bước pha cho đúng tên dụng cụ. Cột "Thay bằng" trong bảng dụng cụ của trang này phải khớp với bảng trong bài Dụng cụ pha chế cơ bản.
+Trang [Cocktail không cần bình lắc](/cong-thuc/khong-can-binh-lac/) tự liệt kê mọi công thức có `"kieu"` là `rot`, `khuay` hoặc `dam` (xem `src/lib/khong-binh-lac.ts`). Thêm một công thức rót thẳng, khuấy hay dầm thì trang tự cập nhật. Các dòng Chày dầm, Ly khuấy và Dụng cụ lọc đá trong bảng dụng cụ chỉ hiện khi có công thức cần: hàng Chày dầm gồm mọi món `dam` cộng món kiểu khác có bước nhắc "chày dầm"; hàng Ly khuấy lấy món có bước nhắc "ly khuấy"; hàng Dụng cụ lọc đá lấy món có bước nhắc "lọc". Vì vậy hãy viết bước pha cho đúng tên dụng cụ. Cột "Thay bằng" trong bảng dụng cụ của trang này phải khớp với bảng trong bài Dụng cụ pha chế cơ bản.
 
 ## Đăng thay đổi
 Lưu thay đổi bằng git rồi đẩy lên GitHub:

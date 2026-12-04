@@ -9,7 +9,7 @@ import TheCongThuc from '../../components/TheCongThuc.astro';
 import { layCongThuc, moiNhat } from '../../lib/du-lieu';
 import { KIEU_KHONG_BINH_LAC, TRANG_KHONG_BINH_LAC, coBuoc, khongCanBinhLac } from '../../lib/khong-binh-lac';
 import { nhomRuouNen } from '../../lib/ruou-nen';
-import { BAI_LY, KIEU, TEN, TEN_LY, TIEU_DE_TOI_DA, URL_GOC, ngayIso, doDai } from '../../lib/site';
+import { BAI_LY, KIEU, MO_TA_TOI_DA, TEN, TEN_LY, TIEU_DE_TOI_DA, URL_GOC, ngayIso, doDai } from '../../lib/site';
 
 const tatCa = await layCongThuc();
 const ds = khongCanBinhLac(tatCa);
@@ -35,9 +35,14 @@ const cacLy = [...demLy.entries()].sort((a, b) => b[1] - a[1]).map(([ly, c]) => 
 const phanKieu = noi(theoKieu.map((x) => `${x.ds.length} ly ${x.ten.toLowerCase()}`));
 const tieuDeTrang = [`${so} cocktail không cần bình lắc tại nhà | ${TEN}`, `${so} cocktail không cần bình lắc | ${TEN}`]
   .find((t) => doDai(t) <= TIEU_DE_TOI_DA) ?? `Cocktail không cần bình lắc | ${TEN}`;
+const moTaChung = 'Công thức cocktail pha không cần bình lắc: rót thẳng, khuấy hoặc dầm. Định lượng theo ml, hướng dẫn từng bước cho người mới.';
 const moTa = so
-  ? `${so} công thức cocktail không cần bình lắc: ${phanKieu}. Định lượng theo ml, hướng dẫn từng bước và đồ thay thế dụng cụ cho người mới.`
-  : 'Công thức cocktail pha không cần bình lắc: rót thẳng, khuấy hoặc dầm. Định lượng theo ml, hướng dẫn từng bước cho người mới.';
+  ? [
+      `${so} công thức cocktail không cần bình lắc: ${phanKieu}. Định lượng theo ml, hướng dẫn từng bước và đồ thay thế dụng cụ cho người mới.`,
+      `${so} công thức cocktail không cần bình lắc: ${phanKieu}. Định lượng theo ml, hướng dẫn từng bước và đồ thay thế dụng cụ.`,
+      `${so} công thức cocktail không cần bình lắc: ${phanKieu}. Định lượng theo ml, hướng dẫn từng bước.`,
+    ].find((t) => doDai(t) <= MO_TA_TOI_DA) ?? moTaChung
+  : moTaChung;
 const duongDan: [string, string][] = [['Trang chủ', '/'], ['Công thức', '/cong-thuc/'], ['Không cần bình lắc', TRANG_KHONG_BINH_LAC]];
 const duLieu = {
   '@context': 'https://schema.org',

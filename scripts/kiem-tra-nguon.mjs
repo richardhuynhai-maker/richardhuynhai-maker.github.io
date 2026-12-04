@@ -174,6 +174,24 @@ function chay() {
   for (const tep of congThuc) dangKyTrang(`/cong-thuc/${path.basename(tep, '.json')}/`, tep);
   for (const tep of kienThuc) dangKyTrang(`/kien-thuc/${path.basename(tep, '.md')}/`, tep);
   for (const tep of trang) dangKyTrang(`/${path.basename(tep, '.md')}/`, tep);
+  // Trang "cocktail theo rượu nền" do src/pages/cong-thuc/ruou-nen/[loai].astro sinh, theo đúng quy tắc của src/lib/ruou-nen.ts:
+  // loại có từ TOI_THIEU công thức trở lên, slug là tên loại bỏ dấu (như slugRuouNen).
+  const tepRuouNen = path.join(goc, 'src/lib/ruou-nen.ts');
+  const toiThieu = Number(/export const TOI_THIEU = (\d+);/.exec(doc(tepRuouNen))?.[1]);
+  if (!toiThieu) baoLoi(tepRuouNen, 'không đọc được TOI_THIEU');
+  const demRuouNen = new Map();
+  for (const tep of congThuc) {
+    let ruouNen;
+    try { ruouNen = JSON.parse(doc(tep)).ruou_nen; } catch { continue; } // JSON hỏng được báo ở vòng kiểm tra công thức bên dưới.
+    if (typeof ruouNen === 'string') demRuouNen.set(ruouNen, (demRuouNen.get(ruouNen) ?? 0) + 1);
+  }
+  const tepTrangLoai = path.join(goc, 'src/pages/cong-thuc/ruou-nen/[loai].astro');
+  for (const [ruouNen, so] of demRuouNen) {
+    if (so < toiThieu) continue;
+    const slug = ruouNen.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[đĐ]/g, 'd').toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    dangKyTrang(`/cong-thuc/ruou-nen/${slug}/`, tepTrangLoai);
+  }
   // Lấy cả trang tĩnh (như /cong-cu/); route động đã được suy ra từ nội dung ở trên.
   const thuMucTrang = path.join(goc, 'src/pages');
   for (const tep of lietKeTep(thuMucTrang)) {

@@ -54,7 +54,7 @@ Ví dụ: [Negroni](/cong-thuc/negroni/), [Old Fashioned](/cong-thuc/old-fashion
 
 ## Còn Mojito và Gin Tonic thì sao?
 
-Có những cocktail không lắc trong bình, cũng không khuấy trong ly riêng, mà pha thẳng trong ly uống. Cách này gọi là **build** (rót thẳng). [Mojito](/cong-thuc/mojito/) là ví dụ: dầm bạc hà, cho đá, rót rum và soda, rồi khuấy nhẹ ngay trong ly. [Caipirinha](/cong-thuc/caipirinha/) cũng vậy: dầm chanh với đường, thêm đá và rượu, khuấy đều.
+Có những cocktail không lắc trong bình, cũng không khuấy trong ly riêng, mà pha thẳng trong ly uống. Cách này gọi là **build** (rót thẳng). [Mojito](/cong-thuc/mojito/) là ví dụ: dầm bạc hà, rót rum, cho đá, thêm soda rồi khuấy nhẹ ngay trong ly. [Caipirinha](/cong-thuc/caipirinha/) cũng vậy: dầm chanh với đường, thêm đá và rượu, khuấy đều.
 
 Cocktail có nhiều nước có ga như [Gin Tonic](/cong-thuc/gin-tonic/), [Moscow Mule](/cong-thuc/moscow-mule/), [Cuba Libre](/cong-thuc/cuba-libre/), [Paloma](/cong-thuc/paloma/) hay [Aperol Spritz](/cong-thuc/aperol-spritz/) cũng pha kiểu này. Lắc sẽ làm mất ga, nên chỉ rót vào ly đầy đá rồi khuấy nhẹ một hai vòng. Với [Tom Collins](/cong-thuc/tom-collins/) hay [French 75](/cong-thuc/french-75/), bạn lắc phần rượu và chanh trước, rồi mới rót soda hoặc vang nổ lên trên.
 

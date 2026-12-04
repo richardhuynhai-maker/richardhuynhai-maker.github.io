@@ -25,3 +25,16 @@ const duLieu = {
     <JsonLd data={duLieu} />
   </section>
 )}
+
+<script>
+  // Câu trả lời nằm trong <details> đóng sẵn. Khi in thì mở hết để bản in có đủ hỏi và đáp, in xong trả lại như cũ.
+  let moKhiIn: HTMLDetailsElement[] = [];
+  window.addEventListener('beforeprint', () => {
+    moKhiIn = [...document.querySelectorAll<HTMLDetailsElement>('.faq details:not([open])')];
+    for (const d of moKhiIn) d.open = true;
+  });
+  window.addEventListener('afterprint', () => {
+    for (const d of moKhiIn) d.open = false;
+    moKhiIn = [];
+  });
+</script>
