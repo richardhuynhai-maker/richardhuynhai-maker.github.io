@@ -83,6 +83,15 @@ Photorealistic editorial cocktail photograph, landscape 3:2. One single drink ce
 - **grasshopper**: A chilled coupe glass served straight up with no ice in the glass, a smooth creamy pale mint-green drink with a fine velvety surface, one small fresh mint leaf floating on top.
 - **stinger**: A chilled martini glass served straight up with no ice in the glass, a clear pale amber drink, one small fresh mint leaf floating on top.
 - **spicy-fifty**: A chilled coupe glass served straight up with no ice in the glass, a pale straw-yellow slightly cloudy drink with fine froth on the surface, one small fresh red chili pepper resting on the rim.
+- **daiquiri-xoai**: A chilled coupe glass served straight up with no ice in the glass, a vivid golden-yellow smooth mango drink with a thin layer of fine froth, a small fresh mango slice notched onto the rim, a halved ripe yellow mango slightly out of focus beside the glass.
+- **margarita-dua-hau**: A heavy rocks glass filled with ice cubes, half of the rim coated with coarse salt mixed with red chili powder, a bright watermelon-pink drink, a small triangle of fresh watermelon with green rind notched onto the rim.
+- **gin-tonic-sa-gung**: A tall highball glass filled with ice, a clear sparkling drink with fine bubbles, a bruised fresh lemongrass stalk standing in the glass and two thin slices of fresh ginger visible among the ice, a thin lime wheel on the rim.
+- **whiskey-sour-me**: A heavy rocks glass filled with ice cubes, a warm brownish-amber slightly cloudy drink with a thin layer of fine white foam on top, no garnish, a few dried tamarind pods slightly out of focus on the bar counter beside the glass.
+- **gin-tac-xi-muoi**: A tall highball glass filled with ice, a pale golden-yellow sparkling drink with fine bubbles, a dark preserved salted plum at the bottom of the glass, a halved small green calamansi floating on top.
+- **whiskey-tra-dao**: A tall highball glass filled with ice, a clear amber-brown iced tea drink, two slices of golden canned peach visible in the glass, condensation on the glass.
+- **martini-ca-phe-muoi**: A chilled coupe glass served straight up with no ice in the glass, a dark espresso-brown drink topped with a smooth thick layer of pale ivory salted cream, three roasted coffee beans resting on the cream.
+- **soda-tac-xi-muoi**: A tall highball glass filled with ice, a pale yellow sparkling non-alcoholic drink with fine bubbles, a dark preserved salted plum at the bottom of the glass, a halved small green calamansi floating on top.
+- **tra-dao-cam-sa**: A tall highball glass filled with ice, an amber iced tea with a thin layer of light foam on top, golden canned peach slices and a thin orange slice in the glass, a short bruised lemongrass stalk in the glass.
 
 Mẹo: mỗi ảnh nên tạo trong một cuộc trò chuyện mới. Tạo nhiều ảnh trong cùng một cuộc trò chuyện, ChatGPT có thể ngừng trả lời.
 

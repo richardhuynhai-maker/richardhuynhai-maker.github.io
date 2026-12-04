@@ -1,0 +1,51 @@
+{
+  "slug": "whiskey-sour-me",
+  "thu_tu": 78,
+  "ten": "Whiskey sour me",
+  "tieu_de_seo": "Cách pha Whiskey sour me chua | Saigon Shake & Stir",
+  "ten_phu": "Bourbon, nước me chua và đường nâu lắc với lòng trắng trứng, chua ngọt kiểu me đá",
+  "mo_ta": "Công thức Whiskey sour me: 45 ml bourbon, 30 ml nước me chua, 10 ml chanh vàng, 20 ml syrup đường nâu, lòng trắng trứng tùy thích, lắc rồi lọc vào ly đá.",
+  "tom_tat": "Whiskey sour me gồm **45 ml bourbon, 30 ml nước me chua, 10 ml nước cốt chanh vàng và 20 ml syrup đường nâu**, thêm lòng trắng trứng nếu thích, lắc kỹ rồi lọc vào ly rocks có đá. Ly màu nâu cam, chua ngọt sâu vị me, ấm mùi bourbon, gợi nhớ ly me đá ngoài hàng.",
+  "ly": "rocks",
+  "nhom": "sour",
+  "kieu": "lac",
+  "da": "vien",
+  "cach_pha": "Lắc (shake)",
+  "do_kho": "Trung bình",
+  "thoi_gian_phut": 6,
+  "ruou_nen": "Whiskey",
+  "chai": ["whiskey"],
+  "trang_tri": [],
+  "nguyen_lieu": [
+    {"luong": "45 ml", "ten": "whiskey bourbon"},
+    {"luong": "30 ml", "ten": "nước me chua (cách làm ở phần Mẹo)"},
+    {"luong": "10 ml", "ten": "nước cốt chanh vàng vắt tươi"},
+    {"luong": "20 ml", "ten": "syrup đường nâu (đường nâu và nước tỉ lệ 1:1)"},
+    {"luong": "20 ml", "ten": "lòng trắng trứng (tùy chọn)"},
+    {"luong": "Đầy bình", "ten": "đá viên để lắc, cùng đá viên đầy ly để phục vụ"}
+  ],
+  "cac_buoc": [
+    "Làm nước me chua trước và để nguội (xem phần Mẹo).",
+    "Cho đá đầy ly rocks.",
+    "Cho bourbon, nước me, nước cốt chanh, syrup đường nâu và lòng trắng trứng (nếu dùng) vào bình lắc. Nếu có trứng, lắc không đá khoảng 10 giây trước.",
+    "Thêm đá đến khoảng 2/3 bình, lắc mạnh thêm 10–15 giây, rồi lọc vào ly rocks."
+  ],
+  "meo": [
+    "**Làm nước me chua:** ngâm 50 g me vắt (me chua bỏ hạt) với 100 ml nước nóng khoảng 10 phút, bóp tan rồi lọc qua rây, lấy phần nước sánh. Cất ngăn mát, dùng trong vài ngày.",
+    "**Me mỗi loại chua một khác.** Nếm hỗn hợp trước khi lắc: chua quá thì thêm 5 ml syrup, ngọt quá thì thêm 5 ml chanh.",
+    "**Dùng trứng thật tươi** và rửa sạch vỏ. Ngại trứng sống thì bỏ; ly vẫn ngon, chỉ không có lớp bọt."
+  ],
+  "bien_tau": [
+    {"ten": "Rum sour me", "mo_ta": "Thay bourbon bằng rum vàng. Ly ngọt và thơm mật mía hơn, rất hợp với vị me."}
+  ],
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên khung của Whiskey Sour và lấy ý từ ly me đá, nước me chua đường quen thuộc ở các quán nước Việt Nam.",
+  "so_voi_iba": "Whiskey sour me không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir, dựa trên [Whiskey Sour](/cong-thuc/whiskey-sour/), thay phần lớn nước chanh bằng nước me chua và dùng syrup đường nâu.",
+  "faq": [
+    {"hoi": "Dùng me ngọt được không?", "dap": "Không nên. Me ngọt thiếu vị chua để cân rượu; ly sẽ ngọt ngấy. Hãy dùng me chua (me vắt)."},
+    {"hoi": "Không có đường nâu thì sao?", "dap": "Dùng syrup đường trắng cùng lượng. Ly sẽ nhẹ hơn, thiếu chút mùi mật mía hợp với me."},
+    {"hoi": "Whiskey sour me có mạnh không?", "dap": "Vừa phải: 45 ml bourbon, được làm dịu bởi me, chanh và đường. Vị chua ngọt dễ uống, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["whiskey sour me", "cocktail me", "cocktail whiskey me chua", "cocktail me đá"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

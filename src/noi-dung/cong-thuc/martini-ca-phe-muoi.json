@@ -1,0 +1,54 @@
+{
+  "slug": "martini-ca-phe-muoi",
+  "thu_tu": 81,
+  "ten": "Martini cà phê muối",
+  "tieu_de_seo": "Cách pha Martini cà phê muối | Saigon Shake & Stir",
+  "ten_phu": "Vodka, rượu mùi cà phê và cà phê phin lắc lạnh, phủ một lớp kem muối như cà phê muối",
+  "mo_ta": "Công thức Martini cà phê muối: 40 ml vodka, 20 ml rượu mùi cà phê, 30 ml cà phê phin, 10 ml syrup đường, lắc rồi lọc vào ly coupe, phủ kem muối.",
+  "tom_tat": "Martini cà phê muối gồm **40 ml vodka, 20 ml rượu mùi cà phê, 30 ml cà phê phin pha đậm và 10 ml syrup đường**, lắc thật mạnh rồi lọc vào ly coupe, sau đó phủ một lớp **kem tươi đánh với chút muối** lên mặt. Ly đắng thơm cà phê, ngọt nhẹ, lớp kem mặn béo làm vị cà phê tròn hơn.",
+  "ly": "coupe",
+  "nhom": "trang_mieng",
+  "kieu": "lac",
+  "da": "khong_da",
+  "cach_pha": "Lắc mạnh (shake), phủ kem muối",
+  "do_kho": "Trung bình",
+  "thoi_gian_phut": 7,
+  "ruou_nen": "Vodka",
+  "chai": ["vodka", "ruou_mui_ca_phe"],
+  "trang_tri": ["tren_bot"],
+  "nguyen_lieu": [
+    {"luong": "40 ml", "ten": "vodka"},
+    {"luong": "20 ml", "ten": "rượu mùi cà phê (coffee liqueur)"},
+    {"luong": "30 ml", "ten": "cà phê phin pha đậm, để nguội"},
+    {"luong": "10 ml", "ten": "syrup đường"},
+    {"luong": "30 ml", "ten": "kem tươi (whipping cream), để lạnh"},
+    {"luong": "1 nhúm nhỏ", "ten": "muối"},
+    {"luong": "3 hạt", "ten": "cà phê rang để trang trí"},
+    {"luong": "Đầy bình", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Pha cà phê phin đậm, để nguội hẳn.",
+    "Làm kem muối: cho kem tươi và nhúm muối vào hũ có nắp, lắc mạnh khoảng 20 giây đến khi kem sánh lại nhưng vẫn chảy được.",
+    "Làm lạnh ly coupe. Cho vodka, rượu mùi cà phê, cà phê và syrup vào bình lắc, thêm đá đến khoảng 2/3 bình.",
+    "Đậy chặt, lắc thật mạnh khoảng 15 giây, rồi lọc vào ly coupe.",
+    "Rót kem muối thật chậm lên lưng thìa để kem nổi thành lớp trên mặt, rồi đặt 3 hạt cà phê lên trên."
+  ],
+  "meo": [
+    "**Kem chỉ đánh sánh, không đánh bông cứng**, để kem nổi thành lớp mịn trên mặt ly.",
+    "**Muối chỉ một nhúm nhỏ.** Kem chỉ cần mặn thoảng để làm nổi vị cà phê, không mặn rõ.",
+    "**Cà phê phải nguội hẳn**; cà phê nóng làm tan đá nhanh và ly bị nhạt."
+  ],
+  "bien_tau": [
+    {"ten": "Cà phê muối không cồn", "mo_ta": "Bỏ vodka và rượu mùi, dùng 60 ml cà phê phin với 10–15 ml sữa đặc, lắc với đá rồi phủ kem muối."}
+  ],
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên khung của Espresso Martini và lấy ý từ cà phê muối, món cà phê phủ kem mặn nổi tiếng ở Huế.",
+  "so_voi_iba": "Martini cà phê muối không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir, dựa trên khung vodka, rượu mùi cà phê và cà phê của Espresso Martini (xem bản [Espresso Martini cà phê phin](/cong-thuc/espresso-martini-ca-phe-phin/)), thêm lớp kem muối.",
+  "faq": [
+    {"hoi": "Kem muối có giống kem cà phê muối ngoài quán không?", "dap": "Gần giống. Nhiều quán thêm sữa đặc vào kem; ở đây bỏ sữa đặc vì ly đã có rượu mùi cà phê ngọt."},
+    {"hoi": "Uống ly này buổi tối có mất ngủ không?", "dap": "Có thể, vì ly có cà phê thật. Người nhạy cảm với caffeine nên uống sớm hoặc giảm lượng cà phê."},
+    {"hoi": "Martini cà phê muối có mạnh không?", "dap": "Có. Ly có 40 ml vodka và 20 ml rượu mùi; kem và cà phê làm vị rất dịu. Hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cocktail cà phê muối", "martini cà phê muối", "cocktail cà phê", "cà phê muối có rượu"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

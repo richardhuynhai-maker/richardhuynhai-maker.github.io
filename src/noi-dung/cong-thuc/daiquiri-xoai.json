@@ -1,0 +1,53 @@
+{
+  "slug": "daiquiri-xoai",
+  "thu_tu": 75,
+  "ten": "Daiquiri xoài",
+  "tieu_de_seo": "Cách pha Daiquiri xoài cát tại nhà | Saigon Shake & Stir",
+  "ten_phu": "Rum trắng, xoài cát chín xay và chanh xanh lắc lạnh, vàng óng và thơm xoài",
+  "mo_ta": "Công thức Daiquiri xoài: 45 ml rum trắng, 45 ml xoài cát chín xay nhuyễn, 20 ml nước cốt chanh xanh, 10 ml syrup đường, lắc mạnh rồi lọc vào ly coupe.",
+  "tom_tat": "Daiquiri xoài gồm **45 ml rum trắng, 45 ml xoài cát chín xay nhuyễn, 20 ml nước cốt chanh xanh và 10 ml syrup đường**, lắc thật mạnh với đá rồi lọc vào ly coupe đã làm lạnh, cài một miếng xoài. Ly màu vàng óng, sánh nhẹ, ngọt thơm xoài chín và chua dịu.",
+  "ly": "coupe",
+  "nhom": "sour",
+  "kieu": "lac",
+  "da": "khong_da",
+  "cach_pha": "Lắc (shake)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 5,
+  "ruou_nen": "Rum",
+  "chai": ["rum_trang"],
+  "trang_tri": ["trai_cay"],
+  "nguyen_lieu": [
+    {"luong": "45 ml", "ten": "rum trắng"},
+    {"luong": "45 ml", "ten": "xoài cát chín xay nhuyễn (khoảng 1/3 quả)"},
+    {"luong": "20 ml", "ten": "nước cốt chanh xanh vắt tươi"},
+    {"luong": "10 ml", "ten": "syrup đường, bỏ nếu xoài đã rất ngọt"},
+    {"luong": "1 miếng", "ten": "xoài để trang trí"},
+    {"luong": "Đầy bình", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Gọt xoài, lấy phần thịt quanh hạt xay thật nhuyễn. Cắt riêng một miếng nhỏ để trang trí.",
+    "Làm lạnh ly coupe trong ngăn đá vài phút.",
+    "Cho rum, xoài xay, nước cốt chanh và syrup đường vào bình lắc.",
+    "Thêm đá đến khoảng 2/3 bình, đậy chặt và lắc thật mạnh khoảng 15 giây.",
+    "Lọc vào ly coupe. Khứa một đường ở miếng xoài rồi cài lên miệng ly."
+  ],
+  "meo": [
+    "**Chọn xoài thật chín, thơm.** Xoài cát chín cho vị ngọt đậm và ít xơ; xoài xanh hay xoài keo sẽ chua và nhạt mùi.",
+    "**Nếm rồi mới thêm syrup.** Độ ngọt của xoài thay đổi theo mùa; xoài chín kỹ có khi không cần syrup.",
+    "**Lắc thật mạnh** để xoài xay hòa đều và ly có lớp bọt mịn."
+  ],
+  "bien_tau": [
+    {"ten": "Daiquiri xoài đá xay", "mo_ta": "Cho tất cả vào máy xay với khoảng 1 cốc đá viên, xay mịn rồi rót vào ly lớn. Ly mát lạnh, hợp ngày nắng."},
+    {"ten": "Daiquiri xoài chanh dây", "mo_ta": "Thay 15 ml nước cốt chanh bằng 15 ml ruột chanh dây. Ly thơm và chua kiểu nhiệt đới hơn."}
+  ],
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên khung rum trắng, chanh và đường của Daiquiri, thêm xoài cát chín, loại trái cây quen thuộc ở miền Tây Nam Bộ.",
+  "so_voi_iba": "Daiquiri xoài không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir, dựa trên khung của [Daiquiri](/cong-thuc/daiquiri/) cổ điển và thêm xoài xay.",
+  "faq": [
+    {"hoi": "Dùng xoài đông lạnh được không?", "dap": "Được. Rã đông rồi xay; xoài đông lạnh thường kém thơm hơn xoài tươi một chút nên có thể cần thêm 5 ml syrup."},
+    {"hoi": "Có cần lọc xoài không?", "dap": "Nếu xay thật nhuyễn thì không cần. Xoài nhiều xơ thì lọc qua rây để ly mịn hơn."},
+    {"hoi": "Daiquiri xoài có mạnh không?", "dap": "Vừa phải: 45 ml rum, được làm dịu bởi xoài và chanh. Vị trái cây ngọt rất dễ uống, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cocktail xoài", "daiquiri xoài", "cách pha cocktail xoài", "cocktail rum xoài"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}
