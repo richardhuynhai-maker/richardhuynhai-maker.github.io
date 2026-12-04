@@ -21,6 +21,29 @@ const chai = z.enum(dsChai.chai.map((c) => c.ma) as [string, ...string[]]);
 // Kiểu trang trí: mã lấy từ src/trang-tri.json, dùng chung cho công thức và bài Trang trí cocktail (scripts/kiem-tra-nguon.mjs đối chiếu với nguyên liệu và các bước).
 const trangTri = z.enum(dsTrangTri.kieu.map((k) => k.ma) as [string, ...string[]]);
 
+// Mục "Mua đồ để pha" (bản thử): mỗi loại một bộ trường riêng, giống luật trong scripts/kiem-tra-nguon.mjs.
+// Nguyên liệu có lượng mỗi ly và đơn vị; dụng cụ dùng chung cho cả mẻ; ly thì một cái mỗi ly.
+// Liên kết chỉ dẫn sang trang trong website: bắt đầu bằng "/", không "//", không gạch ngược hay khoảng trắng.
+const lienKetNoiBo = z.string().regex(/^\/(?![/\\])[^\s\\]*$/);
+const coBanMuaDo = {
+  ten: z.string().trim().min(1),
+  dung_de: z.string().trim().min(1),
+  can_cu: z.string().trim().min(1),
+  thay_bang: z.string().optional(),
+  lien_ket: lienKetNoiBo.optional(),
+};
+const muaDo = z
+  .array(
+    z.discriminatedUnion('loai', [
+      z.object({ loai: z.literal('nguyen_lieu'), ...coBanMuaDo, moi_ly: z.number().positive(), don_vi: z.string().trim().min(1), khoang: z.boolean().optional() }).strict(),
+      z.object({ loai: z.literal('dung_cu'), ...coBanMuaDo, dung_chung: z.literal(true) }).strict(),
+      z.object({ loai: z.literal('ly'), ...coBanMuaDo, moi_ly: z.literal(1), don_vi: z.literal('cái') }).strict(),
+    ]),
+  )
+  .min(2)
+  .max(3)
+  .optional();
+
 const congThuc = defineCollection({
   loader: glob({ pattern: '*.json', base: './src/noi-dung/cong-thuc' }),
   schema: z.object({
@@ -59,23 +82,7 @@ const congThuc = defineCollection({
     // Mục "Mua đồ để pha" (bản thử, chỉ món không cồn): 2–3 món đúng công dụng, mỗi món ghi lượng mỗi ly hoặc dùng chung.
     // can_cu là chữ có trong nguyên liệu (nguyen_lieu), trong các bước (dung_cu), hoặc mã ly của món (ly); scripts/kiem-tra-nguon.mjs đối chiếu.
     // lien_ket chỉ dẫn sang trang trong website; chưa có liên kết mua hàng.
-    mua_do: z
-      .array(
-        z.object({
-          loai: z.enum(['nguyen_lieu', 'dung_cu', 'ly']),
-          ten: z.string(),
-          dung_de: z.string(),
-          can_cu: z.string(),
-          moi_ly: z.number().positive().optional(),
-          don_vi: z.string().optional(),
-          khoang: z.boolean().optional(),
-          dung_chung: z.boolean().optional(),
-          thay_bang: z.string().optional(),
-          lien_ket: z.string().regex(/^\/(?!\/)/).optional(),
-        }),
-      )
-      .max(3)
-      .default([]),
+    mua_do: muaDo,
     nguon_goc: z.string().optional(),
     so_voi_iba: z.string().optional(),
     nguon: z.array(z.object({ ten: z.string(), url: z.string().url().optional() })).default([]),

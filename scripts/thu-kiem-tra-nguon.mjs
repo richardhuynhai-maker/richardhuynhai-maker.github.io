@@ -14,9 +14,9 @@ const goc = JSON.parse(fs.readFileSync(path.join(ct, 'gin-tonic.json'), 'utf8'))
 const da = { luong: 'Đầy ly', ten: 'đá viên' };
 const mock = { khong_con: true, ruou_nen: 'Không cồn', chai: [], chai_tuy_chon: [], trang_tri: [] };
 
-// Ba món mẫu cho mục Mua đồ để pha trên nền Gin Tonic (ly highball, bước "Khuấy nhẹ"); tham số đổi món ly và món dụng cụ.
-const muaDo = (ly = {}, dungCu = {}) => [
-  { loai: 'nguyen_lieu', ten: 'Nước tonic', dung_de: 'Rót cho đầy ly.', can_cu: 'nước tonic', moi_ly: 150, don_vi: 'ml' },
+// Ba món mẫu cho mục Mua đồ để pha trên nền Gin Tonic (ly highball, bước "Khuấy nhẹ"); tham số đổi món ly, dụng cụ và nguyên liệu.
+const muaDo = (ly = {}, dungCu = {}, nl = {}) => [
+  { loai: 'nguyen_lieu', ten: 'Nước tonic', dung_de: 'Rót cho đầy ly.', can_cu: 'nước tonic', moi_ly: 150, don_vi: 'ml', ...nl },
   { loai: 'dung_cu', ten: 'Thìa khuấy dài', dung_de: 'Khuấy nhẹ từ đáy lên.', can_cu: 'khuấy nhẹ', dung_chung: true, ...dungCu },
   { loai: 'ly', ten: 'Ly highball', dung_de: 'Ly cao đủ chỗ cho đá.', can_cu: 'highball', moi_ly: 1, don_vi: 'cái', lien_ket: '/kien-thuc/cac-loai-ly-cocktail/#ly-highball', ...ly },
 ];
@@ -79,7 +79,22 @@ const CA = {
   't29-mua-do-lien-ket-ngoai': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({ lien_ket: 'https://shop.example.com/ly-cao' }) }],
   't30-mua-do-sai-luong': [true, { ...mock, nguyen_lieu: [{ luong: '120 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo() }],
   't31-mua-do-dung-cu-khong-dung': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({}, { can_cu: 'lắc mạnh' }) }],
+  // Chỉ công thức ghi trong src/mua-do-thu.json được bật; tên món phải đúng món căn cứ; trường theo từng loại; liên kết sau chuẩn hóa vẫn trong website.
+  't32-mua-do-ngoai-danh-sach': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo() }],
+  't33-mua-do-sai-ten': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({}, {}, { ten: 'Rum trắng' }) }],
+  't34-mua-do-lien-ket-gach-nguoc': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({ lien_ket: '/\\evil.example/ly-cao' }) }],
+  't35-mua-do-ly-ml': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({ moi_ly: 2, don_vi: 'ml' }) }],
+  't36-mua-do-nguyen-lieu-dung-chung': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({}, {}, { dung_chung: true }) }],
+  't37-mua-do-mot-mon': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo().slice(0, 1) }],
+  't38-mua-do-du-lieu-hong': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: [null, 'ly', ...muaDo().slice(1)] }],
+  't39-mua-do-dung-cu-co-luong': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({}, { moi_ly: 1, don_vi: 'cái' }) }],
+  't40-mua-do-sai-ten-ly': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({ ten: 'Ly rocks' }) }],
 };
+// Bật mục Mua đồ trong bản chép tạm cho các ca thử có mua_do, trừ ca kiểm danh sách bật; giữ công thức thật đang bật.
+const tepBat = path.join(tam, 'src/mua-do-thu.json');
+const dsBat = JSON.parse(fs.readFileSync(tepBat, 'utf8'));
+dsBat.cong_thuc.push(...Object.keys(CA).filter((t) => CA[t][1].mua_do && t !== 't32-mua-do-ngoai-danh-sach'));
+fs.writeFileSync(tepBat, JSON.stringify(dsBat, null, 2));
 for (const [ten, [, sua]] of Object.entries(CA)) {
   const r = {
     ...goc, ...sua, slug: ten, thu_tu: 900 + Number(ten.slice(1, 3)),

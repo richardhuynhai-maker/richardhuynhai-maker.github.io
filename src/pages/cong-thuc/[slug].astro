@@ -139,6 +139,7 @@ if (trichDan.length) duLieu.citation = trichDan;
         </div>
         <ul>{d.nguyen_lieu.map((x) => <li><span class="qty" data-goc={x.luong}>{x.luong}</span><span class="ten-nl" set:html={fmt(x.ten)} /></li>)}</ul>
         <p class="scale-note">Định lượng cho 1 ly.</p>
+        {d.mua_do && <MuaDoDePha ds={d.mua_do} />}
         {nlLa.length > 0 && (
           <p class="nl-giai-thich khong-in">
             Chưa rõ nguyên liệu? Xem giải thích:{' '}
@@ -149,7 +150,6 @@ if (trichDan.length) duLieu.citation = trichDan;
         <button type="button" class="btn ghost copy-btn khong-in" data-in hidden>In hoặc lưu PDF</button>
         <a class="cost-link khong-in" href={`/cong-cu/tinh-gia-von/?ct=${r.id}`}>Tính giá vốn ly này →</a>
         <a class="cost-link khong-in" href={`/cong-cu/danh-sach-mua/?ct=${r.id}:1`} data-link-mua={r.id}>Lên danh sách mua cho tiệc →</a>
-        {d.mua_do.length > 0 && <MuaDoDePha ds={d.mua_do} />}
       </aside>
       <div class="recipe-body">
         <section>

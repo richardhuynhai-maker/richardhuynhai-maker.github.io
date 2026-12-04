@@ -1,8 +1,11 @@
 ---
-// Mục "Mua đồ để pha" ngay dưới bộ tính số ly: 2–3 món đúng công dụng trong công thức (nguyên liệu, dụng cụ, ly).
-// Bản thử, chỉ cho món không cồn. Chưa có liên kết mua hàng: lien_ket chỉ dẫn sang bài trong website
-// (scripts/kiem-tra-nguon.mjs chặn liên kết ra ngoài). Lượng cần mua đổi theo số ly đang chọn ở bộ tính.
-import { TEN_LOAI, luongCanMua } from '../lib/mua-do.js';
+// Mục "Mua đồ để pha" (bản thử), đặt ngay sau phần kết quả của bộ tính số ly: 2–3 món đúng công dụng trong công thức
+// (nguyên liệu, dụng cụ, ly). Chỉ bật ở công thức ghi trong src/mua-do-thu.json; scripts/kiem-tra-nguon.mjs chặn các
+// công thức khác và chặn liên kết ra ngoài website (chưa có liên kết mua hàng).
+// CSS và JS viết inline để chỉ nằm trong HTML của trang có mục này: các trang công thức khác dùng chung route
+// [slug].astro nhưng không nhận thêm tài nguyên nào. Lượng cho 1 đến SO_LY_TOI_DA ly tính sẵn khi dựng trang,
+// script chỉ chọn chuỗi theo số ly đang hiện ở bộ tính.
+import { SO_LY_TOI_DA, TEN_LOAI, luongCanMua } from '../lib/mua-do.js';
 
 type Muc = {
   loai: 'nguyen_lieu' | 'dung_cu' | 'ly';
@@ -19,30 +22,13 @@ interface Props {
   ds: Muc[];
 }
 const { ds } = Astro.props;
+const theoSoLy = (m: Muc) => JSON.stringify(Array.from({ length: SO_LY_TOI_DA }, (_, i) => luongCanMua(m, i + 1)));
 ---
 
-<section class="mua-do khong-in" aria-labelledby="mua-do-tieu-de">
-  <h3 id="mua-do-tieu-de">Mua đồ để pha</h3>
-  <p class="mua-do-mo">Những thứ cần có cho ly này, đúng việc dùng trong các bước pha.</p>
-  <div role="list" class="mua-do-ds">
-    {ds.map((m) => (
-      <div role="listitem" class="mua-do-muc">
-        <p class="mua-do-ten"><span class="mua-do-loai">{TEN_LOAI[m.loai]}</span> {m.ten}</p>
-        <p class="mua-do-dung">{m.dung_de}</p>
-        <p class="mua-do-luong">
-          Cần: <span data-mua-do={JSON.stringify({ loai: m.loai, moi_ly: m.moi_ly, don_vi: m.don_vi, khoang: m.khoang, dung_chung: m.dung_chung })}>{luongCanMua(m, 1)}</span>
-        </p>
-        {m.thay_bang && <p class="mua-do-thay">Chưa có thì: {m.thay_bang}</p>}
-        {m.lien_ket && <a class="mua-do-lk" href={m.lien_ket} aria-label={`Xem thêm về ${m.ten}`}>Xem thêm →</a>}
-      </div>
-    ))}
-  </div>
-</section>
-
-<style>
-  .mua-do { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--line); }
+<style is:inline>
+  .mua-do { margin-top: 18px; padding: 14px 0 4px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin-bottom: 16px; }
   .mua-do h3 { margin: 0 0 4px; font-size: 1.05rem; }
-  .mua-do-mo { margin: 0 0 10px; font-size: .88rem; color: var(--muted); }
+  .mua-do-mo { margin: 0 0 8px; font-size: .88rem; color: var(--muted); }
   .mua-do-muc { padding: 10px 0; border-bottom: 1px dashed var(--line); }
   .mua-do-muc:last-child { border-bottom: 0; }
   .mua-do-muc p { margin: 0 0 4px; font-size: .92rem; overflow-wrap: anywhere; }
@@ -56,22 +42,47 @@ const { ds } = Astro.props;
   .mua-do-lk { display: inline-block; padding: 6px 0; font-size: .88rem; color: var(--accent); }
   /* Hộp nguyên liệu dính trên màn hình rộng; có thêm mục này thì hộp dài hơn màn hình, nên bỏ dính để đọc được hết. */
   @media (min-width: 880px) {
-    :global(.ingredients:has(.mua-do)) { position: static; }
+    .ingredients:has(.mua-do) { position: static; }
   }
 </style>
 
-<script>
-  import { luongCanMua } from '../lib/mua-do.js';
+<section class="mua-do khong-in" aria-labelledby="mua-do-tieu-de">
+  <h3 id="mua-do-tieu-de">Mua đồ để pha</h3>
+  <p class="mua-do-mo">
+    Những thứ cần có cho ly này, đúng việc dùng trong các bước pha. Lượng ghi theo số ly đang chọn ở trên và là lượng để
+    pha, chưa tính phần mua dư như công cụ Danh sách mua.
+  </p>
+  <div role="list" class="mua-do-ds">
+    {ds.map((m) => (
+      <div role="listitem" class="mua-do-muc">
+        <p class="mua-do-ten"><span class="mua-do-loai">{TEN_LOAI[m.loai]}</span> {m.ten}</p>
+        <p class="mua-do-dung">{m.dung_de}</p>
+        <p class="mua-do-luong">Lượng để pha: <span data-mua-do-theo-ly={theoSoLy(m)}>{luongCanMua(m, 1)}</span></p>
+        {m.thay_bang && <p class="mua-do-thay">Chưa có thì: {m.thay_bang}</p>}
+        {m.lien_ket && <a class="mua-do-lk" href={m.lien_ket} aria-label={`Xem thêm về ${m.ten}`}>Xem thêm →</a>}
+      </div>
+    ))}
+  </div>
+</section>
 
-  // Đọc số ly ở bộ tính (ô <output> "4 ly") và đổi lượng cần mua theo; không có JavaScript thì giữ lượng cho 1 ly.
-  const oSoLy = document.querySelector('.ingredients [data-so-ly] output');
-  const cacLuong = [...document.querySelectorAll<HTMLElement>('[data-mua-do]')];
-  if (oSoLy && cacLuong.length) {
+<script is:inline>
+  // Đổi lượng theo số ly ở bộ tính (ô <output> "4 ly"). Không có JavaScript thì giữ lượng cho 1 ly.
+  // Số ly ngoài phạm vi đã tính sẵn thì ẩn dòng lượng, không hiện số sai.
+  (() => {
+    const oSoLy = document.querySelector('.ingredients [data-so-ly] output');
+    const cacLuong = [...document.querySelectorAll('[data-mua-do-theo-ly]')];
+    if (!oSoLy || !cacLuong.length) return;
     const capNhat = () => {
-      const soLy = Number.parseInt(oSoLy.textContent ?? '', 10) || 1;
-      for (const el of cacLuong) el.textContent = luongCanMua(JSON.parse(el.dataset.muaDo ?? '{}'), soLy);
+      const soLy = Number.parseInt(oSoLy.textContent || '', 10) || 1;
+      for (const el of cacLuong) {
+        let ds = [];
+        try { ds = JSON.parse(el.dataset.muaDoTheoLy || '[]'); } catch { ds = []; }
+        const chu = ds[soLy - 1];
+        el.parentElement.hidden = typeof chu !== 'string';
+        if (typeof chu === 'string') el.textContent = chu;
+      }
     };
     new MutationObserver(capNhat).observe(oSoLy, { childList: true, characterData: true, subtree: true });
     capNhat();
-  }
+  })();
 </script>

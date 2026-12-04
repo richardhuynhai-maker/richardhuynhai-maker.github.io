@@ -87,39 +87,66 @@ function kiemTraNoiDung(tep, vanBan, trangHienTai, cacTrang) {
   }
 }
 
-// Mục "Mua đồ để pha" (bản thử): chỉ món không cồn, 2–3 món, mỗi món có căn cứ trong chính công thức,
-// lượng mỗi ly khớp dòng nguyên liệu (cùng cách đọc với công cụ Danh sách mua), và không có liên kết ra ngoài.
-const LOAI_MUA = new Set(['nguyen_lieu', 'dung_cu', 'ly']);
-function kiemTraMuaDo(tep, duLieu, cacTrang) {
+// Mục "Mua đồ để pha" (bản thử): chỉ bật ở công thức ghi trong src/mua-do-thu.json, chỉ món không cồn, 2–3 món.
+// Mỗi món có căn cứ trong chính công thức: nguyên liệu khớp đúng một dòng nguyên liệu (tên món chứa căn cứ, lượng mỗi ly
+// đọc cùng cách với công cụ Danh sách mua), dụng cụ có trong các bước, ly là ly của công thức. Trường theo từng loại
+// giống schema trong src/content.config.ts. Liên kết chỉ dẫn sang trang trong website (chưa gắn liên kết mua hàng).
+const GOC_NOI_BO = 'https://noi-bo.invalid';
+const TRUONG_MUA_DO = {
+  nguyen_lieu: [{ moi_ly: 'số', don_vi: 'chuỗi' }, { khoang: 'boolean' }],
+  dung_cu: [{ dung_chung: 'boolean' }, {}],
+  ly: [{ moi_ly: 'số', don_vi: 'chuỗi' }, {}],
+};
+function lienKetNoiBo(lien) {
+  // Chặn cả dạng trình duyệt tự chuẩn hóa ra ngoài website như "//x", "/\x" hay có khoảng trắng.
+  if (!/^\/(?![/\\])[^\s\\]*$/.test(lien)) return false;
+  try { return new URL(lien, `${GOC_NOI_BO}/cong-thuc/x/`).origin === GOC_NOI_BO; } catch { return false; }
+}
+function kiemTraMuaDo(tep, duLieu, { cacTrang, choPhep, tenNganLy }) {
   const ds = duLieu.mua_do;
-  if (!ds.length) return;
+  const slug = path.basename(tep, '.json');
+  if (!choPhep.has(slug)) baoLoi(tep, `mua_do chỉ bật ở công thức thử ghi trong src/mua-do-thu.json (đang có: ${[...choPhep].join(', ') || 'không'})`);
   if (duLieu.khong_con !== true) baoLoi(tep, 'mua_do chỉ dùng cho công thức không cồn (bản thử)');
   if (ds.length < 2 || ds.length > 3) baoLoi(tep, `mua_do cần 2–3 món, đang có ${ds.length}`);
-  const thuong = (s) => String(s).normalize('NFC').toLocaleLowerCase('vi');
+  const thuong = (s) => String(s).normalize('NFC').toLocaleLowerCase('vi').trim();
+  const nguyenLieu = Array.isArray(duLieu.nguyen_lieu) ? duLieu.nguyen_lieu : [];
+  const cacBuoc = Array.isArray(duLieu.cac_buoc) ? duLieu.cac_buoc : [];
   ds.forEach((m, i) => {
     const tienTo = `mua_do[${i}].`;
-    if (!kiemTraTruong(tep, m, { loai: 'chuỗi', ten: 'chuỗi', dung_de: 'chuỗi', can_cu: 'chuỗi' },
-      { moi_ly: 'số', don_vi: 'chuỗi', khoang: 'boolean', dung_chung: 'boolean', thay_bang: 'chuỗi', lien_ket: 'chuỗi' }, tienTo)) return;
-    if (!LOAI_MUA.has(m.loai)) baoLoi(tep, `${tienTo}loai phải là nguyen_lieu, dung_cu hoặc ly`);
-    for (const k of ['ten', 'dung_de', 'can_cu']) if (typeof m[k] === 'string' && !m[k].trim()) baoLoi(tep, `${tienTo}${k} không được rỗng`);
-    const coMoiLy = Object.hasOwn(m, 'moi_ly');
-    if (coMoiLy === (m.dung_chung === true)) baoLoi(tep, `${tienTo}ghi đúng một trong hai: moi_ly (lượng mỗi ly) hoặc dung_chung: true`);
-    if (coMoiLy && !(typeof m.moi_ly === 'number' && m.moi_ly > 0)) baoLoi(tep, `${tienTo}moi_ly phải là số dương`);
-    if (coMoiLy !== Object.hasOwn(m, 'don_vi')) baoLoi(tep, `${tienTo}moi_ly và don_vi phải đi cùng nhau`);
-    if (Object.hasOwn(m, 'lien_ket') && typeof m.lien_ket === 'string') {
-      if (!m.lien_ket.startsWith('/') || m.lien_ket.startsWith('//')) baoLoi(tep, `${tienTo}lien_ket chỉ được dẫn sang trang trong website (chưa gắn liên kết mua hàng)`);
-      else kiemTraNoiDung(tep, `[x](${m.lien_ket})`, `/cong-thuc/${path.basename(tep, '.json')}/`, cacTrang);
+    if (!laDoiTuong(m) || !Object.hasOwn(TRUONG_MUA_DO, m.loai)) {
+      baoLoi(tep, `${tienTo}loai phải là nguyen_lieu, dung_cu hoặc ly (mỗi món là một đối tượng)`);
+      return;
     }
-    const canCu = thuong(m.can_cu ?? '');
-    if (!canCu.trim()) return;
-    if (m.loai === 'ly' && m.can_cu !== duLieu.ly) baoLoi(tep, `${tienTo}can_cu của món ly phải là mã ly của công thức (${duLieu.ly})`);
-    if (m.loai === 'dung_cu' && !(duLieu.cac_buoc ?? []).some((b) => typeof b === 'string' && thuong(b).includes(canCu))) {
+    const [rieng, tuyRieng] = TRUONG_MUA_DO[m.loai];
+    const canCo = { loai: 'chuỗi', ten: 'chuỗi', dung_de: 'chuỗi', can_cu: 'chuỗi', ...rieng };
+    kiemTraTruong(tep, m, canCo, { thay_bang: 'chuỗi', lien_ket: 'chuỗi', ...tuyRieng }, tienTo);
+    // Thiếu trường hay sai kiểu đã báo ở trên; bỏ qua món này để dữ liệu hỏng không làm dừng cả lượt soát.
+    if (!Object.entries(canCo).every(([k, kieuK]) => dungKieu(m[k], kieuK))) return;
+    for (const k of ['ten', 'dung_de', 'can_cu']) if (!m[k].trim()) baoLoi(tep, `${tienTo}${k} không được rỗng`);
+    if (m.loai === 'nguyen_lieu' && !(m.moi_ly > 0 && m.don_vi.trim())) baoLoi(tep, `${tienTo}nguyên liệu cần moi_ly là số dương và don_vi`);
+    if (m.loai === 'dung_cu' && m.dung_chung !== true) baoLoi(tep, `${tienTo}dụng cụ ghi dung_chung: true (một cái dùng cho cả mẻ)`);
+    if (m.loai === 'ly' && (m.moi_ly !== 1 || m.don_vi !== 'cái')) baoLoi(tep, `${tienTo}ly ghi moi_ly: 1 và don_vi: "cái"`);
+    if (Object.hasOwn(m, 'lien_ket')) {
+      if (!lienKetNoiBo(m.lien_ket)) baoLoi(tep, `${tienTo}lien_ket chỉ được dẫn sang trang trong website (chưa gắn liên kết mua hàng): ${JSON.stringify(m.lien_ket)}`);
+      else kiemTraNoiDung(tep, `[x](${m.lien_ket})`, `/cong-thuc/${slug}/`, cacTrang);
+    }
+    const canCu = thuong(m.can_cu);
+    if (!canCu) return;
+    if (m.loai === 'ly') {
+      if (m.can_cu !== duLieu.ly) baoLoi(tep, `${tienTo}can_cu của món ly phải là mã ly của công thức (${duLieu.ly})`);
+      else if (!thuong(m.ten).includes(thuong(tenNganLy.get(duLieu.ly) ?? m.can_cu))) {
+        baoLoi(tep, `${tienTo}ten "${m.ten}" phải chứa tên ly của công thức (${tenNganLy.get(duLieu.ly)})`);
+      }
+    }
+    if (m.loai === 'dung_cu' && !cacBuoc.some((b) => typeof b === 'string' && thuong(b).includes(canCu))) {
       baoLoi(tep, `${tienTo}can_cu "${m.can_cu}" không có trong các bước pha`);
     }
     if (m.loai === 'nguyen_lieu') {
-      const dong = (duLieu.nguyen_lieu ?? []).filter((n) => typeof n?.ten === 'string' && thuong(n.ten).includes(canCu));
+      if (!thuong(m.ten).includes(canCu)) baoLoi(tep, `${tienTo}ten "${m.ten}" phải chứa căn cứ "${m.can_cu}" (đúng món trong dòng nguyên liệu)`);
+      const dong = nguyenLieu.filter((n) => typeof n?.ten === 'string' && thuong(n.ten).includes(canCu));
       if (dong.length !== 1) baoLoi(tep, `${tienTo}can_cu "${m.can_cu}" phải khớp đúng một dòng nguyên liệu (đang khớp ${dong.length})`);
-      else if (coMoiLy) {
+      else if (typeof dong[0].luong !== 'string') baoLoi(tep, `${tienTo}dòng nguyên liệu khớp căn cứ không có lượng`);
+      else {
         const { sl, dv } = phanTich(dong[0].luong);
         if (sl !== m.moi_ly || dv !== m.don_vi) baoLoi(tep, `${tienTo}moi_ly ${m.moi_ly} ${m.don_vi} khác dòng nguyên liệu "${dong[0].luong}" (${sl} ${dv})`);
       }
@@ -188,6 +215,21 @@ function chay() {
   const ly = layEnum('ly');
   const nhanKieu = layNhan('KIEU');
   const tenLy = layNhan('TEN_LY');
+  // Tên ngắn của từng ly ("Highball (ly cao)" → "Highball") để đối chiếu tên món ly trong mục Mua đồ để pha.
+  const tenNganLy = new Map([...(site.match(/^[ \t]*export[ \t]+const[ \t]+TEN_LY[ \t]*=[ \t]*\{([^}]+)\}/m)?.[1] ?? '')
+    .matchAll(/(\w+)\s*:\s*'([^'(]+)/g)].map((k) => [k[1], k[2].trim()]));
+  // Danh sách công thức được bật mục Mua đồ để pha (bản thử).
+  const tepMuaDoThu = path.join(goc, 'src/mua-do-thu.json');
+  let muaDoThu = [];
+  try {
+    const d = JSON.parse(doc(tepMuaDoThu));
+    if (laDoiTuong(d) && Array.isArray(d.cong_thuc) && d.cong_thuc.every((x) => typeof x === 'string' && x.trim())) muaDoThu = d.cong_thuc;
+    else baoLoi(tepMuaDoThu, 'cần dạng {"cong_thuc": ["slug", ...]}');
+  } catch (loiDoc) {
+    baoLoi(tepMuaDoThu, `không đọc được: ${loiDoc.message}`);
+  }
+  const choPhepMuaDo = new Set(muaDoThu);
+  const coMuaDo = new Set();
   const nhom = layEnum('nhom');
   const tenNhom = layNhan('TEN_NHOM');
   const da = layEnum('da');
@@ -543,7 +585,10 @@ function chay() {
     }
     if (Array.isArray(duLieu.chai) && Array.isArray(duLieu.nguyen_lieu)) kiemTraChai(tep, duLieu);
     if (Array.isArray(duLieu.trang_tri) && Array.isArray(duLieu.nguyen_lieu)) kiemTraTrangTri(tep, duLieu);
-    if (Array.isArray(duLieu.mua_do)) kiemTraMuaDo(tep, duLieu, cacTrang);
+    if (Object.hasOwn(duLieu, 'mua_do') && Array.isArray(duLieu.mua_do)) {
+      coMuaDo.add(path.basename(tep, '.json'));
+      kiemTraMuaDo(tep, duLieu, { cacTrang, choPhep: choPhepMuaDo, tenNganLy });
+    }
     kiemTraDoanTimKiem(tep, duLieu);
     if (Object.hasOwn(duLieu, 'slug') && duLieu.slug !== path.basename(tep, '.json')) {
       baoLoi(tep, `slug ${JSON.stringify(duLieu.slug)} khác tên file ${path.basename(tep, '.json')}`);
@@ -598,6 +643,7 @@ function chay() {
     kiemTraNoiDung(tep, noiDung, `/cong-thuc/${path.basename(tep, '.json')}/`, cacTrang);
     if ((noiDung.match(/\*\*/g) ?? []).length % 2) baoLoi(tep, 'số dấu ** phải chẵn');
   }
+  for (const slug of choPhepMuaDo) if (!coMuaDo.has(slug)) baoLoi(tepMuaDoThu, `công thức ${slug} có trong danh sách nhưng không có mua_do (hoặc không tồn tại)`);
   for (const [so, ds] of thuTu) if (ds.length > 1) {
     for (const tep of ds) baoLoi(tep, `trùng thu_tu ${so}: ${ds.map((t) => path.basename(t)).join(', ')}`);
   }
