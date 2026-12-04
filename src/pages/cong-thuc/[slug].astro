@@ -5,6 +5,7 @@ import JsonLd from '../../components/JsonLd.astro';
 import DuongDan from '../../components/DuongDan.astro';
 import HoiDap from '../../components/HoiDap.astro';
 import TheCongThuc from '../../components/TheCongThuc.astro';
+import MuaDoDePha from '../../components/MuaDoDePha.astro';
 import { layCongThuc } from '../../lib/du-lieu';
 import { TRANG_KIEM_CHUNG, kiemChung } from '../../lib/kiem-chung';
 import { nhomRuouNen } from '../../lib/ruou-nen';
@@ -148,6 +149,7 @@ if (trichDan.length) duLieu.citation = trichDan;
         <button type="button" class="btn ghost copy-btn khong-in" data-in hidden>In hoặc lưu PDF</button>
         <a class="cost-link khong-in" href={`/cong-cu/tinh-gia-von/?ct=${r.id}`}>Tính giá vốn ly này →</a>
         <a class="cost-link khong-in" href={`/cong-cu/danh-sach-mua/?ct=${r.id}:1`} data-link-mua={r.id}>Lên danh sách mua cho tiệc →</a>
+        {d.mua_do.length > 0 && <MuaDoDePha ds={d.mua_do} />}
       </aside>
       <div class="recipe-body">
         <section>

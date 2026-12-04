@@ -1,0 +1,77 @@
+---
+// Mục "Mua đồ để pha" ngay dưới bộ tính số ly: 2–3 món đúng công dụng trong công thức (nguyên liệu, dụng cụ, ly).
+// Bản thử, chỉ cho món không cồn. Chưa có liên kết mua hàng: lien_ket chỉ dẫn sang bài trong website
+// (scripts/kiem-tra-nguon.mjs chặn liên kết ra ngoài). Lượng cần mua đổi theo số ly đang chọn ở bộ tính.
+import { TEN_LOAI, luongCanMua } from '../lib/mua-do.js';
+
+type Muc = {
+  loai: 'nguyen_lieu' | 'dung_cu' | 'ly';
+  ten: string;
+  dung_de: string;
+  moi_ly?: number;
+  don_vi?: string;
+  khoang?: boolean;
+  dung_chung?: boolean;
+  thay_bang?: string;
+  lien_ket?: string;
+};
+interface Props {
+  ds: Muc[];
+}
+const { ds } = Astro.props;
+---
+
+<section class="mua-do khong-in" aria-labelledby="mua-do-tieu-de">
+  <h3 id="mua-do-tieu-de">Mua đồ để pha</h3>
+  <p class="mua-do-mo">Những thứ cần có cho ly này, đúng việc dùng trong các bước pha.</p>
+  <div role="list" class="mua-do-ds">
+    {ds.map((m) => (
+      <div role="listitem" class="mua-do-muc">
+        <p class="mua-do-ten"><span class="mua-do-loai">{TEN_LOAI[m.loai]}</span> {m.ten}</p>
+        <p class="mua-do-dung">{m.dung_de}</p>
+        <p class="mua-do-luong">
+          Cần: <span data-mua-do={JSON.stringify({ loai: m.loai, moi_ly: m.moi_ly, don_vi: m.don_vi, khoang: m.khoang, dung_chung: m.dung_chung })}>{luongCanMua(m, 1)}</span>
+        </p>
+        {m.thay_bang && <p class="mua-do-thay">Chưa có thì: {m.thay_bang}</p>}
+        {m.lien_ket && <a class="mua-do-lk" href={m.lien_ket} aria-label={`Xem thêm về ${m.ten}`}>Xem thêm →</a>}
+      </div>
+    ))}
+  </div>
+</section>
+
+<style>
+  .mua-do { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--line); }
+  .mua-do h3 { margin: 0 0 4px; font-size: 1.05rem; }
+  .mua-do-mo { margin: 0 0 10px; font-size: .88rem; color: var(--muted); }
+  .mua-do-muc { padding: 10px 0; border-bottom: 1px dashed var(--line); }
+  .mua-do-muc:last-child { border-bottom: 0; }
+  .mua-do-muc p { margin: 0 0 4px; font-size: .92rem; overflow-wrap: anywhere; }
+  .mua-do-ten { font-weight: 600; }
+  .mua-do-loai {
+    display: inline-block; margin-right: 6px; padding: 1px 8px; border: 1px solid var(--line); border-radius: 999px;
+    font-size: .74rem; font-weight: 600; color: var(--muted); vertical-align: 1px;
+  }
+  .mua-do-luong span { font-weight: 600; color: var(--accent); }
+  .mua-do-thay { color: var(--muted); }
+  .mua-do-lk { display: inline-block; padding: 6px 0; font-size: .88rem; color: var(--accent); }
+  /* Hộp nguyên liệu dính trên màn hình rộng; có thêm mục này thì hộp dài hơn màn hình, nên bỏ dính để đọc được hết. */
+  @media (min-width: 880px) {
+    :global(.ingredients:has(.mua-do)) { position: static; }
+  }
+</style>
+
+<script>
+  import { luongCanMua } from '../lib/mua-do.js';
+
+  // Đọc số ly ở bộ tính (ô <output> "4 ly") và đổi lượng cần mua theo; không có JavaScript thì giữ lượng cho 1 ly.
+  const oSoLy = document.querySelector('.ingredients [data-so-ly] output');
+  const cacLuong = [...document.querySelectorAll<HTMLElement>('[data-mua-do]')];
+  if (oSoLy && cacLuong.length) {
+    const capNhat = () => {
+      const soLy = Number.parseInt(oSoLy.textContent ?? '', 10) || 1;
+      for (const el of cacLuong) el.textContent = luongCanMua(JSON.parse(el.dataset.muaDo ?? '{}'), soLy);
+    };
+    new MutationObserver(capNhat).observe(oSoLy, { childList: true, characterData: true, subtree: true });
+    capNhat();
+  }
+</script>

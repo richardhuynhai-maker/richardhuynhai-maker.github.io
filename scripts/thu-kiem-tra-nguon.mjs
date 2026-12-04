@@ -14,6 +14,13 @@ const goc = JSON.parse(fs.readFileSync(path.join(ct, 'gin-tonic.json'), 'utf8'))
 const da = { luong: 'Đầy ly', ten: 'đá viên' };
 const mock = { khong_con: true, ruou_nen: 'Không cồn', chai: [], chai_tuy_chon: [], trang_tri: [] };
 
+// Ba món mẫu cho mục Mua đồ để pha trên nền Gin Tonic (ly highball, bước "Khuấy nhẹ"); tham số đổi món ly và món dụng cụ.
+const muaDo = (ly = {}, dungCu = {}) => [
+  { loai: 'nguyen_lieu', ten: 'Nước tonic', dung_de: 'Rót cho đầy ly.', can_cu: 'nước tonic', moi_ly: 150, don_vi: 'ml' },
+  { loai: 'dung_cu', ten: 'Thìa khuấy dài', dung_de: 'Khuấy nhẹ từ đáy lên.', can_cu: 'khuấy nhẹ', dung_chung: true, ...dungCu },
+  { loai: 'ly', ten: 'Ly highball', dung_de: 'Ly cao đủ chỗ cho đá.', can_cu: 'highball', moi_ly: 1, don_vi: 'cái', lien_ket: '/kien-thuc/cac-loai-ly-cocktail/#ly-highball', ...ly },
+];
+
 // [cần có lỗi?, phần thay vào công thức gốc Gin Tonic]
 const CA = {
   // "không cồn" chỉ áp cho cụm đứng ngay trước; "có cồn" làm cụm bỏ qua ("bia gừng") thành đồ uống có cồn.
@@ -66,6 +73,12 @@ const CA = {
   // Bạc hà chỉ để dầm hay để xay không phải đồ trang trí, kể cả khi bước pha nhắc tới.
   't25-bac-ha-chi-dam': [true, { trang_tri: ['bac_ha'], nguyen_lieu: [{ luong: '45 ml', ten: 'gin' }, { luong: '8 lá', ten: 'bạc hà để dầm' }, da], cac_buoc: ['Dầm 8 lá bạc hà.', 'Rót gin, thêm đá.'] }],
   't26-bac-ha-de-xay': [false, { trang_tri: [], nguyen_lieu: [{ luong: '45 ml', ten: 'gin' }, { luong: '10 lá', ten: 'bạc hà để xay' }, da], cac_buoc: ['Xay gin với bạc hà và đá.'] }],
+  // Mua đồ để pha (bản thử): chỉ món không cồn, lượng khớp nguyên liệu, căn cứ có trong công thức, không liên kết ra ngoài.
+  't27-mua-do-dung': [false, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo() }],
+  't28-mua-do-mon-co-con': [true, { mua_do: muaDo() }],
+  't29-mua-do-lien-ket-ngoai': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({ lien_ket: 'https://shop.example.com/ly-cao' }) }],
+  't30-mua-do-sai-luong': [true, { ...mock, nguyen_lieu: [{ luong: '120 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo() }],
+  't31-mua-do-dung-cu-khong-dung': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({}, { can_cu: 'lắc mạnh' }) }],
 };
 for (const [ten, [, sua]] of Object.entries(CA)) {
   const r = {

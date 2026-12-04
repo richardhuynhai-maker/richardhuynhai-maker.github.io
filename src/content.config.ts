@@ -56,6 +56,26 @@ const congThuc = defineCollection({
     cac_buoc: z.array(z.string()),
     meo: z.array(z.string()).default([]),
     bien_tau: z.array(z.object({ ten: z.string(), mo_ta: z.string() })).default([]),
+    // Mục "Mua đồ để pha" (bản thử, chỉ món không cồn): 2–3 món đúng công dụng, mỗi món ghi lượng mỗi ly hoặc dùng chung.
+    // can_cu là chữ có trong nguyên liệu (nguyen_lieu), trong các bước (dung_cu), hoặc mã ly của món (ly); scripts/kiem-tra-nguon.mjs đối chiếu.
+    // lien_ket chỉ dẫn sang trang trong website; chưa có liên kết mua hàng.
+    mua_do: z
+      .array(
+        z.object({
+          loai: z.enum(['nguyen_lieu', 'dung_cu', 'ly']),
+          ten: z.string(),
+          dung_de: z.string(),
+          can_cu: z.string(),
+          moi_ly: z.number().positive().optional(),
+          don_vi: z.string().optional(),
+          khoang: z.boolean().optional(),
+          dung_chung: z.boolean().optional(),
+          thay_bang: z.string().optional(),
+          lien_ket: z.string().regex(/^\/(?!\/)/).optional(),
+        }),
+      )
+      .max(3)
+      .default([]),
     nguon_goc: z.string().optional(),
     so_voi_iba: z.string().optional(),
     nguon: z.array(z.object({ ten: z.string(), url: z.string().url().optional() })).default([]),

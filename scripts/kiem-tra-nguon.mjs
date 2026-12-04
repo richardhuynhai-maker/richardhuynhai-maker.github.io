@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { GIOI_HAN, baoKetQua, docHtml, giaiMaEntity, laLienKetNgoai, lietKeTep, saiDoDai } from './thu-vien-kiem-tra.mjs';
+import { phanTich } from '../src/lib/danh-sach-mua.js';
 
 const goc = fileURLToPath(new URL('../', import.meta.url));
 const loi = [];
@@ -24,7 +25,7 @@ const tuyChon = {
   slug: 'chuỗi', thu_tu: 'số', tieu_de_seo: 'chuỗi', la_bien_tau: 'boolean', meo: 'mảng',
   bien_tau: 'mảng', nguon_goc: 'chuỗi', faq: 'mảng', tu_khoa: 'mảng', anh: 'chuỗi',
   khong_con: 'boolean', so_voi_iba: 'chuỗi', nguon: 'mảng', kiem_chung: 'đối tượng', da_thay: 'mảng',
-  chai_tuy_chon: 'mảng', chai_thay: 'đối tượng', thoi_gian_ngam_phut: 'số',
+  chai_tuy_chon: 'mảng', chai_thay: 'đối tượng', thoi_gian_ngam_phut: 'số', mua_do: 'mảng',
 };
 
 function kiemTraTruong(tep, duLieu, canCo, coTheCo = {}, tienTo = '') {
@@ -84,6 +85,46 @@ function kiemTraNoiDung(tep, vanBan, trangHienTai, cacTrang) {
       baoLoi(tep, `liên kết nội bộ không hợp lệ: ${lien}`);
     }
   }
+}
+
+// Mục "Mua đồ để pha" (bản thử): chỉ món không cồn, 2–3 món, mỗi món có căn cứ trong chính công thức,
+// lượng mỗi ly khớp dòng nguyên liệu (cùng cách đọc với công cụ Danh sách mua), và không có liên kết ra ngoài.
+const LOAI_MUA = new Set(['nguyen_lieu', 'dung_cu', 'ly']);
+function kiemTraMuaDo(tep, duLieu, cacTrang) {
+  const ds = duLieu.mua_do;
+  if (!ds.length) return;
+  if (duLieu.khong_con !== true) baoLoi(tep, 'mua_do chỉ dùng cho công thức không cồn (bản thử)');
+  if (ds.length < 2 || ds.length > 3) baoLoi(tep, `mua_do cần 2–3 món, đang có ${ds.length}`);
+  const thuong = (s) => String(s).normalize('NFC').toLocaleLowerCase('vi');
+  ds.forEach((m, i) => {
+    const tienTo = `mua_do[${i}].`;
+    if (!kiemTraTruong(tep, m, { loai: 'chuỗi', ten: 'chuỗi', dung_de: 'chuỗi', can_cu: 'chuỗi' },
+      { moi_ly: 'số', don_vi: 'chuỗi', khoang: 'boolean', dung_chung: 'boolean', thay_bang: 'chuỗi', lien_ket: 'chuỗi' }, tienTo)) return;
+    if (!LOAI_MUA.has(m.loai)) baoLoi(tep, `${tienTo}loai phải là nguyen_lieu, dung_cu hoặc ly`);
+    for (const k of ['ten', 'dung_de', 'can_cu']) if (typeof m[k] === 'string' && !m[k].trim()) baoLoi(tep, `${tienTo}${k} không được rỗng`);
+    const coMoiLy = Object.hasOwn(m, 'moi_ly');
+    if (coMoiLy === (m.dung_chung === true)) baoLoi(tep, `${tienTo}ghi đúng một trong hai: moi_ly (lượng mỗi ly) hoặc dung_chung: true`);
+    if (coMoiLy && !(typeof m.moi_ly === 'number' && m.moi_ly > 0)) baoLoi(tep, `${tienTo}moi_ly phải là số dương`);
+    if (coMoiLy !== Object.hasOwn(m, 'don_vi')) baoLoi(tep, `${tienTo}moi_ly và don_vi phải đi cùng nhau`);
+    if (Object.hasOwn(m, 'lien_ket') && typeof m.lien_ket === 'string') {
+      if (!m.lien_ket.startsWith('/') || m.lien_ket.startsWith('//')) baoLoi(tep, `${tienTo}lien_ket chỉ được dẫn sang trang trong website (chưa gắn liên kết mua hàng)`);
+      else kiemTraNoiDung(tep, `[x](${m.lien_ket})`, `/cong-thuc/${path.basename(tep, '.json')}/`, cacTrang);
+    }
+    const canCu = thuong(m.can_cu ?? '');
+    if (!canCu.trim()) return;
+    if (m.loai === 'ly' && m.can_cu !== duLieu.ly) baoLoi(tep, `${tienTo}can_cu của món ly phải là mã ly của công thức (${duLieu.ly})`);
+    if (m.loai === 'dung_cu' && !(duLieu.cac_buoc ?? []).some((b) => typeof b === 'string' && thuong(b).includes(canCu))) {
+      baoLoi(tep, `${tienTo}can_cu "${m.can_cu}" không có trong các bước pha`);
+    }
+    if (m.loai === 'nguyen_lieu') {
+      const dong = (duLieu.nguyen_lieu ?? []).filter((n) => typeof n?.ten === 'string' && thuong(n.ten).includes(canCu));
+      if (dong.length !== 1) baoLoi(tep, `${tienTo}can_cu "${m.can_cu}" phải khớp đúng một dòng nguyên liệu (đang khớp ${dong.length})`);
+      else if (coMoiLy) {
+        const { sl, dv } = phanTich(dong[0].luong);
+        if (sl !== m.moi_ly || dv !== m.don_vi) baoLoi(tep, `${tienTo}moi_ly ${m.moi_ly} ${m.don_vi} khác dòng nguyên liệu "${dong[0].luong}" (${sl} ${dv})`);
+      }
+    }
+  });
 }
 
 // Tiêu đề và mô tả ghi trong nội dung. Tiêu đề do trang .astro tự dựng thì kiem-tra-dist kiểm sau build.
@@ -502,6 +543,7 @@ function chay() {
     }
     if (Array.isArray(duLieu.chai) && Array.isArray(duLieu.nguyen_lieu)) kiemTraChai(tep, duLieu);
     if (Array.isArray(duLieu.trang_tri) && Array.isArray(duLieu.nguyen_lieu)) kiemTraTrangTri(tep, duLieu);
+    if (Array.isArray(duLieu.mua_do)) kiemTraMuaDo(tep, duLieu, cacTrang);
     kiemTraDoanTimKiem(tep, duLieu);
     if (Object.hasOwn(duLieu, 'slug') && duLieu.slug !== path.basename(tep, '.json')) {
       baoLoi(tep, `slug ${JSON.stringify(duLieu.slug)} khác tên file ${path.basename(tep, '.json')}`);
