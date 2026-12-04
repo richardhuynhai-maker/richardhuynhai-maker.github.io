@@ -182,7 +182,8 @@ function chay() {
   // Trang "cocktail theo rượu nền" do src/pages/cong-thuc/ruou-nen/[loai].astro sinh, theo đúng quy tắc của src/lib/ruou-nen.ts:
   // loại có từ TOI_THIEU công thức trở lên, slug là tên loại bỏ dấu (như slugRuouNen).
   const tepRuouNen = path.join(goc, 'src/lib/ruou-nen.ts');
-  const toiThieu = Number(/export const TOI_THIEU = (\d+);/.exec(doc(tepRuouNen))?.[1]);
+  // Chỉ nhận dòng khai báo thật ở đầu dòng, không nhận dòng chú thích như "// export const TOI_THIEU = 99;".
+  const toiThieu = Number(/^export const TOI_THIEU = (\d+);/m.exec(doc(tepRuouNen))?.[1]);
   if (!toiThieu) baoLoi(tepRuouNen, 'không đọc được TOI_THIEU');
   const demRuouNen = new Map();
   for (const tep of congThuc) {
