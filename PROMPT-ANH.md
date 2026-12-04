@@ -61,6 +61,14 @@ Photorealistic editorial cocktail photograph, landscape 3:2. One single drink ce
 - **lemon-drop-martini**: A chilled martini glass served straight up with no ice in the glass, a pale lemon-yellow slightly cloudy drink with fine tiny bubbles on the surface, no garnish, a halved lemon slightly out of focus beside the glass.
 - **sea-breeze**: A tall highball glass filled with ice, bright rosy-red drink, a thin orange peel twist and a red cocktail cherry on the rim, a halved pink grapefruit slightly out of focus beside the glass.
 - **white-lady**: A chilled coupe glass served straight up with no ice in the glass, a pale milky-white slightly cloudy drink with a thin layer of fine froth, no garnish.
+- **planters-punch**: A heavy rocks glass filled with ice cubes, a pale amber-gold slightly cloudy drink, a thin orange peel twist on the rim, a short stalk of fresh peeled sugarcane slightly out of focus beside the glass.
+- **canchanchara**: A short rocks glass packed with cracked ice, a pale golden honey-colored drink, a lime wedge on the rim, a small jar of honey with a wooden dipper slightly out of focus beside the glass.
+- **old-cuban**: A chilled coupe glass served straight up with no ice in the glass, a pale golden drink with fine rising bubbles and a thin layer of froth, a small fresh mint sprig floating on top.
+- **jungle-bird**: A heavy rocks glass filled with ice cubes, a deep red-orange drink with a thin layer of light froth on top, a fresh pineapple wedge with a few green pineapple leaves on the rim.
+- **new-york-sour**: A heavy rocks glass filled with ice cubes, a pale golden whiskey sour with a distinct thin layer of deep red wine floating on top, a thin lemon peel twist and a red cocktail cherry on the rim.
+- **hemingway-special**: A large chilled coupe glass served straight up with no ice in the glass, a pale pinkish-white slightly cloudy drink with fine froth on the surface, no garnish, half a pink grapefruit slightly out of focus beside the glass.
+- **mary-pickford**: A chilled coupe glass served straight up with no ice in the glass, a soft pale pink drink with a smooth layer of fine pineapple froth on top, no garnish.
+- **dons-special-daiquiri**: A stemmed wine glass filled to a dome with finely crushed ice, a pale yellow-orange blended drink visible through the ice, half a fresh purple passion fruit with its seeds showing resting on top of the ice.
 
 Mẹo: mỗi ảnh nên tạo trong một cuộc trò chuyện mới. Tạo nhiều ảnh trong cùng một cuộc trò chuyện, ChatGPT có thể ngừng trả lời.
 

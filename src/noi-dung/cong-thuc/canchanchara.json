@@ -1,0 +1,55 @@
+{
+  "slug": "canchanchara",
+  "thu_tu": 54,
+  "ten": "Canchánchara",
+  "tieu_de_seo": "Cách pha Canchánchara: rum, mật ong | Saigon Shake & Stir",
+  "ten_phu": "Rum, chanh xanh, mật ong và nước trên đá vụn, ly rum mật ong của Cuba",
+  "mo_ta": "Công thức Canchánchara: 60 ml rum trắng, 15 ml nước cốt chanh, 15 ml mật ong, 50 ml nước, láng hỗn hợp mật ong quanh ly rồi thêm đá vụn và rum.",
+  "tom_tat": "Canchánchara gồm **60 ml rum trắng, 15 ml nước cốt chanh xanh, 15 ml mật ong và 50 ml nước**. Khuấy tan mật ong với nước và chanh, láng hỗn hợp quanh đáy và thành ly, cho đá đập vụn rồi rót rum, khuấy mạnh từ dưới lên. Ly chua ngọt, thơm mật ong, nhẹ và dễ uống.",
+  "ly": "rocks",
+  "nhom": "sour",
+  "kieu": "rot",
+  "da": "vun",
+  "cach_pha": "Rót thẳng (build) trên đá vụn",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Rum",
+  "chai": ["rum_trang"],
+  "trang_tri": ["lat_cam_chanh"],
+  "nguyen_lieu": [
+    {"luong": "60 ml", "ten": "rum trắng"},
+    {"luong": "15 ml", "ten": "nước cốt chanh xanh vắt tươi"},
+    {"luong": "15 ml", "ten": "mật ong nguyên chất"},
+    {"luong": "50 ml", "ten": "nước lọc"},
+    {"luong": "1 miếng", "ten": "chanh để trang trí"},
+    {"luong": "Đầy ly", "ten": "đá đập vụn"}
+  ],
+  "cac_buoc": [
+    "Cho mật ong, nước lọc và nước cốt chanh vào ly rocks, khuấy cho mật ong tan hết.",
+    "Nghiêng và xoay ly để hỗn hợp láng đều quanh đáy và thành ly.",
+    "Cho đá đập vụn đầy ly, rồi rót rum vào.",
+    "Khuấy mạnh từ đáy lên khoảng 10 giây cho rum hòa với mật ong.",
+    "Cài miếng chanh lên miệng ly."
+  ],
+  "meo": [
+    "**Pha mật ong với nước trước.** Mật ong gặp đá lạnh sẽ đặc lại và khó tan, nên khuấy tan trong nước trước rồi mới cho đá.",
+    "**Đập đá vụn tại nhà:** cho đá viên vào túi vải sạch hoặc túi zip, đập bằng chày cán bột đến khi đá vụn cỡ hạt đậu.",
+    "**IBA ghi aguardiente Cuba**, một loại rượu chưng cất từ mía chưa qua ủ, khó mua ở Việt Nam. Rum trắng là cách thay gần nhất."
+  ],
+  "bien_tau": [
+    {"ten": "Canchánchara gừng", "mo_ta": "Thêm 2–3 lát gừng tươi, dầm nhẹ với mật ong trước khi cho nước. Ly ấm và thơm hơn."}
+  ],
+  "nguon_goc": "Canchánchara gắn với vùng Trinidad ở Cuba. Theo câu chuyện thường được kể, đây là thức uống từ thời các cuộc chiến giành độc lập của Cuba ở thế kỷ 19, và vẫn được phục vụ trong cốc đất nung nhỏ.",
+  "so_voi_iba": "Định lượng giống công thức IBA: 60 ml rượu, 15 ml nước cốt chanh, 15 ml mật ong và 50 ml nước, láng hỗn hợp mật ong quanh ly, thêm đá đập vụn rồi rượu, khuấy mạnh từ dưới lên, trang trí miếng chanh. IBA dùng aguardiente Cuba; ở đây dùng rum trắng vì aguardiente khó mua.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Canchánchara", "url": "https://iba-world.com/iba-cocktail/canchanchara/"}
+  ],
+  "faq": [
+    {"hoi": "Dùng syrup mật ong được không?", "dap": "Được. Dùng khoảng 30 ml syrup mật ong (mật ong pha nước ấm 1:1) và bớt 15 ml nước lọc, vị gần như nhau."},
+    {"hoi": "Không có đá vụn thì sao?", "dap": "Dùng đá viên nhỏ. Đá viên tan chậm hơn nên ly sẽ đậm hơn lúc đầu; khuấy lâu hơn một chút."},
+    {"hoi": "Canchánchara có mạnh không?", "dap": "Có. Một ly có 60 ml rum, dù được pha với nước và đá nên uống dịu. Hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha canchanchara", "cocktail rum mật ong", "canchánchara cuba", "cocktail rum chanh mật ong"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

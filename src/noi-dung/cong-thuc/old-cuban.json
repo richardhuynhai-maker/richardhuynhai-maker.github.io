@@ -1,0 +1,57 @@
+{
+  "slug": "old-cuban",
+  "thu_tu": 55,
+  "ten": "Old Cuban",
+  "tieu_de_seo": "Cách pha Old Cuban với rum và bạc hà | Saigon Shake & Stir",
+  "ten_phu": "Rum vàng, chanh, bạc hà và bitters lắc lạnh, rót thêm vang nổ, như Mojito sang trọng",
+  "mo_ta": "Công thức Old Cuban: 45 ml rum vàng, 22,5 ml chanh, 30 ml syrup đường, 6–8 lá bạc hà, 2 dash bitters, lắc rồi lọc vào ly coupe và rót 60 ml vang nổ.",
+  "tom_tat": "Old Cuban gồm **45 ml rum vàng, 22,5 ml nước cốt chanh xanh, 30 ml syrup đường, 6–8 lá bạc hà và 2 dash Angostura bitters**, lắc với đá rồi lọc vào ly coupe, sau đó rót thêm **60 ml vang nổ brut**. Ly thơm bạc hà như Mojito nhưng sâu vị rum ủ và sủi bọt nhẹ.",
+  "ly": "coupe",
+  "nhom": "sour",
+  "kieu": "lac",
+  "da": "khong_da",
+  "cach_pha": "Lắc (shake), thêm vang nổ",
+  "do_kho": "Trung bình",
+  "thoi_gian_phut": 5,
+  "ruou_nen": "Rum",
+  "chai": ["rum_vang", "bitters", "vang_no"],
+  "trang_tri": ["bac_ha"],
+  "nguyen_lieu": [
+    {"luong": "6–8 lá", "ten": "bạc hà (húng lủi)"},
+    {"luong": "45 ml", "ten": "rum vàng (aged rum)"},
+    {"luong": "22,5 ml", "ten": "nước cốt chanh xanh vắt tươi"},
+    {"luong": "30 ml", "ten": "syrup đường (đường và nước tỉ lệ 1:1)"},
+    {"luong": "2 dash", "ten": "Angostura bitters"},
+    {"luong": "60 ml", "ten": "vang nổ brut (champagne hoặc prosecco), để lạnh"},
+    {"luong": "1 nhánh", "ten": "bạc hà để trang trí"},
+    {"luong": "Đầy bình", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Làm lạnh ly coupe trong ngăn đá vài phút.",
+    "Cho lá bạc hà, rum, nước cốt chanh, syrup đường và bitters vào bình lắc.",
+    "Thêm đá đến khoảng 2/3 bình, đậy chặt và lắc mạnh khoảng 10–15 giây.",
+    "Lọc hai lần, qua dụng cụ lọc đá và rây lọc mịn, vào ly coupe để không lọt vụn lá.",
+    "Rót từ từ vang nổ lên trên, rồi đặt nhánh bạc hà lên mặt ly."
+  ],
+  "meo": [
+    "**Không dầm bạc hà.** Lá chỉ cần lắc cùng đá là đủ tiết mùi; dầm nát lá sẽ cho vị đắng.",
+    "**Lọc hai lần** để ly trong, không vụn lá. Xem giải thích [lọc kép](/kien-thuc/thuat-ngu-pha-che-cocktail/#tu-double-strain) trong bài thuật ngữ.",
+    "**Rót vang sau cùng** và không khuấy, để giữ ga."
+  ],
+  "bien_tau": [
+    {"ten": "Old Cuban không vang", "mo_ta": "Bỏ vang nổ, lọc vào ly rocks có đá. Ly gần với một Mojito không soda, đậm vị rum hơn."}
+  ],
+  "nguon_goc": "Bartender Audrey Saunders tạo ra Old Cuban vào khoảng đầu những năm 2000 ở New York (Mỹ), lấy cảm hứng từ Mojito.",
+  "so_voi_iba": "Giống công thức IBA: 6–8 lá bạc hà, 45 ml rum ủ, 22,5 ml nước cốt chanh, 30 ml syrup đường, 2 dash Angostura bitters, lắc với đá trừ vang rồi lọc vào ly cocktail đã làm lạnh, rót thêm 60 ml champagne hoặc prosecco brut, trang trí nhánh bạc hà. Ở đây lọc hai lần cho khỏi vụn lá.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Old Cuban", "url": "https://iba-world.com/iba-cocktail/old-cuban/"}
+  ],
+  "faq": [
+    {"hoi": "Old Cuban khác Mojito thế nào?", "dap": "Mojito dùng rum trắng, dầm bạc hà trong ly và thêm soda. Old Cuban dùng rum vàng, thêm bitters, lắc rồi lọc vào ly coupe và rót vang nổ thay soda. Xem [cách pha Mojito](/cong-thuc/mojito/)."},
+    {"hoi": "Dùng rum trắng được không?", "dap": "Được, nhưng ly sẽ nhẹ và mất vị gỗ, vani của rum ủ. Khi đó ly gần với Mojito có vang nổ."},
+    {"hoi": "Old Cuban có mạnh không?", "dap": "Có. Ly có 45 ml rum và thêm 60 ml vang nổ. Ga trong vang làm cồn ngấm nhanh hơn, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha old cuban", "cocktail rum bạc hà vang nổ", "old cuban cocktail", "cocktail rum vàng"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

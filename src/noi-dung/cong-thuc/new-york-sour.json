@@ -1,0 +1,56 @@
+{
+  "slug": "new-york-sour",
+  "thu_tu": 57,
+  "ten": "New York Sour",
+  "tieu_de_seo": "Cách pha New York Sour với vang đỏ | Saigon Shake & Stir",
+  "ten_phu": "Whiskey Sour với một lớp vang đỏ nổi trên mặt, hai tầng màu vàng và đỏ",
+  "mo_ta": "Công thức New York Sour: 60 ml whiskey, 30 ml chanh vàng, 22,5 ml syrup đường, vài giọt lòng trắng trứng, lắc rồi lọc vào ly đá, thả nổi 15 ml vang đỏ.",
+  "tom_tat": "New York Sour gồm **60 ml whiskey rye hoặc bourbon, 30 ml nước cốt chanh vàng, 22,5 ml syrup đường và vài giọt lòng trắng trứng**, lắc mạnh với đá rồi lọc vào ly rocks đầy đá. Cuối cùng rót nhẹ **15 ml vang đỏ** để vang nổi thành một lớp đỏ trên mặt. Vị như [Whiskey Sour](/cong-thuc/whiskey-sour/), thêm chút chát và mùi trái cây của vang.",
+  "ly": "rocks",
+  "nhom": "sour",
+  "kieu": "lac",
+  "da": "vien",
+  "cach_pha": "Lắc (shake), thả nổi vang đỏ",
+  "do_kho": "Trung bình",
+  "thoi_gian_phut": 5,
+  "ruou_nen": "Whiskey",
+  "chai": ["whiskey", "vang_do"],
+  "trang_tri": ["vo_cam_chanh", "cherry_o_liu"],
+  "nguyen_lieu": [
+    {"luong": "60 ml", "ten": "whiskey rye hoặc bourbon"},
+    {"luong": "30 ml", "ten": "nước cốt chanh vàng vắt tươi"},
+    {"luong": "22,5 ml", "ten": "syrup đường (đường và nước tỉ lệ 1:1)"},
+    {"luong": "Vài giọt", "ten": "lòng trắng trứng"},
+    {"luong": "15 ml", "ten": "vang đỏ khô (như Shiraz hoặc Malbec)"},
+    {"luong": "1 dải", "ten": "vỏ chanh vàng hoặc vỏ cam, cùng 1 quả cherry để trang trí"},
+    {"luong": "Đầy bình", "ten": "đá viên để lắc, cùng đá viên đầy ly để phục vụ"}
+  ],
+  "cac_buoc": [
+    "Cho đá đầy ly rocks.",
+    "Cho whiskey, nước cốt chanh, syrup đường và lòng trắng trứng vào bình lắc, thêm đá đến khoảng 2/3 bình.",
+    "Đậy chặt, lắc thật mạnh khoảng 15 giây, rồi lọc vào ly rocks đầy đá.",
+    "Áp lưng thìa pha chế sát mặt ly, rót vang đỏ thật chậm lên lưng thìa để vang nổi thành một lớp trên mặt.",
+    "Cài vỏ chanh hoặc vỏ cam và quả cherry lên miệng ly."
+  ],
+  "meo": [
+    "**Rót vang thật chậm qua lưng thìa.** Vang nhẹ hơn hỗn hợp đã lắc nên sẽ nổi lên trên nếu rót nhẹ tay.",
+    "**Chọn vang đỏ khô, đậm màu.** Vang ngọt làm ly ngấy; vang nhạt màu thì lớp đỏ không rõ.",
+    "**Dùng trứng thật tươi** và rửa sạch vỏ. Ngại trứng sống thì bỏ lòng trắng; ly sẽ ít bọt hơn nhưng vẫn tạo được lớp vang."
+  ],
+  "bien_tau": [
+    {"ten": "New York Sour không trứng", "mo_ta": "Bỏ lòng trắng trứng, lắc như bình thường. Ly trong hơn, lớp vang vẫn nổi được."}
+  ],
+  "nguon_goc": "Theo các tài liệu thường được dẫn, kiểu Whiskey Sour có thêm vang đỏ xuất hiện ở Mỹ từ cuối thế kỷ 19, từng mang nhiều tên khác nhau trước khi được gọi là New York Sour.",
+  "so_voi_iba": "Giống công thức IBA: 60 ml rye whiskey hoặc bourbon, 22,5 ml syrup đường, 30 ml nước cốt chanh vàng, vài giọt lòng trắng trứng, lắc mạnh với đá rồi lọc vào ly rocks đầy đá, thả nổi 15 ml vang đỏ (Shiraz hoặc Malbec), trang trí vỏ chanh hoặc vỏ cam cùng cherry.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): New York Sour", "url": "https://iba-world.com/iba-cocktail/new-york-sour/"}
+  ],
+  "faq": [
+    {"hoi": "New York Sour khác Whiskey Sour thế nào?", "dap": "Cùng whiskey, chanh vàng, đường và lòng trắng trứng. New York Sour thêm một lớp vang đỏ nổi trên mặt, nên có màu hai tầng và vị chát nhẹ của vang. Xem [cách pha Whiskey Sour](/cong-thuc/whiskey-sour/)."},
+    {"hoi": "Có nên khuấy lớp vang không?", "dap": "Không cần. Lớp vang để nổi cho đẹp; khi uống, vang sẽ hòa dần với phần bên dưới."},
+    {"hoi": "New York Sour có mạnh không?", "dap": "Có. Một ly có 60 ml whiskey và thêm 15 ml vang đỏ. Hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha new york sour", "cocktail whiskey vang đỏ", "new york sour", "whiskey sour vang đỏ"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

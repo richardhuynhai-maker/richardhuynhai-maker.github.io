@@ -1,0 +1,56 @@
+{
+  "slug": "dons-special-daiquiri",
+  "thu_tu": 60,
+  "ten": "Don's Special Daiquiri",
+  "tieu_de_seo": "Cách pha Don's Special Daiquiri | Saigon Shake & Stir",
+  "ten_phu": "Hai loại rum, siro chanh dây, mật ong và chanh xanh xay với đá, mát lạnh vị nhiệt đới",
+  "mo_ta": "Công thức Don's Special Daiquiri: 30 ml rum vàng, 15 ml rum trắng, 15 ml siro chanh dây, 15 ml chanh, 15 ml syrup mật ong, xay nhanh với đá vụn.",
+  "tom_tat": "Don's Special Daiquiri gồm **30 ml rum vàng Jamaica, 15 ml rum trắng, 15 ml siro chanh dây, 15 ml nước cốt chanh xanh và 15 ml syrup mật ong**, xay vài giây với đá vụn rồi rót vào ly có chân, phủ thêm đá vụn và nửa quả chanh dây. Ly mát lạnh, chua ngọt, thơm chanh dây và mật ong.",
+  "ly": "vang",
+  "nhom": "sour",
+  "kieu": "xay",
+  "da": "xay",
+  "cach_pha": "Xay (blend) nhanh với đá vụn",
+  "do_kho": "Trung bình",
+  "thoi_gian_phut": 6,
+  "ruou_nen": "Rum",
+  "chai": ["rum_vang", "rum_trang"],
+  "trang_tri": ["trai_cay"],
+  "nguyen_lieu": [
+    {"luong": "30 ml", "ten": "rum vàng Jamaica"},
+    {"luong": "15 ml", "ten": "rum trắng"},
+    {"luong": "15 ml", "ten": "siro chanh dây (cách nấu ở phần Mẹo)"},
+    {"luong": "15 ml", "ten": "nước cốt chanh xanh vắt tươi"},
+    {"luong": "15 ml", "ten": "syrup mật ong (mật ong pha nước ấm tỉ lệ 1:1)"},
+    {"luong": "1/2 quả", "ten": "chanh dây để trang trí"},
+    {"luong": "Khoảng 1 cốc", "ten": "đá đập vụn để xay, thêm đá vụn để phủ ly"}
+  ],
+  "cac_buoc": [
+    "Nấu siro chanh dây và pha syrup mật ong trước, để nguội.",
+    "Cho hai loại rum, siro chanh dây, nước cốt chanh, syrup mật ong và khoảng nửa cốc đá vụn vào máy xay.",
+    "Xay nhanh vài giây, chỉ đủ để hỗn hợp lạnh và hòa đều, không xay thành đá tuyết.",
+    "Rót vào ly vang (hoặc ly có chân), rồi phủ thêm đá vụn lên đầy ly.",
+    "Đặt nửa quả chanh dây lên mặt đá."
+  ],
+  "meo": [
+    "**Nấu siro chanh dây:** nạo ruột 3–4 quả chanh dây (khoảng 100 ml), thêm 100 g đường và 50 ml nước, đun nhỏ lửa vài phút đến khi đường tan, lọc bỏ hạt nếu muốn, để nguội. Cất ngăn mát, dùng trong vài ngày.",
+    "**Xay thật nhanh.** Công thức IBA chỉ xay vài giây cho lạnh, rồi mới phủ đá vụn lên trên; xay lâu sẽ thành món đá xay loãng.",
+    "**Chanh dây Việt Nam rất thơm**, nên ly này dễ làm hơn ở nhiều nước khác. Giữ lại một nửa vỏ còn ruột để trang trí."
+  ],
+  "bien_tau": [
+    {"ten": "Don's Special lắc", "mo_ta": "Không có máy xay thì lắc tất cả với đá rồi lọc vào ly đầy đá vụn. Ly ít mịn hơn nhưng vị giống nhau."}
+  ],
+  "nguon_goc": "Ly mang tên Donn Beach (Don the Beachcomber), người được xem là đã mở những quán tiki đầu tiên ở Mỹ từ những năm 1930.",
+  "so_voi_iba": "Giống công thức IBA: 30 ml rum vàng Jamaica, 15 ml rum Cuba, 15 ml siro chanh dây, 15 ml nước cốt chanh và 15 ml syrup mật ong, xay vài giây với đá vụn, rót vào ly có chân rồi phủ thêm đá vụn, trang trí nửa quả chanh dây. IBA ghi rum Cuba; ở đây ghi rum trắng. Cách nấu siro chanh dây là thêm cho dễ làm ở nhà.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Don's Special Daiquiri", "url": "https://iba-world.com/iba-cocktail/dons-special-daiquiri/"}
+  ],
+  "faq": [
+    {"hoi": "Không có rum vàng Jamaica thì sao?", "dap": "Dùng rum vàng (aged rum) loại khác. Rum Jamaica có mùi trái cây chín rất đậm; rum vàng khác cho ly nhẹ mùi hơn."},
+    {"hoi": "Dùng siro chanh dây mua sẵn được không?", "dap": "Được. Siro mua sẵn thường ngọt hơn siro tự nấu, nên nếm rồi bớt syrup mật ong nếu cần."},
+    {"hoi": "Don's Special Daiquiri có mạnh không?", "dap": "Vừa phải: 45 ml rum được làm mát bằng nhiều đá vụn. Ly lạnh và ngọt nên rất dễ uống nhanh; hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha don's special daiquiri", "daiquiri chanh dây", "cocktail rum chanh dây", "cocktail rum xay"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

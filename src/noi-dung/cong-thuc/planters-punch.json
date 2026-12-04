@@ -1,0 +1,55 @@
+{
+  "slug": "planters-punch",
+  "thu_tu": 53,
+  "ten": "Planter's Punch",
+  "tieu_de_seo": "Cách pha Planter's Punch với nước mía | Saigon Shake & Stir",
+  "ten_phu": "Rum Jamaica, chanh xanh và nước mía ép, ly rum chua ngọt pha thẳng trên đá",
+  "mo_ta": "Công thức Planter's Punch theo IBA: 45 ml rum đen Jamaica, 15 ml nước cốt chanh, 30 ml nước mía ép, rót thẳng vào ly có đá, trang trí vỏ cam.",
+  "tom_tat": "Planter's Punch gồm **45 ml rum đen Jamaica, 15 ml nước cốt chanh xanh và 30 ml nước mía ép**, rót thẳng vào ly rocks có đá rồi khuấy đều. Công thức IBA dùng đúng nước mía, thứ có ở mọi xe nước mía Việt Nam. Ly chua ngọt, thơm mùi rum đậm, trang trí bằng vỏ cam.",
+  "ly": "rocks",
+  "nhom": "sour",
+  "kieu": "rot",
+  "da": "vien",
+  "cach_pha": "Rót thẳng (build)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 3,
+  "ruou_nen": "Rum",
+  "chai": ["rum_den"],
+  "chai_thay": {"rum_den": ["rum_vang"]},
+  "trang_tri": ["vo_cam_chanh"],
+  "nguyen_lieu": [
+    {"luong": "45 ml", "ten": "rum đen Jamaica"},
+    {"luong": "15 ml", "ten": "nước cốt chanh xanh vắt tươi"},
+    {"luong": "30 ml", "ten": "nước mía ép tươi, không pha tắc"},
+    {"luong": "1 dải", "ten": "vỏ cam để trang trí"},
+    {"luong": "Đầy ly", "ten": "đá viên"}
+  ],
+  "cac_buoc": [
+    "Cho đá đầy ly rocks.",
+    "Rót rum, nước cốt chanh và nước mía vào ly.",
+    "Khuấy đều khoảng 10 giây. Nếm thử: thấy đậm quá thì thêm đá hoặc một ít nước lọc cho vừa.",
+    "Vặn nhẹ dải vỏ cam trên mặt ly cho tinh dầu rơi xuống, rồi cài lên miệng ly."
+  ],
+  "meo": [
+    "**Mua nước mía không pha tắc.** Nước mía ngoài xe thường vắt thêm tắc; dặn người bán để riêng, vì ly đã có chanh.",
+    "**Dùng nước mía ngay.** Nước mía để lâu bị sẫm màu và mất mùi thơm; mua xong thì pha trong vài giờ, giữ lạnh.",
+    "**Không có rum đen Jamaica?** Dùng rum vàng (aged rum). Ly sẽ nhẹ mùi hơn, bớt vị đậm đặc trưng của rum Jamaica.",
+    "**Tự chỉnh độ loãng.** IBA ghi có thể pha loãng tùy khẩu vị bằng nước, đá hoặc nước ép trái cây tươi."
+  ],
+  "bien_tau": [
+    {"ten": "Planter's Punch trái cây", "mo_ta": "Thêm 30–60 ml nước cam hoặc nước dứa để ly dài và dịu hơn, như cách pha loãng IBA gợi ý."}
+  ],
+  "nguon_goc": "Planter's Punch là kiểu punch rum thường được gắn với Jamaica; theo các tài liệu thường được dẫn, tên gọi này đã xuất hiện từ cuối thế kỷ 19. Có nhiều công thức khác nhau; công thức IBA hiện nay chỉ giữ ba nguyên liệu: rum Jamaica, chanh và nước mía.",
+  "so_voi_iba": "Giống công thức IBA: 45 ml rum Jamaica, 15 ml nước cốt chanh và 30 ml nước mía, rót thẳng vào ly, trang trí vỏ cam; IBA ghi có thể pha loãng tùy khẩu vị bằng nước, đá hoặc nước ép tươi. IBA ghi ly tumbler nhỏ hoặc ly đất nung; ở đây dùng ly rocks có đá.",
+  "nguon": [
+    {"ten": "IBA (Hiệp hội Bartender Quốc tế): Planter's Punch", "url": "https://iba-world.com/iba-cocktail/planters-punch/"}
+  ],
+  "faq": [
+    {"hoi": "Dùng siro đường thay nước mía được không?", "dap": "Được, dùng khoảng 15 ml syrup đường. Ly sẽ ngọt tương tự nhưng mất mùi thơm cỏ tươi của nước mía."},
+    {"hoi": "Rum Jamaica khác rum khác thế nào?", "dap": "Rum Jamaica thường có mùi rất đậm, thơm chuối chín và trái cây lên men. Đây là thứ tạo nét riêng cho ly này; rum vàng thông thường cho ly nhẹ và tròn hơn."},
+    {"hoi": "Planter's Punch có mạnh không?", "dap": "Vừa phải: 45 ml rum với nước mía, chanh và đá tan. Vị ngọt của nước mía dễ uống, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha planter's punch", "cocktail rum nước mía", "planter's punch", "cocktail rum đen"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}
