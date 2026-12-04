@@ -1,0 +1,52 @@
+{
+  "slug": "angel-face",
+  "thu_tu": 110,
+  "ten": "Angel Face",
+  "tieu_de_seo": "Cách pha Angel Face: gin, mơ, calvados | Saigon Shake & Stir",
+  "ten_phu": "Gin, apricot brandy và calvados bằng nhau, lắc lạnh, màu hổ phách, thơm mơ và táo",
+  "mo_ta": "Công thức Angel Face: 30 ml gin, 30 ml apricot brandy (rượu mùi mơ), 30 ml calvados (brandy táo), lắc với đá rồi lọc vào ly coupe đã làm lạnh.",
+  "tom_tat": "Angel Face gồm **30 ml gin, 30 ml apricot brandy (rượu mùi mơ) và 30 ml calvados (brandy táo)**, ba phần bằng nhau, lắc với đá rồi lọc vào ly coupe đã làm lạnh. Ly màu hổ phách, ngọt thơm mơ và táo, không có nước ép nên khá mạnh.",
+  "ly": "coupe",
+  "nhom": "khuay",
+  "kieu": "lac",
+  "da": "khong_da",
+  "cach_pha": "Lắc (shake)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 3,
+  "ruou_nen": "Nhiều loại rượu",
+  "chai": ["gin","apricot_brandy","calvados"],
+  "trang_tri": [],
+  "nguyen_lieu": [
+    {"luong":"30 ml","ten":"gin"},
+    {"luong":"30 ml","ten":"apricot brandy (rượu mùi mơ)"},
+    {"luong":"30 ml","ten":"calvados (brandy táo)"},
+    {"luong":"Đầy bình","ten":"đá viên"}
+  ],
+  "cac_buoc": [
+    "Làm lạnh ly coupe trong ngăn đá vài phút.",
+    "Cho gin, apricot brandy và calvados vào bình lắc.",
+    "Thêm đá, đậy chặt và lắc mạnh khoảng 10 giây.",
+    "Lọc vào ly coupe."
+  ],
+  "meo": [
+    "**Calvados là brandy táo của vùng Normandy (Pháp).** Không có thì dùng một loại brandy táo khác.",
+    "**Ly không có nước ép**, nên lắc đủ lâu để đá làm dịu và lạnh ly.",
+    "**Thích ít ngọt** thì giảm apricot brandy còn 20 ml."
+  ],
+  "bien_tau": [
+    {"ten":"Paradise","mo_ta":"Bỏ calvados, thêm nước cam. Ly nhẹ và chua ngọt hơn. Xem [Paradise](/cong-thuc/paradise/)."}
+  ],
+  "nguon_goc": "Angel Face có trong The Savoy Cocktail Book của Harry Craddock (1930); người tạo ra ly không rõ.",
+  "so_voi_iba": "Giống công thức IBA: 30 ml gin, 30 ml apricot brandy và 30 ml calvados, lắc với đá, lọc vào ly cocktail đã làm lạnh, không trang trí.",
+  "nguon": [
+    {"ten":"IBA (Hiệp hội Bartender Quốc tế): Angel Face","url":"https://iba-world.com/iba-cocktail/angel-face/"}
+  ],
+  "faq": [
+    {"hoi":"Calvados là gì?","dap":"Là brandy chưng cất từ rượu táo (cider) ở vùng Normandy, Pháp, thường được ủ trong thùng gỗ. Calvados cho ly mùi táo chín."},
+    {"hoi":"Vì sao lắc mà không khuấy dù ly toàn rượu?","dap":"IBA ghi lắc với đá. Lắc làm ly lạnh và loãng nhanh hơn, hơi đục và có chút bọt nhỏ; khuấy thì ly trong hơn và đậm hơn."},
+    {"hoi":"Angel Face có mạnh không?","dap":"Có. Ly chỉ có rượu: gin, calvados và rượu mùi mơ, không có nước ép. Hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha angel face","angel face cocktail","cocktail calvados","cocktail apricot brandy"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

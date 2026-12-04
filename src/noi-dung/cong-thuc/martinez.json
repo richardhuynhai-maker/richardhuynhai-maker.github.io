@@ -14,13 +14,14 @@
   "do_kho": "Dễ",
   "thoi_gian_phut": 4,
   "ruou_nen": "Gin",
-  "chai": ["gin", "vermouth_do", "maraschino", "bitters"],
+  "chai": ["gin", "vermouth_do", "maraschino", "bitters_cam"],
+  "chai_thay": {"bitters_cam": ["bitters"]},
   "trang_tri": ["vo_cam_chanh"],
   "nguyen_lieu": [
     {"luong": "45 ml", "ten": "gin kiểu London dry"},
     {"luong": "45 ml", "ten": "vermouth đỏ ngọt (sweet vermouth)"},
     {"luong": "1 thìa pha chế (khoảng 5 ml)", "ten": "maraschino (rượu mùi anh đào)"},
-    {"luong": "2 dash", "ten": "bitters vị cam (orange bitters)"},
+    {"luong": "2 dash", "ten": "orange bitters (bitters cam)"},
     {"luong": "1 dải", "ten": "vỏ chanh vàng để trang trí"},
     {"luong": "Đầy ly khuấy", "ten": "đá viên"}
   ],

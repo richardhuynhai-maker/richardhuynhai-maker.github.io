@@ -1,0 +1,54 @@
+{
+  "slug": "aviation",
+  "thu_tu": 103,
+  "ten": "Aviation",
+  "tieu_de_seo": "Cách pha Aviation: gin và hoa violet | Saigon Shake & Stir",
+  "ten_phu": "Gin, maraschino, chanh vàng và chút rượu mùi hoa violet, lắc lạnh, màu tím nhạt như bầu trời",
+  "mo_ta": "Công thức Aviation: 45 ml gin, 15 ml maraschino, 15 ml nước cốt chanh vàng, 1 thìa pha chế crème de violette, lắc với đá, lọc vào ly coupe lạnh.",
+  "tom_tat": "Aviation gồm **45 ml gin, 15 ml maraschino, 15 ml nước cốt chanh vàng và 1 thìa pha chế crème de violette (rượu mùi hoa violet)**, lắc với đá rồi lọc vào ly coupe đã làm lạnh. Ly màu tím xám nhạt, chua nhẹ, thơm hoa và mùi anh đào đặc trưng của maraschino.",
+  "ly": "coupe",
+  "nhom": "sour",
+  "kieu": "lac",
+  "da": "khong_da",
+  "cach_pha": "Lắc (shake)",
+  "do_kho": "Trung bình",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Gin",
+  "chai": ["gin","maraschino","creme_de_violette"],
+  "trang_tri": ["cherry_o_liu"],
+  "nguyen_lieu": [
+    {"luong":"45 ml","ten":"gin"},
+    {"luong":"15 ml","ten":"maraschino (rượu mùi anh đào)"},
+    {"luong":"15 ml","ten":"nước cốt chanh vàng vắt tươi"},
+    {"luong":"1 thìa pha chế (khoảng 5 ml)","ten":"crème de violette (rượu mùi hoa violet)"},
+    {"luong":"1 quả","ten":"cherry ngâm siro để trang trí (tùy thích)"},
+    {"luong":"Đầy bình","ten":"đá viên"}
+  ],
+  "cac_buoc": [
+    "Làm lạnh ly coupe trong ngăn đá vài phút.",
+    "Cho gin, maraschino, nước cốt chanh và crème de violette vào bình lắc.",
+    "Thêm đá, đậy chặt và lắc mạnh khoảng 10–15 giây.",
+    "Lọc vào ly coupe. Thích thì thả một quả cherry xuống đáy ly."
+  ],
+  "meo": [
+    "**Crème de violette rất đậm.** Chỉ cần 1 thìa pha chế; cho nhiều ly sẽ có vị như xà phòng thơm.",
+    "**Maraschino không phải nước ngâm cherry.** Đây là chai rượu mùi trong suốt; nước siro trong hũ cherry không thay được.",
+    "**Không có crème de violette** thì ly vẫn pha được nhưng sẽ không có màu tím và mùi hoa; khi đó món gần với Casino hơn."
+  ],
+  "bien_tau": [
+    {"ten":"Casino","mo_ta":"Bỏ crème de violette, thêm orange bitters và phục vụ trên đá. Xem [Casino](/cong-thuc/casino/)."}
+  ],
+  "nguon_goc": "Theo các tài liệu thường được dẫn, Aviation có trong sách pha chế của Hugo Ensslin, bartender ở New York, xuất bản năm 1916. Tên ly gợi tới ngành hàng không còn mới mẻ thời đó.",
+  "so_voi_iba": "Giống công thức IBA: 45 ml gin, 15 ml maraschino, 15 ml nước cốt chanh vàng và 1 thìa pha chế crème de violette, lắc với đá rồi lọc vào ly cocktail đã làm lạnh; cherry để trang trí không bắt buộc.",
+  "nguon": [
+    {"ten":"IBA (Hiệp hội Bartender Quốc tế): Aviation","url":"https://iba-world.com/iba-cocktail/aviation/"}
+  ],
+  "faq": [
+    {"hoi":"Vì sao Aviation có màu tím?","dap":"Màu tím đến từ crème de violette, rượu mùi làm từ hoa violet. Pha với gin và chanh, ly thường có màu tím xám nhạt chứ không tím đậm."},
+    {"hoi":"Aviation khác Casino thế nào?","dap":"Cả hai đều có gin, maraschino và chanh vàng. Aviation thêm crème de violette và lọc ra uống không đá; Casino dùng orange bitters, ít chanh hơn và phục vụ trên đá."},
+    {"hoi":"Aviation có mạnh không?","dap":"Khá mạnh: 45 ml gin cùng hai loại rượu mùi, chỉ có 15 ml nước chanh. Hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha aviation","aviation cocktail","cocktail gin hoa violet","crème de violette"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

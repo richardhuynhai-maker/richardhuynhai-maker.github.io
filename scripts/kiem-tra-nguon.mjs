@@ -266,7 +266,11 @@ function chay() {
       const van = chuanHoa(n.ten);
       if (coDau.length !== van.length) { baoLoi(tep, `nguyen_lieu[${i}] có ký tự lạ, không đối chiếu được chai`); return; }
       const vungTuy = vungTuyChon(van);
-      const cacKhop = [...tuKhopChai].flatMap(([k, ma]) => timCum(van, k).map((vt) => ({ ma, vt })));
+      // Cụm khớp nằm trọn trong cụm dài hơn của chai khác thì bỏ: "orange bitters" chỉ tính bitters cam,
+      // "apricot brandy" chỉ tính rượu mùi mơ, không tính thêm Angostura hay brandy.
+      const moiKhop = [...tuKhopChai].flatMap(([k, ma]) => timCum(van, k).map((vt) => ({ ma, vt })));
+      const doDai = ({ vt }) => vt[1] - vt[0];
+      const cacKhop = moiKhop.filter((x) => !moiKhop.some((y) => y.ma !== x.ma && nam(x.vt, y.vt) && doDai(y) > doDai(x)));
       for (const { ma, vt } of cacKhop) {
         if (!lanXuatHien.has(ma)) lanXuatHien.set(ma, []);
         lanXuatHien.get(ma).push(vungTuy.some((v) => nam(vt, v)));

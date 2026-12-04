@@ -1,0 +1,55 @@
+{
+  "slug": "bramble",
+  "thu_tu": 104,
+  "ten": "Bramble",
+  "tieu_de_seo": "Cách pha Bramble: gin và dâu đen | Saigon Shake & Stir",
+  "ten_phu": "Gin, chanh vàng và đường lắc lạnh trên đá vụn, rưới rượu mùi dâu đen thành vệt tím đỏ",
+  "mo_ta": "Công thức Bramble: lắc 50 ml gin, 25 ml chanh vàng, 12,5 ml syrup, lọc vào ly rocks đầy đá vụn, rưới 15 ml crème de mûre lên trên thành vệt.",
+  "tom_tat": "Bramble gồm **50 ml gin, 25 ml nước cốt chanh vàng, 12,5 ml syrup đường và 15 ml crème de mûre (rượu mùi dâu đen)**. Lắc gin, chanh và syrup với đá, lọc vào ly rocks đầy đá vụn, rồi rưới crème de mûre lên mặt theo vòng tròn để rượu chảy xuống thành vệt tím đỏ. Ly chua, mát, thơm mùi dâu đen.",
+  "ly": "rocks",
+  "nhom": "sour",
+  "kieu": "lac",
+  "da": "vun",
+  "cach_pha": "Lắc (shake), rưới rượu mùi lên trên",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Gin",
+  "chai": ["gin","creme_de_mure"],
+  "trang_tri": ["lat_cam_chanh","trai_cay"],
+  "nguyen_lieu": [
+    {"luong":"50 ml","ten":"gin"},
+    {"luong":"25 ml","ten":"nước cốt chanh vàng vắt tươi"},
+    {"luong":"12,5 ml","ten":"syrup đường"},
+    {"luong":"15 ml","ten":"crème de mûre (rượu mùi dâu đen)"},
+    {"luong":"1 lát","ten":"chanh vàng và vài quả dâu đen để trang trí (tùy thích)"},
+    {"luong":"Đầy ly","ten":"đá vụn, thêm đá viên để lắc"}
+  ],
+  "cac_buoc": [
+    "Cho đá vụn đầy ly rocks.",
+    "Cho gin, nước cốt chanh và syrup vào bình lắc có đá viên, lắc khoảng 10 giây.",
+    "Lọc vào ly đá vụn.",
+    "Rưới crème de mûre từ từ lên mặt ly theo vòng tròn để rượu chảy xuống thành vệt.",
+    "Thích thì cài lát chanh và vài quả dâu đen lên miệng ly."
+  ],
+  "meo": [
+    "**Đá vụn làm ly lạnh nhanh và tan nhanh hơn đá viên**, nên uống khi còn lạnh.",
+    "**Đập đá vụn ở nhà:** cho đá viên vào túi vải sạch, đập bằng chày hoặc cán dao.",
+    "**Không khuấy sau khi rưới** để giữ vệt màu; người uống tự khuấy nếu thích."
+  ],
+  "bien_tau": [
+    {"ten":"Bramble mâm xôi","mo_ta":"Dùng rượu mùi mâm xôi thay crème de mûre. Ly đỏ hơn và chua thơm kiểu mâm xôi."}
+  ],
+  "nguon_goc": "Theo các tài liệu thường được dẫn, Bramble do bartender Dick Bradsell tạo ra ở London vào giữa thập niên 1980.",
+  "so_voi_iba": "Giống công thức IBA: 50 ml gin, 25 ml nước cốt chanh vàng, 12,5 ml syrup đường lắc với đá, lọc vào ly old fashioned đầy đá vụn, rồi rưới 15 ml crème de mûre lên trên theo vòng tròn; lát chanh và dâu đen để trang trí không bắt buộc.",
+  "nguon": [
+    {"ten":"IBA (Hiệp hội Bartender Quốc tế): Bramble","url":"https://iba-world.com/iba-cocktail/bramble/"}
+  ],
+  "faq": [
+    {"hoi":"Crème de mûre là gì?","dap":"Là rượu mùi làm từ quả dâu đen (blackberry), màu tím sẫm và ngọt. Đây là thứ tạo màu và mùi trái cây cho Bramble."},
+    {"hoi":"Không có đá vụn thì sao?","dap":"Dùng đá viên vẫn được, nhưng ly sẽ lâu lạnh hơn và vệt rượu mùi khó chảy thành sợi đẹp như trên đá vụn."},
+    {"hoi":"Bramble có mạnh không?","dap":"Vừa phải: 50 ml gin và 15 ml rượu mùi, có chanh và nhiều đá vụn làm dịu. Vị chua ngọt dễ uống, nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha bramble","bramble cocktail","cocktail gin dâu đen","crème de mûre"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}

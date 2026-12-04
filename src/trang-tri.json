@@ -5,10 +5,10 @@
     { "ma": "vien_ly", "ten": "Viền muối hoặc viền đường", "khop": ["viền ly", "viền muối", "viền đường"], "ca_dong": true },
     { "ma": "bac_ha", "ten": "Bạc hà", "khop": ["nhánh bạc hà", "lá bạc hà"] },
     { "ma": "cherry_o_liu", "ten": "Cherry hoặc ô liu", "khop": ["cherry", "ô liu"] },
-    { "ma": "trai_cay", "ten": "Miếng trái cây", "khop": ["miếng dứa", "miếng dưa hấu", "quả vải", "quả chanh dây", "quả mâm xôi", "miếng xoài", "miếng đào", "lát thanh long", "miếng ổi", "miếng mít"] },
+    { "ma": "trai_cay", "ten": "Miếng trái cây", "khop": ["miếng dứa", "miếng dưa hấu", "quả vải", "quả chanh dây", "quả mâm xôi", "miếng xoài", "miếng đào", "lát thanh long", "miếng ổi", "miếng mít", "quả dâu đen", "quả nho", "lát dứa"] },
     { "ma": "tren_bot", "ten": "Đặt trên lớp bọt", "khop": ["hạt cà phê", "bitters để trang trí"] },
     { "ma": "gia_vi", "ten": "Gia vị", "khop": ["nhục đậu khấu", "mứt gừng", "quả ớt"] }
   ],
-  "bo_qua": ["rượu mùi vỏ cam"],
+  "bo_qua": ["rượu mùi vỏ cam", "rượu mùi cherry", "cherry brandy", "Cherry Heering"],
   "dong_trang_tri": "trang trí"
 }

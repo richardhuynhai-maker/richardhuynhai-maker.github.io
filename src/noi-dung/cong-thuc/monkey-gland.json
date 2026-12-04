@@ -1,0 +1,53 @@
+{
+  "slug": "monkey-gland",
+  "thu_tu": 108,
+  "ten": "Monkey Gland",
+  "tieu_de_seo": "Cách pha Monkey Gland: gin và nước cam | Saigon Shake & Stir",
+  "ten_phu": "Gin, nước cam, chút absinthe và siro lựu lắc lạnh, màu cam hồng, ngọt nhẹ và thơm hồi",
+  "mo_ta": "Công thức Monkey Gland: 45 ml gin, 45 ml nước cam, 1 thìa canh absinthe, 1 thìa canh siro lựu, lắc với đá rồi lọc vào ly coupe đã làm lạnh.",
+  "tom_tat": "Monkey Gland gồm **45 ml gin, 45 ml nước cam vắt tươi, 1 thìa canh absinthe và 1 thìa canh siro lựu (grenadine)**, lắc với đá rồi lọc vào ly coupe đã làm lạnh. Ly màu cam hồng, ngọt mùi cam, thoảng mùi hồi của absinthe.",
+  "ly": "coupe",
+  "nhom": "sour",
+  "kieu": "lac",
+  "da": "khong_da",
+  "cach_pha": "Lắc (shake)",
+  "do_kho": "Dễ",
+  "thoi_gian_phut": 4,
+  "ruou_nen": "Gin",
+  "chai": ["gin","absinthe"],
+  "trang_tri": [],
+  "nguyen_lieu": [
+    {"luong":"45 ml","ten":"gin"},
+    {"luong":"45 ml","ten":"nước cam vắt tươi"},
+    {"luong":"1 thìa canh (15 ml)","ten":"absinthe"},
+    {"luong":"1 thìa canh (15 ml)","ten":"siro lựu (grenadine)"},
+    {"luong":"Đầy bình","ten":"đá viên"}
+  ],
+  "cac_buoc": [
+    "Làm lạnh ly coupe trong ngăn đá vài phút.",
+    "Cho gin, nước cam, absinthe và siro lựu vào bình lắc.",
+    "Thêm đá, đậy chặt và lắc mạnh khoảng 10 giây.",
+    "Lọc vào ly coupe."
+  ],
+  "meo": [
+    "**Absinthe mùi rất mạnh.** Lần đầu có thể dùng 5–10 ml rồi tăng dần; nhiều bartender chỉ tráng ly bằng absinthe.",
+    "**Vắt cam ngay trước khi pha**; nước cam để lâu bị đắng và mất mùi.",
+    "**Siro lựu** cho màu hồng và vị ngọt; loại tự làm từ nước lựu và đường thơm hơn loại công nghiệp."
+  ],
+  "bien_tau": [
+    {"ten":"Monkey Gland tráng absinthe","mo_ta":"Tráng ly bằng vài giọt absinthe rồi đổ ra, lắc phần còn lại như bình thường. Ly nhẹ mùi hồi hơn."}
+  ],
+  "nguon_goc": "Theo các tài liệu thường được dẫn, Monkey Gland do Harry MacElhone tạo ra ở Harry's New York Bar (Paris) vào thập niên 1920.",
+  "so_voi_iba": "Giống công thức IBA: 45 ml dry gin, 45 ml nước cam vắt tươi, 1 thìa canh absinthe và 1 thìa canh siro lựu, lắc với đá, lọc vào ly cocktail đã làm lạnh, không trang trí.",
+  "nguon": [
+    {"ten":"IBA (Hiệp hội Bartender Quốc tế): Monkey Gland","url":"https://iba-world.com/iba-cocktail/monkey-gland/"}
+  ],
+  "faq": [
+    {"hoi":"Absinthe là gì?","dap":"Là rượu mạnh có mùi hồi và thảo mộc, nồng độ thường rất cao. Trong cocktail chỉ dùng lượng nhỏ để thêm mùi, không uống như rượu nền."},
+    {"hoi":"Không có absinthe thì sao?","dap":"Có thể dùng một rượu hồi khác như pastis với lượng nhỏ hơn. Bỏ hẳn absinthe thì ly thành gin pha nước cam, mất mùi đặc trưng."},
+    {"hoi":"Monkey Gland có mạnh không?","dap":"Vừa đến mạnh: 45 ml gin và 15 ml absinthe nặng độ, có nước cam làm dịu. Vị ngọt dễ uống nên hãy uống chậm và uống có chừng mực."}
+  ],
+  "tu_khoa": ["cách pha monkey gland","monkey gland cocktail","cocktail gin nước cam","cocktail absinthe"],
+  "ngay_dang": "2026-12-04",
+  "ngay_cap_nhat": "2026-12-04"
+}
