@@ -10,6 +10,8 @@
   "ly": "rocks",
   "nhom": "trang_mieng",
   "kieu": "rot",
+  "da": "vien",
+  "da_thay": ["vien_lon"],
   "cach_pha": "Rót thẳng vào ly, kem nổi trên mặt",
   "do_kho": "Dễ",
   "thoi_gian_phut": 3,

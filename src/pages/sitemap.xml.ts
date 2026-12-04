@@ -2,6 +2,7 @@
 import type { APIRoute } from 'astro';
 import { layCongThuc, layKienThuc, layTrang, moiNhat } from '../lib/du-lieu';
 import { nhomRuouNen } from '../lib/ruou-nen';
+import { TRANG_KHONG_BINH_LAC, khongCanBinhLac } from '../lib/khong-binh-lac';
 import { CONG_CU, URL_GOC, ngayIso } from '../lib/site';
 
 export const GET: APIRoute = async () => {
@@ -12,6 +13,7 @@ export const GET: APIRoute = async () => {
     ['/', moiNhat([...congThuc, ...kienThuc, ...trang])],
     ['/cong-thuc/', moiNhat(congThuc)],
     ...nhomRuouNen(congThuc).map((n): [string, Date] => [n.duongDan, moiNhat(n.ds)]),
+    [TRANG_KHONG_BINH_LAC, moiNhat(khongCanBinhLac(congThuc))],
     ['/kien-thuc/', moiNhat(kienThuc)],
     ['/cong-cu/', new Date(Math.max(...CONG_CU.map((c) => c.ngay.getTime())))],
     ...CONG_CU.map((c): [string, Date] => [c.duongDan, c.ngay]),

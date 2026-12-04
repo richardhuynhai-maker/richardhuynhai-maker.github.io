@@ -16,14 +16,14 @@ const dungKieu = (giaTri, kieu) => kieu === 'mảng' ? Array.isArray(giaTri)
       : typeof giaTri === ({ chuỗi: 'string', boolean: 'boolean' })[kieu];
 
 const batBuoc = {
-  ten: 'chuỗi', ten_phu: 'chuỗi', mo_ta: 'chuỗi', tom_tat: 'chuỗi', ly: 'chuỗi', nhom: 'chuỗi', kieu: 'chuỗi',
+  ten: 'chuỗi', ten_phu: 'chuỗi', mo_ta: 'chuỗi', tom_tat: 'chuỗi', ly: 'chuỗi', nhom: 'chuỗi', kieu: 'chuỗi', da: 'chuỗi',
   cach_pha: 'chuỗi', do_kho: 'chuỗi', thoi_gian_phut: 'số', ruou_nen: 'chuỗi',
   nguyen_lieu: 'mảng', cac_buoc: 'mảng', ngay_dang: 'chuỗi', ngay_cap_nhat: 'chuỗi',
 };
 const tuyChon = {
   slug: 'chuỗi', thu_tu: 'số', tieu_de_seo: 'chuỗi', la_bien_tau: 'boolean', meo: 'mảng',
   bien_tau: 'mảng', nguon_goc: 'chuỗi', faq: 'mảng', tu_khoa: 'mảng', anh: 'chuỗi',
-  khong_con: 'boolean', so_voi_iba: 'chuỗi', nguon: 'mảng', kiem_chung: 'đối tượng',
+  khong_con: 'boolean', so_voi_iba: 'chuỗi', nguon: 'mảng', kiem_chung: 'đối tượng', da_thay: 'mảng',
 };
 
 function kiemTraTruong(tep, duLieu, canCo, coTheCo = {}, tienTo = '') {
@@ -148,6 +148,11 @@ function chay() {
   const tenLy = layNhan('TEN_LY');
   const nhom = layEnum('nhom');
   const tenNhom = layNhan('TEN_NHOM');
+  const da = layEnum('da');
+  const tenDa = layNhan('TEN_DA');
+  if (da.size !== tenDa.size || [...da].some((ten) => !tenDa.has(ten))) {
+    baoLoi(tepSite, `TEN_DA (${[...tenDa].join(', ')}) không khớp enum (${[...da].join(', ')})`);
+  }
   if (kieu.size !== nhanKieu.size || [...kieu].some((ten) => !nhanKieu.has(ten))) {
     baoLoi(tepSite, `KIEU (${[...nhanKieu].join(', ')}) không khớp enum (${[...kieu].join(', ')})`);
   }
@@ -159,18 +164,48 @@ function chay() {
     if (!new RegExp(`ly\\s*===\\s*['"]${ten}['"]`).test(hinhLy)) baoLoi(tepLy, `ly ${ten} thiếu hình vẽ`);
   }
 
-  const cacTrang = new Set([
-    ...congThuc.map((tep) => `/cong-thuc/${path.basename(tep, '.json')}/`),
-    ...kienThuc.map((tep) => `/kien-thuc/${path.basename(tep, '.md')}/`),
-    ...trang.map((tep) => `/${path.basename(tep, '.md')}/`),
-  ]);
+  // Mỗi URL chỉ thuộc một nguồn. Ví dụ công thức khong-can-binh-lac.json sẽ trùng URL với trang tĩnh
+  // src/pages/cong-thuc/khong-can-binh-lac.astro; khi build, trang tĩnh che mất công thức, nên báo lỗi ngay ở đây.
+  const cacTrang = new Set();
+  const nguonCuaTrang = new Map();
+  function dangKyTrang(duongDan, tep) {
+    if (nguonCuaTrang.has(duongDan)) {
+      baoLoi(tep, `trùng URL ${duongDan} với ${path.relative(goc, nguonCuaTrang.get(duongDan)).split(path.sep).join('/')}`);
+      return;
+    }
+    nguonCuaTrang.set(duongDan, tep);
+    cacTrang.add(duongDan);
+  }
+  for (const tep of congThuc) dangKyTrang(`/cong-thuc/${path.basename(tep, '.json')}/`, tep);
+  for (const tep of kienThuc) dangKyTrang(`/kien-thuc/${path.basename(tep, '.md')}/`, tep);
+  for (const tep of trang) dangKyTrang(`/${path.basename(tep, '.md')}/`, tep);
+  // Trang "cocktail theo rượu nền" do src/pages/cong-thuc/ruou-nen/[loai].astro sinh, theo đúng quy tắc của src/lib/ruou-nen.ts:
+  // loại có từ TOI_THIEU công thức trở lên, slug là tên loại bỏ dấu (như slugRuouNen).
+  const tepRuouNen = path.join(goc, 'src/lib/ruou-nen.ts');
+  // Bỏ các khối chú thích /* … */ trước, rồi chỉ nhận dòng khai báo ở đầu dòng (không nhận "// export const TOI_THIEU = 99;").
+  const maRuouNen = doc(tepRuouNen).replace(/\/\*[\s\S]*?\*\//g, '');
+  const toiThieu = Number(/^export const TOI_THIEU = (\d+);/m.exec(maRuouNen)?.[1]);
+  if (!toiThieu) baoLoi(tepRuouNen, 'không đọc được TOI_THIEU');
+  const demRuouNen = new Map();
+  for (const tep of congThuc) {
+    let ruouNen;
+    try { ruouNen = JSON.parse(doc(tep)).ruou_nen; } catch { continue; } // JSON hỏng được báo ở vòng kiểm tra công thức bên dưới.
+    if (typeof ruouNen === 'string') demRuouNen.set(ruouNen, (demRuouNen.get(ruouNen) ?? 0) + 1);
+  }
+  const tepTrangLoai = path.join(goc, 'src/pages/cong-thuc/ruou-nen/[loai].astro');
+  for (const [ruouNen, so] of demRuouNen) {
+    if (so < toiThieu) continue;
+    const slug = ruouNen.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[đĐ]/g, 'd').toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    dangKyTrang(`/cong-thuc/ruou-nen/${slug}/`, tepTrangLoai);
+  }
   // Lấy cả trang tĩnh (như /cong-cu/); route động đã được suy ra từ nội dung ở trên.
   const thuMucTrang = path.join(goc, 'src/pages');
   for (const tep of lietKeTep(thuMucTrang)) {
     const ten = path.relative(thuMucTrang, tep).split(path.sep).join('/');
     if (ten.includes('[') || !/\.(astro|md|html)$/.test(ten)) continue;
     const duongDan = ten.replace(/\.(astro|md|html)$/, '').replace(/(^|\/)index$/, '$1');
-    cacTrang.add(duongDan === '404' ? '/404.html' : `/${duongDan.replace(/\/$/, '')}${duongDan ? '/' : ''}`);
+    dangKyTrang(duongDan === '404' ? '/404.html' : `/${duongDan.replace(/\/$/, '')}${duongDan ? '/' : ''}`, tep);
   }
 
   const homNay = new Date(Date.now() + 7 * 60 * 60 * 1000).toISOString().slice(0, 10);
@@ -185,6 +220,15 @@ function chay() {
     if (!ly.has(duLieu.ly)) baoLoi(tep, `ly không thuộc enum: ${JSON.stringify(duLieu.ly)}`);
     if (!nhom.has(duLieu.nhom)) baoLoi(tep, `nhom không thuộc enum: ${JSON.stringify(duLieu.nhom)}`);
     if (!kieu.has(duLieu.kieu)) baoLoi(tep, `kieu không thuộc enum: ${JSON.stringify(duLieu.kieu)}`);
+    if (!da.has(duLieu.da)) baoLoi(tep, `da không thuộc enum: ${JSON.stringify(duLieu.da)}`);
+    // Món xay luôn xay cùng đá, và chỉ món xay mới ghi da là xay.
+    if ((duLieu.da === 'xay') !== (duLieu.kieu === 'xay')) baoLoi(tep, `da "${duLieu.da}" không khớp kieu "${duLieu.kieu}" (món xay phải có da là xay)`);
+    if (Array.isArray(duLieu.da_thay)) {
+      duLieu.da_thay.forEach((x, i) => {
+        if (!da.has(x)) baoLoi(tep, `da_thay[${i}] không thuộc enum: ${JSON.stringify(x)}`);
+        if (x === duLieu.da || duLieu.da_thay.indexOf(x) !== i) baoLoi(tep, `da_thay[${i}] trùng da hoặc bị lặp: ${JSON.stringify(x)}`);
+      });
+    }
     kiemTraDoanTimKiem(tep, duLieu);
     if (Object.hasOwn(duLieu, 'slug') && duLieu.slug !== path.basename(tep, '.json')) {
       baoLoi(tep, `slug ${JSON.stringify(duLieu.slug)} khác tên file ${path.basename(tep, '.json')}`);

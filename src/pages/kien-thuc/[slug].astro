@@ -10,7 +10,7 @@ import TheCongThuc from '../../components/TheCongThuc.astro';
 import { layCongThuc, layKienThuc } from '../../lib/du-lieu';
 import { dungNguyenLieu } from '../../lib/nguyen-lieu';
 import { BAI_TN_ID } from '../../lib/thuat-ngu';
-import { TEN, TEN_LY, TEN_NHOM, URL_GOC, fmt, ngayIso, ngayVn, toChuc, tron } from '../../lib/site';
+import { BAI_DA_ID, TEN, TEN_DA, TEN_LY, TEN_NHOM, URL_GOC, fmt, ngayIso, ngayVn, toChuc, tron } from '../../lib/site';
 
 export async function getStaticPaths() {
   const ds = await layKienThuc();
@@ -27,6 +27,22 @@ const goiY = tatCa.slice(0, 3);
 const cacLy = d.cac_ly ?? [];
 if (new Set(cacLy.map((x) => x.ly)).size !== cacLy.length) throw new Error(`${b.id}: cac_ly có kiểu ly bị lặp`);
 const theoLy = (ly: string) => tatCa.filter((r) => r.data.ly === ly);
+// Bài Đá trong cocktail: mỗi loại đá một mục, kèm công thức phục vụ với loại đá đó và công thức dùng được loại đó thay thế.
+const cacDa = (d.cac_loai_da ?? []).map((x) => ({
+  ...x,
+  ds: tatCa.filter((r) => r.data.da === x.da),
+  thay: tatCa.filter((r) => r.data.da_thay.includes(x.da)),
+}));
+if (new Set(cacDa.map((x) => x.da)).size !== cacDa.length) throw new Error(`${b.id}: cac_loai_da có loại đá bị lặp`);
+if (b.id === BAI_DA_ID || cacDa.length > 0) {
+  // Dòng "Đá" của mọi trang công thức dẫn tới #da-<khóa>, nên loại đá nào đang dùng (kể cả trong da_thay) cũng phải có mục.
+  // Bài Đá luôn phải qua bước này, kể cả khi lỡ xóa hết cac_loai_da.
+  for (const r of tatCa) {
+    for (const loai of [r.data.da, ...r.data.da_thay]) {
+      if (!cacDa.some((x) => x.da === loai)) throw new Error(`${b.id}: thiếu mục cho loại đá "${loai}" (công thức ${r.id})`);
+    }
+  }
+}
 // Bài 4 nhóm cocktail: mỗi nhóm một mục, kèm nguyên liệu của một công thức mẫu và các công thức cùng nhóm.
 const cacNhom = (d.cac_nhom ?? []).map((x) => {
   const viDu = tatCa.find((r) => r.id === x.vi_du);
@@ -120,6 +136,24 @@ const duLieu = {
               <h3 id={`ly-${x.ly}`}><Ly ly={x.ly} />{TEN_LY[x.ly]}</h3>
               <p set:html={fmt(x.mo_ta)} />
               <DsCongThuc ds={theoLy(x.ly)} nhan="Công thức trên website dùng ly này" rong="Chưa có công thức nào trên website dùng ly này." />
+            </section>
+          ))}
+        </section>
+      )}
+      {cacDa.length > 0 && (
+        <section class="cac-da" aria-labelledby="muc-cac-da">
+          <h2 id="muc-cac-da">Từng loại đá và công thức dùng loại đó</h2>
+          {cacDa.map((x) => (
+            <section class="muc-the" aria-labelledby={`da-${x.da}`}>
+              <h3 id={`da-${x.da}`}>{TEN_DA[x.da]}</h3>
+              <p set:html={fmt(x.mo_ta)} />
+              <DsCongThuc ds={x.ds} nhan="Công thức trên website phục vụ theo cách này" rong="Chưa có công thức nào trên website phục vụ theo cách này." />
+              {x.thay.length > 0 && (
+                <p class="ds-nhan">
+                  Cũng có thể phục vụ theo cách này:{' '}
+                  {x.thay.map((r, i) => <>{i > 0 && ', '}<a href={`/cong-thuc/${r.id}/`}>{r.data.ten}</a></>)}.
+                </p>
+              )}
             </section>
           ))}
         </section>

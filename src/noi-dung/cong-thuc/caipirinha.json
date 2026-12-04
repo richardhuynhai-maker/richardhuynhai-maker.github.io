@@ -10,6 +10,8 @@
   "ly": "rocks",
   "nhom": "sour",
   "kieu": "dam",
+  "da": "vien",
+  "da_thay": ["vun"],
   "cach_pha": "Dầm, pha trực tiếp trong ly",
   "do_kho": "Dễ",
   "thoi_gian_phut": 4,

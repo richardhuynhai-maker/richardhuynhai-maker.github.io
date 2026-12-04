@@ -5,7 +5,7 @@ import JsonLd from '../../components/JsonLd.astro';
 import DuongDan from '../../components/DuongDan.astro';
 import HoiDap from '../../components/HoiDap.astro';
 import { layCongThuc } from '../../lib/du-lieu';
-import { CONG_CU, TEN, URL_GOC, toChuc, tron } from '../../lib/site';
+import { BAI_DA, CONG_CU, TEN, URL_GOC, toChuc, tron } from '../../lib/site';
 import { phanTich, laDa } from '../../lib/danh-sach-mua.js';
 
 const cc = CONG_CU.find((x) => x.duongDan === '/cong-cu/danh-sach-mua/')!;
@@ -107,7 +107,7 @@ const duLieu = {
               <p class="note">Các lượng này không có số để cộng hoặc tính mua dư. Chuẩn bị riêng theo công thức và số ly đã chọn.</p>
               <ul class="mua-list" data-khong-so></ul>
             </section>
-            <p class="note">Đá chuẩn bị riêng, công cụ không tính đá.</p>
+            <p class="note">Đá chuẩn bị riêng, công cụ không tính đá. Món nào dùng loại đá nào, xem bài <a href={BAI_DA}>Đá trong cocktail</a>.</p>
             <p class="note">Lượng được làm tròn lên để không mua thiếu: ml tới bội số 5 nếu từ 100 ml, tới 0,5 ml nếu ít hơn; g và đơn vị đếm tới số nguyên. Số chai/hộp làm tròn lên từ lượng chưa làm tròn.</p>
           </div>
           <div class="calc-actions">

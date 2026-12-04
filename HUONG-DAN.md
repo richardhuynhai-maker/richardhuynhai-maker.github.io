@@ -19,9 +19,10 @@ Tiêu đề và mô tả trang có ngưỡng độ dài của dự án, để Go
 - Trong file Markdown, viết hai trường này trên một dòng, trong ngoặc kép: `mo_ta: "…"`.
 - CI báo lỗi khi vượt ngưỡng, kể cả với tiêu đề do trang tự dựng (trang rượu nền, công cụ). Ngưỡng khai báo một lần ở `src/gioi-han-seo.json`, dùng chung cho trang web và bước kiểm tra.
 
-Hai trường bắt buộc dùng danh sách cố định (khai báo trong `src/content.config.ts`):
+Bốn trường bắt buộc dùng danh sách cố định (khai báo trong `src/content.config.ts`): `"ly"`, `"nhom"`, `"da"` dưới đây và `"kieu"` (cách pha, xem phần bài Thuật ngữ pha chế).
 - `"ly"`: kiểu ly, một trong `highball`, `rocks`, `coupe`, `vang`, `martini`, `flute`. Trang công thức dẫn sang đúng mục trong bài Các loại ly cocktail.
 - `"nhom"`: nhóm cocktail, một trong `sour` (rượu, vị chua, vị ngọt), `highball` (rượu và nhiều nước pha), `khuay` (gần như toàn rượu), `trang_mieng` (có kem, dừa hoặc cà phê). Mocktail xếp theo khung của nó (hiện cả ba đều là `sour`). Trang công thức ghi tên nhóm ở đầu mục Biến tấu và dẫn sang bài 4 nhóm cocktail cơ bản, nơi công thức tự hiện trong danh sách của nhóm.
+- `"da"`: đá khi phục vụ, một trong `vien` (ly uống có đá viên), `vien_lon` (một viên đá lớn), `vun` (đá bào hoặc đá đập vụn), `khong_da` (trong ly uống không có đá: lắc hoặc khuấy rồi lọc ra, hoặc rót thẳng nguyên liệu đã ướp lạnh như Mimosa), `xay` (xay cùng đá; bắt buộc với món có `"kieu": "xay"` và chỉ dùng cho món đó). Ghi theo đá trong ly uống, không phải đá để lắc. Nếu chính công thức cho chọn cách phục vụ khác (dòng nguyên liệu "đá viên hoặc đá bào", bước "hoặc vào ly coupe không đá", mẹo hay hỏi đáp), ghi loại đó vào `"da_thay"` (danh sách, không bắt buộc). Không tính biến tấu trong mục Biến tấu, vì đó là món khác. Trang công thức có dòng "Đá" dẫn sang đúng mục trong bài [Đá trong cocktail](/kien-thuc/da-trong-cocktail/); bài đó tự liệt kê công thức theo từng loại đá, và build báo lỗi nếu loại đá đang dùng chưa có mục trong `cac_loai_da` của bài.
 
 Bài `ruou-mui-va-nguyen-lieu-cocktail.md` giải thích nguyên liệu lạ (rượu mùi, vermouth, bitters...). Mỗi mục trong `cac_nguyen_lieu` có 5 trường:
 - `ma`: mã mục, chỉ chữ thường không dấu, số và gạch ngang. Mã phải khác nhau và nên giữ cố định, vì link `#nl-<ma>` từ trang công thức trỏ vào đây.
@@ -53,7 +54,11 @@ Một số trường không bắt buộc trong file công thức:
     `"duyet": {"ten": "Tên người duyệt", "vai_tro": "Bartender quán X", "ngay": "2026-12-10"}` (thêm `"url"` nếu họ muốn dẫn link).
   - Không điền trước, không điền thay. Thẻ công thức sẽ hiện nhãn "✓ Đã pha thử" hoặc "✓ Bartender đã duyệt".
 
-Trang công thức tự có nút đổi số ly (định lượng nhân theo số ly) và nút sao chép danh sách nguyên liệu. Trang danh sách công thức có ô tìm theo nguyên liệu và nút lọc theo rượu nền, cách pha.
+Trang công thức tự có nút đổi số ly (định lượng nhân theo số ly), nút sao chép danh sách nguyên liệu và nút "In hoặc lưu PDF". Trang danh sách công thức có ô tìm theo nguyên liệu và nút lọc theo rượu nền, cách pha.
+
+Bản in dùng `@media print` ở cuối `src/styles/global.css`. Phần có class `khong-in` chỉ hiện trên màn hình. Phần có class `chi-in` chỉ hiện trên bản in. Muốn bỏ một mục mới khỏi bản in thì thêm class `khong-in` cho mục đó.
+
+Trang [Cocktail không cần bình lắc](/cong-thuc/khong-can-binh-lac/) tự liệt kê mọi công thức có `"kieu"` là `rot`, `khuay` hoặc `dam` (xem `src/lib/khong-binh-lac.ts`). Thêm một công thức rót thẳng, khuấy hay dầm thì trang tự cập nhật. Các dòng Chày dầm, Ly khuấy và Dụng cụ lọc đá trong bảng dụng cụ chỉ hiện khi có công thức cần: hàng Chày dầm gồm mọi món `dam` cộng món kiểu khác có bước nhắc "chày dầm"; hàng Ly khuấy lấy món có bước nhắc "ly khuấy"; hàng Dụng cụ lọc đá lấy món có bước nhắc "lọc". Vì vậy hãy viết bước pha cho đúng tên dụng cụ. Cột "Thay bằng" trong bảng dụng cụ của trang này phải khớp với bảng trong bài Dụng cụ pha chế cơ bản.
 
 ## Đăng thay đổi
 Lưu thay đổi bằng git rồi đẩy lên GitHub:

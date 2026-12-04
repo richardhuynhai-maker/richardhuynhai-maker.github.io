@@ -57,6 +57,16 @@ export const TEN_LY = {
   martini: 'Ly martini (miệng chữ V)',
   flute: 'Ly flute (ly sâm panh cao)',
 } as const;
+/** Bài Đá trong cocktail; mỗi loại đá có mục #da-<khóa>. */
+export const BAI_DA_ID = 'da-trong-cocktail';
+export const BAI_DA = `/kien-thuc/${BAI_DA_ID}/`;
+export const TEN_DA = {
+  vien: 'Đá viên',
+  vien_lon: 'Một viên đá lớn',
+  vun: 'Đá bào hoặc đá đập vụn',
+  khong_da: 'Không đá trong ly',
+  xay: 'Xay cùng đá',
+} as const;
 /** Bài 4 nhóm cocktail cơ bản; mỗi nhóm có mục #nhom-<khóa>. */
 export const BAI_NHOM = '/kien-thuc/cac-nhom-cocktail-co-ban/';
 export const TEN_NHOM = {

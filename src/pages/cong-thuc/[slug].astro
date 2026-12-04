@@ -10,7 +10,7 @@ import { TRANG_KIEM_CHUNG, kiemChung } from '../../lib/kiem-chung';
 import { nhomRuouNen } from '../../lib/ruou-nen';
 import { BAI_NGUYEN_LIEU, dungNguyenLieu, layMucNguyenLieu } from '../../lib/nguyen-lieu';
 import { BAI_THUAT_NGU, layTuTheoKieu } from '../../lib/thuat-ngu';
-import { BAI_LY, BAI_NHOM, TEN, TEN_LY, TEN_NHOM, URL_GOC, fmt, ngayIso, ngayVn, toChuc, tron } from '../../lib/site';
+import { BAI_DA, BAI_LY, BAI_NHOM, TEN, TEN_DA, TEN_LY, TEN_NHOM, URL_GOC, fmt, ngayIso, ngayVn, toChuc, tron } from '../../lib/site';
 
 export async function getStaticPaths() {
   const ds = await layCongThuc();
@@ -31,10 +31,12 @@ const trangNen = nhomRuouNen(ds).find((x) => x.goc === d.ruou_nen);
 const nlLa = (await layMucNguyenLieu()).filter((m) => dungNguyenLieu(r, m.khop));
 // Cách pha của ly này có mục giải thích trong bài Thuật ngữ pha chế (không có bài thì không dẫn).
 const maCachPha = (await layTuTheoKieu()).get(d.kieu);
-// Dòng Ly dẫn sang đúng mục của kiểu ly đó trong bài Các loại ly; dòng Cách pha dẫn sang thuật ngữ tương ứng.
+// Dòng Ly dẫn sang đúng mục của kiểu ly đó trong bài Các loại ly; dòng Cách pha dẫn sang thuật ngữ tương ứng;
+// dòng Đá dẫn sang mục loại đá trong bài Đá trong cocktail.
 const thongSo: [string, string, string?][] = [
   ['Ly', TEN_LY[d.ly], `${BAI_LY}#ly-${d.ly}`],
   ['Cách pha', d.cach_pha, maCachPha && `${BAI_THUAT_NGU}#tu-${maCachPha}`],
+  ['Đá', TEN_DA[d.da], `${BAI_DA}#da-${d.da}`],
   ['Thời gian', `${d.thoi_gian_phut} phút`],
   ['Độ khó', d.do_kho],
 ];
@@ -97,7 +99,7 @@ if (trichDan.length) duLieu.citation = trichDan;
     <div class="wrap recipe-top">
       <dl class="specs">{thongSo.map(([k, v, lk]) => <div class="spec"><dt>{k}</dt><dd>{lk ? <a href={lk}>{v}</a> : v}</dd></div>)}</dl>
       <div class="answer"><p class="label">Tóm tắt nhanh</p><p set:html={fmt(d.tom_tat)} /></div>
-      <section class="verify" aria-labelledby="muc-kiem-chung">
+      <section class="verify khong-in" aria-labelledby="muc-kiem-chung">
         <div class="verify-head">
           <h2 id="muc-kiem-chung"><span>Mức kiểm chứng</span> {kc.nhan}</h2>
           <a href={TRANG_KIEM_CHUNG}>Các mức nghĩa là gì?</a>
@@ -112,7 +114,7 @@ if (trichDan.length) duLieu.citation = trichDan;
           ))}
         </ol>
       </section>
-      {d.la_bien_tau && <p class="note">Đây là bản biến tấu của {TEN}, không phải công thức gốc. Công thức gốc nằm trong mục Biến tấu bên dưới.</p>}
+      {d.la_bien_tau && <p class="note">Đây là bản biến tấu của {TEN}, không phải công thức gốc. <span class="khong-in">Công thức gốc nằm trong mục Biến tấu bên dưới.</span></p>}
       <p class="updated">Cập nhật ngày {ngayVn(d.ngay_cap_nhat)}</p>
     </div>
     <div class="wrap recipe-grid">
@@ -128,21 +130,26 @@ if (trichDan.length) duLieu.citation = trichDan;
         <ul>{d.nguyen_lieu.map((x) => <li><span class="qty" data-goc={x.luong}>{x.luong}</span><span class="ten-nl" set:html={fmt(x.ten)} /></li>)}</ul>
         <p class="scale-note">Định lượng cho 1 ly.</p>
         {nlLa.length > 0 && (
-          <p class="nl-giai-thich">
+          <p class="nl-giai-thich khong-in">
             Chưa rõ nguyên liệu? Xem giải thích:{' '}
             {nlLa.map((m, i) => <>{i > 0 && ', '}<a href={`${BAI_NGUYEN_LIEU}#nl-${m.ma}`}>{m.ten_ngan}</a></>)}.
           </p>
         )}
-        <button type="button" class="btn ghost copy-btn" data-chep hidden>Sao chép danh sách nguyên liệu</button>
-        <a class="cost-link" href={`/cong-cu/tinh-gia-von/?ct=${r.id}`}>Tính giá vốn ly này →</a>
-        <a class="cost-link" href={`/cong-cu/danh-sach-mua/?ct=${r.id}:1`} data-link-mua={r.id}>Lên danh sách mua cho tiệc →</a>
+        <button type="button" class="btn ghost copy-btn khong-in" data-chep hidden>Sao chép danh sách nguyên liệu</button>
+        <button type="button" class="btn ghost copy-btn khong-in" data-in hidden>In hoặc lưu PDF</button>
+        <a class="cost-link khong-in" href={`/cong-cu/tinh-gia-von/?ct=${r.id}`}>Tính giá vốn ly này →</a>
+        <a class="cost-link khong-in" href={`/cong-cu/danh-sach-mua/?ct=${r.id}:1`} data-link-mua={r.id}>Lên danh sách mua cho tiệc →</a>
       </aside>
       <div class="recipe-body">
-        <section><h2>Cách pha từng bước</h2><ol class="steps">{d.cac_buoc.map((s) => <li set:html={fmt(s)} />)}</ol></section>
+        <section>
+          <h2>Cách pha từng bước</h2>
+          <p class="note" data-ghi-chu-buoc hidden />
+          <ol class="steps">{d.cac_buoc.map((s) => <li set:html={fmt(s)} />)}</ol>
+        </section>
         {d.meo.length > 0 && (
           <section><h2>Mẹo để ly {d.ten} ngon hơn</h2><ul class="tips">{d.meo.map((s) => <li set:html={fmt(s)} />)}</ul></section>
         )}
-        <section>
+        <section class="khong-in">
           <h2>Biến tấu</h2>
           {/* Nhóm cocktail của ly này, dẫn sang đúng mục trong bài 4 nhóm cocktail cơ bản. */}
           <p class="nhom-nen">
@@ -153,9 +160,9 @@ if (trichDan.length) duLieu.citation = trichDan;
             <div class="variations">{d.bien_tau.map((x) => <div class="variation"><h3>{x.ten}</h3><p set:html={fmt(x.mo_ta)} /></div>)}</div>
           )}
         </section>
-        {d.nguon_goc && <section><h2>Nguồn gốc</h2><p set:html={fmt(d.nguon_goc)} /></section>}
+        {d.nguon_goc && <section class="khong-in"><h2>Nguồn gốc</h2><p set:html={fmt(d.nguon_goc)} /></section>}
         {(d.so_voi_iba || d.nguon.length > 0) && (
-          <section>
+          <section class="khong-in">
             <h2 id="doi-chieu">Đối chiếu và nguồn tham khảo</h2>
             {d.so_voi_iba && <p set:html={fmt(d.so_voi_iba)} />}
             {d.nguon.length > 0 && (
@@ -166,8 +173,9 @@ if (trichDan.length) duLieu.citation = trichDan;
         <HoiDap ds={d.faq} />
       </div>
     </div>
+    <p class="wrap chi-in">Công thức {d.ten} từ {TEN}: {URL_GOC + p}</p>
   </article>
-  <section class="section">
+  <section class="section khong-in">
     <div class="wrap">
       <div class="section-head">
         <h2>Có thể bạn cũng thích</h2>
@@ -190,6 +198,7 @@ if (trichDan.length) duLieu.citation = trichDan;
     const luong = [...khung.querySelectorAll('.qty')];
     const laLac = khung.dataset.kieu === 'lac';
     const linkMua = khung.querySelector('[data-link-mua]');
+    const ghiChuBuoc = document.querySelector<HTMLElement>('[data-ghi-chu-buoc]');
     let soLy = 1;
 
     // Từ 10 trở lên làm tròn tới 0,5 (22,5 ml vẫn giữ nguyên); dưới 10 giữ một chữ số thập phân.
@@ -225,6 +234,11 @@ if (trichDan.length) duLieu.citation = trichDan;
         soLy === 1
           ? 'Định lượng cho 1 ly.'
           : `Định lượng cho ${soLy} ly.` + (laLac && soLy > 2 ? ' Bình lắc thường chỉ đủ chỗ cho 2 ly, hãy lắc thành nhiều mẻ.' : '');
+      // Tóm tắt và các bước không tự đổi theo số ly (có lượng viết bằng chữ như "một cốc"), nên nhắc người đọc dùng tổng ở danh sách nguyên liệu.
+      if (ghiChuBuoc) {
+        ghiChuBuoc.hidden = soLy === 1;
+        ghiChuBuoc.textContent = `Đang xem định lượng cho ${soLy} ly. Lượng ghi trong tóm tắt và các bước (nếu có) vẫn là cho 1 ly; hãy dùng tổng lượng ở danh sách nguyên liệu.`;
+      }
     };
 
     boDem.hidden = false;
@@ -252,6 +266,13 @@ if (trichDan.length) duLieu.citation = trichDan;
         }
         setTimeout(() => (nutChep.textContent = chuGoc), 2200);
       });
+    }
+
+    // In hoặc lưu PDF. Bản in theo @media print trong global.css và giữ đúng số ly đang chọn.
+    const nutIn = khung.querySelector<HTMLButtonElement>('[data-in]');
+    if (nutIn && typeof window.print === 'function') {
+      nutIn.hidden = false;
+      nutIn.addEventListener('click', () => window.print());
     }
   }
 </script>
