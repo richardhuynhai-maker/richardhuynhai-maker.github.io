@@ -6,13 +6,13 @@ mo_ta: "Triple sec, vermouth, Campari, bitters, vang nổ, orgeat, kem dừa, to
 tom_tat: "**Rượu mùi (liqueur) là rượu đã thêm đường và hương liệu, thường chỉ dùng một lượng nhỏ để tạo vị ngọt và mùi riêng cho ly cocktail**, như triple sec vị cam hay rượu mùi cà phê. Bên cạnh đó là các nguyên liệu phụ như vermouth, bitters, siro lựu, kem dừa và nước có ga. Mỗi mục dưới đây cho biết nguyên liệu đó là gì, công thức nào trên website dùng nó, và cách thay khi công thức có ghi sẵn."
 thoi_gian_doc: 7
 ngay_dang: 2026-12-03
-ngay_cap_nhat: 2026-12-03
+ngay_cap_nhat: 2026-12-04
 cac_nguyen_lieu:
   - ma: ruou-mui-cam
     ten: "Rượu mùi cam: triple sec, Cointreau, curaçao"
     ten_ngan: "rượu mùi cam"
-    khop: ["triple sec", "Cointreau", "curaçao", "rượu mùi cam"]
-    mo_ta: "Rượu mùi vị cam làm từ vỏ cam, ngọt và thơm. **Triple sec** là một dòng rượu mùi cam, thường trong suốt; **Cointreau** là một nhãn triple sec nổi tiếng. **Curaçao** cũng là rượu mùi cam; blue curaçao có màu xanh từ phẩm màu thực phẩm, vị vẫn là cam, nên thay bằng loại trong suốt thì Blue Lagoon mất màu xanh. Trong ly sour, rượu mùi cam vừa góp vị ngọt vừa thêm mùi cam. Không có loại này thì dùng loại rượu mùi cam khác với cùng lượng rồi nếm lại, vì mỗi chai ngọt một khác. Nếu không có loại rượu mùi cam nào, một số công thức trên website ghi cách thay bằng syrup đường; vị sẽ ít mùi cam hơn."
+    khop: ["triple sec", "Cointreau", "curaçao", "Grand Marnier", "rượu mùi cam"]
+    mo_ta: "Rượu mùi vị cam làm từ vỏ cam, ngọt và thơm. **Triple sec** là một dòng rượu mùi cam, thường trong suốt; **Cointreau** là một nhãn triple sec nổi tiếng. **Grand Marnier** là rượu mùi cam pha với cognac, đậm và thơm hơn, dùng trong Grand Margarita. **Curaçao** cũng là rượu mùi cam; blue curaçao có màu xanh từ phẩm màu thực phẩm, vị vẫn là cam, nên thay bằng loại trong suốt thì Blue Lagoon mất màu xanh. Trong ly sour, rượu mùi cam vừa góp vị ngọt vừa thêm mùi cam. Không có loại này thì dùng loại rượu mùi cam khác với cùng lượng rồi nếm lại, vì mỗi chai ngọt một khác. Nếu không có loại rượu mùi cam nào, một số công thức trên website ghi cách thay bằng syrup đường; vị sẽ ít mùi cam hơn."
   - ma: vermouth
     ten: "Vermouth: khô và đỏ ngọt"
     ten_ngan: "vermouth"
@@ -38,6 +38,16 @@ cac_nguyen_lieu:
     ten_ngan: "rượu mùi trái cây"
     khop: ["peach schnapps", "rượu mùi đào", "rượu mùi vải", "lychee liqueur", "rượu mùi chanh dây"]
     mo_ta: "Rượu mùi ngọt mang hương một loại trái cây: **peach schnapps** (rượu mùi đào) trong Sex on the Beach, **rượu mùi vải** trong Lychee Martini, **rượu mùi chanh dây** trong Martini chanh dây. Không phải nhà nào cũng có những chai này, nên cả ba công thức đều ghi cách pha khi thiếu, ví dụ tăng nước ngâm vải hoặc cốt chanh dây."
+  - ma: ruou-mui-creme
+    ten: "Crème de cassis, crème de cacao, crème de menthe"
+    ten_ngan: "crème de cassis, cacao, menthe"
+    khop: ["crème de cassis", "crème de cacao", "crème de menthe"]
+    mo_ta: "Chữ **crème de** trong tên là cách người Pháp gọi loại rượu mùi rất ngọt, chai không có kem sữa. **Crème de cassis** là rượu mùi lý chua đen (blackcurrant), màu tím đỏ, dùng trong Kir và Russian Spring Punch. **Crème de cacao** là rượu mùi ca cao, có loại nâu và loại trắng trong suốt, vị gần giống nhau: Alexander dùng loại nâu, Grasshopper dùng loại trắng để giữ màu xanh của ly. **Crème de menthe** là rượu mùi bạc hà, cũng có loại xanh và loại trắng: Grasshopper dùng loại xanh, Stinger dùng loại trắng. Đổi loại nâu sang trắng hay xanh sang trắng chủ yếu chỉ đổi màu ly. Các chai này rất ngọt, nên đong đúng lượng trong công thức."
+  - ma: maraschino-amaretto-drambuie
+    ten: "Maraschino, amaretto, Drambuie"
+    ten_ngan: "maraschino, amaretto, Drambuie"
+    khop: ["maraschino", "amaretto", "Drambuie"]
+    mo_ta: "**Maraschino** là rượu mùi trong suốt làm từ anh đào marasca, có mùi rất riêng, hơi giống hạnh nhân. Công thức thường chỉ dùng một lượng nhỏ, như Hemingway Special, Mary Pickford, Martinez và Casino. Đừng nhầm với **cherry maraschino** ngâm siro dùng để trang trí: đó là quả, không phải chai rượu mùi. **Amaretto** là rượu mùi Ý vị hạnh nhân, ngọt và thơm, dùng trong French Connection. **Drambuie** là rượu mùi Scotland làm từ scotch whisky, mật ong và thảo mộc, dùng trong Rusty Nail. Ba chai này khó thay bằng thứ khác; thiếu chai nào thì nên chọn món khác để pha."
   - ma: vang-no
     ten: "Vang nổ: champagne, prosecco, cava"
     ten_ngan: "vang nổ"

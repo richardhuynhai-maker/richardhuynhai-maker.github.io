@@ -12,8 +12,8 @@ cac_trang_tri:
     tieu_de: "Vỏ cam, vỏ chanh bóp tinh dầu"
     mo_ta: "Đây là kiểu trang trí đổi mùi rõ nhất. Dùng dao bào rau củ hoặc dao nhỏ sắc lấy **một miếng vỏ mỏng cỡ ngón tay cái**, chỉ lấy phần vỏ có màu; lớp cùi trắng bên dưới có vị đắng. Cầm miếng vỏ phía trên mặt ly, **mặt có màu hướng xuống**, gập hoặc bóp nhẹ cho tinh dầu bắn lên mặt rượu. Sau đó có thể chà mặt vỏ quanh miệng ly, rồi thả vỏ vào ly hoặc cài lên miệng ly, tùy công thức. Muốn có dải vỏ dài như French 75 thì gọt vòng quanh quả, rồi xoắn dải vỏ ngay trên mặt ly."
   - trang_tri: lat_cam_chanh
-    tieu_de: "Lát hoặc miếng cam, chanh, bưởi"
-    mo_ta: "**Lát tròn** cắt ngang quả. Khứa một đường từ tâm ra mép vỏ để cài lên miệng ly, hoặc thả thẳng vào ly đá. Lát cam to thì cắt đôi thành nửa lát, như Americano hay Sex on the Beach. **Miếng múi** cắt dọc theo chiều dài quả, khứa ở phần thịt để cài lên miệng ly; người uống có thể vắt vào ly trước khi uống, như Dark 'n' Stormy hay Cuba Libre. Nên cắt ngay trước khi dùng để mặt cắt không bị khô."
+    tieu_de: "Lát hoặc miếng cam, chanh, bưởi, tắc"
+    mo_ta: "**Lát tròn** cắt ngang quả. Khứa một đường từ tâm ra mép vỏ để cài lên miệng ly, hoặc thả thẳng vào ly đá. Lát cam to thì cắt đôi thành nửa lát, như Americano hay Sex on the Beach. **Miếng múi** cắt dọc theo chiều dài quả, khứa ở phần thịt để cài lên miệng ly; người uống có thể vắt vào ly trước khi uống, như Dark 'n' Stormy hay Cuba Libre. **Tắc** nhỏ thì bổ đôi rồi thả vào ly, như Soda tắc xí muội. Nên cắt ngay trước khi dùng để mặt cắt không bị khô."
   - trang_tri: vien_ly
     tieu_de: "Viền muối hoặc viền đường"
     mo_ta: "Làm viền **trước khi** lọc rượu vào ly. Chà một miếng chanh quanh **mặt ngoài** miệng ly, rồi lăn phần mép đó trên đĩa muối hạt nhỏ (Margarita) hoặc đường cát (Sidecar), sau đó gõ nhẹ cho rơi bớt hạt thừa. Chỉ để hạt bám ở mặt ngoài, vì muối hay đường rơi vào trong sẽ làm cả ly bị mặn hoặc ngọt. Nhiều người chỉ làm **nửa vòng** để người uống tự chọn phía có viền hay không."
@@ -24,8 +24,8 @@ cac_trang_tri:
     tieu_de: "Cherry hoặc ô liu xiên que"
     mo_ta: "Cherry dùng trong cocktail là loại **ngâm siro hoặc ngâm rượu** bán sẵn theo hũ, không phải cherry tươi. Ô liu cho Dry Martini là **ô liu xanh ngâm nước muối**, thêm chút vị mặn. Xiên vào que nhỏ rồi đặt trong ly, hoặc thả thẳng xuống đáy ly. Với ly có đá như Tequila Sunrise hay Tom Collins, cherry thường được cài cùng lát cam chanh trên miệng ly. Để ráo nước ngâm trước khi cho vào ly, trừ khi bạn muốn thêm vị nước ngâm như kiểu Dirty Martini."
   - trang_tri: trai_cay
-    tieu_de: "Miếng trái cây: dứa, dưa hấu, vải, chanh dây"
-    mo_ta: "Trái cây trang trí thường cùng vị với đồ uống: dứa cho Piña Colada, vải cho Lychee Martini, nửa quả chanh dây cho các ly chanh dây. **Dứa, dưa hấu:** cắt miếng nhỏ, khứa một đường để cài lên miệng ly. **Vải:** thả vào ly hoặc xiên que đặt ngang miệng ly. **Chanh dây:** khi nạo ruột để pha, giữ lại một nửa vỏ còn ruột rồi thả nổi trên mặt ly."
+    tieu_de: "Miếng trái cây: dứa, xoài, mít, chanh dây, vải"
+    mo_ta: "Trái cây trang trí thường cùng vị với đồ uống: dứa cho Piña Colada, vải cho Lychee Martini, nửa quả chanh dây cho các ly chanh dây, vài quả mâm xôi cho Clover Club. **Dứa, dưa hấu, xoài, mít, ổi, đào, thanh long:** cắt miếng hoặc lát nhỏ, khứa một đường để cài lên miệng ly. **Vải, mâm xôi:** thả vào ly hoặc xiên que đặt ngang miệng ly. **Chanh dây:** khi nạo ruột để pha, giữ lại một nửa vỏ còn ruột rồi thả nổi trên mặt ly."
   - trang_tri: tren_bot
     tieu_de: "Hạt cà phê hoặc giọt bitters trên lớp bọt"
     mo_ta: "Ly lắc mạnh có lớp bọt dày đỡ được vật trang trí nhẹ: Espresso Martini có bọt từ cà phê, Whiskey Sour có bọt khi pha cùng lòng trắng trứng. Lọc rượu vào ly rồi **chờ vài giây cho bọt ổn định**. Với cà phê, đặt nhẹ 3 hạt cà phê rang lên giữa lớp bọt. Với bitters, nhỏ vài giọt lên bọt; muốn tạo hình thì kéo một que tăm qua các giọt."
