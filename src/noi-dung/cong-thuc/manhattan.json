@@ -15,6 +15,7 @@
   "do_kho": "Trung bình",
   "thoi_gian_phut": 5,
   "ruou_nen": "Whiskey",
+  "chai": ["whiskey", "vermouth_do", "bitters"],
   "nguyen_lieu": [
     {"luong": "50 ml", "ten": "rye whiskey hoặc bourbon"},
     {"luong": "20 ml", "ten": "vermouth đỏ (sweet vermouth)"},

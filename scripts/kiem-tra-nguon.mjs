@@ -18,12 +18,13 @@ const dungKieu = (giaTri, kieu) => kieu === 'mảng' ? Array.isArray(giaTri)
 const batBuoc = {
   ten: 'chuỗi', ten_phu: 'chuỗi', mo_ta: 'chuỗi', tom_tat: 'chuỗi', ly: 'chuỗi', nhom: 'chuỗi', kieu: 'chuỗi', da: 'chuỗi',
   cach_pha: 'chuỗi', do_kho: 'chuỗi', thoi_gian_phut: 'số', ruou_nen: 'chuỗi',
-  nguyen_lieu: 'mảng', cac_buoc: 'mảng', ngay_dang: 'chuỗi', ngay_cap_nhat: 'chuỗi',
+  nguyen_lieu: 'mảng', cac_buoc: 'mảng', ngay_dang: 'chuỗi', ngay_cap_nhat: 'chuỗi', chai: 'mảng',
 };
 const tuyChon = {
   slug: 'chuỗi', thu_tu: 'số', tieu_de_seo: 'chuỗi', la_bien_tau: 'boolean', meo: 'mảng',
   bien_tau: 'mảng', nguon_goc: 'chuỗi', faq: 'mảng', tu_khoa: 'mảng', anh: 'chuỗi',
   khong_con: 'boolean', so_voi_iba: 'chuỗi', nguon: 'mảng', kiem_chung: 'đối tượng', da_thay: 'mảng',
+  chai_tuy_chon: 'mảng',
 };
 
 function kiemTraTruong(tep, duLieu, canCo, coTheCo = {}, tienTo = '') {
@@ -159,6 +160,91 @@ function chay() {
   if (nhom.size !== tenNhom.size || [...nhom].some((ten) => !tenNhom.has(ten))) {
     baoLoi(tepSite, `TEN_NHOM (${[...tenNhom].join(', ')}) không khớp enum (${[...nhom].join(', ')})`);
   }
+  // Danh sách chai rượu (src/chai-ruou.json): dùng cho trường chai/chai_tuy_chon của công thức và công cụ Pha được gì với chai đang có.
+  const tepChai = path.join(goc, 'src/chai-ruou.json');
+  const dsChai = JSON.parse(doc(tepChai));
+  const chuanHoa = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[đĐ]/g, 'd').toLowerCase();
+  // Khớp nguyên cụm từ (không khớp "gin" trong "ginger"), so không dấu, không phân biệt hoa thường.
+  const coCum = (van, cum) => new RegExp(`(^|[^a-z0-9])${cum.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?=$|[^a-z0-9])`).test(van);
+  const maNhomChai = new Set();
+  const nhomCuaChai = new Map();
+  const tenChai = new Map();
+  const tuKhopChai = new Map();
+  if (!Array.isArray(dsChai.nhom) || !Array.isArray(dsChai.chai) || !Array.isArray(dsChai.tu_chung) || !laDoiTuong(dsChai.ruou_nen)) {
+    throw new Error('src/chai-ruou.json cần có nhom, chai, tu_chung (mảng) và ruou_nen (đối tượng)');
+  }
+  for (const [i, n] of dsChai.nhom.entries()) {
+    if (typeof n?.ma !== 'string' || !/^\w+$/.test(n.ma) || typeof n.ten !== 'string' || !n.ten.trim()) baoLoi(tepChai, `nhom[${i}] cần ma (chữ, số, gạch dưới) và ten`);
+    else if (maNhomChai.has(n.ma)) baoLoi(tepChai, `nhom trùng mã ${n.ma}`);
+    else maNhomChai.add(n.ma);
+  }
+  for (const [i, c] of dsChai.chai.entries()) {
+    if (typeof c?.ma !== 'string' || !/^\w+$/.test(c.ma) || typeof c.ten !== 'string' || !c.ten.trim()) { baoLoi(tepChai, `chai[${i}] cần ma (chữ, số, gạch dưới) và ten`); continue; }
+    if (tenChai.has(c.ma)) { baoLoi(tepChai, `chai trùng mã ${c.ma}`); continue; }
+    if (!maNhomChai.has(c.nhom)) baoLoi(tepChai, `chai ${c.ma}: nhom ${JSON.stringify(c.nhom)} không có trong danh sách nhom`);
+    if (!Array.isArray(c.khop) || !c.khop.length || c.khop.some((k) => typeof k !== 'string' || !k.trim())) baoLoi(tepChai, `chai ${c.ma}: khop cần ít nhất một cụm từ`);
+    tenChai.set(c.ma, c.ten);
+    nhomCuaChai.set(c.ma, c.nhom);
+    for (const k of Array.isArray(c.khop) ? c.khop.filter((x) => typeof x === 'string') : []) {
+      const kk = chuanHoa(k.trim());
+      if (tuKhopChai.has(kk)) baoLoi(tepChai, `cụm khớp "${k}" dùng cho cả ${tuKhopChai.get(kk)} và ${c.ma}`);
+      else tuKhopChai.set(kk, c.ma);
+    }
+  }
+  const tuChung = dsChai.tu_chung.filter((t) => typeof t === 'string').map((t) => chuanHoa(t.trim()));
+  for (const [ten, ds] of Object.entries(dsChai.ruou_nen)) {
+    if (!Array.isArray(ds) || !ds.length || ds.some((x) => !tenChai.has(x))) baoLoi(tepChai, `ruou_nen "${ten}" cần danh sách mã chai hợp lệ`);
+  }
+  // Mỗi công thức ghi chai bắt buộc (chai) và chai không bắt buộc (chai_tuy_chon); hai danh sách này phải khớp đúng các dòng nguyên liệu.
+  function kiemTraChai(tep, duLieu) {
+    const bat = duLieu.chai;
+    const tuy = Array.isArray(duLieu.chai_tuy_chon) ? duLieu.chai_tuy_chon : [];
+    const tatCa = [...bat, ...tuy];
+    tatCa.forEach((x, i) => {
+      if (!tenChai.has(x)) baoLoi(tep, `chai/chai_tuy_chon có mã lạ: ${JSON.stringify(x)} (xem src/chai-ruou.json)`);
+      else if (tatCa.indexOf(x) !== i) baoLoi(tep, `chai/chai_tuy_chon bị lặp: ${x}`);
+    });
+    if (duLieu.khong_con === true) {
+      if (tatCa.length) baoLoi(tep, 'công thức không cồn không được ghi chai');
+    } else if (!bat.length) {
+      baoLoi(tep, 'công thức có cồn cần ít nhất một chai bắt buộc trong "chai"');
+    } else if (duLieu.ruou_nen === 'Nhiều loại rượu') {
+      if (bat.filter((x) => nhomCuaChai.get(x) === 'ruou_nen').length < 2) baoLoi(tep, 'ruou_nen "Nhiều loại rượu" cần ít nhất hai chai rượu nền trong "chai"');
+    } else if (!Object.hasOwn(dsChai.ruou_nen, duLieu.ruou_nen)) {
+      baoLoi(tep, `ruou_nen "${duLieu.ruou_nen}" chưa có trong mục ruou_nen của src/chai-ruou.json`);
+    } else if (Array.isArray(dsChai.ruou_nen[duLieu.ruou_nen]) && !dsChai.ruou_nen[duLieu.ruou_nen].some((x) => bat.includes(x))) {
+      baoLoi(tep, `"chai" thiếu chai rượu nền ${duLieu.ruou_nen} (một trong: ${dsChai.ruou_nen[duLieu.ruou_nen].join(', ')})`);
+    }
+    // Mã chai → mỗi dòng nguyên liệu khớp có phải dòng không bắt buộc hay không: ghi "không bắt buộc"/"tùy chọn"/"tùy thích",
+    // hoặc chỉ nhắc tới chai khi nói cách thay ("nếu không có …").
+    const dongKhop = new Map();
+    duLieu.nguyen_lieu.forEach((n, i) => {
+      if (typeof n?.ten !== 'string') return;
+      const van = chuanHoa(n.ten);
+      const cacMa = [...new Set([...tuKhopChai].filter(([k]) => coCum(van, k)).map(([, ma]) => ma))];
+      if (!cacMa.length) {
+        const chung = tuChung.find((t) => coCum(van, t));
+        if (chung) baoLoi(tep, `nguyen_lieu[${i}] "${n.ten}" có "${chung}" nhưng chưa khớp chai nào trong src/chai-ruou.json: ghi rõ loại hoặc thêm cụm khớp`);
+      }
+      const laTuyChon = /khong bat buoc|tuy chon|tuy thich|neu khong co/.test(van);
+      for (const ma of cacMa) {
+        if (!dongKhop.has(ma)) dongKhop.set(ma, []);
+        dongKhop.get(ma).push(laTuyChon);
+      }
+    });
+    for (const ma of dongKhop.keys()) {
+      if (!tatCa.includes(ma)) baoLoi(tep, `nguyên liệu có ${tenChai.get(ma)} nhưng "chai"/"chai_tuy_chon" chưa ghi ${ma}`);
+    }
+    for (const ma of tatCa) {
+      if (tenChai.has(ma) && !dongKhop.has(ma)) baoLoi(tep, `ghi chai ${ma} nhưng không dòng nguyên liệu nào khớp ${tenChai.get(ma)}`);
+    }
+    for (const ma of bat) {
+      if (dongKhop.get(ma)?.every(Boolean)) baoLoi(tep, `${ma} chỉ có ở dòng nguyên liệu không bắt buộc: chuyển sang "chai_tuy_chon"`);
+    }
+    for (const ma of tuy) {
+      if (dongKhop.has(ma) && !dongKhop.get(ma).some(Boolean)) baoLoi(tep, `${ma} nằm trong "chai_tuy_chon" nhưng không dòng nguyên liệu nào ghi "không bắt buộc", "tùy chọn" hoặc "tùy thích"`);
+    }
+  }
   for (const ten of ly) {
     if (!tenLy.has(ten)) baoLoi(tepSite, `ly ${ten} thiếu tên hiển thị trong TEN_LY`);
     if (!new RegExp(`ly\\s*===\\s*['"]${ten}['"]`).test(hinhLy)) baoLoi(tepLy, `ly ${ten} thiếu hình vẽ`);
@@ -229,6 +315,7 @@ function chay() {
         if (x === duLieu.da || duLieu.da_thay.indexOf(x) !== i) baoLoi(tep, `da_thay[${i}] trùng da hoặc bị lặp: ${JSON.stringify(x)}`);
       });
     }
+    if (Array.isArray(duLieu.chai) && duLieu.nguyen_lieu.every((n) => laDoiTuong(n))) kiemTraChai(tep, duLieu);
     kiemTraDoanTimKiem(tep, duLieu);
     if (Object.hasOwn(duLieu, 'slug') && duLieu.slug !== path.basename(tep, '.json')) {
       baoLoi(tep, `slug ${JSON.stringify(duLieu.slug)} khác tên file ${path.basename(tep, '.json')}`);

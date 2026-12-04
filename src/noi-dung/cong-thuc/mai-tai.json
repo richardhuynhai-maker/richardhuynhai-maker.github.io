@@ -16,6 +16,7 @@
   "do_kho": "Trung bình",
   "thoi_gian_phut": 6,
   "ruou_nen": "Rum",
+  "chai": ["rum_vang", "triple_sec"],
   "nguyen_lieu": [
     {"luong": "30 ml", "ten": "rum vàng Jamaica (aged rum)"},
     {"luong": "30 ml", "ten": "rum Martinique, hoặc thêm 30 ml rum vàng bất kỳ"},

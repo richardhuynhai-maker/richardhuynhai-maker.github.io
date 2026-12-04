@@ -75,7 +75,7 @@ Công thức cocktail hay có vài cái tên lạ: triple sec, vermouth, bitters
 
 ## Có cần mua hết không?
 
-Không. Hãy bắt đầu từ ly bạn muốn pha, xem nguyên liệu nào nhà đã có và cách thay ghi trong công thức đó. Nhiều nguyên liệu chỉ dùng cho một hai công thức, như rượu mùi vải hay siro hạnh nhân; với những thứ này, công thức trên website thường ghi sẵn cách pha khi không có. Mỗi mục bên dưới liệt kê các công thức dùng ít nhất một nguyên liệu trong mục đó.
+Không. Hãy bắt đầu từ ly bạn muốn pha, xem nguyên liệu nào nhà đã có và cách thay ghi trong công thức đó. Nhiều nguyên liệu chỉ dùng cho một hai công thức, như rượu mùi vải hay siro hạnh nhân; với những thứ này, công thức trên website thường ghi sẵn cách pha khi không có. Mỗi mục bên dưới liệt kê các công thức dùng ít nhất một nguyên liệu trong mục đó. Muốn biết với các chai đang có thì pha được những món nào, dùng công cụ [Pha được gì với chai rượu đang có](/cong-cu/tu-ruou/).
 
 Rượu mùi ngọt nên dễ uống, nhưng vẫn là rượu. Khi ước lượng một ly mạnh cỡ nào, hãy tính cả phần rượu mùi, không chỉ rượu nền.
 

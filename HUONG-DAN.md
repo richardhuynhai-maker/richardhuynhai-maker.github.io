@@ -24,6 +24,11 @@ Bốn trường bắt buộc dùng danh sách cố định (khai báo trong `src
 - `"nhom"`: nhóm cocktail, một trong `sour` (rượu, vị chua, vị ngọt), `highball` (rượu và nhiều nước pha), `khuay` (gần như toàn rượu), `trang_mieng` (có kem, dừa hoặc cà phê). Mocktail xếp theo khung của nó (hiện cả ba đều là `sour`). Trang công thức ghi tên nhóm ở đầu mục Biến tấu và dẫn sang bài 4 nhóm cocktail cơ bản, nơi công thức tự hiện trong danh sách của nhóm.
 - `"da"`: đá khi phục vụ, một trong `vien` (ly uống có đá viên), `vien_lon` (một viên đá lớn), `vun` (đá bào hoặc đá đập vụn), `khong_da` (trong ly uống không có đá: lắc hoặc khuấy rồi lọc ra, hoặc rót thẳng nguyên liệu đã ướp lạnh như Mimosa), `xay` (xay cùng đá; bắt buộc với món có `"kieu": "xay"` và chỉ dùng cho món đó). Ghi theo đá trong ly uống, không phải đá để lắc. Nếu chính công thức cho chọn cách phục vụ khác (dòng nguyên liệu "đá viên hoặc đá bào", bước "hoặc vào ly coupe không đá", mẹo hay hỏi đáp), ghi loại đó vào `"da_thay"` (danh sách, không bắt buộc). Không tính biến tấu trong mục Biến tấu, vì đó là món khác. Trang công thức có dòng "Đá" dẫn sang đúng mục trong bài [Đá trong cocktail](/kien-thuc/da-trong-cocktail/); bài đó tự liệt kê công thức theo từng loại đá, và build báo lỗi nếu loại đá đang dùng chưa có mục trong `cac_loai_da` của bài.
 
+Mỗi công thức ghi chai rượu cần có, dùng cho công cụ [Pha được gì với chai rượu đang có](/cong-cu/tu-ruou/):
+- `"chai"` (bắt buộc, danh sách): mã các chai phải có để pha, theo `src/chai-ruou.json` (ví dụ `["gin", "campari", "vermouth_do"]` cho Negroni). Mocktail ghi `[]`.
+- `"chai_tuy_chon"` (không bắt buộc): chai mà dòng nguyên liệu ghi "không bắt buộc", "tùy chọn" hoặc "tùy thích", như rượu mùi vải trong Lychee Martini.
+- `src/chai-ruou.json` có danh sách chai (`ma`, `ten`, `nhom`, `khop`), `tu_chung` và `ruou_nen`. `khop` là các cụm từ tìm trong tên nguyên liệu (không dấu, không hoa thường, khớp nguyên cụm nên "gin" không khớp "ginger"). Bước kiểm tra báo lỗi khi dòng nguyên liệu nhắc một chai mà `chai`/`chai_tuy_chon` không ghi, khi ghi chai không có dòng nguyên liệu nào khớp, khi dòng có từ chung trong `tu_chung` (như "rum", "vermouth", "rượu mùi") mà chưa khớp chai nào, và khi `chai` thiếu rượu nền theo mục `ruou_nen`. Thêm loại rượu nền mới thì thêm vào mục `ruou_nen`; thêm chai mới thì thêm vào `chai`.
+
 Bài `ruou-mui-va-nguyen-lieu-cocktail.md` giải thích nguyên liệu lạ (rượu mùi, vermouth, bitters...). Mỗi mục trong `cac_nguyen_lieu` có 5 trường:
 - `ma`: mã mục, chỉ chữ thường không dấu, số và gạch ngang. Mã phải khác nhau và nên giữ cố định, vì link `#nl-<ma>` từ trang công thức trỏ vào đây.
 - `ten`: tiêu đề mục. `ten_ngan`: tên ngắn hiện trong dòng "Chưa rõ nguyên liệu?" ở trang công thức.
@@ -106,7 +111,7 @@ Mẹo: dán link một bài vào ChatGPT và nhờ nó tóm tắt, để kiểm 
 
 Mỗi lần đẩy lên GitHub, trước khi đăng web, GitHub Actions chạy hai bước kiểm tra. Có lỗi thì bản mới **không được đăng**, web vẫn giữ bản cũ; xem lỗi ở tab Actions của repo.
 
-- `npm run kiem-tra:nguon` (trước build): soát file trong `src/noi-dung/`: trường bắt buộc, kiểu dữ liệu, ngày hợp lệ, `kiem_chung` không có ngày ở tương lai, `thu_tu` không trùng, liên kết nội bộ trỏ tới trang có thật, dấu `**` chẵn, độ dài `tieu_de_seo` và `mo_ta`.
+- `npm run kiem-tra:nguon` (trước build): soát file trong `src/noi-dung/`: trường bắt buộc, kiểu dữ liệu, ngày hợp lệ, `kiem_chung` không có ngày ở tương lai, `thu_tu` không trùng, liên kết nội bộ trỏ tới trang có thật, dấu `**` chẵn, độ dài `tieu_de_seo` và `mo_ta`, `chai`/`chai_tuy_chon` khớp nguyên liệu.
 - `npm run kiem-tra:dist` (sau build): soát từng trang trong `dist/`: đúng 1 thẻ h1, có title, description và canonical, title không quá 60 ký tự, description 50–160 ký tự, không trang nào trùng title hay description, JSON-LD đọc được, ảnh có alt, link và `#mục` nội bộ không hỏng, sitemap khớp với các trang.
 
 Thêm trường mới vào schema công thức (`src/content.config.ts`) thì thêm cả vào danh sách `batBuoc` hoặc `tuyChon` trong `scripts/kiem-tra-nguon.mjs`, nếu không bước kiểm tra sẽ báo "trường lạ".

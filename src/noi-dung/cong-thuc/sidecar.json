@@ -15,6 +15,7 @@
   "do_kho": "Trung bình",
   "thoi_gian_phut": 5,
   "ruou_nen": "Brandy",
+  "chai": ["brandy", "triple_sec"],
   "nguyen_lieu": [
     {"luong": "50 ml", "ten": "cognac hoặc brandy"},
     {"luong": "20 ml", "ten": "Cointreau hoặc triple sec"},

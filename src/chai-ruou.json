@@ -1,0 +1,44 @@
+{
+  "nhom": [
+    { "ma": "ruou_nen", "ten": "Rượu nền" },
+    { "ma": "ruou_mui", "ten": "Rượu mùi" },
+    { "ma": "khai_vi", "ten": "Vermouth, rượu khai vị và vang nổ" },
+    { "ma": "khac", "ten": "Khác" }
+  ],
+  "chai": [
+    { "ma": "vodka", "ten": "Vodka", "nhom": "ruou_nen", "khop": ["vodka"] },
+    { "ma": "gin", "ten": "Gin", "nhom": "ruou_nen", "khop": ["gin"] },
+    { "ma": "rum_trang", "ten": "Rum trắng", "nhom": "ruou_nen", "khop": ["rum trắng"] },
+    { "ma": "rum_vang", "ten": "Rum vàng (aged rum)", "nhom": "ruou_nen", "khop": ["rum vàng"] },
+    { "ma": "rum_den", "ten": "Rum đen (dark rum)", "nhom": "ruou_nen", "khop": ["rum đen", "dark rum"] },
+    { "ma": "tequila", "ten": "Tequila", "nhom": "ruou_nen", "khop": ["tequila"] },
+    { "ma": "whiskey", "ten": "Whiskey (bourbon hoặc rye)", "nhom": "ruou_nen", "khop": ["whiskey", "bourbon", "rye"] },
+    { "ma": "cachaca", "ten": "Cachaça", "nhom": "ruou_nen", "khop": ["cachaça"] },
+    { "ma": "brandy", "ten": "Cognac hoặc brandy", "nhom": "ruou_nen", "khop": ["cognac", "brandy"] },
+    { "ma": "triple_sec", "ten": "Rượu mùi cam (triple sec, Cointreau)", "nhom": "ruou_mui", "khop": ["triple sec", "Cointreau", "orange curaçao", "rượu mùi cam"] },
+    { "ma": "blue_curacao", "ten": "Blue curaçao", "nhom": "ruou_mui", "khop": ["blue curaçao"] },
+    { "ma": "ruou_mui_ca_phe", "ten": "Rượu mùi cà phê", "nhom": "ruou_mui", "khop": ["rượu mùi cà phê", "coffee liqueur"] },
+    { "ma": "ruou_mui_dao", "ten": "Rượu mùi đào (peach schnapps)", "nhom": "ruou_mui", "khop": ["rượu mùi đào", "peach schnapps"] },
+    { "ma": "ruou_mui_vai", "ten": "Rượu mùi vải", "nhom": "ruou_mui", "khop": ["rượu mùi vải", "lychee liqueur"] },
+    { "ma": "ruou_mui_chanh_day", "ten": "Rượu mùi chanh dây", "nhom": "ruou_mui", "khop": ["rượu mùi chanh dây"] },
+    { "ma": "vermouth_do", "ten": "Vermouth đỏ ngọt", "nhom": "khai_vi", "khop": ["vermouth đỏ", "sweet vermouth"] },
+    { "ma": "vermouth_kho", "ten": "Vermouth khô", "nhom": "khai_vi", "khop": ["vermouth khô", "dry vermouth"] },
+    { "ma": "campari", "ten": "Campari", "nhom": "khai_vi", "khop": ["Campari"] },
+    { "ma": "aperol", "ten": "Aperol", "nhom": "khai_vi", "khop": ["Aperol"] },
+    { "ma": "vang_no", "ten": "Vang nổ (prosecco, cava, champagne)", "nhom": "khai_vi", "khop": ["vang nổ", "vang sủi", "prosecco", "champagne", "cava"] },
+    { "ma": "bitters", "ten": "Angostura bitters", "nhom": "khac", "khop": ["bitters"] }
+  ],
+  "tu_chung": ["rum", "vermouth", "curaçao", "rượu mùi", "liqueur", "schnapps"],
+  "ruou_nen": {
+    "Vodka": ["vodka"],
+    "Gin": ["gin"],
+    "Rum": ["rum_trang", "rum_vang", "rum_den"],
+    "Tequila": ["tequila"],
+    "Whiskey": ["whiskey"],
+    "Cachaça": ["cachaca"],
+    "Brandy": ["brandy"],
+    "Campari": ["campari"],
+    "Aperol": ["aperol"],
+    "Vang nổ": ["vang_no"]
+  }
+}

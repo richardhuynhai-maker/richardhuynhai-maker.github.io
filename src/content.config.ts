@@ -3,6 +3,7 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import dsChai from './chai-ruou.json';
 
 const hoiDap = z.array(z.object({ hoi: z.string(), dap: z.string() })).default([]);
 // Kiểu ly: dùng chung cho công thức và bài Các loại ly (scripts/kiem-tra-nguon.mjs đọc danh sách này).
@@ -14,6 +15,8 @@ const kieu = z.enum(['lac', 'khuay', 'dam', 'rot', 'xay']);
 // Đá khi phục vụ: dùng chung cho công thức và bài Đá trong cocktail (nhãn hiển thị là TEN_DA trong src/lib/site.ts).
 // vien: ly uống có đá viên; vien_lon: một viên đá lớn; vun: đá bào hoặc đá đập vụn; khong_da: lọc ra ly không đá; xay: xay cùng đá.
 const da = z.enum(['vien', 'vien_lon', 'vun', 'khong_da', 'xay']);
+// Chai rượu: mã lấy từ src/chai-ruou.json (dùng cho công cụ Pha được gì với chai đang có; scripts/kiem-tra-nguon.mjs đối chiếu với nguyên liệu).
+const chai = z.enum(dsChai.chai.map((c) => c.ma) as [string, ...string[]]);
 
 const congThuc = defineCollection({
   loader: glob({ pattern: '*.json', base: './src/noi-dung/cong-thuc' }),
@@ -37,6 +40,9 @@ const congThuc = defineCollection({
     do_kho: z.string(),
     thoi_gian_phut: z.number(),
     ruou_nen: z.string(),
+    // Chai rượu bắt buộc phải có để pha (rỗng với mocktail), và chai ghi "không bắt buộc" trong nguyên liệu.
+    chai: z.array(chai),
+    chai_tuy_chon: z.array(chai).default([]),
     nguyen_lieu: z.array(z.object({ luong: z.string(), ten: z.string() })),
     cac_buoc: z.array(z.string()),
     meo: z.array(z.string()).default([]),

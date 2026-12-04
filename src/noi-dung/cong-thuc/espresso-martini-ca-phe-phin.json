@@ -16,6 +16,7 @@
   "do_kho": "Trung bình",
   "thoi_gian_phut": 10,
   "ruou_nen": "Vodka",
+  "chai": ["vodka", "ruou_mui_ca_phe"],
   "nguyen_lieu": [
     {"luong": "50 ml", "ten": "vodka"},
     {"luong": "30 ml", "ten": "rượu mùi cà phê (coffee liqueur)"},

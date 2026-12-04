@@ -16,6 +16,8 @@
   "do_kho": "Trung bình",
   "thoi_gian_phut": 5,
   "ruou_nen": "Whiskey",
+  "chai": ["whiskey"],
+  "chai_tuy_chon": ["bitters"],
   "nguyen_lieu": [
     {"luong": "45 ml", "ten": "whiskey bourbon"},
     {"luong": "25 ml", "ten": "nước cốt chanh vàng"},

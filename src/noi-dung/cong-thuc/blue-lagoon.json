@@ -15,6 +15,7 @@
   "do_kho": "Dễ",
   "thoi_gian_phut": 3,
   "ruou_nen": "Vodka",
+  "chai": ["vodka", "blue_curacao"],
   "nguyen_lieu": [
     {"luong": "40 ml", "ten": "vodka"},
     {"luong": "20 ml", "ten": "blue curaçao (rượu mùi vỏ cam màu xanh)"},

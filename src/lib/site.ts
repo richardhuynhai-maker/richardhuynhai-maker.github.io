@@ -44,6 +44,12 @@ export const CONG_CU = [
     moTa: 'Đổi oz, ml, cl, lít, thìa và cup theo quy ước pha chế hoặc định nghĩa chính xác. Dán cả công thức để đổi sang ml, kèm bảng tra nhanh oz Mỹ.',
     ngay: new Date('2026-12-03'),
   },
+  {
+    duongDan: '/cong-cu/tu-ruou/',
+    ten: 'Pha được gì với chai rượu đang có',
+    moTa: 'Đánh dấu chai rượu đang có trong nhà để xem món pha được ngay, món chỉ thiếu một chai và các ly không cồn. Lựa chọn lưu trong đường dẫn.',
+    ngay: new Date('2026-12-04'),
+  },
 ];
 
 export const KIEU = { lac: 'Lắc', khuay: 'Khuấy', dam: 'Dầm', rot: 'Rót thẳng', xay: 'Xay' } as const;

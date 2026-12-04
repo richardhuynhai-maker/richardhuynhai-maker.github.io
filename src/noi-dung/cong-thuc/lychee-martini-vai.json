@@ -15,6 +15,8 @@
   "do_kho": "Dễ",
   "thoi_gian_phut": 4,
   "ruou_nen": "Vodka",
+  "chai": ["vodka"],
+  "chai_tuy_chon": ["ruou_mui_vai"],
   "nguyen_lieu": [
     {"luong": "45 ml", "ten": "vodka"},
     {"luong": "15 ml", "ten": "rượu mùi vải (lychee liqueur), không bắt buộc"},
