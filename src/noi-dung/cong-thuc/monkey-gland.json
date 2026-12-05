@@ -38,7 +38,10 @@
   "bien_tau": [
     {"ten":"Monkey Gland tráng absinthe","mo_ta":"Tráng ly bằng vài giọt absinthe rồi đổ ra, lắc phần còn lại như bình thường. Ly nhẹ mùi hồi hơn."}
   ],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, Monkey Gland do Harry MacElhone tạo ra ở Harry's New York Bar (Paris) vào thập niên 1920.",
+  "nguon_goc": "Monkey Gland do Harry MacElhone, chủ quán Harry's New York Bar ở Paris (Pháp), sáng tạo vào thập niên 1920. Tên ly lấy từ một ý tưởng giả khoa học của bác sĩ người Nga Serge Voronoff, cho rằng ghép mô tinh hoàn khỉ vào người sẽ giúp sống lâu hơn.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Monkey gland (cocktail)", "url": "https://en.wikipedia.org/wiki/Monkey_gland_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 45 ml dry gin, 45 ml nước cam vắt tươi, 1 thìa canh absinthe và 1 thìa canh siro lựu, lắc với đá, lọc vào ly cocktail đã làm lạnh, không trang trí.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Monkey Gland","url":"https://iba-world.com/iba-cocktail/monkey-gland/"}
@@ -50,5 +53,5 @@
   ],
   "tu_khoa": ["cách pha monkey gland","monkey gland cocktail","cocktail gin nước cam","cocktail absinthe"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

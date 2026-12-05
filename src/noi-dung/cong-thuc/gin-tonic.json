@@ -44,7 +44,10 @@
     {"ten": "Gin Tonic tắc", "mo_ta": "Cắt đôi 2 trái tắc (quất), vắt nhẹ vào ly rồi thả vào. Vị chua thơm quen thuộc của người Việt."},
     {"ten": "Kiểu Tây Ban Nha", "mo_ta": "Pha trong ly chân cao miệng rộng (copa de balón) với nhiều đá và trang trí cầu kỳ. Miệng ly rộng giúp mùi thơm của gin tỏa ra nhiều hơn."}
   ],
-  "nguon_goc": "Nước tonic chứa quinine, chất chiết từ vỏ cây canh-ki-na và từng được dùng để phòng sốt rét. Theo câu chuyện phổ biến, vào thế kỷ 19 người Anh ở Ấn Độ đã pha nước quinine đắng với gin, đường và chanh cho dễ uống, từ đó có Gin Tonic. Lượng quinine trong nước tonic ngày nay rất thấp, chỉ để tạo vị đắng nhẹ, không có tác dụng phòng bệnh.",
+  "nguon_goc": "Gin Tonic bắt nguồn từ các sĩ quan quân đội Anh đóng ở Ấn Độ thuộc Anh vào thế kỷ 19. Quinine là thuốc truyền thống chữa sốt rét, căn bệnh dai dẳng với người châu Âu ở vùng nhiệt đới. Nước tonic bắt đầu được bán từ năm 1858 và quân đội Anh mua rất nhiều để dùng như thuốc, nhưng nước khi đó rất đắng vì nhiều quinine; các sĩ quan thêm đường và gin cho dễ uống, từ đó có ly cocktail này. Nước tonic ngày nay không còn dùng để chống sốt rét nên chứa ít quinine hơn nhiều, thường có đường và ít đắng hơn.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Gin and tonic", "url": "https://en.wikipedia.org/wiki/Gin_and_tonic"}
+  ],
   "so_voi_iba": "Gin Tonic không có trong danh sách cocktail chính thức của IBA. Tỉ lệ ở đây là 50 ml gin với 100–150 ml tonic, tức khoảng 1:2 đến 1:3; bạn chỉnh theo khẩu vị.",
   "faq": [
     {"hoi": "Tỉ lệ gin và tonic bao nhiêu là chuẩn?", "dap": "Không có tỉ lệ duy nhất. Phổ biến nhất là 1:2 đến 1:3, tức 50 ml gin với 100–150 ml tonic. Người mới nên bắt đầu ở 1:3 cho nhẹ, rồi điều chỉnh theo khẩu vị."},
@@ -54,5 +57,5 @@
   ],
   "tu_khoa": ["cách pha gin tonic", "gin tonic tỉ lệ", "công thức gin tonic", "cocktail gin đơn giản"],
   "ngay_dang": "2026-12-02",
-  "ngay_cap_nhat": "2026-12-02"
+  "ngay_cap_nhat": "2026-12-05"
 }

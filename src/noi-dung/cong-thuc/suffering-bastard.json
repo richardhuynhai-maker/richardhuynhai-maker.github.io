@@ -42,7 +42,10 @@
   "bien_tau": [
     {"ten": "Dying Bastard", "mo_ta": "Thêm một phần bourbon cùng cognac và gin. Ly mạnh hơn nhiều, nên giảm lượng mỗi loại rượu nếu pha."}
   ],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, bartender Joe Scialom pha ly này ở khách sạn Shepheard's tại Cairo (Ai Cập) vào đầu những năm 1940.",
+  "nguon_goc": "Tên Suffering Bastard được dùng cho hai đồ uống khác nhau: một cocktail gắn với Thế chiến thứ hai, về cơ bản là một ly buck pha gin và brandy có thêm bitters Angostura; và một ly kiểu tiki. Hai công thức sớm nhất rất khác nhau: bản của bartender Joe Scialom (1942) dùng brandy và gin, còn bản của Victor J. Bergeron (Trader Vic) chủ yếu dùng rum cùng \"nguyên liệu bí mật\" và được trang trí bằng dưa leo.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Suffering bastard", "url": "https://en.wikipedia.org/wiki/Suffering_bastard"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 30 ml cognac hoặc brandy, 30 ml gin, 15 ml nước cốt chanh, 2 dash Angostura bitters, lắc với đá trừ bia gừng, đổ cả đá vào ly Collins (ly cao) rồi rót đầy bia gừng, trang trí nhánh bạc hà và lát cam không bắt buộc. IBA không ghi lượng bia gừng; ở đây ghi khoảng 90 ml.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Suffering Bastard", "url": "https://iba-world.com/iba-cocktail/suffering-bastard/"}
@@ -54,5 +57,5 @@
   ],
   "tu_khoa": ["cách pha suffering bastard", "cocktail cognac gin bia gừng", "suffering bastard cocktail", "cocktail bia gừng"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

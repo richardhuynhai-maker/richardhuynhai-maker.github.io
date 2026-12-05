@@ -38,7 +38,10 @@
   "bien_tau": [
     {"ten":"Naked and Famous","mo_ta":"Cùng kiểu bốn phần bằng nhau với Aperol, nhưng dùng mezcal, Chartreuse vàng và chanh xanh. Xem [Naked and Famous](/cong-thuc/naked-and-famous/)."}
   ],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, Paper Plane do bartender Sam Ross tạo ra vào cuối những năm 2000.",
+  "nguon_goc": "Paper Plane do Sam Ross và Sasha Petraske sáng tạo năm 2008, theo lời nhờ của Toby Maloney, một đồng nghiệp cũ cần ly mùa hè cho quán The Violet Hour ở khu Wicker Park, Chicago (Mỹ). Ross gọi đây là một biến tấu từ Last Word, và đặt tên theo bài \"Paper Planes\" của M.I.A., bài hai người hay nghe khi làm ly này. Công thức đầu tiên của Ross dùng Campari chứ không phải Aperol; sau đó ông thấy ly quá đắng nên sửa lại, và đã thử rye, applejack, brandy trước khi chọn bourbon. Năm 2020, IBA đưa Paper Plane vào danh sách cocktail chính thức.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Paper plane (cocktail)", "url": "https://en.wikipedia.org/wiki/Paper_plane_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 30 ml bourbon, 30 ml Amaro Nonino, 30 ml Aperol và 30 ml nước cốt chanh vàng, lắc với đá, lọc vào ly cocktail đã làm lạnh, không trang trí.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Paper Plane","url":"https://iba-world.com/iba-cocktail/paper-plane/"}
@@ -50,5 +53,5 @@
   ],
   "tu_khoa": ["cách pha paper plane","paper plane cocktail","cocktail bourbon aperol","cocktail amaro"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

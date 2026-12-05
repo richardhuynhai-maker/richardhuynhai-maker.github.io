@@ -44,7 +44,10 @@
   "bien_tau": [
     {"ten":"Sidecar","mo_ta":"Cũng là brandy, rượu mùi cam và chanh vàng nhưng nhiều rượu mùi cam hơn, lắc và không cuộn vỏ cam. Xem [Sidecar](/cong-thuc/sidecar/)."}
   ],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, Brandy Crusta ra đời ở New Orleans vào khoảng giữa thế kỷ 19 và có trong sách pha chế của Jerry Thomas (1862).",
+  "nguon_goc": "Brandy Crusta do Joseph Santini, bartender ở New Orleans, sáng tạo tại quán Jewel of the South của ông. Tên ly đến từ lớp đường bám thành \"vỏ\" (crust) quanh viền ly. Jerry Thomas là người đầu tiên in công thức này, trong sách pha chế năm 1862 của ông.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Brandy crusta", "url": "https://en.wikipedia.org/wiki/Brandy_crusta"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 52,5 ml brandy, 7,5 ml maraschino, 1 thìa pha chế curaçao, 15 ml chanh vàng, 1 thìa pha chế syrup đường và 2 dash bitters, khuấy với đá trong ly khuấy, lọc vào ly cocktail nhỏ đã chà lát cam quanh miệng, viền đường và cuộn vỏ cam trong lòng ly. IBA ghi \"slim cocktail glass\"; ở đây dùng ly vang nhỏ.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Brandy Crusta","url":"https://iba-world.com/iba-cocktail/brandy-crusta/"}
@@ -56,5 +59,5 @@
   ],
   "tu_khoa": ["cách pha brandy crusta","brandy crusta","cocktail brandy viền đường","cocktail new orleans"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

@@ -42,7 +42,10 @@
     {"ten": "Rob Roy", "mo_ta": "Thay whiskey Mỹ bằng Scotch whisky, giữ nguyên vermouth đỏ và bitters. Có mùi mạch nha, đôi khi có mùi khói."},
     {"ten": "Manhattan rót trên đá", "mo_ta": "Rót vào ly rocks có một viên đá lớn thay vì ly coupe. Ly rượu lạnh lâu hơn, hợp với người uống chậm."}
   ],
-  "nguon_goc": "Câu chuyện hay được kể nhất là Manhattan ra đời năm 1874 ở câu lạc bộ Manhattan Club, New York, trong một bữa tiệc do bà Jennie Jerome, mẹ của Winston Churchill, tổ chức. Tuy nhiên, lúc đó bà đang ở Anh, nên câu chuyện nhiều khả năng chỉ là giai thoại. Điều chắc chắn là cocktail này đã có mặt ở New York và xuất hiện trong sách pha chế Mỹ từ thập niên 1880.",
+  "nguon_goc": "Câu chuyện phổ biến kể rằng Manhattan ra đời ở câu lạc bộ Manhattan Club, New York, giữa thập niên 1870, trong bữa tiệc do Jennie Jerome (mẹ của Winston Churchill) tổ chức để vinh danh ứng viên tổng thống Samuel J. Tilden. Tuy nhiên lúc đó bà đang ở Pháp và mang thai, nên câu chuyện nhiều khả năng là hư cấu. Cũng có những ghi chép khác về nhiều công thức tương tự mang tên \"Manhattan\" được phục vụ ở khu Manhattan. Năm 1948, David A. Embury xếp Manhattan vào sáu đồ uống cơ bản trong sách The Fine Art of Mixing Drinks.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Manhattan (cocktail)", "url": "https://en.wikipedia.org/wiki/Manhattan_(cocktail)"}
+  ],
   "so_voi_iba": "Rượu và vermouth giống công thức IBA: 50 ml rye whiskey, 20 ml vermouth đỏ ngọt. IBA ghi 1 dash Angostura, tức một lần vẩy mạnh từ chai bitters.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Manhattan", "url": "https://iba-world.com/iba-cocktail/manhattan/"}
@@ -54,5 +57,5 @@
   ],
   "tu_khoa": ["cách pha manhattan", "công thức manhattan", "cocktail whiskey vermouth", "manhattan cocktail"],
   "ngay_dang": "2026-12-02",
-  "ngay_cap_nhat": "2026-12-02"
+  "ngay_cap_nhat": "2026-12-05"
 }

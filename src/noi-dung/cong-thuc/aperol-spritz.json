@@ -42,7 +42,10 @@
     {"ten": "Hugo Spritz", "mo_ta": "Thay Aperol bằng 20–30 ml syrup hoa cơm cháy (elderflower), thêm vài lá bạc hà và một lát chanh. Ngọt nhẹ, thơm mùi hoa, rất mát."},
     {"ten": "Spritz không cồn", "mo_ta": "Dùng rượu khai vị đắng không cồn (có bán ở cửa hàng nhập khẩu) với vang sủi không cồn và soda. Màu và vị gần giống, hợp cho người không uống rượu."}
   ],
-  "nguon_goc": "Spritz bắt nguồn từ vùng Veneto, đông bắc nước Ý. Theo câu chuyện phổ biến, vào thế kỷ 19 binh lính Áo đóng quân ở đây thấy rượu vang địa phương quá mạnh nên pha thêm nước, gọi là \"spritzen\" (nghĩa là phun, xịt trong tiếng Đức). Aperol do anh em nhà Barbieri ở thành phố Padova tạo ra năm 1919, và Aperol Spritz trở nên phổ biến khắp thế giới từ những năm 2000.",
+  "nguon_goc": "Spritz ra đời ở vùng Veneto (Ý) vào thế kỷ 19, khi vùng này thuộc quyền cai trị của nhà Habsburg. Binh lính và người làm việc cho đế quốc Habsburg thấy vang địa phương mạnh hơn loại họ quen uống, nên nhờ chủ quán xịt thêm chút nước vào (tiếng Đức là spritzen). Aperol ra đời ở Padova năm 1919; đến thập niên 1970, công thức spritz hiện đại mới dùng Prosecco thay vang. Spritz trở nên phổ biến ngoài nước Ý từ thập niên 2010.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Spritz (cocktail)", "url": "https://en.wikipedia.org/wiki/Spritz_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA (tên Spritz): 90 ml prosecco và 60 ml Aperol. IBA chỉ ghi \"một chút soda\"; ở đây ghi 30 ml cho dễ đong.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Spritz", "url": "https://iba-world.com/iba-cocktail/spritz/"}
@@ -54,5 +57,5 @@
   ],
   "tu_khoa": ["cách pha aperol spritz", "aperol spritz", "spritz 3-2-1", "cocktail vang sủi"],
   "ngay_dang": "2026-12-02",
-  "ngay_cap_nhat": "2026-12-02"
+  "ngay_cap_nhat": "2026-12-05"
 }

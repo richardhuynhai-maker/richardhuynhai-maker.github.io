@@ -40,7 +40,10 @@
     "**Mọi thứ phải lạnh.** Vang và ly càng lạnh thì bọt càng mịn và giữ ga lâu."
   ],
   "bien_tau": [],
-  "nguon_goc": "Champagne Cocktail là một trong những cocktail lâu đời nhất còn được pha đến nay. Theo các tài liệu thường được dẫn, một công thức gồm đường, bitters và champagne đã có trong sách pha chế của Jerry Thomas xuất bản ở Mỹ năm 1862.",
+  "nguon_goc": "Công thức Champagne Cocktail đã có trong cuốn The Bon Vivant's Companion (1862) của \"Giáo sư\" Jerry Thomas; bản này không có brandy hay cognac và được xem là bản Mỹ \"cổ điển\". Về sau, Harry Johnson là một trong những bartender làm mới công thức bằng cách thêm các loại trái cây khác.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Champagne cocktail", "url": "https://en.wikipedia.org/wiki/Champagne_cocktail"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 1 viên đường thấm 2 dash Angostura bitters, 10 ml cognac, 90 ml champagne lạnh, vài giọt Grand Marnier không bắt buộc, trang trí vỏ cam và cherry maraschino. IBA ghi ly champagne lớn; ở đây dùng ly flute. IBA dùng champagne; vang nổ khô khác như prosecco hay cava là cách thay ở nhà, vị sẽ khác chút.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Champagne Cocktail", "url": "https://iba-world.com/iba-cocktail/champagne-cocktail/"}
@@ -52,5 +55,5 @@
   ],
   "tu_khoa": ["cách pha champagne cocktail", "cocktail champagne cognac", "champagne cocktail cổ điển", "cocktail vang nổ"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

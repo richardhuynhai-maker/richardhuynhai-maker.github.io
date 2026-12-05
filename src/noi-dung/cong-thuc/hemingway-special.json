@@ -38,7 +38,10 @@
   "bien_tau": [
     {"ten": "Hemingway Daiquiri ngọt hơn", "mo_ta": "Thêm 10 ml syrup đường để cân vị chua, hợp với người mới uống."}
   ],
-  "nguon_goc": "Theo câu chuyện thường được kể, ly này gắn với nhà văn Ernest Hemingway và quán El Floridita ở Havana (Cuba), nơi ông hay uống Daiquiri. Bản của ông được pha nhiều rum và gần như không đường.",
+  "nguon_goc": "Khi sống ở Cuba, nhà văn Ernest Hemingway uống thử Floridita daiquiri, ly đặc trưng của quán El Floridita, và nói ông thích ly không đường và gấp đôi rum. Từ đó có ly gọi là Hemingway daiquiri hay Papa Doble. Công thức của ông về sau được thêm nước ép bưởi, và từ lúc đó ly được gọi là Hemingway Special.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Hemingway special", "url": "https://en.wikipedia.org/wiki/Hemingway_special"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 60 ml rum, 40 ml nước bưởi chùm, 15 ml maraschino và 15 ml nước cốt chanh, lắc với đá rồi lọc vào ly cocktail lớn, không trang trí. IBA chỉ ghi rum; ở đây dùng rum trắng như Daiquiri.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Hemingway Special", "url": "https://iba-world.com/iba-cocktail/hemingway-special/"}
@@ -50,5 +53,5 @@
   ],
   "tu_khoa": ["cách pha hemingway daiquiri", "hemingway special", "cocktail rum bưởi", "cocktail maraschino"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

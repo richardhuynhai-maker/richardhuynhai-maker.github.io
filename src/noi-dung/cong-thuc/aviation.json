@@ -40,7 +40,10 @@
   "bien_tau": [
     {"ten":"Casino","mo_ta":"Bỏ crème de violette, thêm orange bitters và phục vụ trên đá. Xem [Casino](/cong-thuc/casino/)."}
   ],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, Aviation có trong sách pha chế của Hugo Ensslin, bartender ở New York, xuất bản năm 1916. Tên ly gợi tới ngành hàng không còn mới mẻ thời đó.",
+  "nguon_goc": "Aviation do Hugo Ensslin, trưởng quầy bar khách sạn Wallick ở New York, sáng tạo vào đầu thế kỷ 20. Công thức được in lần đầu trong cuốn Recipes for Mixed Drinks của Ensslin năm 1916. The Savoy Cocktail Book (1930) của Harry Craddock bỏ crème de violette, và nhiều bartender về sau cũng làm theo vì loại rượu mùi hoa violet này khó tìm.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Aviation (cocktail)", "url": "https://en.wikipedia.org/wiki/Aviation_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 45 ml gin, 15 ml maraschino, 15 ml nước cốt chanh vàng và 1 thìa pha chế crème de violette, lắc với đá rồi lọc vào ly cocktail đã làm lạnh; cherry để trang trí không bắt buộc.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Aviation","url":"https://iba-world.com/iba-cocktail/aviation/"}
@@ -52,5 +55,5 @@
   ],
   "tu_khoa": ["cách pha aviation","aviation cocktail","cocktail gin hoa violet","crème de violette"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

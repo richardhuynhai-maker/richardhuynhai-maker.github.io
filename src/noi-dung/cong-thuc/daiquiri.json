@@ -43,7 +43,10 @@
     {"ten": "Frozen Daiquiri", "mo_ta": "Xay tất cả nguyên liệu với một cốc đá đến khi mịn. Đây là kiểu Daiquiri nhiều người quen, nhưng đá xay làm vị nhạt hơn nên có thể tăng chút syrup."},
     {"ten": "Daiquiri chanh dây", "mo_ta": "Thêm 20 ml chanh dây (lọc bỏ hạt nếu muốn), giảm nước cốt chanh còn 10–15 ml, lắc như bình thường. Vị chua thơm, rất hợp khẩu vị người Việt."}
   ],
-  "nguon_goc": "Daiquiri mang tên một vùng biển có mỏ sắt gần thành phố Santiago de Cuba (Cuba). Theo câu chuyện phổ biến, kỹ sư mỏ người Mỹ Jennings Cox đã pha thức uống này vào đầu thế kỷ 20. Thật ra người Cuba pha rum với chanh và đường từ lâu trước đó, câu chuyện chủ yếu giải thích cái tên. Nhà văn Ernest Hemingway nổi tiếng với việc uống Daiquiri ở quán El Floridita tại Havana.",
+  "nguon_goc": "Daiquirí là tên một bãi biển và một mỏ sắt gần Santiago de Cuba, ở miền đông Cuba. Các nhà sử học phần lớn đồng ý rằng ly do Jennings Cox, kỹ sư mỏ người Mỹ có mặt ở Cuba vào thời Chiến tranh Tây Ban Nha – Mỹ năm 1898, sáng tạo ra. Về sau, Emelio \"Maragato\" Gonzalez và Constantino Ribalaigua Vert ở Havana đã hoàn thiện và làm Daiquiri nổi tiếng.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Daiquiri", "url": "https://en.wikipedia.org/wiki/Daiquiri"}
+  ],
   "so_voi_iba": "Rum và chanh giống công thức IBA (60 ml và 20 ml). IBA dùng 2 thìa bar đường mịn, khuấy tan trong bình trước khi lắc; ở đây dùng 10–15 ml syrup đường cho dễ pha.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Daiquiri", "url": "https://iba-world.com/iba-cocktail/daiquiri/"}
@@ -55,5 +58,5 @@
   ],
   "tu_khoa": ["cách pha daiquiri", "công thức daiquiri", "cocktail rum chanh", "daiquiri cổ điển"],
   "ngay_dang": "2026-12-02",
-  "ngay_cap_nhat": "2026-12-02"
+  "ngay_cap_nhat": "2026-12-05"
 }

@@ -43,7 +43,10 @@
     {"ten": "Piña Colada xoài", "mo_ta": "Thêm khoảng 50 g xoài chín vào máy xay, giảm nước ép dứa còn 30 ml. Vị ngọt đậm, màu vàng đẹp."},
     {"ten": "Phục vụ trong trái dừa", "mo_ta": "Dùng trái dừa tươi đã khoét miệng làm ly. Có thể thay 20 ml nước ép dứa bằng nước dừa tươi cho vị thanh hơn."}
   ],
-  "nguon_goc": "Piña Colada đến từ Puerto Rico và là thức uống chính thức của vùng lãnh thổ này từ năm 1978. Có hai nơi cùng nhận là cha đẻ: khách sạn Caribe Hilton ở San Juan, với bartender Ramón \"Monchito\" Marrero vào năm 1954, và nhà hàng Barrachina, với bartender Ramón Portas Mingot vào năm 1963. Đến nay vẫn chưa có kết luận bên nào đúng. \"Piña colada\" trong tiếng Tây Ban Nha nghĩa là \"dứa đã lọc\".",
+  "nguon_goc": "Piña Colada bắt nguồn từ Puerto Rico; tên tiếng Tây Ban Nha nghĩa là \"dứa đã lọc\", chỉ nước dứa ép tươi rồi lọc. Năm 1954, giáo sư Ramón López Irizarry của Đại học Puerto Rico tìm ra cách chiết kem dừa mới và tạo ra Coco López, loại kem dừa ngọt được dùng khi ly ra đời. Khách sạn Caribe Hilton ở San Juan nói bartender Ramón \"Monchito\" Marrero của họ tạo ra ly này năm 1954; Ricardo García, một người Tây Ban Nha cũng làm ở khách sạn này, lại nhận đã tạo ra ly năm 1953; còn nhà hàng Barrachina nói bartender Ramón Portas Mingot tạo ra ly năm 1963. Năm 1978, Puerto Rico công bố Piña Colada là đồ uống chính thức của mình.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Piña colada", "url": "https://en.wikipedia.org/wiki/Pi%C3%B1a_colada"}
+  ],
   "so_voi_iba": "Định lượng giống công thức IBA: 50 ml rum trắng, 30 ml kem dừa, 50 ml nước ép dứa tươi.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Piña Colada", "url": "https://iba-world.com/iba-cocktail/pina-colada/"}
@@ -55,5 +58,5 @@
   ],
   "tu_khoa": ["cách pha piña colada", "pina colada", "cocktail dứa dừa", "công thức pina colada"],
   "ngay_dang": "2026-12-02",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

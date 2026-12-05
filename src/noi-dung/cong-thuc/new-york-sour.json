@@ -42,7 +42,10 @@
   "bien_tau": [
     {"ten": "New York Sour không trứng", "mo_ta": "Bỏ lòng trắng trứng, lắc như bình thường. Ly trong hơn, lớp vang vẫn nổi được."}
   ],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, kiểu Whiskey Sour có thêm vang đỏ xuất hiện ở Mỹ từ cuối thế kỷ 19, từng mang nhiều tên khác nhau trước khi được gọi là New York Sour.",
+  "nguon_goc": "New York Sour là cách gọi thường dùng cho Whiskey Sour có thêm vài thìa vang đỏ đậm rót nổi trên mặt. Ghi chép sớm nhất được biết về Whiskey Sour là trên tờ Waukesha Plain Dealer ở bang Wisconsin (Mỹ) năm 1870.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Whiskey sour", "url": "https://en.wikipedia.org/wiki/Whiskey_sour"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 60 ml rye whiskey hoặc bourbon, 22,5 ml syrup đường, 30 ml nước cốt chanh vàng, vài giọt lòng trắng trứng, lắc mạnh với đá rồi lọc vào ly rocks đầy đá, thả nổi 15 ml vang đỏ (Shiraz hoặc Malbec), trang trí vỏ chanh hoặc vỏ cam cùng cherry.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): New York Sour", "url": "https://iba-world.com/iba-cocktail/new-york-sour/"}
@@ -54,5 +57,5 @@
   ],
   "tu_khoa": ["cách pha new york sour", "cocktail whiskey vang đỏ", "new york sour", "whiskey sour vang đỏ"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

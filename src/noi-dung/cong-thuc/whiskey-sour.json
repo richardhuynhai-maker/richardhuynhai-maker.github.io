@@ -45,7 +45,10 @@
     {"ten": "Amaretto Sour", "mo_ta": "Thay bourbon bằng rượu amaretto (vị hạnh nhân, ngọt hơn) và giảm syrup đường."},
     {"ten": "Không dùng trứng", "mo_ta": "Bỏ lòng trắng trứng và bước lắc khô. Ly rượu sẽ trong, chua và nhẹ hơn, không có bọt."}
   ],
-  "nguon_goc": "Dòng cocktail \"sour\" (rượu mạnh, vị chua và vị ngọt) là một trong những kiểu pha chế lâu đời nhất. Whiskey Sour đã có mặt trong cuốn sách pha chế nổi tiếng của bartender người Mỹ Jerry Thomas, xuất bản năm 1862.",
+  "nguon_goc": "Ghi chép sớm nhất được biết về Whiskey Sour là trên tờ Waukesha Plain Dealer ở bang Wisconsin (Mỹ) năm 1870. Năm 1962, Universidad del Cuyo đăng một câu chuyện, dẫn tờ El Comercio de Iquique của Peru, kể rằng Elliott Stubb đã tạo ra \"whisky sour\" ở Iquique năm 1872, dùng chanh Pica.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Whiskey sour", "url": "https://en.wikipedia.org/wiki/Whiskey_sour"}
+  ],
   "so_voi_iba": "Rượu, chanh và syrup giống công thức IBA (45 ml, 25 ml, 20 ml). IBA chỉ ghi vài giọt lòng trắng trứng và để tùy chọn; ở đây dùng 20 ml để có lớp bọt dày. Không thích trứng thì bỏ.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Whiskey Sour", "url": "https://iba-world.com/iba-cocktail/whiskey-sour/"}
@@ -57,5 +60,5 @@
   ],
   "tu_khoa": ["cách pha whiskey sour", "công thức whiskey sour", "cocktail bourbon", "dry shake lòng trắng trứng"],
   "ngay_dang": "2026-12-01",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

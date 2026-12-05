@@ -38,7 +38,10 @@
     {"ten": "Lemon Drop viền đường", "mo_ta": "Trước khi rót, xoa nước chanh quanh nửa vòng ngoài miệng ly rồi lăn vào đường cát. Mỗi ngụm ngọt hơn, giống kẹo chanh. IBA không ghi bước này."},
     {"ten": "Lemon Drop vodka hương chanh", "mo_ta": "Dùng vodka hương chanh thay vodka thường để mùi vỏ chanh rõ hơn."}
   ],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, Lemon Drop ra đời ở San Francisco (Mỹ) vào những năm 1970 và được đặt theo tên loại kẹo chanh phủ đường.",
+  "nguon_goc": "Lemon Drop ra đời vào thập niên 1970, do Norman Jay Hobday sáng tạo; ông là người sáng lập và chủ quán Henry Africa's ở khu Russian Hill, San Francisco (Mỹ), mở cửa năm 1969. Ban đầu ly được phục vụ trong ly cocktail, và nhiều khả năng được đặt theo tên loại kẹo chanh lemon drop. Sau đó ly nhanh chóng lan ra nhiều quán khác ở San Francisco.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Lemon drop (cocktail)", "url": "https://en.wikipedia.org/wiki/Lemon_drop_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 30 ml vodka, 20 ml triple sec và 15 ml nước cốt chanh vàng, lắc với đá rồi lọc vào ly cocktail đã làm lạnh, không trang trí. Viền đường chỉ là biến tấu, IBA không ghi.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Lemon Drop Martini", "url": "https://iba-world.com/iba-cocktail/lemon-drop-martini/"}
@@ -50,5 +53,5 @@
   ],
   "tu_khoa": ["cách pha lemon drop", "lemon drop martini", "cocktail vodka chanh vàng", "cocktail kẹo chanh"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

@@ -43,7 +43,10 @@
   "bien_tau": [
     {"ten": "Old Cuban không vang", "mo_ta": "Bỏ vang nổ, lọc vào ly rocks có đá. Ly gần với một Mojito không soda, đậm vị rum hơn."}
   ],
-  "nguon_goc": "Bartender Audrey Saunders tạo ra Old Cuban vào khoảng đầu những năm 2000 ở New York (Mỹ), lấy cảm hứng từ Mojito.",
+  "nguon_goc": "Old Cuban do bartender Audrey Saunders sáng tạo năm 2001, và là một cocktail chính thức của IBA.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Old Cuban", "url": "https://en.wikipedia.org/wiki/Old_Cuban"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 6–8 lá bạc hà, 45 ml rum ủ, 22,5 ml nước cốt chanh, 30 ml syrup đường, 2 dash Angostura bitters, lắc với đá trừ vang rồi lọc vào ly cocktail đã làm lạnh, rót thêm 60 ml champagne hoặc prosecco brut, trang trí nhánh bạc hà. Ở đây lọc hai lần cho khỏi vụn lá.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Old Cuban", "url": "https://iba-world.com/iba-cocktail/old-cuban/"}
@@ -55,5 +58,5 @@
   ],
   "tu_khoa": ["cách pha old cuban", "cocktail rum bạc hà vang nổ", "old cuban cocktail", "cocktail rum vàng"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

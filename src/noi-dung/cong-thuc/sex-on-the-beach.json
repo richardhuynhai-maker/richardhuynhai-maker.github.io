@@ -43,7 +43,6 @@
     {"ten": "Bản không cồn", "mo_ta": "Bỏ vodka và rượu đào, dùng 60 ml nước cam, 60 ml nam việt quất và 30 ml nước ép đào hoặc siro đào. Rót như bình thường."},
     {"ten": "Woo Woo", "mo_ta": "Bỏ nước cam, chỉ giữ vodka, rượu mùi đào và nam việt quất. Vị chua hơn, màu đỏ đậm."}
   ],
-  "nguon_goc": "Có nhiều giai thoại về tên gọi của ly này. Câu chuyện được kể nhiều nhất là một bartender ở bang Florida (Mỹ) đặt tên vào cuối thập niên 1980, trong một đợt quảng bá rượu mùi đào, nhưng chưa có tài liệu nào xác nhận chắc chắn. Ngày nay Sex on the Beach nằm trong danh sách cocktail chính thức của IBA.",
   "so_voi_iba": "Định lượng giống công thức IBA: 40 ml vodka, 20 ml peach schnapps, 40 ml nước cam tươi, 40 ml nước ép nam việt quất, rót thẳng vào ly highball đầy đá, trang trí nửa lát cam.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Sex on the Beach", "url": "https://iba-world.com/iba-cocktail/sex-on-the-beach/"}
@@ -55,5 +54,5 @@
   ],
   "tu_khoa": ["sex on the beach", "cách pha sex on the beach", "cocktail vodka nước cam", "cocktail rượu đào"],
   "ngay_dang": "2026-12-02",
-  "ngay_cap_nhat": "2026-12-02"
+  "ngay_cap_nhat": "2026-12-05"
 }

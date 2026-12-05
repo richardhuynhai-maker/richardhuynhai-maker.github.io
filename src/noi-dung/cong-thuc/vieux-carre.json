@@ -43,7 +43,10 @@
   "bien_tau": [
     {"ten":"Manhattan","mo_ta":"Chỉ whiskey, vermouth đỏ và bitters. Xem [Manhattan](/cong-thuc/manhattan/)."}
   ],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, Vieux Carré do bartender Walter Bergeron tạo ra ở khách sạn Monteleone, New Orleans, vào thập niên 1930. Tên là tiếng Pháp chỉ khu Phố Pháp của thành phố.",
+  "nguon_goc": "Vieux Carré bắt nguồn từ Walter Bergeron, bartender ở quầy Carousel Bar của khách sạn Monteleone, New Orleans (Mỹ). Tên ly là tiếng Pháp, nghĩa là \"quảng trường cũ\", chỉ khu Phố Pháp (French Quarter) của thành phố. IBA xếp Vieux Carré vào nhóm The Unforgettables.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Vieux Carré (cocktail)", "url": "https://en.wikipedia.org/wiki/Vieux_Carr%C3%A9_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 30 ml rye whiskey, 30 ml cognac, 30 ml vermouth đỏ ngọt, 1 thìa pha chế Bénédictine và 2 dash Peychaud's bitters, khuấy với đá, lọc vào ly cocktail đã làm lạnh, trang trí vỏ cam và cherry.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Vieux Carré","url":"https://iba-world.com/iba-cocktail/vieux-carre/"}
@@ -55,5 +58,5 @@
   ],
   "tu_khoa": ["cách pha vieux carre","vieux carré","cocktail rye cognac","cocktail new orleans"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

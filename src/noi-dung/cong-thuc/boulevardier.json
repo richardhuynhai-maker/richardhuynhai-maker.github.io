@@ -41,7 +41,10 @@
     {"ten": "Negroni", "mo_ta": "Thay whiskey bằng gin, ba loại rượu bằng nhau 30 ml. Vị thảo mộc và khô hơn. Xem [cách pha Negroni](/cong-thuc/negroni/)."},
     {"ten": "Old Pal", "mo_ta": "Dùng rye whiskey và thay vermouth đỏ ngọt bằng vermouth trắng khô (dry vermouth), ba loại rượu bằng nhau. Vị khô và sắc hơn."}
   ],
-  "nguon_goc": "Boulevardier thường được gắn với Erskine Gwynne, một nhà văn người Mỹ ra tạp chí tên Boulevardier ở Paris những năm 1920. Công thức xuất hiện trong cuốn Barflies and Cocktails (1927) của bartender Harry MacElhone, chủ quán Harry's New York Bar ở Paris.",
+  "nguon_goc": "Boulevardier xuất hiện lần đầu trên giấy in trong cuốn sách cocktail Barflies and Cocktails (Paris, 1927), được ghi là ly của Erskine Gwynne, nhà văn gốc Mỹ sáng lập tạp chí Boulevardier ở Paris. Ly gần như bị lãng quên suốt 80 năm, cho đến khi Ted Haigh giới thiệu lại trên tạp chí Imbibe năm 2007. Boulevardier phổ biến dần từ giữa thập niên 2010 và được IBA đưa vào danh sách cocktail chính thức năm 2020.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Boulevardier (cocktail)", "url": "https://en.wikipedia.org/wiki/Boulevardier_(cocktail)"}
+  ],
   "so_voi_iba": "Định lượng giống công thức IBA: 45 ml bourbon hoặc rye, 30 ml Campari, 30 ml vermouth đỏ ngọt, khuấy với đá rồi lọc vào ly cocktail đã làm lạnh. IBA trang trí bằng vỏ cam, có thể thêm vỏ chanh vàng.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Boulevardier", "url": "https://iba-world.com/iba-cocktail/boulevardier/"}
@@ -53,5 +56,5 @@
   ],
   "tu_khoa": ["cách pha boulevardier", "công thức boulevardier", "cocktail whiskey campari", "negroni whiskey"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

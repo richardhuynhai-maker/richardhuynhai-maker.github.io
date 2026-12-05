@@ -37,7 +37,10 @@
   "bien_tau": [
     {"ten":"Irish Coffee cà phê phin","mo_ta":"Dùng cà phê phin pha đậm, thêm nước nóng cho đủ 120 ml. Ly đậm và đắng hơn."}
   ],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, Irish Coffee do đầu bếp Joe Sheridan pha cho hành khách ở sân bay Foynes (Ireland) vào thập niên 1940.",
+  "nguon_goc": "Đồ uống pha cà phê với rượu đã có trước Irish Coffee ít nhất 100 năm; ở Pháp thế kỷ 19, cà phê pha rượu mạnh được gọi là gloria. Nhiều nơi nhận đã phát triển công thức hiện đại. Một bản được gắn với Joe Sheridan, bếp trưởng nhà hàng ở nhà ga thủy phi cơ Foynes (Ireland), người năm 1942 hoặc 1943 đã thêm whiskey vào cà phê cho hành khách vừa xuống máy bay. Nhà báo du lịch Stanton Delaplane kể ông đã uống Irish Coffee ở sân bay Shannon, rồi cùng quán Buena Vista ở San Francisco bắt đầu phục vụ ly này từ ngày 10/11/1952.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Irish coffee", "url": "https://en.wikipedia.org/wiki/Irish_coffee"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 120 ml cà phê nóng, 50 ml Irish whiskey, ít nhất 1 thìa cà phê đường (có thể thay bằng syrup), khuấy tan trong ly Irish coffee đã làm ấm, rồi phủ 50 ml kem tươi lạnh qua lưng thìa; không trang trí.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Irish Coffee","url":"https://iba-world.com/iba-cocktail/irish-coffee/"}
@@ -49,5 +52,5 @@
   ],
   "tu_khoa": ["cách pha irish coffee","irish coffee","cà phê whiskey","cocktail nóng"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

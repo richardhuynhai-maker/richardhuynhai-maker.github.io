@@ -46,7 +46,10 @@
   "bien_tau": [
     {"ten":"Zombie lắc","mo_ta":"Không có máy xay thì lắc tất cả với đá rồi rót cả đá vào ly cao đầy đá vụn."}
   ],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, Zombie do Donn Beach (Don the Beachcomber) tạo ra ở Hollywood vào thập niên 1930, và quán từng giới hạn mỗi khách hai ly.",
+  "nguon_goc": "Zombie xuất hiện lần đầu cuối năm 1934, do Donn Beach sáng tạo tại nhà hàng Don the Beachcomber của ông ở Hollywood (Mỹ), và nổi tiếng ở bờ Đông nước Mỹ sau Hội chợ Thế giới New York năm 1939. Theo giai thoại, Beach pha ly này cho một vị khách còn mệt vì say hôm trước để kịp dự một cuộc họp, và vài ngày sau vị khách quay lại than rằng mình như biến thành xác sống suốt chuyến đi. Vì ly rất mạnh, các nhà hàng Don the Beachcomber giới hạn mỗi khách hai ly. Beach giữ kín công thức, ghi nguyên liệu bằng mã trong hướng dẫn cho bartender; công thức gốc về sau được Jeff \"Beachbum\" Berry công bố trong cuốn Sippin' Safari.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Zombie (cocktail)", "url": "https://en.wikipedia.org/wiki/Zombie_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 45 ml rum đen Jamaica, 45 ml rum vàng Puerto Rico, 30 ml rum Demerara, 20 ml chanh xanh, 15 ml falernum, 15 ml Donn's mix (2 phần bưởi chùm, 1 phần syrup quế), 1 thìa cà phê siro lựu, 1 dash Angostura và 6 giọt Pernod (ở đây dùng absinthe hoặc Pernod), xay nhanh với 170 g đá, rót vào ly cao, trang trí lá bạc hà.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Zombie","url":"https://iba-world.com/iba-cocktail/zombie/"}
@@ -58,5 +61,5 @@
   ],
   "tu_khoa": ["cách pha zombie","zombie cocktail","cocktail tiki","cocktail ba loại rum"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

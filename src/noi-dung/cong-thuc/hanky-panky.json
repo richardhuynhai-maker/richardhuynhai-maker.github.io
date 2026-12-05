@@ -38,7 +38,10 @@
   "bien_tau": [
     {"ten":"Martinez","mo_ta":"Cũng là gin và vermouth đỏ, nhưng thêm maraschino và orange bitters thay Fernet. Xem [Martinez](/cong-thuc/martinez/)."}
   ],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, Hanky Panky do Ada Coleman, trưởng quầy bar American Bar ở khách sạn Savoy (London), tạo ra vào đầu thế kỷ 20.",
+  "nguon_goc": "Hanky Panky do Ada Coleman (biệt danh \"Coley\") sáng tạo; bà bắt đầu làm bartender ở khách sạn Savoy (London) năm 1903 và về sau là trưởng quầy American Bar của khách sạn. Bà pha ly này cho nam diễn viên Charles Hawtrey, người hay ghé quầy khi làm việc quá sức và xin một ly \"có chút lực\". Theo lời Coleman kể với báo The People năm 1925, Hawtrey uống cạn ly rồi thốt lên \"That is the real hanky-panky!\", và ly mang tên đó từ đấy.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Hanky panky (cocktail)", "url": "https://en.wikipedia.org/wiki/Hanky_panky_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 45 ml London dry gin, 45 ml vermouth đỏ ngọt và 7,5 ml Fernet, khuấy với đá, lọc vào ly cocktail đã làm lạnh, trang trí vỏ cam.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Hanky Panky","url":"https://iba-world.com/iba-cocktail/hanky-panky/"}
@@ -50,5 +53,5 @@
   ],
   "tu_khoa": ["cách pha hanky panky","hanky panky cocktail","cocktail fernet","cocktail gin vermouth"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

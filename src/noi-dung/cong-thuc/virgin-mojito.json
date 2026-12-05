@@ -51,7 +51,6 @@
     {"loai": "dung_cu", "ten": "Chày dầm (muddler)", "dung_de": "Dầm nhẹ bạc hà với chanh và syrup ở đáy ly cho lá dậy mùi, không giã nát lá.", "can_cu": "dầm nhẹ", "dung_chung": true, "thay_bang": "chày gỗ giã tỏi hoặc đầu cán thìa gỗ, sạch và không ám mùi.", "lien_ket": "/kien-thuc/dung-cu-pha-che-co-ban/"},
     {"loai": "ly", "ten": "Ly highball", "dung_de": "Ly cao thành thẳng, đủ chỗ cho đá gần đầy ly và soda.", "can_cu": "highball", "moi_ly": 1, "don_vi": "cái", "thay_bang": "cốc thủy tinh cao bất kỳ.", "lien_ket": "/kien-thuc/cac-loai-ly-cocktail/#ly-highball"}
   ],
-  "nguon_goc": "Virgin Mojito là cách gọi chung cho Mojito bỏ rum. Chữ \"virgin\" trong tiếng Anh được dùng để chỉ phiên bản không cồn của một cocktail, như Virgin Piña Colada hay Virgin Mary. Ly này giữ được vị chanh và bạc hà quen thuộc của [Mojito](/cong-thuc/mojito/) mà ai cũng uống được.",
   "so_voi_iba": "IBA chỉ có công thức Mojito có rượu: 45 ml rum trắng, 20 ml nước cốt chanh, 2 thìa cà phê đường mía trắng, bạc hà và soda. Virgin Mojito ở đây bỏ rum, tăng chanh và syrup để bù vị.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Mojito", "url": "https://iba-world.com/iba-cocktail/mojito/"}
@@ -63,5 +62,5 @@
   ],
   "tu_khoa": ["virgin mojito", "mojito không cồn", "cách pha mojito không cồn", "mocktail bạc hà"],
   "ngay_dang": "2026-12-02",
-  "ngay_cap_nhat": "2026-12-02"
+  "ngay_cap_nhat": "2026-12-05"
 }

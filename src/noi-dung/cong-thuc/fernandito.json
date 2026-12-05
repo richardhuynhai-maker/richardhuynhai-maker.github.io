@@ -35,7 +35,10 @@
   "bien_tau": [
     {"ten":"Cuba Libre","mo_ta":"Một ly cola khác với rum và chanh xanh. Xem [Cuba Libre](/cong-thuc/cuba-libre/)."}
   ],
-  "nguon_goc": "Fernet pha cola rất phổ biến ở Argentina, nơi ly này thường được gọi là \"Fernet con coca\".",
+  "nguon_goc": "Fernandito là tên IBA dùng cho Fernet con coca, đồ uống gốc Argentina pha fernet với cola. Fernet được người Ý mang tới Argentina trong làn sóng nhập cư cuối thế kỷ 19, đầu thế kỷ 20, và trước đó thường được uống như đồ uống khai vị hoặc sau bữa ăn. Nguồn gốc chính xác của cách pha với cola ít được ghi chép, nhưng thường được cho là ở tỉnh Córdoba: có nguồn nói ly đã có từ thập niên 1950, có nguồn nói do tay trống kiêm bartender Oscar \"el Negro\" Becerra nghĩ ra vào thập niên 1970. Ly trở nên phổ biến ở thành phố Córdoba trong thập niên 1980, nhất là trong giới sinh viên, rồi lan khắp cả nước nhờ các chiến dịch quảng cáo của hãng Fratelli Branca. Năm 2020, đây là đồ uống Argentina đầu tiên được IBA công nhận là cocktail chính thức, với tên fernandito, trong nhóm New Era Drinks.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Fernet con coca", "url": "https://en.wikipedia.org/wiki/Fernet_con_coca"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 50 ml Fernet-Branca rót vào ly double old fashioned có đá, thêm cola cho đầy ly, khuấy nhẹ, không trang trí.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Fernandito","url":"https://iba-world.com/iba-cocktail/fernandito/"}
@@ -47,5 +50,5 @@
   ],
   "tu_khoa": ["fernandito","fernet cola","cocktail fernet","fernet con coca"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

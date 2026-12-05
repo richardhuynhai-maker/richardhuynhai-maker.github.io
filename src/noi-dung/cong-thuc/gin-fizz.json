@@ -42,7 +42,10 @@
     {"ten": "Silver Fizz", "mo_ta": "Thêm khoảng 20 ml lòng trắng trứng đã thanh trùng (hoặc aquafaba, nước luộc đậu gà), vì ly không có bước đun nóng nào. Lắc không đá khoảng 10 giây cho trứng nổi bọt, rồi cho đá vào lắc tiếp. Lớp bọt dày và mịn hơn hẳn."},
     {"ten": "Fizz tắc", "mo_ta": "Thay nước cốt chanh vàng bằng 30 ml nước cốt tắc (quất), nếm rồi thêm syrup nếu cần. Thơm mùi vỏ tắc."}
   ],
-  "nguon_goc": "Fizz là cả một nhóm đồ uống gồm rượu, nước cốt chanh, đường và nước có ga. Theo các tài liệu thường được dẫn, Gin Fizz rất phổ biến ở Mỹ vào đầu thế kỷ 20.",
+  "nguon_goc": "Fizz là biến thể của họ cocktail sour, có thêm nước có ga. Kiểu đồ uống này phổ biến rộng rãi ở Mỹ từ năm 1900 đến thập niên 1940. Gin Fizz được xem là đặc sản của New Orleans, và từng được ưa chuộng tới mức các quán bar thuê cả nhóm bartender thay phiên nhau lắc.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Fizz (cocktail)", "url": "https://en.wikipedia.org/wiki/Fizz_(cocktail)"}
+  ],
   "so_voi_iba": "Gin, chanh vàng và syrup giống công thức IBA (45 ml, 30 ml, 10 ml), lắc với đá rồi rót vào ly cao, không đá. IBA chỉ ghi \"một chút soda\"; ở đây ghi khoảng 30 ml cho dễ đong. IBA trang trí bằng lát chanh vàng, có thể thêm vỏ chanh vàng.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Gin Fizz", "url": "https://iba-world.com/iba-cocktail/gin-fizz/"}
@@ -54,5 +57,5 @@
   ],
   "tu_khoa": ["cách pha gin fizz", "công thức gin fizz", "cocktail gin chanh soda", "gin fizz không đá"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

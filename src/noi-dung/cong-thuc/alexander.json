@@ -39,7 +39,10 @@
   "bien_tau": [
     {"ten": "Alexander gin", "mo_ta": "Dùng gin thay cognac, như các bản Alexander đầu tiên. Ly nhẹ và thơm thảo mộc hơn."}
   ],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, Alexander xuất hiện ở Mỹ vào đầu thế kỷ 20. Các bản đầu tiên dùng gin; về sau bản dùng cognac, gọi là Brandy Alexander, phổ biến hơn.",
+  "nguon_goc": "Alexander ban đầu là cocktail nền gin; bản dùng cognac gọi là Brandy Alexander và trở nên phổ biến từ đầu thế kỷ 20. Nguồn gốc tên gọi có nhiều giả thuyết. Một giả thuyết cho rằng ly mang tên Troy Alexander, bartender ở nhà hàng Rector's tại New York, người pha một ly màu trắng cho bữa tiệc về Phoebe Snow, nhân vật trong một chiến dịch quảng cáo đầu thế kỷ 20. Giả thuyết khác cho rằng ly ra đời vào dịp đám cưới của Công chúa Mary ở London năm 1922.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Brandy Alexander", "url": "https://en.wikipedia.org/wiki/Brandy_Alexander"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 30 ml cognac, 30 ml crème de cacao nâu và 30 ml kem tươi, lắc với đá rồi lọc vào ly cocktail đã làm lạnh, rắc nhục đậu khấu xay tươi lên mặt. Ở đây dùng ly coupe. IBA dùng cognac; brandy nho khác là cách thay ở nhà.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Alexander", "url": "https://iba-world.com/iba-cocktail/alexander/"}
@@ -51,5 +54,5 @@
   ],
   "tu_khoa": ["cách pha brandy alexander", "cocktail cognac kem", "alexander cocktail", "cocktail tráng miệng"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

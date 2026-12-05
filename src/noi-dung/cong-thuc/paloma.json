@@ -43,7 +43,6 @@
     {"ten": "Paloma mezcal", "mo_ta": "Thay một nửa tequila bằng mezcal. Có thêm mùi khói nhẹ, hợp với người thích vị đậm."},
     {"ten": "Paloma không cồn", "mo_ta": "Bỏ tequila, giữ nước bưởi, chanh, muối và soda. Một ly giải khát chua mặn rất hợp trời nóng Sài Gòn."}
   ],
-  "nguon_goc": "Paloma nghĩa là \"chim bồ câu\" trong tiếng Tây Ban Nha. Không rõ ai là người pha ly đầu tiên; nhiều khả năng nó trở nên phổ biến ở Mexico vào giữa thế kỷ 20, khi nước ngọt vị bưởi được bán rộng rãi. Ngày nay Paloma thường được xem là cocktail tequila được người Mexico uống nhiều nhất, còn phổ biến hơn cả Margarita.",
   "so_voi_iba": "Giống công thức IBA: 50 ml tequila 100% agave, 5 ml nước cốt chanh, một nhúm muối, 100 ml soda bưởi hồng.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Paloma", "url": "https://iba-world.com/iba-cocktail/paloma/"}
@@ -55,5 +54,5 @@
   ],
   "tu_khoa": ["cách pha paloma", "công thức paloma", "cocktail tequila bưởi", "cocktail bưởi"],
   "ngay_dang": "2026-12-02",
-  "ngay_cap_nhat": "2026-12-02"
+  "ngay_cap_nhat": "2026-12-05"
 }

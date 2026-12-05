@@ -43,7 +43,10 @@
     {"ten": "Caipirissima", "mo_ta": "Thay cachaça bằng rum trắng. Gần với vị gốc vì cả hai đều làm từ mía."},
     {"ten": "Caipirinha chanh dây", "mo_ta": "Thêm ruột của một quả chanh dây vào ly khi dầm, giảm đường một chút. Thơm và chua hơn."}
   ],
-  "nguon_goc": "Caipirinha ra đời ở vùng nông thôn bang São Paulo, Brazil, có lẽ vào đầu thế kỷ 20. Tên gọi xuất phát từ \"caipira\", chỉ người dân quê. Một câu chuyện phổ biến kể rằng ban đầu đây là bài thuốc pha chanh, tỏi và mật ong với cachaça trong đợt dịch cúm năm 1918, nhưng chưa có bằng chứng chắc chắn. Ngày nay Caipirinha được xem là cocktail quốc gia của Brazil.",
+  "nguon_goc": "Nguồn gốc của Caipirinha chưa được biết chắc, nhưng giới nghiên cứu thống nhất rằng ly ra đời ở vùng nội địa bang São Paulo (Brazil) năm 1918. Có câu chuyện kể rằng thức uống xuất hiện khoảng năm 1918 ở vùng Alentejo (Bồ Đào Nha), từ một bài thuốc pha chanh, tỏi và mật ong cho người mắc cúm Tây Ban Nha; câu chuyện khác cho rằng ly dựa trên Poncha, đồ uống có cồn của đảo Madeira (Bồ Đào Nha). Năm 2003, Caipirinha được công nhận là di sản văn hóa của Brazil.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Caipirinha", "url": "https://en.wikipedia.org/wiki/Caipirinha"}
+  ],
   "so_voi_iba": "IBA dùng 60 ml cachaça, 1 quả chanh cắt miếng nhỏ và 4 thìa cà phê đường mía trắng. Ở đây bắt đầu với 1/2 quả chanh và 2–4 thìa đường để người mới dễ chỉnh độ chua ngọt; muốn đúng bản IBA thì dùng cả quả chanh và 4 thìa đường.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Caipirinha", "url": "https://iba-world.com/iba-cocktail/caipirinha/"}
@@ -55,5 +58,5 @@
   ],
   "tu_khoa": ["cách pha caipirinha", "công thức caipirinha", "cocktail brazil", "cocktail chanh dầm"],
   "ngay_dang": "2026-12-02",
-  "ngay_cap_nhat": "2026-12-02"
+  "ngay_cap_nhat": "2026-12-05"
 }

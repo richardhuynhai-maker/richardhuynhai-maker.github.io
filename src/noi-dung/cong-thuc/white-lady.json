@@ -37,7 +37,10 @@
   "bien_tau": [
     {"ten": "White Lady có bọt trứng", "mo_ta": "Thêm khoảng 15 ml lòng trắng trứng đã thanh trùng (hoặc aquafaba), lắc không đá trước rồi lắc với đá. Ly mịn hơn và có lớp bọt trắng trên mặt."}
   ],
-  "nguon_goc": "Ly này thường được gắn với bartender Harry MacElhone vào đầu thế kỷ 20, nhưng nguồn gốc chính xác vẫn còn tranh cãi.",
+  "nguon_goc": "Công thức White Lady đầu tiên do Harry MacElhone nghĩ ra năm 1919 ở Ciro's Club, London, ban đầu dùng crème de menthe; đến năm 1929, ở Harry's New York Bar tại Paris, ông thay crème de menthe bằng gin. Quầy American Bar của khách sạn Savoy thì nói ly do Harry Craddock tạo ra ở đó. Cuốn Savoy Cocktail Book (1930) có công thức White Lady với gin, Cointreau và nước cốt chanh vàng tươi; các công thức sớm như của MacElhone và Craddock đều không có lòng trắng trứng.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: White Lady (cocktail)", "url": "https://en.wikipedia.org/wiki/White_Lady_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 40 ml gin, 30 ml triple sec và 20 ml nước cốt chanh vàng, lắc với đá rồi lọc vào ly cocktail đã làm lạnh, không trang trí. Bản có bọt trứng chỉ là biến tấu, không có trong công thức IBA.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): White Lady", "url": "https://iba-world.com/iba-cocktail/white-lady/"}
@@ -49,5 +52,5 @@
   ],
   "tu_khoa": ["cách pha white lady", "cocktail gin triple sec", "white lady cocktail", "cocktail gin chanh vàng"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

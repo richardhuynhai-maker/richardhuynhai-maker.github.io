@@ -37,7 +37,10 @@
     "**Siro lựu chủ yếu tạo màu hồng.** Thích ngọt hơn thì tăng lên 10 ml."
   ],
   "bien_tau": [],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, ly này ra đời ở Cuba vào những năm 1920 và được đặt theo tên Mary Pickford, nữ diễn viên phim câm nổi tiếng thời đó.",
+  "nguon_goc": "Ly mang tên nữ diễn viên điện ảnh Mary Pickford (1892–1979), người Mỹ gốc Canada. Người ta kể rằng ly được Eddie Woelke hoặc Fred Kaufmann pha cho bà vào thập niên 1920 ở khách sạn Hotel Nacional de Cuba, trong chuyến bà đến Havana cùng chồng là Douglas Fairbanks và Charlie Chaplin; nhưng khi tra lịch trình đi lại, người ta không thấy chuyến đi đó từng diễn ra. Công thức Mary Pickford dùng rum được in sớm nhất trong cuốn El Arte de Hacer un Cocktail y Algo Más (1927), có thêm lòng trắng trứng; cuốn Manual del Cantinero (1924) đã có một ly cùng tên nhưng dùng gin. Cuốn When It's Cocktail Time in Cuba (1928) của Basil Woon thường được xem là nơi đầu tiên in công thức phổ biến như ngày nay.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Mary Pickford (cocktail)", "url": "https://en.wikipedia.org/wiki/Mary_Pickford_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 45 ml rum trắng, 45 ml nước ép dứa tươi, 7,5 ml maraschino và 5 ml siro lựu, lắc với đá rồi lọc vào ly cocktail đã làm lạnh, không trang trí.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Mary Pickford", "url": "https://iba-world.com/iba-cocktail/mary-pickford/"}
@@ -49,5 +52,5 @@
   ],
   "tu_khoa": ["cách pha mary pickford", "cocktail rum dứa", "mary pickford cocktail", "cocktail rum trắng ngọt"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

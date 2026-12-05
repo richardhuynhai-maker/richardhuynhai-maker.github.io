@@ -39,7 +39,10 @@
     "**Bitters vị cam** không có thì dùng 1 dash Angostura; ly sẽ thơm gia vị hơn."
   ],
   "bien_tau": [],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, Casino đã có trong các sách pha chế đầu thế kỷ 20, trong đó có The Savoy Cocktail Book xuất bản ở London năm 1930.",
+  "nguon_goc": "Phiên bản Casino này xuất hiện lần đầu năm 1909, trong ấn bản thứ ba của cuốn The Reminder của Jacob A. Didier.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Casino (cocktail)", "url": "https://en.wikipedia.org/wiki/Casino_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 40 ml gin Old Tom, 10 ml maraschino Luxardo, 10 ml nước cốt chanh vàng, 2 dash bitters vị cam, lắc với đá rồi lọc vào ly rocks có đá, trang trí vỏ chanh vàng và cherry maraschino.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Casino", "url": "https://iba-world.com/iba-cocktail/casino/"}
@@ -51,5 +54,5 @@
   ],
   "tu_khoa": ["cách pha casino cocktail", "cocktail gin maraschino", "casino cocktail", "cocktail gin old tom"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

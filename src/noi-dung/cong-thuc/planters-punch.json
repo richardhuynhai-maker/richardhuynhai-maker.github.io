@@ -40,7 +40,10 @@
   "bien_tau": [
     {"ten": "Planter's Punch trái cây", "mo_ta": "Thêm 30–60 ml nước cam hoặc nước dứa để ly dài và dịu hơn, như cách pha loãng IBA gợi ý."}
   ],
-  "nguon_goc": "Planter's Punch là kiểu punch rum thường được gắn với Jamaica; theo các tài liệu thường được dẫn, tên gọi này đã xuất hiện từ cuối thế kỷ 19. Có nhiều công thức khác nhau; công thức IBA hiện nay chỉ giữ ba nguyên liệu: rum Jamaica, chanh và nước mía.",
+  "nguon_goc": "Planter's Punch bắt nguồn từ Jamaica. Số tháng 9/1878 của tạp chí Fun ở London đã in một công thức cho ly này.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Planter's punch", "url": "https://en.wikipedia.org/wiki/Planter's_punch"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 45 ml rum Jamaica, 15 ml nước cốt chanh và 30 ml nước mía, rót thẳng vào ly, trang trí vỏ cam; IBA ghi có thể pha loãng tùy khẩu vị bằng nước, đá hoặc nước ép tươi. IBA ghi ly tumbler nhỏ hoặc ly đất nung; ở đây dùng ly rocks có đá.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Planter's Punch", "url": "https://iba-world.com/iba-cocktail/planters-punch/"}
@@ -52,5 +55,5 @@
   ],
   "tu_khoa": ["cách pha planter's punch", "cocktail rum nước mía", "planter's punch", "cocktail rum đen"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

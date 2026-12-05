@@ -47,7 +47,10 @@
     {"ten": "Oaxaca Old Fashioned", "mo_ta": "Thay whiskey bằng 45 ml tequila reposado và 15 ml mezcal, dùng syrup mật agave thay syrup đường. Thơm mùi khói đặc trưng của mezcal."},
     {"ten": "Old Fashioned đường thốt nốt", "mo_ta": "Thay syrup đường trắng bằng syrup đường thốt nốt (nấu đường thốt nốt với nước tỉ lệ 1:1). Vị caramel thơm, rất hợp với bourbon."}
   ],
-  "nguon_goc": "Năm 1806, một tờ báo ở bang New York (Mỹ) định nghĩa \"cocktail\" là thức uống gồm rượu mạnh, đường, nước và bitters, đúng cấu trúc của Old Fashioned ngày nay. Đến cuối thế kỷ 19, khi quầy bar có thêm nhiều kiểu cocktail mới, khách muốn uống \"theo kiểu cũ\" (old-fashioned) thì gọi đúng công thức đơn giản này, và cái tên ra đời từ đó. Câu chuyện câu lạc bộ Pendennis ở Louisville tạo ra Old Fashioned được kể nhiều nhưng chưa được kiểm chứng.",
+  "nguon_goc": "Cách pha Old Fashioned có từ đầu thế kỷ 19, dù khi đó chưa mang tên này. Định nghĩa \"cocktail\" đầu tiên được ghi nhận nằm trên số báo ngày 13/5/1806 của tờ The Balance and Columbian Repository ở Hudson, New York (Mỹ): một thức uống mạnh gồm rượu mạnh, bitters, nước và đường. Đến thập niên 1860, người ta hay thêm curaçao cam, absinthe và các rượu mùi khác vào cocktail; những người quen uống kiểu đơn giản bắt đầu gọi những ly giống thời trước năm 1850, và cách pha này được gọi là \"old-fashioned\". Cụm từ \"old-fashioned cocktails\" có từ năm 1880, và công thức mang tên này xuất hiện trong sách pha chế cuối thập niên 1880 và 1890, sớm nhất được biết là sách của Proulx (1888) ở Chicago. Năm 1882, một bartender ở Chicago nói với tờ Chicago Daily Tribune rằng bản whiskey được ưa nhất, và rye được chuộng hơn bourbon.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Old fashioned (cocktail)", "url": "https://en.wikipedia.org/wiki/Old_fashioned_(cocktail)"}
+  ],
   "so_voi_iba": "IBA dùng 45 ml bourbon hoặc rye, 1 viên đường, vài giọt Angostura và vài giọt nước. Ở đây dùng 60 ml whiskey cho ly đậm hơn; muốn đúng bản IBA thì giảm còn 45 ml.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Old Fashioned", "url": "https://iba-world.com/iba-cocktail/old-fashioned/"}
@@ -59,5 +62,5 @@
   ],
   "tu_khoa": ["cách pha old fashioned", "công thức old fashioned", "cocktail whiskey", "old fashioned bourbon"],
   "ngay_dang": "2026-12-02",
-  "ngay_cap_nhat": "2026-12-02"
+  "ngay_cap_nhat": "2026-12-05"
 }

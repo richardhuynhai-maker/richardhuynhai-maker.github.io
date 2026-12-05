@@ -41,7 +41,10 @@
   "bien_tau": [
     {"ten":"Bramble mâm xôi","mo_ta":"Dùng rượu mùi mâm xôi thay crème de mûre. Ly đỏ hơn và chua thơm kiểu mâm xôi."}
   ],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, Bramble do bartender Dick Bradsell tạo ra ở London vào giữa thập niên 1980.",
+  "nguon_goc": "Bramble do Dick Bradsell sáng tạo ở London năm 1984, khi ông làm ở Fred's Club, một quán bar ở Soho, và muốn tạo một cocktail của nước Anh. Ý tưởng đến từ ký ức đi hái dâu đen thời thơ ấu của ông trên đảo Isle of Wight; tên ly lấy từ \"bramble\", tên thường gọi của bụi dâu đen.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Bramble (cocktail)", "url": "https://en.wikipedia.org/wiki/Bramble_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 50 ml gin, 25 ml nước cốt chanh vàng, 12,5 ml syrup đường lắc với đá, lọc vào ly old fashioned đầy đá vụn, rồi rưới 15 ml crème de mûre lên trên theo vòng tròn; lát chanh và dâu đen để trang trí không bắt buộc.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Bramble","url":"https://iba-world.com/iba-cocktail/bramble/"}
@@ -53,5 +56,5 @@
   ],
   "tu_khoa": ["cách pha bramble","bramble cocktail","cocktail gin dâu đen","crème de mûre"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

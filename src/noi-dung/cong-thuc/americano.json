@@ -41,7 +41,10 @@
     {"ten": "Negroni", "mo_ta": "Thêm 30 ml gin, bỏ soda, khuấy với đá rồi rót ra ly có một viên đá lớn. Đậm và mạnh hơn nhiều. Xem [cách pha Negroni](/cong-thuc/negroni/)."},
     {"ten": "Milano-Torino", "mo_ta": "Bỏ soda, chỉ rót Campari và vermouth vào ly có đá. Tên gọi gợi đến hai thành phố gắn với hai loại rượu: Campari với Milano, vermouth với Torino."}
   ],
-  "nguon_goc": "Theo câu chuyện phổ biến, ly này bắt nguồn từ quán của Gaspare Campari ở Milano (Ý) vào nửa sau thế kỷ 19, ban đầu là Campari pha vermouth gọi là Milano-Torino, sau đó thêm soda. Cái tên Americano thường được giải thích là do du khách Mỹ ưa chuộng, nhưng nguồn gốc tên gọi chưa được xác nhận chắc chắn.",
+  "nguon_goc": "Americano được phục vụ lần đầu ở Caffè Campari, quán của Gaspare Campari tại Milano (Ý). Ly này là hậu duệ trực tiếp của Milano-Torino, gồm Campari và vermouth Punt e Mes nhưng không có soda. Theo câu chuyện được kể lại, vào thập niên 1860 một vị khách người Mỹ muốn uống Campari pha lạnh và có ga; sau vài lần thử cùng người pha chế, họ chọn thêm vermouth.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Americano (cocktail)", "url": "https://en.wikipedia.org/wiki/Americano_(cocktail)"}
+  ],
   "so_voi_iba": "Campari và vermouth giống công thức IBA (30 ml mỗi loại), rót thẳng vào ly old fashioned (rocks) đầy đá. IBA chỉ ghi \"một chút soda\"; ở đây ghi 30 ml cho dễ đong. IBA trang trí bằng nửa lát cam và vỏ chanh vàng; ở đây vỏ chanh vàng là tùy thích.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Americano", "url": "https://iba-world.com/iba-cocktail/americano/"}
@@ -53,5 +56,5 @@
   ],
   "tu_khoa": ["cách pha americano cocktail", "cocktail americano", "campari vermouth soda", "cocktail campari dễ pha"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

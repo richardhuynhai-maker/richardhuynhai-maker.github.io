@@ -43,7 +43,10 @@
     {"ten": "Cosmopolitan trắng", "mo_ta": "Thay nước ép nam việt quất đỏ bằng nước ép nam việt quất trắng hoặc nước ép nho trắng. Màu trong, vị nhẹ hơn."},
     {"ten": "Cosmo dâu tằm", "mo_ta": "Thay nước ép nam việt quất bằng 20 ml siro dâu tằm Đà Lạt pha với 10 ml nước, giảm Cointreau còn 10 ml. Nếm và chỉnh lại chanh nếu quá ngọt. Màu tím đỏ, vị chua ngọt quen thuộc."}
   ],
-  "nguon_goc": "Cosmopolitan được biết đến rộng rãi ở Mỹ từ thập niên 1980. Nhiều người nhận là người tạo ra công thức, trong đó bartender Cheryl Cook ở Miami và Toby Cecchini ở New York là hai cái tên hay được nhắc đến nhất. Ly cocktail màu hồng này nổi tiếng toàn cầu vào cuối thập niên 1990 nhờ bộ phim truyền hình Sex and the City.",
+  "nguon_goc": "Nguồn gốc Cosmopolitan còn tranh cãi. Có giả thuyết lần theo cộng đồng đồng tính ở Provincetown (Massachusetts) thập niên 1970; giả thuyết khác cho rằng ly ra đời ở South Beach (Florida) giữa thập niên 1980. Bartender Toby Cecchini thường được ghi nhận là người tạo ra phiên bản trở nên phổ biến, vào năm 1988 khi làm ở nhà hàng The Odeon tại New York, với vodka Absolut Citron, Cointreau, nước cốt chanh tươi và nước ép nam việt quất.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Cosmopolitan (cocktail)", "url": "https://en.wikipedia.org/wiki/Cosmopolitan_(cocktail)"}
+  ],
   "so_voi_iba": "Định lượng giống công thức IBA: 40 ml vodka citron, 15 ml Cointreau, 15 ml nước cốt chanh, 30 ml nước ép nam việt quất. IBA trang trí bằng vỏ chanh vàng, ở đây dùng vỏ cam.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Cosmopolitan", "url": "https://iba-world.com/iba-cocktail/cosmopolitan/"}
@@ -55,5 +58,5 @@
   ],
   "tu_khoa": ["cách pha cosmopolitan", "công thức cosmopolitan", "cocktail vodka nam việt quất", "cosmo cocktail"],
   "ngay_dang": "2026-12-02",
-  "ngay_cap_nhat": "2026-12-02"
+  "ngay_cap_nhat": "2026-12-05"
 }

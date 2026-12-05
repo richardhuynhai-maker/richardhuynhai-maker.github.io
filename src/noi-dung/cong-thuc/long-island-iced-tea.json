@@ -48,7 +48,10 @@
     {"ten": "Tokyo Iced Tea", "mo_ta": "Thêm 15 ml rượu mùi dưa lưới (Midori) và thay cola bằng nước chanh có ga. Màu xanh lá nổi bật."},
     {"ten": "Bản nhẹ hơn", "mo_ta": "Giảm mỗi loại rượu còn 10 ml và thêm cola. Vẫn giữ hương vị nhưng bớt một phần ba lượng rượu."}
   ],
-  "nguon_goc": "Câu chuyện phổ biến nhất kể rằng bartender Robert \"Rosebud\" Butt đã tạo ra Long Island Iced Tea vào thập niên 1970 tại quán Oak Beach Inn trên đảo Long Island, New York (Mỹ), trong một cuộc thi pha chế với triple sec. Cũng có ý kiến cho rằng những ly tương tự đã có từ trước đó. Tên gọi đến từ màu nâu nhạt giống trà đá, không phải vì có trà.",
+  "nguon_goc": "Có hai câu chuyện về nguồn gốc Long Island Iced Tea. Robert \"Rosebud\" Butt nói ông tạo ra ly này năm 1972, khi làm ở quán Oak Beach Inn trên đảo Long Island, New York (Mỹ), để dự một cuộc thi sáng tạo đồ uống mới với triple sec. Câu chuyện còn lại kể rằng một ly hơi khác đã được một người gọi là \"Old Man Bishop\" pha vào thập niên 1920, thời cấm rượu, ở cộng đồng Long Island thuộc Kingsport, Tennessee (Mỹ). Dù tên có chữ \"trà đá\", ly thường không có trà; tên gọi đến từ màu hổ phách giống trà đá.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Long Island iced tea", "url": "https://en.wikipedia.org/wiki/Long_Island_iced_tea"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 15 ml mỗi loại vodka, tequila, rum trắng, gin và Cointreau, 25 ml nước cốt chanh vàng, 30 ml syrup đường, thêm cola. IBA dùng Cointreau và chanh vàng; ở đây cho phép thay bằng triple sec và chanh xanh vì dễ mua hơn.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Long Island Iced Tea", "url": "https://iba-world.com/iba-cocktail/long-island-iced-tea/"}
@@ -60,5 +63,5 @@
   ],
   "tu_khoa": ["cách pha long island iced tea", "công thức long island", "long island iced tea", "long island tea"],
   "ngay_dang": "2026-12-02",
-  "ngay_cap_nhat": "2026-12-02"
+  "ngay_cap_nhat": "2026-12-05"
 }

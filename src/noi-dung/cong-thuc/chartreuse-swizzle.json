@@ -39,7 +39,10 @@
   "bien_tau": [
     {"ten":"Last Word","mo_ta":"Một ly Chartreuse xanh khác: gin, Chartreuse, maraschino và chanh bằng nhau. Xem [Last Word](/cong-thuc/last-word/)."}
   ],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, Chartreuse Swizzle do bartender Marcovaldo Dionysos tạo ra ở San Francisco vào đầu những năm 2000.",
+  "nguon_goc": "Chartreuse Swizzle do bartender người Mỹ Marcovaldo Dionysos, khi đó làm ở quán Harry Denton's Starlight Room (San Francisco), sáng tạo năm 2003 cho một cuộc thi cocktail do hãng Chartreuse tài trợ, và ly đã giành giải nhất. Ly chỉ được chú ý trên khắp nước Mỹ từ năm 2008, khi có mặt trong thực đơn Clock Bar của đầu bếp Michael Mina ở San Francisco. IBA công nhận Chartreuse Swizzle là cocktail chính thức từ năm 2024.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Chartreuse swizzle", "url": "https://en.wikipedia.org/wiki/Chartreuse_swizzle"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 45 ml Chartreuse xanh, 30 ml nước dứa, 22,5 ml chanh xanh và 15 ml falernum rót vào ly cao, thêm đá vụn nhỏ, đánh swizzle mạnh rồi thêm đá vụn cho đầy, trang trí lá bạc hà và nhục đậu khấu nạo.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Chartreuse Swizzle","url":"https://iba-world.com/iba-cocktail/chartreuse-swizzle/"}
@@ -51,5 +54,5 @@
   ],
   "tu_khoa": ["chartreuse swizzle","cocktail chartreuse","cocktail swizzle","cocktail falernum"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

@@ -42,7 +42,10 @@
     {"ten": "South Side Fizz", "mo_ta": "Lọc vào ly highball có đá rồi rót thêm khoảng 60 ml soda. Ly dài, nhẹ hơn và sủi bọt."},
     {"ten": "South Side chanh xanh", "mo_ta": "Thay chanh vàng bằng chanh xanh, giảm còn 25 ml vì chanh xanh chua gắt hơn."}
   ],
-  "nguon_goc": "Nguồn gốc tên gọi chưa rõ. Ly thường được gắn với nước Mỹ thời Cấm rượu (những năm 1920), và có nhiều câu chuyện khác nhau về nơi đầu tiên pha nó.",
+  "nguon_goc": "Nguồn gốc South Side chỉ là phỏng đoán. Có ý kiến cho rằng tên ly lấy từ khu South Side của Chicago (Mỹ), hoặc từ câu lạc bộ Southside Sportsmen's Club trên đảo Long Island. Cũng có giả thuyết nói đây có thể là ly ưa thích của Al Capone, khi băng nhóm của ông kiểm soát khu South Side: gin của họ thô hơn gin của các băng đối thủ ở North Side nên cần thêm đường cho dễ uống.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: South Side (cocktail)", "url": "https://en.wikipedia.org/wiki/South_Side_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 60 ml London dry gin, 30 ml nước cốt chanh vàng, 15 ml syrup đường, 5–6 lá bạc hà, vài giọt lòng trắng trứng không bắt buộc, lắc với đá rồi lọc hai lần vào ly cocktail đã làm lạnh, trang trí nhánh bạc hà.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): South Side", "url": "https://iba-world.com/iba-cocktail/south-side/"}
@@ -54,5 +57,5 @@
   ],
   "tu_khoa": ["cách pha south side", "cocktail gin bạc hà", "south side cocktail", "cocktail gin chanh vàng bạc hà"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

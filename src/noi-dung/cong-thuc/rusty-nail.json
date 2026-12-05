@@ -37,7 +37,10 @@
     "**Không cần scotch đắt.** Drambuie có vị rất rõ, nên một chai scotch pha trộn (blended) là đủ."
   ],
   "bien_tau": [],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, Rusty Nail trở nên phổ biến ở Mỹ vào khoảng những năm 1960, dù cách pha scotch với Drambuie đã có từ trước đó.",
+  "nguon_goc": "Theo nhà sử học cocktail David Wondrich, cách pha Drambuie với scotch xuất hiện lần đầu năm 1937 dưới tên B.I.F., được ghi công cho một người tên F. Benniman và có vẻ được đặt theo Hội chợ Công nghiệp Anh (British Industries Fair). Trong khoảng một thế hệ sau đó, ly mang nhiều tên khác nhau trước khi có tên và cách pha như hiện nay. Ly được biết đến rộng rãi từ thập niên 1950 nhờ câu lạc bộ 21 Club ở New York; năm 1963, tên Rusty Nail được định hình khi Gina MacKinnon, chủ tịch công ty rượu Drambuie, ủng hộ ly này trên tờ The New York Times. Một thập niên sau khi phổ biến, ly càng nổi tiếng khi trở thành cocktail quen thuộc của nhóm nghệ sĩ Rat Pack.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Rusty nail (cocktail)", "url": "https://en.wikipedia.org/wiki/Rusty_nail_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 45 ml scotch whisky và 25 ml Drambuie, rót thẳng vào ly old fashioned đầy đá, khuấy nhẹ, trang trí vỏ chanh vàng.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Rusty Nail", "url": "https://iba-world.com/iba-cocktail/rusty-nail/"}
@@ -49,5 +52,5 @@
   ],
   "tu_khoa": ["cách pha rusty nail", "cocktail scotch drambuie", "rusty nail cocktail", "cocktail whisky mật ong"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

@@ -44,7 +44,10 @@
   "bien_tau": [
     {"ten":"Gin Fizz","mo_ta":"Bỏ kem, lòng trắng trứng và nước hoa cam: chỉ còn gin, chanh, đường và soda. Xem [Gin Fizz](/cong-thuc/gin-fizz/)."}
   ],
-  "nguon_goc": "Theo ghi chú của IBA, Henry Ramos tạo ra ly này năm 1888 tại quầy bar của ông ở New Orleans (Mỹ). Ly nổi tiếng vì phải lắc rất lâu.",
+  "nguon_goc": "Henry C. Ramos sáng tạo Ramos Gin Fizz năm 1888 tại quán Imperial Cabinet Saloon trên phố Gravier, New Orleans (Mỹ); ban đầu ly được gọi là \"New Orleans fizz\". Trước thời kỳ cấm rượu, vì ly được ưa chuộng và thời gian pha kéo dài tới 12 phút, quán có lúc cần hơn 20 bartender cùng làm chỉ để pha Ramos Gin Fizz; trong lễ hội carnival năm 1915, quán có 32 nhân viên chỉ để lắc ly này. Khách sạn Roosevelt ở New Orleans cũng góp phần làm ly nổi tiếng, nhờ thống đốc Huey Long rất thích ly này; nhóm khách sạn Roosevelt đăng ký thương hiệu tên ly năm 1935.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Fizz (cocktail), mục Ramos gin fizz", "url": "https://en.wikipedia.org/wiki/Fizz_(cocktail)#Ramos_gin_fizz"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 45 ml gin, 15 ml chanh xanh, 15 ml chanh vàng, 30 ml syrup đường, 60 ml kem tươi, 30 ml lòng trắng trứng, 3 dash nước hoa cam, 2 giọt tinh chất vani, lắc với đá 2 phút, lọc, lắc khô 1 phút, rót vào ly highball và thêm soda; không trang trí.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Ramos Fizz","url":"https://iba-world.com/iba-cocktail/ramos-fizz/"}
@@ -56,5 +59,5 @@
   ],
   "tu_khoa": ["ramos gin fizz","cách pha ramos fizz","cocktail gin kem trứng","cocktail bọt cao"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

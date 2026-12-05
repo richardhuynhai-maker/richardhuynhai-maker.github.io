@@ -39,7 +39,10 @@
   "bien_tau": [
     {"ten":"Paper Plane","mo_ta":"Cùng kiểu bốn phần bằng nhau với Aperol, nhưng dùng bourbon, Amaro Nonino và chanh vàng. Xem [Paper Plane](/cong-thuc/paper-plane/)."}
   ],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, Naked and Famous do bartender Joaquín Simó tạo ra ở New York vào đầu những năm 2010.",
+  "nguon_goc": "Joaquín Simó sáng tạo Naked and Famous năm 2011 tại quán Death & Co ở New York (Mỹ). Ly dùng mezcal làm nền và kết hợp nét của hai ly Last Word và Paper Plane. Simó cho biết tên ly lấy từ một câu hát trong bài \"Tricky Kid\" của Tricky (album Pre-Millennium Tension, 1996). IBA đưa Naked and Famous vào danh sách cocktail chính thức năm 2020.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Naked and famous (cocktail)", "url": "https://en.wikipedia.org/wiki/Naked_and_famous_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 22,5 ml mezcal, 22,5 ml Chartreuse vàng, 22,5 ml Aperol và 22,5 ml nước cốt chanh xanh, lắc với đá, lọc vào ly cocktail đã làm lạnh, không trang trí.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Naked and Famous","url":"https://iba-world.com/iba-cocktail/naked-and-famous/"}
@@ -51,5 +54,5 @@
   ],
   "tu_khoa": ["naked and famous","cocktail mezcal","cocktail chartreuse vàng","cocktail aperol"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

@@ -46,7 +46,10 @@
     {"ten": "Frozen Margarita", "mo_ta": "Cho tất cả nguyên liệu vào máy xay cùng khoảng một cốc đá, xay mịn rồi rót ra ly. Đá xay làm vị nhạt đi, nên có thể thêm chút syrup đường."},
     {"ten": "Margarita xoài", "mo_ta": "Thêm 30 ml xoài chín xay nhuyễn, giảm triple sec còn 15 ml, lắc như bình thường. Vị ngọt thơm, hợp với xoài cát Việt Nam."}
   ],
-  "nguon_goc": "Có nhiều giai thoại về người đầu tiên pha Margarita, phần lớn kể về Mexico và miền nam nước Mỹ trong thập niên 1930–1940, nhưng chưa câu chuyện nào được kiểm chứng. Một giả thuyết được nhiều người tin là Margarita phát triển từ dòng cocktail \"Daisy\" (rượu mạnh, chanh và rượu mùi cam), vì \"margarita\" trong tiếng Tây Ban Nha nghĩa là hoa cúc (daisy).",
+  "nguon_goc": "Lịch sử Margarita không rõ ràng. Theo nhà sử học cocktail David Wondrich, Margarita có họ hàng với Brandy Daisy (margarita là \"hoa cúc\", tức daisy, trong tiếng Tây Ban Nha), được làm lại với tequila thay cho brandy; dòng Daisy gồm rượu nền, rượu mùi và nước cốt trái cây họ cam chanh. Có ghi chép năm 1936 về việc biên tập viên báo James Graham ở bang Iowa (Mỹ) gặp một ly như vậy ở Tijuana (Mexico). Cuốn Cafe Royal Cocktail Book xuất bản ở Anh năm 1937 có công thức Picador với tỉ lệ tequila, triple sec và nước cốt chanh giống Margarita. Một trong những câu chuyện sớm nhất kể rằng Carlos \"Danny\" Herrera pha ly này năm 1938 ở nhà hàng Rancho La Gloria, giữa Tijuana và Rosarito, cho vị khách Marjorie King, người dị ứng với nhiều loại rượu nhưng không dị ứng tequila.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Margarita", "url": "https://en.wikipedia.org/wiki/Margarita"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 50 ml tequila 100% agave, 20 ml triple sec, 15 ml nước cốt chanh. IBA cũng để viền muối nửa ly là tùy chọn.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Margarita", "url": "https://iba-world.com/iba-cocktail/margarita/"}
@@ -59,5 +62,5 @@
   ],
   "tu_khoa": ["cách pha margarita", "công thức margarita", "cocktail tequila", "margarita viền muối"],
   "ngay_dang": "2026-12-02",
-  "ngay_cap_nhat": "2026-12-02"
+  "ngay_cap_nhat": "2026-12-05"
 }

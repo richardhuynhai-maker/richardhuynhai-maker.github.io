@@ -35,7 +35,6 @@
     {"ten": "Godfather", "mo_ta": "Thay cognac bằng scotch whisky. Ly khô hơn, vị mạch nha rõ hơn."},
     {"ten": "Godmother", "mo_ta": "Thay cognac bằng vodka. Ly nhẹ và ngọt vị hạnh nhân hơn."}
   ],
-  "nguon_goc": "Tên ly thường được cho là lấy theo bộ phim The French Connection ra mắt năm 1971.",
   "so_voi_iba": "Giống công thức IBA: 35 ml cognac và 35 ml amaretto, rót thẳng vào ly old fashioned đầy đá, khuấy nhẹ, không trang trí.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): French Connection", "url": "https://iba-world.com/iba-cocktail/french-connection/"}
@@ -47,5 +46,5 @@
   ],
   "tu_khoa": ["cách pha french connection", "cocktail cognac amaretto", "french connection cocktail", "cocktail hạnh nhân"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

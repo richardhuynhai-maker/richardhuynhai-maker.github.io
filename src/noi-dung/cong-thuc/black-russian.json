@@ -36,7 +36,10 @@
     {"ten": "White Russian", "mo_ta": "Thả một lớp kem tươi lên mặt ly rồi khuấy chậm. IBA ghi biến tấu này ngay trong công thức Black Russian."},
     {"ten": "Black Russian cà phê phin", "mo_ta": "Thêm 15 ml cà phê phin pha đậm, để nguội. Vị cà phê rõ và đắng hơn, bớt ngọt."}
   ],
-  "nguon_goc": "Theo câu chuyện thường được kể, bartender Gustave Tops pha ly này ở khách sạn Metropole tại Brussels (Bỉ) vào cuối những năm 1940.",
+  "nguon_goc": "Black Russian xuất hiện lần đầu năm 1949. Ly được cho là của Gustave Tops, bartender người Bỉ, pha ở khách sạn Metropole tại Brussels để tặng Perle Mesta, khi đó là đại sứ Mỹ tại Luxembourg. Tên ly đến từ vodka, loại rượu đặc trưng của Nga, và màu đen của rượu mùi cà phê.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Black Russian", "url": "https://en.wikipedia.org/wiki/Black_Russian"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 50 ml vodka và 20 ml rượu mùi cà phê, rót vào ly old fashioned (ly rocks) đầy đá rồi khuấy nhẹ, không trang trí. Cách làm White Russian lấy theo ghi chú trong chính công thức IBA. Biến tấu cà phê phin là gợi ý của Saigon Shake & Stir, không có trong công thức IBA.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Black Russian", "url": "https://iba-world.com/iba-cocktail/black-russian/"}
@@ -48,5 +51,5 @@
   ],
   "tu_khoa": ["cách pha black russian", "cocktail vodka cà phê", "black russian cocktail", "cocktail hai nguyên liệu"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

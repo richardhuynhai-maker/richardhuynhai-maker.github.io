@@ -44,7 +44,10 @@
   "bien_tau": [
     {"ten": "Penicillin mật ong gừng", "mo_ta": "Thay gừng tươi và syrup mật ong bằng 22,5 ml syrup mật ong gừng nấu sẵn (đun mật ong, nước và gừng thái lát rồi lọc). Tiện khi pha nhiều ly."}
   ],
-  "nguon_goc": "Bartender Sam Ross tạo ra Penicillin vào khoảng năm 2005 ở quán Milk & Honey tại New York (Mỹ).",
+  "nguon_goc": "Penicillin do bartender người Úc Sam Ross, khi đó sống ở New York (Mỹ), sáng tạo năm 2005 và phục vụ lần đầu ở quán Milk & Honey. Tên ly lấy từ thuốc penicillin do nhà khoa học người Scotland Alexander Fleming phát hiện. Năm 2024, Penicillin đứng thứ 11 trong các cocktail được gọi nhiều nhất ở các quầy bar trên thế giới.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Penicillin (cocktail)", "url": "https://en.wikipedia.org/wiki/Penicillin_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA: dầm 2–3 lát gừng tươi, lắc với 60 ml blended scotch, 22,5 ml nước cốt chanh vàng và 22,5 ml syrup mật ong, lọc mịn vào ly old fashioned có đá, thả nổi 7,5 ml Lagavulin 16 năm, trang trí mứt gừng. Scotch Islay có mùi khói khác thay cho Lagavulin 16 năm là cách thay ở nhà.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Penicillin", "url": "https://iba-world.com/iba-cocktail/penicillin/"}
@@ -56,5 +59,5 @@
   ],
   "tu_khoa": ["cách pha penicillin", "cocktail scotch gừng mật ong", "penicillin cocktail", "cocktail whisky gừng"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

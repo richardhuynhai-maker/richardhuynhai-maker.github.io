@@ -38,7 +38,10 @@
   "bien_tau": [
     {"ten": "Grasshopper đá xay", "mo_ta": "Xay cùng một ít kem vani và đá thay vì lắc, thành món tráng miệng dạng sệt. Ly sẽ ngọt và béo hơn nhiều."}
   ],
-  "nguon_goc": "Theo câu chuyện thường được kể, Grasshopper ra đời ở quán Tujague's tại New Orleans (Mỹ) vào khoảng năm 1918.",
+  "nguon_goc": "Quán Tujague's ở khu French Quarter, New Orleans, cho rằng chủ quán Philip Guichet đã sáng tạo ra Grasshopper năm 1918. Ly được ưa chuộng khắp miền Nam nước Mỹ trong thập niên 1950 và 1960. Tên ly đến từ màu xanh lá của crème de menthe.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Grasshopper (cocktail)", "url": "https://en.wikipedia.org/wiki/Grasshopper_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 20 ml crème de cacao trắng, 20 ml crème de menthe xanh và 20 ml kem tươi, lắc nhanh với đá rồi lọc vào ly cocktail đã làm lạnh, lá bạc hà để trang trí không bắt buộc. Ở đây dùng ly coupe.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Grasshopper", "url": "https://iba-world.com/iba-cocktail/grasshopper/"}
@@ -50,5 +53,5 @@
   ],
   "tu_khoa": ["cách pha grasshopper", "cocktail bạc hà sô cô la", "grasshopper cocktail", "cocktail kem tráng miệng"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

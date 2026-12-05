@@ -41,7 +41,10 @@
     {"ten": "Dirty Martini", "mo_ta": "Thêm 10 ml nước ngâm ô liu vào ly khuấy, trang trí bằng ô liu. Vị mặn nhẹ, hợp làm ly khai vị."},
     {"ten": "Vodka Martini", "mo_ta": "Thay gin bằng vodka, giữ nguyên tỉ lệ. Vị trung tính và sạch hơn, ít mùi thảo mộc."}
   ],
-  "nguon_goc": "Không ai biết chắc ai là người tạo ra Martini. Nhiều nhà nghiên cứu cho rằng nó phát triển từ cocktail Martinez (gin, vermouth ngọt, rượu mùi và bitters) có trong sách pha chế Mỹ cuối thế kỷ 19. Sang đầu thế kỷ 20, công thức chuyển dần sang gin với vermouth khô, lượng vermouth ngày càng ít, thành ly Dry Martini ngày nay.",
+  "nguon_goc": "Nguồn gốc chính xác của Martini chưa rõ. Tên ly có thể lấy từ hãng vermouth Martini của Ý. Một giả thuyết phổ biến khác cho rằng ly phát triển từ cocktail Martinez, được phục vụ vào đầu thập niên 1860 ở khách sạn Occidental tại San Francisco. Martinez Cocktail được in trong sách pha chế của Jerry Thomas bản năm 1887, và cuốn Bartenders' Manual của Harry Johnson (1888) đã có công thức tên Martini Cocktail với gin Old Tom và vermouth.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Martini (cocktail)", "url": "https://en.wikipedia.org/wiki/Martini_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 60 ml gin, 10 ml vermouth khô, trang trí bằng tinh dầu vỏ chanh hoặc ô liu xanh.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Dry Martini", "url": "https://iba-world.com/iba-cocktail/dry-martini/"}
@@ -53,5 +56,5 @@
   ],
   "tu_khoa": ["cách pha martini", "công thức dry martini", "martini gin", "cocktail martini"],
   "ngay_dang": "2026-12-02",
-  "ngay_cap_nhat": "2026-12-02"
+  "ngay_cap_nhat": "2026-12-05"
 }

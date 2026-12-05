@@ -41,7 +41,10 @@
     {"ten": "Smash bạc hà", "mo_ta": "Thay húng quế bằng 8–10 lá bạc hà (húng lủi). Vị mát hơn, gần với kiểu Mojito nhưng không có soda."},
     {"ten": "Smash chanh xanh", "mo_ta": "Thay chanh vàng bằng chanh xanh. Chanh xanh chua gắt hơn, nên nếm rồi chỉnh syrup cho vừa."}
   ],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, bartender Jörg Meyer tạo ra ly này năm 2008 tại quán Le Lion ở Hamburg (Đức).",
+  "nguon_goc": "Gin Basil Smash do bartender người Đức Jörg Meyer sáng tạo năm 2008 và phục vụ lần đầu ở quán Le Lion của ông tại Hamburg. Ly lấy cảm hứng từ Whiskey Smash; ban đầu Meyer bán ly với tên Gin Pesto rồi mới đổi sang tên hiện nay.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Gin basil smash", "url": "https://en.wikipedia.org/wiki/Gin_basil_smash"}
+  ],
   "so_voi_iba": "Định lượng giống công thức IBA: 60 ml gin, 22,5 ml nước cốt chanh vàng, 22,5 ml syrup đường và 10 lá húng quế Ý, lắc mạnh với đá rồi rót vào ly cocktail đã làm lạnh. Ở đây lọc hai lần cho khỏi vụn lá, và thêm cách phục vụ trong ly rocks có đá. IBA không ghi trang trí.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Gin Basil Smash", "url": "https://iba-world.com/iba-cocktail/gin-basil-smash/"}
@@ -53,5 +56,5 @@
   ],
   "tu_khoa": ["cách pha gin basil smash", "cocktail gin húng quế", "gin basil smash", "cocktail basil"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

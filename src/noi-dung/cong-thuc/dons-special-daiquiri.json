@@ -42,7 +42,6 @@
   "bien_tau": [
     {"ten": "Don's Special lắc", "mo_ta": "Không có máy xay thì lắc tất cả với đá rồi lọc vào ly đầy đá vụn. Ly ít mịn hơn nhưng vị giống nhau."}
   ],
-  "nguon_goc": "Ly mang tên Donn Beach (Don the Beachcomber), người được xem là đã mở những quán tiki đầu tiên ở Mỹ từ những năm 1930.",
   "so_voi_iba": "Giống công thức IBA: 30 ml rum vàng Jamaica, 15 ml rum Cuba, 15 ml siro chanh dây, 15 ml nước cốt chanh và 15 ml syrup mật ong, xay vài giây với đá vụn, rót vào ly có chân rồi phủ thêm đá vụn, trang trí nửa quả chanh dây. IBA ghi rum Cuba; ở đây ghi rum trắng. Cách nấu siro chanh dây là thêm cho dễ làm ở nhà.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Don's Special Daiquiri", "url": "https://iba-world.com/iba-cocktail/dons-special-daiquiri/"}
@@ -54,5 +53,5 @@
   ],
   "tu_khoa": ["cách pha don's special daiquiri", "daiquiri chanh dây", "cocktail rum chanh dây", "cocktail rum xay"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

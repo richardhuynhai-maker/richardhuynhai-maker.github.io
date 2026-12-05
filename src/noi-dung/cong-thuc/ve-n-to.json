@@ -40,7 +40,10 @@
   "bien_tau": [
     {"ten":"Ve.n.to không trứng","mo_ta":"Bỏ lòng trắng trứng. Ly trong hơn, không có bọt, vị vẫn như cũ."}
   ],
-  "nguon_goc": "Ve.n.to là một cocktail grappa của Ý trong danh sách cocktail chính thức của IBA.",
+  "nguon_goc": "Ve.n.to được xem là cocktail nền grappa đầu tiên được quốc tế biết đến, sau khi IBA đưa ly vào nhóm New Era Drinks trong danh sách chính thức năm 2020; đây cũng là cocktail grappa duy nhất trong danh sách. Công thức được ghi công cho hai bartender người Ý Samuele Ambrosi và Leonardo Veronesi, phát triển cùng dự án quảng bá Grappa Revolution do Leonardo Pinto sáng lập. Mục tiêu của họ là giới thiệu grappa như một loại rượu đặc trưng của Ý, dựa trên cách kết hợp truyền thống giữa grappa và mật ong. Tên Ve.n.to ghép từ chữ cái đầu của Veneto và Trentino, hai vùng gắn với nghề làm grappa và cũng là nơi cung cấp nguyên liệu cho ly.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Ve.n.to", "url": "https://en.wikipedia.org/wiki/Ve.n.to"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 45 ml grappa trắng loại êm, 22,5 ml chanh vàng, 15 ml mật ong pha (có thể pha bằng trà hoa cúc), 15 ml siro hoa cúc, vài giọt lòng trắng trứng (tùy chọn), lắc mạnh, lọc vào ly tumbler nhỏ đầy đá, trang trí vỏ chanh vàng và nho trắng.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Ve.n.to","url":"https://iba-world.com/iba-cocktail/ve-n-to/"}
@@ -52,5 +55,5 @@
   ],
   "tu_khoa": ["ve.n.to cocktail","cocktail grappa","cocktail hoa cúc","cocktail mật ong"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

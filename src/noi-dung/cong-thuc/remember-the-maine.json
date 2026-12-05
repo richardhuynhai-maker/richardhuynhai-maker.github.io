@@ -39,7 +39,10 @@
   "bien_tau": [
     {"ten":"Manhattan","mo_ta":"Bỏ rượu mùi cherry và absinthe, thêm bitters. Xem [Manhattan](/cong-thuc/manhattan/)."}
   ],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, công thức có trong sách The Gentleman's Companion (1939) của Charles H. Baker Jr.; tên nhắc tới chiến hạm USS Maine của Mỹ bị chìm năm 1898.",
+  "nguon_goc": "Remember the Maine được ghi lại lần đầu trong cuốn The Gentleman's Companion (1939) của Charles H. Baker Jr., người kể ông đã uống ly này ở Havana (Cuba) năm 1933, trong cuộc cách mạng Cuba năm đó. Tên ly nhắc lại khẩu hiệu \"Remember the Maine, to Hell with Spain!\" sau vụ nổ chiến hạm USS Maine ở cảng Havana năm 1898, sự kiện góp phần dẫn tới chiến tranh Tây Ban Nha – Mỹ. Năm 1935, cuốn Old Waldorf Astoria Bar Book có một ly gần giống hệt tên McKinley's Delight (McKinley là tổng thống Mỹ khi xảy ra vụ USS Maine).",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Remember the Maine (cocktail)", "url": "https://en.wikipedia.org/wiki/Remember_the_Maine_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA: tráng ly coupe bằng 7,5 ml absinthe rồi đổ bỏ; khuấy 60 ml rye whiskey, 22,5 ml vermouth đỏ ngọt và 15 ml cherry brandy (IBA ghi Luxardo) với đá, lọc vào ly đã tráng, trang trí vỏ chanh vàng.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Remember the Maine","url":"https://iba-world.com/iba-cocktail/remember-the-maine/"}
@@ -51,5 +54,5 @@
   ],
   "tu_khoa": ["remember the maine","cocktail rye whiskey","cocktail absinthe","cocktail cherry"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

@@ -43,7 +43,10 @@
   "bien_tau": [
     {"ten":"Cobbler vang trắng","mo_ta":"Thay sherry bằng vang trắng khô, giữ đường, cam chanh và đá vụn. Ly nhẹ và chua hơn."}
   ],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, Sherry Cobbler rất phổ biến ở Mỹ vào thế kỷ 19, góp phần làm đá vụn và ống hút trở nên quen thuộc trong quầy bar.",
+  "nguon_goc": "Nguồn gốc Sherry Cobbler không rõ chi tiết, nhưng ly được cho là ra đời đầu thế kỷ 19 và xuất hiện trong thập niên 1830. Lần nhắc đến sớm nhất được biết là trong nhật ký năm 1838 của Katherine Jane Ellice, một du khách người Canada sang Mỹ. Ly được biết đến ở nước ngoài sau khi Charles Dickens đưa vào tiểu thuyết Martin Chuzzlewit. Ống hút ra đời quanh thời gian này giúp những ly uống với đá vụn như Sherry Cobbler tiện hơn, và ly trở thành một trong những đồ uống pha được ưa chuộng nhất ở Mỹ thế kỷ 19. Cuốn sách pha chế năm 1862 của Jerry Thomas có công thức Sherry Cobbler chỉ với ba nguyên liệu: sherry, đường và vài lát cam.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Sherry cobbler", "url": "https://en.wikipedia.org/wiki/Sherry_cobbler"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 45 ml sherry Amontillado, 45 ml Palo Cortado, 1 thìa cà phê đường mịn, 2 miếng cam và 2 miếng chanh vàng (từ nửa lát mỗi loại), lắc với đá, lọc vào cốc julep đầy đá vụn; ở đây dùng ly rocks. Trang trí quả mọng, miếng cam và chanh, uống bằng ống hút.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Sherry Cobbler","url":"https://iba-world.com/iba-cocktail/sherry-cobbler/"}
@@ -55,5 +58,5 @@
   ],
   "tu_khoa": ["sherry cobbler","cocktail sherry","cocktail đá vụn","cobbler cocktail"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

@@ -39,7 +39,10 @@
   "bien_tau": [
     {"ten":"Dry Martini","mo_ta":"Chỉ gin và vermouth khô, khuấy. Xem [Dry Martini](/cong-thuc/dry-martini/)."}
   ],
-  "nguon_goc": "Vesper được nhắc tới trong tiểu thuyết Casino Royale (1953) của Ian Fleming, khi nhân vật James Bond gọi một ly martini pha gin, vodka và Kina Lillet.",
+  "nguon_goc": "Vesper được nhà văn Ian Fleming làm nổi tiếng qua tiểu thuyết Casino Royale (1953), cuốn đầu tiên có James Bond. Trong truyện, Bond tự đọc công thức cho người pha chế: ba phần gin Gordon's, một phần vodka, nửa phần Kina Lillet, lắc thật lạnh rồi thêm một lát vỏ chanh mỏng; về sau Bond đặt tên ly theo nhân vật Vesper Lynd. Tuy vậy, người pha ly Vesper đầu tiên là Ivar Bryce, bạn của Fleming, theo lời đề tặng Fleming viết trong cuốn Casino Royale tặng Bryce. Loại Kina Lillet trong công thức gốc nay không còn được sản xuất, nên bartender thường thay bằng Lillet Blanc hoặc Cocchi Americano.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Vesper (cocktail)", "url": "https://en.wikipedia.org/wiki/Vesper_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 45 ml gin, 15 ml vodka và 7,5 ml Lillet Blanc, lắc với đá, lọc vào ly cocktail đã làm lạnh, trang trí vỏ chanh vàng.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Vesper","url":"https://iba-world.com/iba-cocktail/vesper/"}
@@ -51,5 +54,5 @@
   ],
   "tu_khoa": ["cách pha vesper","vesper martini","cocktail james bond","cocktail lillet"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

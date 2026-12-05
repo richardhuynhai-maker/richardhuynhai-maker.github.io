@@ -38,7 +38,10 @@
   "bien_tau": [
     {"ten":"Alexander","mo_ta":"Một ly béo sau bữa ăn khác với cognac, rượu mùi ca cao và kem. Xem [Alexander](/cong-thuc/alexander/)."}
   ],
-  "nguon_goc": "Flip là kiểu đồ uống rất cũ pha rượu với trứng và đường; Porto Flip là phiên bản dùng vang port.",
+  "nguon_goc": "Porto Flip được Jerry Thomas ghi lại lần đầu trong cuốn sách pha chế năm 1862 của ông, nhưng dưới tên \"Coffee Cocktail\", đặt theo vẻ ngoài của ly chứ không theo nguyên liệu.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Porto flip", "url": "https://en.wikipedia.org/wiki/Porto_flip"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 15 ml brandy, 45 ml vang port tawny đỏ và 10 ml lòng đỏ trứng, lắc với đá, lọc vào ly cocktail đã làm lạnh, rắc nhục đậu khấu nạo tươi.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Porto Flip","url":"https://iba-world.com/iba-cocktail/porto-flip/"}
@@ -50,5 +53,5 @@
   ],
   "tu_khoa": ["porto flip","cocktail vang port","cocktail lòng đỏ trứng","cocktail sau bữa ăn"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

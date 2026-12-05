@@ -41,7 +41,10 @@
   "bien_tau": [
     {"ten":"Sazerac rye","mo_ta":"Thay cognac bằng rye whiskey, kiểu pha phổ biến ở Mỹ ngày nay. Ly cay và khô hơn."}
   ],
-  "nguon_goc": "Sazerac gắn với New Orleans (Mỹ) từ thế kỷ 19. Theo ghi chú của IBA, công thức gốc dùng cognac; sau Nội chiến Mỹ cognac khó mua nên rye whiskey được dùng thay.",
+  "nguon_goc": "Sazerac bắt nguồn từ New Orleans (Mỹ) và mang tên hãng cognac Sazerac de Forge et Fils, nguyên liệu chính ban đầu của ly. Khoảng năm 1850, Sewell T. Taylor bán quán Merchants Exchange Coffee House để chuyển sang nhập khẩu rượu, trong đó có cognac Sazerac; chủ mới Aaron Bird đổi tên quán thành Sazerac Coffee House và bắt đầu phục vụ \"Sazerac Cocktail\" pha bằng cognac này, được cho là với bitters do dược sĩ địa phương Antoine Amedie Peychaud làm. Khoảng năm 1870, khi Thomas Handy làm chủ quán, nguyên liệu chính chuyển từ cognac sang rye whiskey vì dịch bệnh lớn tàn phá vườn nho Pháp. Có người cho Sazerac là cocktail Mỹ lâu đời nhất, nhưng nhà sử học đồ uống David Wondrich nằm trong số những người phản đối ý này. Công thức lần đầu được in trong sách The World's Drinks and How to Mix Them (1908) của William T. Boothby.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Sazerac", "url": "https://en.wikipedia.org/wiki/Sazerac"}
+  ],
   "so_voi_iba": "Giống công thức IBA: tráng ly old fashioned lạnh bằng 10 ml absinthe và để đá vụn trong ly; khuấy 50 ml cognac, 1 viên đường và 2 dash Peychaud's bitters với đá; bỏ đá và absinthe thừa rồi lọc rượu vào ly, trang trí vỏ chanh vàng.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Sazerac","url":"https://iba-world.com/iba-cocktail/sazerac/"}
@@ -53,5 +56,5 @@
   ],
   "tu_khoa": ["cách pha sazerac","sazerac","cocktail cognac absinthe","cocktail new orleans"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

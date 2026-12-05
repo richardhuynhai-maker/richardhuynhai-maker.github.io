@@ -38,7 +38,10 @@
   "bien_tau": [
     {"ten": "Sidecar", "mo_ta": "Bỏ rum trắng, chỉ giữ cognac, rượu mùi cam và chanh vàng. Xem [cách pha Sidecar](/cong-thuc/sidecar/)."}
   ],
-  "nguon_goc": "Nguồn gốc chưa rõ. Ly này thường được nhắc tới từ khoảng những năm 1930; có tài liệu gắn nó với Harry's New York Bar ở Paris, có tài liệu gắn với một khách sạn ở London.",
+  "nguon_goc": "Ly này thường được cho là của Harry MacElhone ở Harry's New York Bar tại Paris vào thập niên 1930, như một biến thể của Sidecar. Cũng có giả thuyết cho rằng ly ra đời ở The Berkeley vào khoảng năm 1921.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Between the sheets (cocktail)", "url": "https://en.wikipedia.org/wiki/Between_the_sheets_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 30 ml rum trắng, 30 ml cognac, 30 ml triple sec và 20 ml nước cốt chanh vàng, lắc với đá rồi lọc vào ly cocktail đã làm lạnh, không trang trí. Ở đây dùng ly coupe. IBA dùng cognac; brandy nho khác là cách thay ở nhà.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Between the Sheets", "url": "https://iba-world.com/iba-cocktail/between-the-sheets/"}
@@ -50,5 +53,5 @@
   ],
   "tu_khoa": ["cách pha between the sheets", "cocktail rum cognac", "between the sheets cocktail", "cocktail họ sidecar"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

@@ -38,7 +38,10 @@
   "bien_tau": [
     {"ten":"Whiskey Sour","mo_ta":"Đảo vai trò: whiskey làm nền, bitters chỉ vài giọt. Xem [Whiskey Sour](/cong-thuc/whiskey-sour/)."}
   ],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, Trinidad Sour do bartender Giuseppe González tạo ra ở New York vào cuối những năm 2000. Tên nhắc tới Trinidad, nơi làm Angostura bitters.",
+  "nguon_goc": "Giuseppe Gonzalez giới thiệu Trinidad Sour ở một cuộc thi năm 2009, nhưng ly thất bại hoàn toàn, không lọt vào nhóm mười ly dẫn đầu. Theo thời gian, ly dần được ưa chuộng và nay được xem là một cocktail kinh điển hiện đại. Điều hiếm thấy ở ly này là bitters Angostura được dùng làm rượu nền, và là thành phần nhiều nhất trong công thức IBA.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Trinidad sour", "url": "https://en.wikipedia.org/wiki/Trinidad_sour"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 45 ml Angostura bitters, 30 ml siro orgeat, 22,5 ml chanh vàng và 15 ml rye whiskey, lắc với đá, lọc vào ly cocktail đã làm lạnh, không trang trí.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Trinidad Sour","url":"https://iba-world.com/iba-cocktail/trinidad-sour/"}
@@ -50,5 +53,5 @@
   ],
   "tu_khoa": ["trinidad sour","cocktail angostura","cocktail bitters","cocktail orgeat"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }
