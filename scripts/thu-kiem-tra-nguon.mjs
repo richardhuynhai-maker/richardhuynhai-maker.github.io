@@ -7,6 +7,60 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 const repo = fileURLToPath(new URL('../', import.meta.url));
+
+// Ca tính toán kiểm trực tiếp thư viện (không cần thư mục tạm): gam cồn, độ cồn đã dùng, chai và lý do bỏ qua,
+// để một lỗi cộng nhầm (như cộng absinthe tráng ly) không lọt qua chỉ vì công thức vẫn hợp lệ.
+const lib = await import(new URL('../src/lib/ho-so-cong-thuc.js', import.meta.url).href);
+const dsChaiThat = JSON.parse(fs.readFileSync(path.join(repo, 'src/chai-ruou.json'), 'utf8'));
+let saiTinh = 0;
+const gan = (a, b) => Math.abs(a - b) < 1e-6;
+const ky = (ten, dung, chiTiet) => { if (!dung) { saiTinh++; console.error(`SAI tính toán ${ten}: ${JSON.stringify(chiTiet)}`); } };
+const con = (...nl) => lib.luongCon({ nguyen_lieu: nl.map(([luong, ten]) => ({ luong, ten })) }, dsChaiThat);
+const gam = (ml, dc) => (ml * dc) / 100 * lib.KHOI_LUONG_RIENG_CON;
+{
+  let m = lib.mlCuaDong('-5 ml');
+  ky('ml-am', m.loai === 'khong_ro', m);
+  m = lib.mlCuaDong('15 đến 30 ml');
+  ky('ml-den', m.loai === 'ml' && m.thap === 15 && m.cao === 30 && m.uocLuong, m);
+  m = lib.mlCuaDong('15 – 20 ml');
+  ky('ml-gach-cach', m.loai === 'ml' && m.thap === 15 && m.cao === 20, m);
+  m = lib.mlCuaDong('1/4 thìa pha chế (khoảng 1,25 ml)');
+  ky('ml-thia', m.loai === 'ml' && m.thap === 1.25 && m.cao === 1.25 && m.uocLuong, m);
+  ky('so-am', lib.coSoAm('-5 ml') && lib.coSoAm('khoảng −5 ml') && !lib.coSoAm('15–20 ml') && !lib.coSoAm('15 – 20 ml') && !lib.coSoAm('1–2 quả'), null);
+
+  let c = con(['45 ml', 'gin'], ['10 ml', 'absinthe để tráng ly (đổ bỏ phần thừa)'], ['120 ml', 'nước tonic']);
+  ky('trang-ly', gan(c.gamThap, gam(45, 40)) && gan(c.gamCao, gam(45, 40)) && c.dong.length === 1 && c.dong[0].ma.join() === 'gin'
+    && c.boQua.length === 1 && c.boQua[0].ma.join() === 'absinthe' && c.boQua[0].lyDo === 'trang_ly', c);
+  c = con(['30 ml', 'gin (thêm Campari tùy thích)']);
+  ky('ngoac-tuy-thich', c.dong[0].doConThap === 40 && c.dong[0].doConCao === 40 && c.dong[0].ma.join() === 'gin'
+    && c.boQua.some((x) => x.ma.join() === 'campari' && x.lyDo === 'tuy_chon'), c);
+  c = con(['30 ml', 'Cointreau (rượu mùi cam)']);
+  ky('cointreau-giai-nghia', c.dong[0].doConThap === 40 && c.dong[0].doConCao === 40 && c.dong[0].chaiDung[0].rieng === 'Cointreau', c.dong[0]);
+  c = con(['30 ml', 'triple sec hoặc Cointreau (rượu mùi cam)']);
+  ky('triple-sec-hoac-cointreau', c.dong[0].doConThap === 20 && c.dong[0].doConCao === 40, c.dong[0]);
+  c = con(['15 ml', 'rượu mùi cam (orange curaçao, Cointreau hoặc triple sec)']);
+  ky('ngoac-lua-chon', c.dong[0].doConThap === 20 && c.dong[0].doConCao === 40, c.dong[0]);
+  c = con(['15 ml', 'rum trắng Jamaica loại overproof (độ cồn rất cao)']);
+  ky('overproof', c.dong[0].doConThap === 50 && c.dong[0].doConCao === 63 && c.dong[0].ma.join() === 'rum_trang', c.dong[0]);
+  c = con(['45 ml', 'sherry Amontillado'], ['45 ml', 'sherry Palo Cortado']);
+  ky('sherry', gan(c.gamThap, gam(45, 16) + gam(45, 17)) && gan(c.gamCao, gam(45, 17) + gam(45, 22)), c);
+  c = con(['45 ml', 'vodka'], ['15 ml', 'rượu mùi vải (lychee liqueur), không bắt buộc'], ['30 ml', 'nước đường ngâm vải đóng hộp (45 ml nếu không có rượu mùi vải)']);
+  ky('tuy-chon-va-thay-the', gan(c.gamThap, gam(45, 40)) && c.boQua.length === 1 && c.boQua[0].ma.join() === 'ruou_mui_vai'
+    && c.dongTuyChon.length === 1 && gan(c.gamThapDayDu, gam(45, 40) + gam(15, 24)), c);
+  c = con(['45 ml', 'vodka'], ['60 ml', 'vang nổ (prosecco, cava), rót ly nhỏ để bên cạnh, không bắt buộc'], ['50 ml', 'champagne, rót ly nhỏ để bên cạnh']);
+  ky('uong-kem', gan(c.gamThap, gam(45, 40) + gam(50, 12)) && c.dong[1].uongKem && gan(c.gamCaoDayDu, gam(45, 40) + gam(50, 12) + gam(60, 12)), c);
+  const v = lib.vaiTroVi({ nguyen_lieu: [{ luong: '45 ml', ten: 'vodka' }, { luong: '60 ml', ten: 'vang nổ, rót ly nhỏ để bên cạnh' }, { luong: '120 ml', ten: 'soda (tùy chọn)' }] }, dsChaiThat);
+  ky('vai-tro-uong-kem', !v.some((x) => x.ma === 'co_ga') && v.khongXep.length === 2, { v, khongXep: v.khongXep });
+  ky('muc-it-con', lib.mucCon(0) === 0 && lib.mucCon(gam(0.2, 40) / lib.GAM_MOI_DON_VI) === 1 && lib.mucCon(2.25) === 4, null);
+  // Dữ liệu thật: hai món ghi đích danh Cointreau 40%.
+  const that = (slug) => lib.luongCon(JSON.parse(fs.readFileSync(path.join(repo, `src/noi-dung/cong-thuc/${slug}.json`), 'utf8')), dsChaiThat);
+  c = that('corpse-reviver-2');
+  ky('corpse-reviver-2', gan(c.gamThap, gam(30, 40) * 2 + gam(30, 17)) && gan(c.gamCao, c.gamThap), [c.gamThap, c.gamCao]);
+  c = that('singapore-sling');
+  ky('singapore-sling', gan(c.gamThap, gam(30, 40) + gam(15, 24) + gam(7.5, 40) * 2) && gan(c.gamCao, c.gamThap), [c.gamThap, c.gamCao]);
+}
+if (saiTinh) console.error(`${saiTinh} ca tính toán sai`);
+
 const tam = fs.mkdtempSync(path.join(os.tmpdir(), 'thu-kiem-tra-'));
 for (const d of ['scripts', 'src']) fs.cpSync(path.join(repo, d), path.join(tam, d), { recursive: true });
 const ct = path.join(tam, 'src/noi-dung/cong-thuc');
@@ -190,6 +244,9 @@ const CA = {
     chai: ['gin', 'peychaud'], chai_tuy_chon: [], chai_thay: {}, trang_tri: [],
     nguyen_lieu: [{ luong: '45 ml', ten: 'gin' }, { luong: '5 ml', ten: 'Peychaud’s bitters' }, { luong: '120 ml', ten: 'nước tonic' }, da],
   }],
+  // Lượng âm và đoạn lịch sử chỉ có khoảng trắng phải bị chặn.
+  't75-luong-am': [true, { nguyen_lieu: [{ luong: '-5 ml', ten: 'gin' }, { luong: '120 ml', ten: 'nước tonic' }, da] }],
+  't76-lich-su-khoang-trang': [true, { nguon_goc: '   ', nguon_lich_su: [{ ten: 'Nguồn A', url: 'https://example.com/a' }] }],
 };
 
 // Dữ liệu thật: chủ dự án duyệt thử ở Virgin Mojito, rồi (05/12/2026) mở rộng cho đủ 10 công thức không cồn.
@@ -233,5 +290,5 @@ for (const [ten, [kyVong]] of Object.entries(CA)) {
 }
 const khac = out.split('\n').filter((l) => /\.(json|md|ts|astro): /.test(l) && !Object.keys(CA).some((t) => l.includes(`/${t}.json`)));
 if (khac.length) console.error(`Lỗi ngoài ca thử:\n  ${khac.join('\n  ')}`);
-if (sai || khac.length || phamViSai) process.exit(1);
-console.log(`Ca hồi quy bộ kiểm tra: ${Object.keys(CA).length} ca đều đúng; phạm vi thử Mua đồ đúng ${PHAM_VI_THU.length} công thức không cồn đã duyệt.`);
+if (sai || khac.length || phamViSai || saiTinh) process.exit(1);
+console.log(`Ca hồi quy bộ kiểm tra: ${Object.keys(CA).length} ca đều đúng; các ca tính toán trực tiếp đều đúng; phạm vi thử Mua đồ đúng ${PHAM_VI_THU.length} công thức không cồn đã duyệt.`);

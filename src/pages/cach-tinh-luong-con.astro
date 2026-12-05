@@ -23,21 +23,28 @@ const nguong = THANG_CON.map((m, i) => {
   if (i === 0) return 'ly không dùng rượu';
   return sau ? `${soVn(m.tu, 2)} đến dưới ${soVn(sau.tu, 2)} đơn vị` : `từ ${soVn(m.tu, 2)} đơn vị trở lên`;
 });
-nguong[1] = `dưới ${soVn(THANG_CON[2].tu, 2)} đơn vị`;
+nguong[1] = `trên 0 đến dưới ${soVn(THANG_CON[2].tu, 2)} đơn vị`;
 // Tính sẵn từng hàng của bảng độ cồn ở đây: ép kiểu TypeScript (dấu <…>) không được đặt trong phần template của Astro.
+// Loại riêng có độ cồn riêng (Cointreau, rum overproof, từng loại sherry) đứng ngay dưới chai của nó.
+type DongDoCon = { ten: string; do_con: number | number[] | null; co_so_do_con: string; nguon_do_con: string | null };
+const hangDoCon = (c: DongDoCon, thuoc?: string) => {
+  const dc = doConCua(c as Parameters<typeof doConCua>[0]);
+  return {
+    ten: c.ten,
+    thuoc,
+    doCon: dc ? `${khoangVn(dc[0], dc[1], 1)}%` : 'Không dùng',
+    coSo: c.co_so_do_con,
+    nguon: c.nguon_do_con ? nguonDoCon[c.nguon_do_con] : undefined,
+  };
+};
 const chaiTheoNhom = dsChai.nhom.map((n) => ({
   ...n,
-  ds: dsChai.chai.filter((c) => c.nhom === n.ma).map((c) => {
-    const dc = doConCua(c as Parameters<typeof doConCua>[0]);
-    return {
-      ten: c.ten,
-      doCon: dc ? `${khoangVn(dc[0], dc[1], 1)}%` : 'Không dùng',
-      coSo: c.co_so_do_con,
-      nguon: c.nguon_do_con ? nguonDoCon[c.nguon_do_con] : undefined,
-    };
-  }),
+  ds: dsChai.chai.filter((c) => c.nhom === n.ma).flatMap((c) => [
+    hangDoCon(c as DongDoCon),
+    ...((c as { loai_rieng?: DongDoCon[] }).loai_rieng ?? []).map((r) => hangDoCon(r, c.ten)),
+  ]),
 }));
-const nguonDaDung = [...new Set(dsChai.chai.map((c) => c.nguon_do_con).filter(Boolean))] as string[];
+const nguonDaDung = [...new Set(dsChai.chai.flatMap((c) => [c.nguon_do_con, ...((c as { loai_rieng?: DongDoCon[] }).loai_rieng ?? []).map((r) => r.nguon_do_con)]).filter(Boolean))] as string[];
 const duLieu = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
@@ -68,18 +75,24 @@ const duLieu = {
         {' '}{viDu.ml} × {soVn(viDu.doCon / 100, 2)} × {soVn(KHOI_LUONG_RIENG_CON, 3)} ≈ {soVn(gamViDu, 1)} g cồn nguyên chất. Cộng các dòng lại được lượng cồn của 1 ly.
       </p>
       <ul>
-        <li>Dòng ghi một khoảng (ví dụ 15–20 ml), hoặc loại rượu mà nguồn chỉ cho một khoảng độ cồn, được tính cả mức thấp và mức cao. Trang công thức khi đó ghi "khoảng a–b g".</li>
-        <li>Dòng cho chọn một trong hai loại rượu được tính theo độ cồn thấp nhất và cao nhất của hai loại đó.</li>
+        <li>Dòng ghi một khoảng (ví dụ 15–20 ml hay 15 đến 30 ml), hoặc loại rượu mà nguồn chỉ cho một khoảng độ cồn, được tính cả mức thấp và mức cao. Trang công thức khi đó ghi "khoảng a–b g".</li>
+        <li>Dòng cho chọn một trong nhiều loại rượu được tính theo độ cồn thấp nhất và cao nhất của các loại đó.</li>
+        <li>Dòng ghi đích danh một loại có độ cồn riêng (ví dụ Cointreau trong nhóm rượu mùi cam, rum trắng overproof, sherry Amontillado) dùng độ cồn của loại đó. Phần trong ngoặc chỉ giải nghĩa tên, như "Cointreau (rượu mùi cam)", không được tính là một lựa chọn khác.</li>
+        <li>Phần rót ly riêng để uống kèm (ví dụ ly nhỏ vang nổ đặt bên cạnh) vẫn được tính, vì người uống uống cả phần này. Trang công thức ghi rõ khi có phần này.</li>
         <li>Đá tan làm ly loãng hơn nhưng không thêm hay bớt cồn, nên không ảnh hưởng đến con số này.</li>
       </ul>
       <h2 id="khong-tinh">Những gì không được tính</h2>
       <ul>
         <li><strong>Dash và giọt</strong> (thường là bitters): không có chuẩn chung để quy ra ml.</li>
-        <li><strong>Dòng không bắt buộc</strong>, ghi "tùy chọn", "tùy thích" hay "nếu không có".</li>
+        <li><strong>Phần không bắt buộc</strong>, ghi "không bắt buộc", "tùy chọn", "tùy thích" hay "nếu không có". Loại rượu chỉ được nhắc trong phần này của một dòng, ví dụ cách thay khi thiếu một nguyên liệu, cũng không được tính.</li>
         <li><strong>Rượu dùng để tráng ly</strong> rồi đổ bỏ phần thừa: phần còn bám trong ly không đo được.</li>
         <li><strong>Dòng không ghi lượng bằng ml.</strong></li>
       </ul>
-      <p>Mỗi trang công thức liệt kê các dòng không được tính và lý do. Vì vậy lượng cồn thật của ly có thể cao hơn con số trên trang một chút.</p>
+      <p>
+        Vì vậy con số trên trang công thức là cho ly pha theo phần bắt buộc, và mỗi trang liệt kê các dòng không được tính kèm lý do.
+        Phần không bắt buộc có thể làm lượng cồn tăng đáng kể: khi các dòng đó có ghi lượng bằng ml, trang công thức ghi thêm lượng cồn nếu pha cả các dòng đó.
+        Dash, giọt và rượu tráng ly cũng làm lượng cồn thật cao hơn con số trên trang, nhưng không đo được.
+      </p>
       <h2 id="don-vi-con">Đơn vị cồn</h2>
       <p>
         Trang dùng <strong>1 đơn vị cồn = {GAM_MOI_DON_VI} g cồn nguyên chất</strong>, đúng mức mà bảng hỏi AUDIT của Tổ chức Y tế Thế giới (WHO) dùng.
@@ -89,7 +102,7 @@ const duLieu = {
       <p>
         Mỗi gam cồn cho khoảng <strong>{KCAL_MOI_GAM_CON} kcal</strong> (hệ số 29 kJ/g của FAO). Trang lấy gam cồn nhân {KCAL_MOI_GAM_CON} rồi làm tròn tới 5 kcal.
         <strong>Đường trong rượu mùi, siro, nước ép, sữa hay kem chưa được tính</strong>, vì chúng tôi chưa có số liệu đường có nguồn cho từng nguyên liệu.
-        Do đó tổng năng lượng thật của ly cao hơn con số trên trang. Ly không cồn không ghi năng lượng vì lý do này.
+        Do đó tổng năng lượng thật của ly có thể cao hơn con số trên trang. Ly không cồn không ghi năng lượng vì lý do này.
       </p>
       <h2 id="thang-con">Thang lượng cồn</h2>
       <p>Thang 5 mức dưới đây do {TEN} tự đặt để dễ so các ly với nhau. Đây không phải chuẩn y tế và không cho biết uống bao nhiêu là an toàn.</p>
@@ -109,19 +122,21 @@ const duLieu = {
       <h2 id="do-con-tham-khao">Độ cồn tham khảo của từng loại rượu</h2>
       <p>
         Công thức thường chỉ ghi loại rượu chung (gin, rượu mùi cam…), trong khi độ cồn thật khác nhau tùy nhãn chai. Bảng dưới là độ cồn chúng tôi dùng để tính và nguồn của từng con số.
-        Loại không có số liệu riêng thì dùng mức điển hình của nhóm theo NIAAA. Hãy xem nhãn chai bạn dùng: nếu độ cồn khác, lượng cồn của ly cũng khác.
+        Cột "Cơ sở" cho biết con số là của một nhãn cụ thể, khoảng chung của cả loại, hay mức điển hình của nhóm theo NIAAA khi chưa có số liệu riêng.
+        Hãy xem nhãn chai bạn dùng: nếu độ cồn khác, lượng cồn của ly cũng khác.
       </p>
       {chaiTheoNhom.map((n) => (
         <>
           <h3>{n.ten}</h3>
           <div class="table-wrap stack">
             <table>
+              <caption class="sr-only">Độ cồn tham khảo: {n.ten}</caption>
               <thead><tr><th scope="col">Loại rượu</th><th scope="col">Độ cồn dùng để tính</th><th scope="col">Cơ sở</th></tr></thead>
               <tbody>{n.ds.map((c) => (
                 <tr>
-                  <th scope="row">{c.ten}</th>
+                  <th scope="row">{c.thuoc ? <>{c.ten} <span class="note">(loại riêng của {c.thuoc})</span></> : c.ten}</th>
                   <td data-label="Độ cồn">{c.doCon}</td>
-                  <td data-label="Cơ sở">{c.coSo}{c.nguon && <> (<a href={c.nguon.url} rel="noopener">nguồn</a>)</>}</td>
+                  <td data-label="Cơ sở">{c.coSo}{c.nguon && <> (<a href={c.nguon.url} rel="noopener">nguồn độ cồn của {c.ten}</a>)</>}</td>
                 </tr>
               ))}</tbody>
             </table>

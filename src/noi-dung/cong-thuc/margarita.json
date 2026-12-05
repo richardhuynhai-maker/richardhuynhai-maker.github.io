@@ -3,9 +3,9 @@
   "anh": "margarita.jpg",
   "thu_tu": 5,
   "ten": "Margarita",
-  "tieu_de_seo": "Cách pha Margarita chuẩn, viền muối | Saigon Shake & Stir",
+  "tieu_de_seo": "Cách pha Margarita viền muối | Saigon Shake & Stir",
   "ten_phu": "Tequila, rượu cam và nước cốt chanh, viền muối trên miệng ly",
-  "mo_ta": "Công thức Margarita chuẩn: 50 ml tequila, 20 ml triple sec, 15 ml nước cốt chanh, lắc với đá, lọc vào ly coupe viền muối nửa miệng. Kèm các biến tấu.",
+  "mo_ta": "Công thức Margarita: 50 ml tequila, 20 ml triple sec, 15 ml nước cốt chanh, lắc với đá, lọc vào ly coupe viền muối nửa miệng. Kèm các biến tấu.",
   "tom_tat": "Margarita gồm **50 ml tequila, 20 ml triple sec (rượu mùi cam) và 15 ml nước cốt chanh tươi**, lắc mạnh với đá rồi lọc vào ly coupe đã làm lạnh, viền muối nửa miệng ly. Vị chua, ngọt nhẹ, mằn mặn ở viền ly và thơm mùi agave của tequila.",
   "ly": "coupe",
   "nhom": "sour",
@@ -46,7 +46,7 @@
     {"ten": "Frozen Margarita", "mo_ta": "Cho tất cả nguyên liệu vào máy xay cùng khoảng một cốc đá, xay mịn rồi rót ra ly. Đá xay làm vị nhạt đi, nên có thể thêm chút syrup đường."},
     {"ten": "Margarita xoài", "mo_ta": "Thêm 30 ml xoài chín xay nhuyễn, giảm triple sec còn 15 ml, lắc như bình thường. Vị ngọt thơm, hợp với xoài cát Việt Nam."}
   ],
-  "nguon_goc": "Lịch sử Margarita không rõ ràng. Theo nhà sử học cocktail David Wondrich, Margarita có họ hàng với Brandy Daisy (margarita là \"hoa cúc\", tức daisy, trong tiếng Tây Ban Nha), được làm lại với tequila thay cho brandy; dòng Daisy gồm rượu nền, rượu mùi và nước cốt trái cây họ cam chanh. Có ghi chép năm 1936 về việc biên tập viên báo James Graham ở bang Iowa (Mỹ) gặp một ly như vậy ở Tijuana (Mexico). Cuốn Cafe Royal Cocktail Book xuất bản ở Anh năm 1937 có công thức Picador với tỉ lệ tequila, triple sec và nước cốt chanh giống Margarita. Một trong những câu chuyện sớm nhất kể rằng Carlos \"Danny\" Herrera pha ly này năm 1938 ở nhà hàng Rancho La Gloria, giữa Tijuana và Rosarito, cho vị khách Marjorie King, người dị ứng với nhiều loại rượu nhưng không dị ứng tequila.",
+  "nguon_goc": "Lịch sử Margarita không rõ ràng. Theo nhà sử học cocktail David Wondrich, Margarita có họ hàng với Brandy Daisy (margarita là \"hoa cúc\", tức daisy, trong tiếng Tây Ban Nha), được làm lại với tequila thay cho brandy; dòng Daisy gồm rượu nền, rượu mùi và nước cốt trái cây họ cam chanh. Có ghi chép năm 1936 về việc biên tập viên báo James Graham ở bang Iowa (Mỹ) gặp một ly như vậy ở Tijuana (Mexico). Cuốn Cafe Royal Cocktail Book xuất bản ở Anh năm 1937 có công thức Picador với tỉ lệ tequila, triple sec và nước cốt chanh giống Margarita. Một trong những câu chuyện sớm nhất kể rằng Carlos \"Danny\" Herrera pha ly này năm 1938 ở nhà hàng Rancho La Gloria, giữa Tijuana và Rosarito, cho vị khách Marjorie King, người dị ứng với nhiều loại rượu nhưng không dị ứng tequila. Câu chuyện này đã bị tờ San Diego Reader bác bỏ năm 1992.",
   "nguon_lich_su": [
     {"ten": "Wikipedia: Margarita", "url": "https://en.wikipedia.org/wiki/Margarita"}
   ],

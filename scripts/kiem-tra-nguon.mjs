@@ -4,7 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { GIOI_HAN, baoKetQua, docHtml, giaiMaEntity, laLienKetNgoai, lietKeTep, saiDoDai } from './thu-vien-kiem-tra.mjs';
 import { laDa, phanTich, tenGoc } from '../src/lib/danh-sach-mua.js';
-import { chaiTrongDong, luongCon } from '../src/lib/ho-so-cong-thuc.js';
+import { chaiTrongDong, coSoAm, luongCon } from '../src/lib/ho-so-cong-thuc.js';
 
 const goc = fileURLToPath(new URL('../', import.meta.url));
 const loi = [];
@@ -414,6 +414,32 @@ function chay() {
     } else if (typeof c.nguon_do_con !== 'string' || !Object.hasOwn(bangNguonDoCon, c.nguon_do_con)) {
       baoLoi(tepChai, `chai ${c.ma}: nguon_do_con ${JSON.stringify(c.nguon_do_con)} không có trong bảng nguon_do_con`);
     } else nguonDoConDung.add(c.nguon_do_con);
+    // Loại riêng có độ cồn riêng (Cointreau trong rượu mùi cam, rum overproof, sherry Amontillado...): ten, khop, do_con
+    // (số hoặc cặp, không null), co_so_do_con và nguon_do_con như chai. Mỗi cụm khop phải chứa một cụm khớp của chính chai,
+    // để chỗ khớp chai nằm trong cụm của loại riêng; cụm không được trùng giữa các loại riêng.
+    if (!Object.hasOwn(c, 'loai_rieng')) continue;
+    if (!Array.isArray(c.loai_rieng) || !c.loai_rieng.length) { baoLoi(tepChai, `chai ${c.ma}: loai_rieng phải là mảng có ít nhất một loại`); continue; }
+    const cumCuaChai = (Array.isArray(c.khop) ? c.khop : []).filter((k) => typeof k === 'string' && k.trim()).map(chuanHoa);
+    const cumRieng = new Set();
+    c.loai_rieng.forEach((r, i) => {
+      const tt = `chai ${c.ma}: loai_rieng[${i}]`;
+      if (!laDoiTuong(r) || typeof r.ten !== 'string' || !r.ten.trim()) { baoLoi(tepChai, `${tt} cần ten`); return; }
+      const thua = Object.keys(r).filter((k) => !['ten', 'khop', 'do_con', 'nguon_do_con', 'co_so_do_con'].includes(k));
+      if (thua.length) baoLoi(tepChai, `${tt} có trường lạ: ${thua.join(', ')}`);
+      if (!(soDoCon(r.do_con) || (Array.isArray(r.do_con) && r.do_con.length === 2 && r.do_con.every(soDoCon) && r.do_con[0] < r.do_con[1]))) {
+        baoLoi(tepChai, `${tt}: do_con phải là số trong (0, 100] hoặc cặp [thấp, cao] tăng dần`);
+      }
+      if (typeof r.co_so_do_con !== 'string' || !r.co_so_do_con.trim()) baoLoi(tepChai, `${tt}: thiếu co_so_do_con`);
+      if (typeof r.nguon_do_con !== 'string' || !Object.hasOwn(bangNguonDoCon, r.nguon_do_con)) baoLoi(tepChai, `${tt}: nguon_do_con ${JSON.stringify(r.nguon_do_con)} không có trong bảng nguon_do_con`);
+      else nguonDoConDung.add(r.nguon_do_con);
+      if (!Array.isArray(r.khop) || !r.khop.length || r.khop.some((k) => typeof k !== 'string' || !k.trim())) { baoLoi(tepChai, `${tt}: khop phải là mảng chuỗi không rỗng`); return; }
+      for (const k of r.khop) {
+        const kk = chuanHoa(k);
+        if (cumRieng.has(kk)) baoLoi(tepChai, `${tt}: cụm "${k}" trùng với loại riêng khác`);
+        cumRieng.add(kk);
+        if (!cumCuaChai.some((x) => timCum(kk, x).length)) baoLoi(tepChai, `${tt}: cụm "${k}" không chứa cụm khớp nào của chai ${c.ma}`);
+      }
+    });
   }
   for (const k of Object.keys(bangNguonDoCon)) if (!nguonDoConDung.has(k)) baoLoi(tepChai, `nguon_do_con.${k} không chai nào dùng`);
   const tuCoCon = dsChai.tu_co_con.map((t) => kyTu(t).join(''));
@@ -751,6 +777,8 @@ function chay() {
         if (['nguyen_lieu', 'nguon_lich_su'].includes(truong)) for (const khoa of Object.keys(cacKhoa)) {
           if (typeof muc[khoa] === 'string' && !muc[khoa].trim()) baoLoi(tep, `${tienTo}${khoa} không được rỗng`);
         }
+        // Lượng âm ("-5 ml") không có nghĩa; thư viện tính cồn cũng coi là không đọc được.
+        if (truong === 'nguyen_lieu' && typeof muc.luong === 'string' && coSoAm(muc.luong)) baoLoi(tep, `${tienTo}luong "${muc.luong}" có số âm`);
         if (['nguon', 'nguon_lich_su'].includes(truong) && Object.hasOwn(muc, 'url') && !urlHopLe(muc.url, true)) {
           baoLoi(tep, `${tienTo}url phải là URL https:// hợp lệ`);
         }
@@ -762,7 +790,8 @@ function chay() {
     if (typeof duLieu.nguon_goc === 'string' && !nguonLichSu.length && duLieu.cong_thuc_rieng !== true) {
       baoLoi(tep, 'nguon_goc cần nguon_lich_su (nguồn cho các ý trong đoạn) hoặc cong_thuc_rieng: true; không tìm được nguồn thì bỏ đoạn');
     }
-    if (nguonLichSu.length && typeof duLieu.nguon_goc !== 'string') baoLoi(tep, 'có nguon_lich_su nhưng không có đoạn nguon_goc');
+    if (typeof duLieu.nguon_goc === 'string' && !duLieu.nguon_goc.trim()) baoLoi(tep, 'nguon_goc chỉ có khoảng trắng; không có nội dung thì bỏ hẳn trường này');
+    else if (nguonLichSu.length && typeof duLieu.nguon_goc !== 'string') baoLoi(tep, 'có nguon_lich_su nhưng không có đoạn nguon_goc');
     const urlLichSu = nguonLichSu.map((x) => x?.url);
     urlLichSu.forEach((u, i) => { if (typeof u === 'string' && urlLichSu.indexOf(u) !== i) baoLoi(tep, `nguon_lich_su[${i}].url bị lặp: ${u}`); });
     for (const truong of ['ngay_dang', 'ngay_cap_nhat']) {

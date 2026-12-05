@@ -878,9 +878,10 @@ a.card:hover .card-img { transform: scale(1.035); }
 .ho-so h2 { margin-top: 0; font-size: 1.3rem; }
 .ho-so > :last-child { margin-bottom: 0; }
 .thang-con p { margin: 0 0 8px; }
-/* Thang 5 mức lượng cồn: mức của ly này tô màu nhấn, các mức khác chỉ có viền. */
-.thang { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; margin: 0 0 16px; padding: 0; list-style: none; }
+/* Thang 5 mức lượng cồn: mức của ly này tô màu nhấn, các mức khác chỉ có viền. Màn hình hẹp hoặc chữ phóng to thì ô tự xuống hàng. */
+.thang { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 16px; padding: 0; list-style: none; }
 .thang li {
+  flex: 1 1 5.5em;
   padding: 6px 4px;
   border: 1px solid var(--line);
   border-radius: 6px;
@@ -897,6 +898,8 @@ a.card:hover .card-img { transform: scale(1.035); }
 .so-lieu { margin: 0 0 12px; padding-left: 1.2em; }
 .so-lieu li { margin-bottom: 6px; }
 .ho-so .note a { color: var(--accent); }
+.ho-so div.note p, .ho-so div.note ul { margin: 0 0 6px; }
+.ho-so div.note ul { padding-left: 1.2em; }
 
 /* Bản in (nút "In hoặc lưu PDF" trên trang công thức): nền trắng, chữ đen, chỉ giữ phần cần khi pha.
    .khong-in: phần chỉ dùng trên màn hình; .chi-in: dòng chỉ hiện trên bản in (tên website và đường dẫn). */

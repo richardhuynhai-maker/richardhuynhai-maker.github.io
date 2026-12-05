@@ -3,7 +3,7 @@
   "anh": "negroni.jpg",
   "thu_tu": 2,
   "ten": "Negroni",
-  "tieu_de_seo": "Cách pha Negroni chuẩn tỉ lệ 1:1:1 | Saigon Shake & Stir",
+  "tieu_de_seo": "Cách pha Negroni tỉ lệ 1:1:1 | Saigon Shake & Stir",
   "ten_phu": "Ba phần bằng nhau: gin, Campari và vermouth đỏ",
   "mo_ta": "Công thức Negroni tỉ lệ 1:1:1: 30 ml gin, 30 ml Campari, 30 ml vermouth đỏ ngọt, khuấy với đá. Kèm các biến tấu Boulevardier, Americano, Negroni Sbagliato.",
   "tom_tat": "Negroni gồm **ba phần bằng nhau: 30 ml gin, 30 ml Campari và 30 ml vermouth đỏ ngọt**, khuấy với đá rồi rót ra ly rocks có một viên đá lớn, trang trí bằng vỏ cam. Vị đắng, ngọt, thơm thảo mộc. Đây là cocktail toàn rượu nên khá nặng, hãy nhâm nhi chậm.",
@@ -43,7 +43,7 @@
     {"ten": "Americano", "mo_ta": "Bỏ gin, rót Campari và vermouth vào ly đầy đá rồi thêm soda. Nhẹ hơn nhiều, hợp để mở đầu buổi tối. Xem [cách pha Americano](/cong-thuc/americano/)."},
     {"ten": "Negroni Sbagliato", "mo_ta": "Thay gin bằng rượu vang sủi (prosecco), rót thẳng vào ly có đá. Nhẹ và có bọt."}
   ],
-  "nguon_goc": "Nguồn gốc Negroni không được biết chắc. Các sách cocktail Pháp từ năm 1927 đến 1930 đã có những ly kết hợp gin, vermouth và Campari, và tài liệu cho thấy ly có thể bắt đầu là một cocktail ngắn kiểu Mỹ ở Pháp vào thập niên 1920. Ở Ý, ly pha vermouth và Campari với soda (không có gin) đã có từ thế kỷ 19 dưới tên Milano–Torino hoặc Americano. Tên \"Negroni\" lần đầu xuất hiện trên sách in cho một cocktail vào năm 1947 (sách của Gandiglio), và đến giữa thập niên 1950 thì cách pha được ưa chuộng là ba phần bằng nhau, uống với đá, không soda. Câu chuyện được kể nhiều nhất là bartender Fosco Scarselli pha ly đầu tiên năm 1919 ở Caffè Casoni, Florence, cho khách quen là Bá tước Camillo Negroni, bằng cách thay soda trong Americano bằng gin; nhưng những câu chuyện kiểu này đều thiếu nguồn cùng thời, và tước bá tước của Camillo Negroni cũng bị nghi ngờ.",
+  "nguon_goc": "Nguồn gốc Negroni không được biết chắc. Các sách cocktail Pháp từ năm 1927 đến 1930 đã có những ly kết hợp gin, vermouth và Campari, và tài liệu cho thấy ly có thể bắt đầu là một cocktail ngắn kiểu Mỹ ở Pháp vào thập niên 1920. Ở Ý, ly pha vermouth và Campari (không có gin) đã có từ thế kỷ 19 dưới tên Milano–Torino hoặc Americano. Tên \"Negroni\" lần đầu xuất hiện trên sách in cho một cocktail vào năm 1947 (sách của Gandiglio), và đến giữa thập niên 1950 thì cách pha được ưa chuộng là ba phần bằng nhau, uống với đá, không soda. Câu chuyện được kể nhiều nhất là bartender Fosco Scarselli pha ly đầu tiên năm 1919 ở Caffè Casoni, Florence, cho vị khách là Bá tước Camillo Negroni, bằng cách thay soda trong Americano bằng gin; nhưng những câu chuyện kiểu này đều thiếu nguồn cùng thời, và tước bá tước của Camillo Negroni cũng bị nghi ngờ.",
   "nguon_lich_su": [
     {"ten": "Wikipedia: Negroni", "url": "https://en.wikipedia.org/wiki/Negroni"}
   ],

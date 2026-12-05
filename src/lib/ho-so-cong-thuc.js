@@ -74,25 +74,24 @@ function vungTuyChon(van) {
   return vung;
 }
 
+/** Vị trí các lần cụm `k` (viết như trong src/chai-ruou.json) xuất hiện trong dòng; cụm có dấu phải khớp đúng dấu. */
+function viTriCum(coDau, van, k) {
+  const kc = kyTu(k).join('');
+  const kb = kyTu(k).map(boDau1).join('');
+  const rieng = /[^\x00-\x7f]/.test(kc);
+  return timCum(van, kb).filter((vt) => !rieng || coDau.slice(vt[0], vt[1]) === kc);
+}
+
 /**
- * Các chai có trong một dòng nguyên liệu, theo đúng luật khớp của bộ kiểm nguồn.
- * @param {string} ten tên nguyên liệu
- * @param {{ chai: { ma: string, khop: string[] }[], khong_tinh: string[], dong_khong_con: string[] }} dsChai
- * @returns {{ ma: string, tuyChon: boolean }[]} mỗi mã một lần; tuyChon khi mọi chỗ khớp đều thuộc phần không bắt buộc
+ * Mọi chỗ khớp chai trong một dòng (đã bỏ cụm không tính và phần "không cồn"), kèm vị trí và cờ thuộc phần không bắt buộc.
+ * caDongTuyChon: dấu hiệu không bắt buộc áp cho cả dòng (nằm ngoài ngoặc, hoặc đứng một mình trong ngoặc).
  */
-export function chaiTrongDong(ten, dsChai) {
+function khopTrongDong(ten, dsChai) {
   const coDau = kyTu(ten).join('');
   const van = kyTu(ten).map(boDau1).join('');
-  if (coDau.length !== van.length) return [];
+  if (coDau.length !== van.length) return { coDau, van, khop: [], caDongTuyChon: false };
   const moiKhop = [];
-  for (const c of dsChai.chai) {
-    for (const k of c.khop) {
-      const kc = kyTu(k).join('');
-      const kb = kyTu(k).map(boDau1).join('');
-      const rieng = /[^\x00-\x7f]/.test(kc);
-      for (const vt of timCum(van, kb)) if (!rieng || coDau.slice(vt[0], vt[1]) === kc) moiKhop.push({ ma: c.ma, vt });
-    }
-  }
+  for (const c of dsChai.chai) for (const k of c.khop) for (const vt of viTriCum(coDau, van, k)) moiKhop.push({ ma: c.ma, vt });
   const doDai = ({ vt }) => vt[1] - vt[0];
   const khopDai = moiKhop.filter((x) => !moiKhop.some((y) => y.ma !== x.ma && nam(x.vt, y.vt) && doDai(y) > doDai(x)));
   const boQua = dsChai.khong_tinh.flatMap((t) => timCum(coDau, kyTu(t).join(''), true)).filter(([, cuoi]) => !/^ \(?có cồn/u.test(coDau.slice(cuoi)));
@@ -104,82 +103,159 @@ export function chaiTrongDong(ten, dsChai) {
     }
   }
   const vungTuy = vungTuyChon(van);
+  const caDongTuyChon = vungTuy.some(([dau, cuoi]) => dau === 0 && cuoi === van.length);
+  const khop = khopDai
+    .filter((x) => !boQua.some((b) => nam(x.vt, b)) && !vungKhongCon.some((v) => nam(x.vt, v)))
+    .map((x) => ({ ...x, tuy: vungTuy.some((v) => nam(x.vt, v)) }));
+  return { coDau, van, khop, caDongTuyChon };
+}
+
+/**
+ * Các chai có trong một dòng nguyên liệu, theo đúng luật khớp của bộ kiểm nguồn.
+ * @param {string} ten tên nguyên liệu
+ * @param {{ chai: { ma: string, khop: string[] }[], khong_tinh: string[], dong_khong_con: string[] }} dsChai
+ * @returns {{ ma: string, tuyChon: boolean }[]} mỗi mã một lần; tuyChon khi mọi chỗ khớp đều thuộc phần không bắt buộc
+ */
+export function chaiTrongDong(ten, dsChai) {
   const theoMa = new Map();
-  for (const x of khopDai) {
-    if (boQua.some((b) => nam(x.vt, b)) || vungKhongCon.some((v) => nam(x.vt, v))) continue;
-    const tuy = vungTuy.some((v) => nam(x.vt, v));
-    theoMa.set(x.ma, theoMa.has(x.ma) ? theoMa.get(x.ma) && tuy : tuy);
-  }
+  for (const x of khopTrongDong(ten, dsChai).khop) theoMa.set(x.ma, theoMa.has(x.ma) ? theoMa.get(x.ma) && x.tuy : x.tuy);
   return [...theoMa].map(([ma, tuyChon]) => ({ ma, tuyChon }));
 }
 
 /**
- * Lượng ml của một dòng có cồn. "40 ml", "Khoảng 60 ml", "15–20 ml", "1 thìa pha chế (khoảng 5 ml)".
- * Dash và giọt không quy ra ml (không có chuẩn chung), nên không tính.
+ * Độ cồn dùng cho từng chai bắt buộc của một dòng. Chai có "loai_rieng" (Cointreau trong nhóm rượu mùi cam, rum overproof,
+ * từng loại sherry) dùng độ cồn của loại riêng khi chỗ khớp nằm trong cụm của loại đó; tên chung ("triple sec") dùng độ cồn của cả chai.
+ * Ngoặc chỉ giải nghĩa cho tên chai đứng ngay trước, như "Cointreau (rượu mùi cam)", không được tính thành một lựa chọn khác;
+ * ngoặc có "hoặc" hay dấu phẩy là danh sách lựa chọn nên vẫn tính.
+ * @returns {{ ma: string, rieng: string | null, ten: string, doCon: [number, number] | null, coSo: string, nguon: string | null }[]}
+ */
+function doConTrongDong(kd, dsChai) {
+  const { coDau, van, khop } = kd;
+  const chaiTheoMa = new Map(dsChai.chai.map((c) => [c.ma, c]));
+  const batBuoc = khop.filter((x) => !x.tuy);
+  const ngoac = [];
+  const mo = [];
+  for (let i = 0; i < coDau.length; i++) {
+    if (coDau[i] === '(') mo.push(i);
+    else if (coDau[i] === ')' && mo.length) ngoac.push([mo.pop(), i + 1]);
+  }
+  const giaiNghia = (x) => ngoac.some(([dau, cuoi]) => nam(x.vt, [dau, cuoi])
+    && !/(?<![\p{L}])hoặc(?![\p{L}])|,/u.test(coDau.slice(dau + 1, cuoi - 1))
+    && batBuoc.some((y) => y !== x && y.ma === x.ma && y.vt[1] <= dau && !coDau.slice(y.vt[1], dau).trim()));
+  const kq = new Map();
+  for (const x of batBuoc) {
+    if (giaiNghia(x)) continue;
+    const c = chaiTheoMa.get(x.ma);
+    const rieng = (c.loai_rieng ?? []).find((r) => r.khop.some((k) => viTriCum(coDau, van, k).some((vt) => nam(x.vt, vt))));
+    const nguon = rieng ?? c;
+    const khoa = `${x.ma}|${rieng ? rieng.ten : ''}`;
+    if (!kq.has(khoa)) kq.set(khoa, { ma: x.ma, rieng: rieng ? rieng.ten : null, ten: nguon.ten, doCon: doConCua(nguon), coSo: nguon.co_so_do_con, nguon: nguon.nguon_do_con });
+  }
+  return [...kq.values()];
+}
+
+/** Chuỗi lượng có số âm ("-5 ml", "khoảng −5 ml"); dấu gạch giữa hai số ("15–20 ml", "15 – 20 ml") là khoảng, không phải số âm. */
+export const coSoAm = (luong) => /(?:^|[^\p{N}\s])\s*[-–−]\s*\d/u.test(kyTu(luong).join(''));
+
+const SO_ML = String.raw`\d+(?:[.,]\d+)?`;
+const LUONG_ML = new RegExp(String.raw`(?<![\d.,/])(${SO_ML})(?:\s*(?:[–-]|đến|tới)\s*(${SO_ML}))?\s*ml(?![\p{L}])`, 'gu');
+/**
+ * Lượng ml của một dòng có cồn. "40 ml", "Khoảng 60 ml", "15–20 ml", "15 đến 30 ml", "1 thìa pha chế (khoảng 5 ml)".
+ * Xét mọi số ml trong chuỗi: có nhiều số thì lấy từ số nhỏ nhất đến số lớn nhất. Dash và giọt không quy ra ml
+ * (không có chuẩn chung), nên không tính. Số âm hay bằng 0 thì coi như không đọc được lượng (bộ kiểm báo lỗi).
  * @param {string} luong
  * @returns {{ loai: 'ml', thap: number, cao: number, uocLuong: boolean } | { loai: 'it' | 'khong_ro' }}
  */
 export function mlCuaDong(luong) {
   const s = kyTu(luong).join('');
   if (/(?<![\p{L}])(dash|giọt)(?![\p{L}])/u.test(s)) return { loai: 'it' };
-  const m = /(?<![\d.,/])(\d+(?:[.,]\d+)?)(?:\s*[–-]\s*(\d+(?:[.,]\d+)?))?\s*ml(?![\p{L}])/u.exec(s);
-  if (!m) return { loai: 'khong_ro' };
-  const a = Number(m[1].replace(',', '.'));
-  const b = m[2] ? Number(m[2].replace(',', '.')) : a;
-  if (!(a > 0) || !(b > 0)) return { loai: 'khong_ro' };
-  return { loai: 'ml', thap: Math.min(a, b), cao: Math.max(a, b), uocLuong: a !== b || /(?<![\p{L}])khoảng(?![\p{L}])/u.test(s) };
+  if (coSoAm(s)) return { loai: 'khong_ro' };
+  const so = [...s.matchAll(LUONG_ML)].flatMap((m) => [m[1], m[2]].filter(Boolean).map((x) => Number(x.replace(',', '.'))));
+  if (!so.length || so.some((x) => !(x > 0))) return { loai: 'khong_ro' };
+  const thap = Math.min(...so);
+  const cao = Math.max(...so);
+  return { loai: 'ml', thap, cao, uocLuong: thap !== cao || /(?<![\p{L}])khoảng(?![\p{L}])/u.test(s) };
 }
 
 /** Dòng chỉ dùng để tráng ly rồi đổ bỏ phần thừa: lượng còn bám lại trong ly không đo được. */
 const laTrangLy = (ten) => timCum(kyTu(ten).join(''), 'tráng ly', true).length > 0;
+/** Phần rót ly riêng để uống kèm ("rót ly nhỏ để bên cạnh"): người uống vẫn uống nên vẫn tính cồn, nhưng không xếp vào vị của ly chính. */
+export const laUongKem = (ten) => ['để bên cạnh', 'uống kèm', 'ly riêng'].some((k) => timCum(kyTu(ten).join(''), k, true).length > 0);
 
 /**
- * Lượng cồn của 1 ly. Mỗi dòng có chai tính ml × độ cồn tham khảo × khối lượng riêng của cồn.
- * Dòng ghi hai chai thay nhau ("absinthe hoặc Pernod") hoặc chai có độ cồn dạng khoảng lấy mức thấp nhất và cao nhất.
+ * Lượng cồn của 1 ly theo phần bắt buộc của công thức. Mỗi dòng có chai tính ml × độ cồn tham khảo × khối lượng riêng của cồn.
+ * Dòng cho chọn nhiều chai ("absinthe hoặc Pernod") hoặc chai có độ cồn dạng khoảng lấy mức thấp nhất và cao nhất.
+ * Chai chỉ được nhắc trong phần không bắt buộc của dòng ("30 ml gin (thêm Campari tùy thích)") không góp vào độ cồn của dòng.
  * Không tính (ghi vào boQua kèm lý do): dòng không bắt buộc, dash hay giọt, dòng không ghi ml, dòng tráng ly rồi đổ bỏ.
+ * Dòng không bắt buộc có ghi ml được tính riêng (dongTuyChon) để trang ghi thêm lượng cồn khi pha cả các dòng đó (gamThapDayDu, gamCaoDayDu).
  * Dòng có ml mà chai không có độ cồn tham khảo thì báo lỗi, để bộ kiểm nguồn chặn ngay.
  * @param {{ nguyen_lieu: { luong: string, ten: string }[] }} d
  * @param {{ chai: { ma: string, ten: string, do_con: number | [number, number] | null }[] } & Parameters<typeof chaiTrongDong>[1]} dsChai
  */
 export function luongCon(d, dsChai) {
-  const doCon = new Map(dsChai.chai.map((c) => [c.ma, doConCua(c)]));
+  const chaiTheoMa = new Map(dsChai.chai.map((c) => [c.ma, c]));
   const dong = [];
+  const dongTuyChon = [];
   const boQua = [];
-  for (const n of d.nguyen_lieu) {
-    const chai = chaiTrongDong(n.ten, dsChai);
-    if (!chai.length) continue;
-    const ma = chai.map((x) => x.ma);
-    if (chai.every((x) => x.tuyChon)) { boQua.push({ ten: n.ten, luong: n.luong, ma, lyDo: 'tuy_chon' }); continue; }
-    const l = mlCuaDong(n.luong);
-    if (l.loai !== 'ml') { boQua.push({ ten: n.ten, luong: n.luong, ma, lyDo: l.loai }); continue; }
-    if (laTrangLy(n.ten)) { boQua.push({ ten: n.ten, luong: n.luong, ma, lyDo: 'trang_ly' }); continue; }
-    const dc = ma.map((x) => doCon.get(x));
-    const thieu = ma.filter((x, i) => !dc[i]);
+  const tinhDong = (n, kd, l) => {
+    const dung = doConTrongDong(kd, dsChai);
+    const thieu = dung.filter((x) => !x.doCon).map((x) => x.ma);
     if (thieu.length) throw new Error(`Chưa có độ cồn tham khảo cho ${thieu.join(', ')} (dòng "${n.luong} ${n.ten}")`);
-    const thap = Math.min(...dc.map((x) => x[0]));
-    const cao = Math.max(...dc.map((x) => x[1]));
-    dong.push({
-      ten: n.ten, luong: n.luong, ma, mlThap: l.thap, mlCao: l.cao, uocLuong: l.uocLuong, doConThap: thap, doConCao: cao,
+    const thap = Math.min(...dung.map((x) => x.doCon[0]));
+    const cao = Math.max(...dung.map((x) => x.doCon[1]));
+    return {
+      ten: n.ten, luong: n.luong, ma: [...new Set(dung.map((x) => x.ma))], chaiDung: dung, uongKem: laUongKem(n.ten),
+      mlThap: l.thap, mlCao: l.cao, uocLuong: l.uocLuong, doConThap: thap, doConCao: cao,
       gamThap: (l.thap * thap) / 100 * KHOI_LUONG_RIENG_CON, gamCao: (l.cao * cao) / 100 * KHOI_LUONG_RIENG_CON,
-    });
+    };
+  };
+  const chiNhac = [];
+  for (const n of d.nguyen_lieu) {
+    const kd = khopTrongDong(n.ten, dsChai);
+    if (!kd.khop.length) continue;
+    const ma = [...new Set(kd.khop.map((x) => x.ma))];
+    const l = mlCuaDong(n.luong);
+    if (kd.khop.every((x) => x.tuy)) {
+      if (kd.caDongTuyChon) {
+        boQua.push({ ten: n.ten, luong: n.luong, ma, lyDo: 'tuy_chon' });
+        if (l.loai === 'ml' && !laTrangLy(n.ten)) dongTuyChon.push(tinhDong(n, { ...kd, khop: kd.khop.map((x) => ({ ...x, tuy: false })) }, l));
+      } else chiNhac.push(...ma);
+      continue;
+    }
+    // Chai chỉ nhắc trong ngoặc không bắt buộc của một dòng có chai bắt buộc khác.
+    chiNhac.push(...ma.filter((m) => kd.khop.filter((x) => x.ma === m).every((x) => x.tuy)));
+    const maBat = ma.filter((m) => kd.khop.some((x) => x.ma === m && !x.tuy));
+    if (l.loai !== 'ml') { boQua.push({ ten: n.ten, luong: n.luong, ma: maBat, lyDo: l.loai }); continue; }
+    if (laTrangLy(n.ten)) { boQua.push({ ten: n.ten, luong: n.luong, ma: maBat, lyDo: 'trang_ly' }); continue; }
+    dong.push(tinhDong(n, kd, l));
   }
-  const gamThap = dong.reduce((t, x) => t + x.gamThap, 0);
-  const gamCao = dong.reduce((t, x) => t + x.gamCao, 0);
-  return { dong, boQua, gamThap, gamCao, uocLuong: dong.some((x) => x.uocLuong || x.doConThap !== x.doConCao) };
+  // Chai chỉ được nhắc trong phần không bắt buộc ("45 ml nếu không có rượu mùi vải"): ghi tên chai, trừ khi chai đã có ở dòng khác.
+  const daCo = new Set([...dong, ...boQua].flatMap((x) => x.ma));
+  for (const m of new Set(chiNhac)) if (!daCo.has(m)) boQua.push({ ten: chaiTheoMa.get(m).ten, luong: '', ma: [m], lyDo: 'tuy_chon' });
+  const tong = (ds, k) => ds.reduce((t, x) => t + x[k], 0);
+  const gamThap = tong(dong, 'gamThap');
+  const gamCao = tong(dong, 'gamCao');
+  return {
+    dong, boQua, dongTuyChon, gamThap, gamCao,
+    gamThapDayDu: gamThap + tong(dongTuyChon, 'gamThap'), gamCaoDayDu: gamCao + tong(dongTuyChon, 'gamCao'),
+    uocLuong: dong.some((x) => x.uocLuong || x.doConThap !== x.doConCao),
+  };
 }
 
 // Thang lượng cồn của Saigon Shake & Stir, chia theo số đơn vị cồn trong 1 ly (không phải cảm nhận vị).
+// "Không cồn" chỉ dành cho ly không có cồn; ly có cồn dù rất ít vẫn từ mức "Nhẹ" trở lên.
 export const THANG_CON = [
   { tu: 0, ten: 'Không cồn' },
-  { tu: 0.01, ten: 'Nhẹ' },
+  { tu: 0, ten: 'Nhẹ' },
   { tu: 0.75, ten: 'Vừa' },
   { tu: 1.5, ten: 'Mạnh' },
   { tu: 2.25, ten: 'Rất mạnh' },
 ];
-/** Mức trên thang theo số đơn vị cồn (lấy giữa khoảng thấp–cao). */
+/** Mức trên thang theo số đơn vị cồn (lấy giữa khoảng thấp–cao): 0 khi không có cồn, còn lại ít nhất là mức 1 ("Nhẹ"). */
 export function mucCon(donVi) {
-  let i = 0;
-  THANG_CON.forEach((m, j) => { if (donVi >= m.tu) i = j; });
+  if (!(donVi > 0)) return 0;
+  let i = 1;
+  THANG_CON.forEach((m, j) => { if (j > 1 && donVi >= m.tu) i = j; });
   return i;
 }
 
@@ -211,21 +287,32 @@ const laTrangTri = (ten) => {
 const laDa = (ten) => /^đá(?:\s|,|\(|$)/iu.test(ten.normalize('NFC').trim());
 const laVo = (chinh) => /^vỏ(?![\p{L}])/u.test(chinh.toLowerCase());
 
+/** Dòng có dấu hiệu không bắt buộc áp cho cả dòng ("…, không bắt buộc", "(tùy chọn)"), có hay không có rượu. */
+const laDongTuyChon = (ten) => {
+  const van = kyTu(ten).map(boDau1).join('');
+  return vungTuyChon(van).some(([dau, cuoi]) => dau === 0 && cuoi === van.length);
+};
+
 /**
- * Nguyên liệu theo vai trò vị. Mỗi vai trò kèm tên chính của các dòng góp vào vai trò đó, theo thứ tự trong công thức.
+ * Nguyên liệu theo vai trò vị của ly chính. Mỗi vai trò kèm tên chính của các dòng góp vào vai trò đó, theo thứ tự trong công thức.
+ * Không xếp vai trò cho dòng không bắt buộc và phần rót ly riêng uống kèm (ghi vào khongXep để trang nói rõ);
+ * chai chỉ được nhắc trong phần không bắt buộc của một dòng (phương án thay) cũng không góp vai trò.
  * @param {{ nguyen_lieu: { luong: string, ten: string }[] }} d
  * @param {{ chai: { ma: string, nhom: string }[] } & Parameters<typeof chaiTrongDong>[1]} dsChai
- * @returns {{ ma: string, ten: string, nguyenLieu: string[] }[]} chỉ vai trò có ít nhất một nguyên liệu
+ * @returns {{ ma: string, ten: string, nguyenLieu: string[] }[] & { khongXep: { ten: string, lyDo: 'tuy_chon' | 'uong_kem' }[] }}
+ *   chỉ vai trò có ít nhất một nguyên liệu
  */
 export function vaiTroVi(d, dsChai) {
   const nhomCua = new Map(dsChai.chai.map((c) => [c.ma, c.nhom]));
   const kq = VAI_TRO_VI.map((v) => ({ ma: v.ma, ten: v.ten, nguyenLieu: [] }));
+  const khongXep = [];
   for (const n of d.nguyen_lieu) {
     const chinh = tenChinh(n.ten);
     if (laDa(n.ten) || laTrangTri(n.ten) || laVo(chinh)) continue;
+    if (laDongTuyChon(n.ten) || laUongKem(n.ten)) { khongXep.push({ ten: chinh, lyDo: laDongTuyChon(n.ten) ? 'tuy_chon' : 'uong_kem' }); continue; }
     // "soda không đường", "nước ép cà chua không đường": chữ "đường" ở đây là để nói không có đường.
     const thuongChinh = chinh.toLowerCase().replace(/(?<![\p{L}])không đường(?![\p{L}])/gu, '').replace(/\s+/g, ' ').trim();
-    const chai = chaiTrongDong(n.ten, dsChai).map((x) => x.ma);
+    const chai = chaiTrongDong(n.ten, dsChai).filter((x) => !x.tuyChon).map((x) => x.ma);
     VAI_TRO_VI.forEach((v, i) => {
       if ((v.tru ?? []).some((k) => coTu(thuongChinh, k))) return;
       const quaChai = chai.some((ma) => (v.chai ?? []).includes(ma) || (v.nhomChai ?? []).includes(nhomCua.get(ma)));
@@ -235,7 +322,7 @@ export function vaiTroVi(d, dsChai) {
       if ((quaChai || quaChu) && !kq[i].nguyenLieu.includes(chinh)) kq[i].nguyenLieu.push(chinh);
     });
   }
-  return kq.filter((v) => v.nguyenLieu.length);
+  return Object.assign(kq.filter((v) => v.nguyenLieu.length), { khongXep });
 }
 
 /** Số kiểu Việt Nam, làm tròn tới `so` chữ số thập phân. */

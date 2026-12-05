@@ -4,7 +4,7 @@
 // ghi chú pha thử chỉ hiện khi kiem_chung.pha_thu đã được ghi (người viết đã tự pha đúng định lượng).
 import type { CollectionEntry } from 'astro:content';
 import dsChai from '../chai-ruou.json';
-import { GAM_MOI_DON_VI, KCAL_MOI_GAM_CON, NGUON, THANG_CON, TRANG_CACH_TINH, VAI_TRO_VI, doConCua, khoangVn, luongCon, mucCon, vaiTroVi } from '../lib/ho-so-cong-thuc.js';
+import { GAM_MOI_DON_VI, KCAL_MOI_GAM_CON, NGUON, THANG_CON, TRANG_CACH_TINH, VAI_TRO_VI, khoangVn, luongCon, mucCon, vaiTroVi } from '../lib/ho-so-cong-thuc.js';
 import { ngayVn } from '../lib/site';
 
 interface Props {
@@ -15,15 +15,17 @@ const con = luongCon(d, dsChai);
 const vai = vaiTroVi(d, dsChai);
 const donVi = (con.gamThap + con.gamCao) / 2 / GAM_MOI_DON_VI;
 const muc = d.khong_con ? 0 : mucCon(donVi);
-const chaiTheoMa = new Map(dsChai.chai.map((c) => [c.ma, c]));
-const chaiDaTinh = [...new Set(con.dong.flatMap((x) => x.ma))].map((ma) => chaiTheoMa.get(ma)!);
+// Độ cồn tham khảo đã dùng, mỗi chai (hoặc loại riêng như Cointreau) một lần, kèm cơ sở của con số để người đọc biết đó là số theo nhãn,
+// khoảng chung của cả loại hay mức điển hình.
+const chaiDaTinh = [...new Map(con.dong.flatMap((x) => x.chaiDung).map((c) => [`${c.ma}|${c.rieng ?? ''}`, c])).values()]
+  .map((c) => ({ ten: c.ten, doCon: `${khoangVn(c.doCon![0], c.doCon![1], 1)}%`, coSo: c.coSo }));
 const tron5 = (n: number) => Math.round(n / 5) * 5;
 const tenNgan = (ten: string) => ten.split(/[,(]/)[0].trim();
 const LY_DO: Record<string, string> = { it: 'dash hay giọt không quy ra ml', tuy_chon: 'không bắt buộc', khong_ro: 'không ghi lượng ml', trang_ly: 'chỉ tráng ly rồi đổ bỏ phần thừa' };
-const doConChu = (c: (typeof dsChai.chai)[number]) => {
-  const [a, b] = doConCua(c as Parameters<typeof doConCua>[0])!;
-  return `${khoangVn(a, b, 1)}%`;
-};
+const uongKem = con.dong.filter((x) => x.uongKem).map((x) => tenNgan(x.ten));
+const coDayDu = con.dongTuyChon.length > 0;
+const tenTuyChon = con.dongTuyChon.map((x) => tenNgan(x.ten)).join(', ');
+const LY_DO_VAI: Record<string, string> = { tuy_chon: 'không bắt buộc', uong_kem: 'rót ly riêng uống kèm' };
 const phaThu = d.kiem_chung.pha_thu;
 ---
 <section class="ho-so khong-in" aria-labelledby="ho-so-huong-vi">
@@ -37,7 +39,11 @@ const phaThu = d.kiem_chung.pha_thu;
   ) : (
     <p>Không nguyên liệu nào của ly này được xếp vào các vai trò {VAI_TRO_VI.map((v) => v.ten.toLowerCase()).join('; ')}.</p>
   )}
-  <p class="note">Tính từ thành phần của công thức: mỗi nguyên liệu được xếp theo vị vốn có của nó (siro ngọt, nước cốt chanh chua, bitters đắng…). Đây không phải ghi chú nếm thử. <a href={TRANG_CACH_TINH}>Cách tính</a></p>
+  <p class="note">
+    Tính từ thành phần của công thức: mỗi nguyên liệu được xếp theo vị vốn có của nó (siro ngọt, nước cốt chanh chua, bitters đắng…). Đây không phải ghi chú nếm thử.
+    {vai.khongXep.length > 0 && <> Không xếp vai trò: {vai.khongXep.map((x) => `${x.ten} (${LY_DO_VAI[x.lyDo]})`).join('; ')}.</>}
+    {' '}<a href={TRANG_CACH_TINH}>Cách tính</a>
+  </p>
 </section>
 <section class="ho-so" aria-labelledby="suc-khoe">
   <h2 id="suc-khoe">Sức khỏe và dinh dưỡng</h2>
@@ -50,12 +56,19 @@ const phaThu = d.kiem_chung.pha_thu;
         <li><strong>Khoảng {khoangVn(con.gamThap / GAM_MOI_DON_VI, con.gamCao / GAM_MOI_DON_VI, 1)} đơn vị cồn</strong> (1 đơn vị = {GAM_MOI_DON_VI} g cồn nguyên chất)</li>
         <li><strong>Khoảng {khoangVn(tron5(con.gamThap * KCAL_MOI_GAM_CON), tron5(con.gamCao * KCAL_MOI_GAM_CON))} kcal</strong> từ riêng phần cồn ({KCAL_MOI_GAM_CON} kcal mỗi gam cồn)</li>
       </ul>
-      <p>Chưa tính năng lượng từ đường trong rượu mùi, siro, nước ép hay sữa, nên tổng năng lượng của ly cao hơn con số trên.</p>
-      <p class="note">
-        Tính với độ cồn tham khảo: {chaiDaTinh.map((c) => `${c.ten} ${doConChu(c)}`).join('; ')}. Độ cồn thật khác nhau tùy nhãn chai, hãy xem nhãn chai bạn dùng.
-        {con.boQua.length > 0 && <> Không tính: {con.boQua.map((x) => `${tenNgan(x.ten)} (${LY_DO[x.lyDo]})`).join('; ')}.</>}
-        {' '}<a href={TRANG_CACH_TINH}>Cách tính</a>
+      <p>
+        Các số trên tính cho ly pha theo phần bắt buộc của công thức{uongKem.length > 0 && <>, gồm cả phần rót ly riêng uống kèm ({uongKem.join(', ')})</>}.
+        {coDayDu && <> Nếu thêm cả phần không bắt buộc ({tenTuyChon}), lượng cồn là khoảng <strong>{khoangVn(con.gamThapDayDu, con.gamCaoDayDu)} g</strong> ({khoangVn(con.gamThapDayDu / GAM_MOI_DON_VI, con.gamCaoDayDu / GAM_MOI_DON_VI, 1)} đơn vị cồn).</>}
       </p>
+      <p>Chưa tính năng lượng từ đường trong rượu mùi, siro, nước ép hay sữa, nên tổng năng lượng của ly có thể cao hơn con số trên.</p>
+      <div class="note">
+        <p>Độ cồn tham khảo dùng để tính (độ cồn thật khác nhau tùy nhãn chai, hãy xem nhãn chai bạn dùng):</p>
+        <ul>{chaiDaTinh.map((c) => <li>{c.ten}: {c.doCon}. Cơ sở: {c.coSo}</li>)}</ul>
+        <p>
+          {con.boQua.length > 0 && <>Không tính: {con.boQua.map((x) => `${tenNgan(x.ten)} (${LY_DO[x.lyDo]})`).join('; ')}. </>}
+          <a href={TRANG_CACH_TINH}>Cách tính</a>
+        </p>
+      </div>
     </>
   )}
   <p class="note">Theo <a href={NGUON.luat.url} rel="noopener">{NGUON.luat.ten}</a>, pháp luật cấm điều khiển phương tiện giao thông khi trong máu hoặc hơi thở có nồng độ cồn, và cấm người chưa đủ 18 tuổi uống rượu, bia.</p>
