@@ -21,6 +21,31 @@ const chai = z.enum(dsChai.chai.map((c) => c.ma) as [string, ...string[]]);
 // Kiểu trang trí: mã lấy từ src/trang-tri.json, dùng chung cho công thức và bài Trang trí cocktail (scripts/kiem-tra-nguon.mjs đối chiếu với nguyên liệu và các bước).
 const trangTri = z.enum(dsTrangTri.kieu.map((k) => k.ma) as [string, ...string[]]);
 
+// Mục "Mua đồ để pha" (bản thử): mỗi loại một bộ trường riêng, giống luật trong scripts/kiem-tra-nguon.mjs.
+// Nguyên liệu có lượng mỗi ly và đơn vị; dụng cụ dùng chung cho cả mẻ; ly thì một cái mỗi ly.
+// Liên kết chỉ dẫn sang trang trong website: bắt đầu bằng "/", không "//", không gạch ngược hay khoảng trắng.
+// Chữ không rỗng, không có khoảng trắng đầu hay cuối (không tự cắt, để giống CHU_GON của bộ kiểm nguồn).
+const lienKetNoiBo = z.string().regex(/^\/(?![/\\])[^\s\\]*$/);
+const chuGon = z.string().regex(/^\S(?:[\s\S]*\S)?$/);
+const coBanMuaDo = {
+  ten: chuGon,
+  dung_de: chuGon,
+  can_cu: chuGon,
+  thay_bang: chuGon.optional(),
+  lien_ket: lienKetNoiBo.optional(),
+};
+const muaDo = z
+  .array(
+    z.discriminatedUnion('loai', [
+      z.object({ loai: z.literal('nguyen_lieu'), ...coBanMuaDo, moi_ly: z.number().positive(), don_vi: chuGon, khoang: z.boolean().optional() }).strict(),
+      z.object({ loai: z.literal('dung_cu'), ...coBanMuaDo, dung_chung: z.literal(true) }).strict(),
+      z.object({ loai: z.literal('ly'), ...coBanMuaDo, moi_ly: z.literal(1), don_vi: z.literal('cái') }).strict(),
+    ]),
+  )
+  .min(2)
+  .max(3)
+  .optional();
+
 const congThuc = defineCollection({
   loader: glob({ pattern: '*.json', base: './src/noi-dung/cong-thuc' }),
   schema: z.object({
@@ -56,6 +81,10 @@ const congThuc = defineCollection({
     cac_buoc: z.array(z.string()),
     meo: z.array(z.string()).default([]),
     bien_tau: z.array(z.object({ ten: z.string(), mo_ta: z.string() })).default([]),
+    // Mục "Mua đồ để pha" (bản thử, chỉ món không cồn): 2–3 món đúng công dụng, mỗi món ghi lượng mỗi ly hoặc dùng chung.
+    // can_cu là chữ có trong nguyên liệu (nguyen_lieu), trong các bước (dung_cu), hoặc mã ly của món (ly); scripts/kiem-tra-nguon.mjs đối chiếu.
+    // lien_ket chỉ dẫn sang trang trong website; chưa có liên kết mua hàng.
+    mua_do: muaDo,
     nguon_goc: z.string().optional(),
     so_voi_iba: z.string().optional(),
     nguon: z.array(z.object({ ten: z.string(), url: z.string().url().optional() })).default([]),

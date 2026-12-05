@@ -14,6 +14,13 @@ const goc = JSON.parse(fs.readFileSync(path.join(ct, 'gin-tonic.json'), 'utf8'))
 const da = { luong: 'Đầy ly', ten: 'đá viên' };
 const mock = { khong_con: true, ruou_nen: 'Không cồn', chai: [], chai_tuy_chon: [], trang_tri: [] };
 
+// Ba món mẫu cho mục Mua đồ để pha trên nền Gin Tonic (ly highball, bước "Khuấy nhẹ"); tham số đổi món ly, dụng cụ và nguyên liệu.
+const muaDo = (ly = {}, dungCu = {}, nl = {}) => [
+  { loai: 'nguyen_lieu', ten: 'Nước tonic', dung_de: 'Rót cho đầy ly.', can_cu: 'nước tonic', moi_ly: 150, don_vi: 'ml', ...nl },
+  { loai: 'dung_cu', ten: 'Thìa khuấy dài', dung_de: 'Khuấy nhẹ từ đáy lên.', can_cu: 'khuấy nhẹ', dung_chung: true, ...dungCu },
+  { loai: 'ly', ten: 'Ly highball', dung_de: 'Ly cao đủ chỗ cho đá.', can_cu: 'highball', moi_ly: 1, don_vi: 'cái', lien_ket: '/kien-thuc/cac-loai-ly-cocktail/#ly-highball', ...ly },
+];
+
 // [cần có lỗi?, phần thay vào công thức gốc Gin Tonic]
 const CA = {
   // "không cồn" chỉ áp cho cụm đứng ngay trước; "có cồn" làm cụm bỏ qua ("bia gừng") thành đồ uống có cồn.
@@ -66,7 +73,74 @@ const CA = {
   // Bạc hà chỉ để dầm hay để xay không phải đồ trang trí, kể cả khi bước pha nhắc tới.
   't25-bac-ha-chi-dam': [true, { trang_tri: ['bac_ha'], nguyen_lieu: [{ luong: '45 ml', ten: 'gin' }, { luong: '8 lá', ten: 'bạc hà để dầm' }, da], cac_buoc: ['Dầm 8 lá bạc hà.', 'Rót gin, thêm đá.'] }],
   't26-bac-ha-de-xay': [false, { trang_tri: [], nguyen_lieu: [{ luong: '45 ml', ten: 'gin' }, { luong: '10 lá', ten: 'bạc hà để xay' }, da], cac_buoc: ['Xay gin với bạc hà và đá.'] }],
+  // Mua đồ để pha (bản thử): chỉ món không cồn, lượng khớp nguyên liệu, căn cứ có trong công thức, không liên kết ra ngoài.
+  't27-mua-do-dung': [false, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo() }],
+  't28-mua-do-mon-co-con': [true, { mua_do: muaDo() }],
+  't29-mua-do-lien-ket-ngoai': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({ lien_ket: 'https://shop.example.com/ly-cao' }) }],
+  't30-mua-do-sai-luong': [true, { ...mock, nguyen_lieu: [{ luong: '120 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo() }],
+  't31-mua-do-dung-cu-khong-dung': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({}, { can_cu: 'lắc mạnh' }) }],
+  // Chỉ công thức ghi trong src/mua-do-thu.json được bật; tên món phải đúng món căn cứ; trường theo từng loại; liên kết sau chuẩn hóa vẫn trong website.
+  't32-mua-do-ngoai-danh-sach': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo() }],
+  't33-mua-do-sai-ten': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({}, {}, { ten: 'Rum trắng' }) }],
+  't34-mua-do-lien-ket-gach-nguoc': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({ lien_ket: '/\\evil.example/ly-cao' }) }],
+  't35-mua-do-ly-ml': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({ moi_ly: 2, don_vi: 'ml' }) }],
+  't36-mua-do-nguyen-lieu-dung-chung': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({}, {}, { dung_chung: true }) }],
+  't37-mua-do-mot-mon': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo().slice(0, 1) }],
+  't38-mua-do-du-lieu-hong': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: [null, 'ly', ...muaDo().slice(1)] }],
+  't39-mua-do-dung-cu-co-luong': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({}, { moi_ly: 1, don_vi: 'cái' }) }],
+  't40-mua-do-sai-ten-ly': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({ ten: 'Ly rocks' }) }],
+  // Dụng cụ phải đúng thao tác; nguyên liệu khớp tên chính của dòng, không khớp phần "hoặc …"; liên kết kiểm thẳng đường dẫn;
+  // không khoảng trắng thừa; không lặp món.
+  't41-mua-do-dung-cu-sai-thao-tac': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({}, { ten: 'Bình lắc' }) }],
+  't42-mua-do-khop-phan-thay-the': [true, {
+    ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, { luong: '20 ml', ten: 'syrup đường, hoặc 3 thìa cà phê đường trắng' }, da],
+    mua_do: [...muaDo().slice(1), { loai: 'nguyen_lieu', ten: 'Đường trắng', dung_de: 'Pha ngọt.', can_cu: 'đường trắng', moi_ly: 20, don_vi: 'ml' }],
+  }],
+  't43-mua-do-lien-ket-ngoac': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({ lien_ket: '/kien-thuc/cac-loai-ly-cocktail/)hong' }) }],
+  't44-mua-do-khoang-trang': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({ thay_bang: '   ' }) }],
+  't45-mua-do-lap-mon': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: [muaDo()[0], muaDo()[0], muaDo()[2]] }],
+  't46-mua-do-dung-cu-la': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({}, { ten: 'Khăn lau' }) }],
+  // So trọn tên, không so chuỗi con: tên món dài hơn tên dòng, hay món chỉ chứa tên dụng cụ, đều sai.
+  't47-mua-do-ten-dai-hon-dong': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({}, {}, { ten: 'Nước tonic có đường' }) }],
+  't48-mua-do-bao-dung-cu': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({}, { ten: 'Bao đựng thìa khuấy' }) }],
+  // Thao tác phải ở dạng khẳng định và đúng là thao tác, không phải cụm danh từ ("nước lọc") hay câu phủ định.
+  't49-mua-do-can-cu-phu-dinh': [true, {
+    ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da],
+    cac_buoc: ['Rót tonic vào ly đầy đá, không lắc.', 'Khuấy nhẹ.'], mua_do: muaDo({}, { ten: 'Bình lắc', can_cu: 'không lắc' }),
+  }],
+  't50-mua-do-nuoc-loc': [true, {
+    ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da],
+    cac_buoc: ['Rót nước lọc lạnh vào ly để làm lạnh ly, rồi đổ bỏ.', 'Rót tonic vào ly đầy đá.'], mua_do: muaDo({}, { ten: 'Rây lọc', can_cu: 'lọc lạnh' }),
+  }],
+  't51-mua-do-buoc-phu-dinh': [true, {
+    ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da],
+    cac_buoc: ['Rót tonic vào ly đầy đá.', 'Không nên lắc mạnh để giữ ga.'], mua_do: muaDo({}, { ten: 'Bình lắc', can_cu: 'lắc mạnh' }),
+  }],
+  't53-mua-do-phu-dinh-xa': [true, {
+    ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da],
+    cac_buoc: ['Không cần thiết phải lắc mạnh.', 'Tránh lắc mạnh vì tonic sẽ mất ga.', 'Khuấy nhẹ thay vì lắc mạnh.'],
+    mua_do: muaDo({}, { ten: 'Bình lắc', can_cu: 'lắc mạnh' }),
+  }],
+  // Phủ định ở câu trước không làm hỏng thao tác khẳng định ở câu sau.
+  't52-mua-do-buoc-khang-dinh': [false, {
+    ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da],
+    cac_buoc: ['Không khuấy. Cho đá vào bình rồi lắc mạnh 10 giây.', 'Rót qua rây vào ly đầy đá.'], mua_do: muaDo({}, { ten: 'Bình lắc', can_cu: 'lắc mạnh' }),
+  }],
 };
+
+// Dữ liệu thật: chủ dự án duyệt thử đúng một công thức. Mở rộng phạm vi phải được duyệt lại rồi mới sửa dòng này.
+const PHAM_VI_THU = ['virgin-mojito'];
+const ctThat = path.join(repo, 'src/noi-dung/cong-thuc');
+const coMucThat = fs.readdirSync(ctThat).filter((t) => t.endsWith('.json'))
+  .filter((t) => Object.hasOwn(JSON.parse(fs.readFileSync(path.join(ctThat, t), 'utf8')), 'mua_do')).map((t) => t.replace(/\.json$/, '')).sort();
+const batThat = JSON.parse(fs.readFileSync(path.join(repo, 'src/mua-do-thu.json'), 'utf8')).cong_thuc;
+const phamViSai = [coMucThat, batThat].some((ds) => JSON.stringify([...ds].sort()) !== JSON.stringify(PHAM_VI_THU));
+if (phamViSai) console.error(`SAI phạm vi thử Mua đồ: cần đúng ${PHAM_VI_THU.join(', ')}; công thức có mua_do: ${coMucThat.join(', ') || 'không'}; src/mua-do-thu.json: ${batThat.join(', ') || 'không'}`);
+// Bật mục Mua đồ trong bản chép tạm cho các ca thử có mua_do, trừ ca kiểm danh sách bật; giữ công thức thật đang bật.
+const tepBat = path.join(tam, 'src/mua-do-thu.json');
+const dsBat = JSON.parse(fs.readFileSync(tepBat, 'utf8'));
+dsBat.cong_thuc.push(...Object.keys(CA).filter((t) => CA[t][1].mua_do && t !== 't32-mua-do-ngoai-danh-sach'));
+fs.writeFileSync(tepBat, JSON.stringify(dsBat, null, 2));
 for (const [ten, [, sua]] of Object.entries(CA)) {
   const r = {
     ...goc, ...sua, slug: ten, thu_tu: 900 + Number(ten.slice(1, 3)),
@@ -91,5 +165,5 @@ for (const [ten, [kyVong]] of Object.entries(CA)) {
 }
 const khac = out.split('\n').filter((l) => /\.(json|md|ts|astro): /.test(l) && !Object.keys(CA).some((t) => l.includes(`/${t}.json`)));
 if (khac.length) console.error(`Lỗi ngoài ca thử:\n  ${khac.join('\n  ')}`);
-if (sai || khac.length) process.exit(1);
-console.log(`Ca hồi quy bộ kiểm tra: ${Object.keys(CA).length} ca đều đúng.`);
+if (sai || khac.length || phamViSai) process.exit(1);
+console.log(`Ca hồi quy bộ kiểm tra: ${Object.keys(CA).length} ca đều đúng; phạm vi thử Mua đồ đúng ${PHAM_VI_THU.join(', ')}.`);

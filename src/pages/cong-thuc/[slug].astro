@@ -5,6 +5,8 @@ import JsonLd from '../../components/JsonLd.astro';
 import DuongDan from '../../components/DuongDan.astro';
 import HoiDap from '../../components/HoiDap.astro';
 import TheCongThuc from '../../components/TheCongThuc.astro';
+import MuaDoDePha from '../../components/MuaDoDePha.astro';
+import MuaDoDePhaCss from '../../components/MuaDoDePhaCss.astro';
 import { layCongThuc } from '../../lib/du-lieu';
 import { TRANG_KIEM_CHUNG, kiemChung } from '../../lib/kiem-chung';
 import { nhomRuouNen } from '../../lib/ruou-nen';
@@ -70,7 +72,10 @@ const trichDan = d.nguon.map((x) => x.url ?? x.ten);
 if (trichDan.length) duLieu.citation = trichDan;
 ---
 <Goc tieuDe={d.tieu_de_seo ?? `Cách pha ${d.ten} | ${TEN}`} moTa={d.mo_ta} loaiOg="article" muc="/cong-thuc/" anhOg={anhDayDu} phuDau={Boolean(d.anh)}>
-  <JsonLd slot="head" data={duLieu} />
+  <Fragment slot="head">
+    <JsonLd data={duLieu} />
+    {d.mua_do && <MuaDoDePhaCss />}
+  </Fragment>
   <article>
     {d.anh ? (
       <header class="stage stage-ct">
@@ -138,6 +143,7 @@ if (trichDan.length) duLieu.citation = trichDan;
         </div>
         <ul>{d.nguyen_lieu.map((x) => <li><span class="qty" data-goc={x.luong}>{x.luong}</span><span class="ten-nl" set:html={fmt(x.ten)} /></li>)}</ul>
         <p class="scale-note">Định lượng cho 1 ly.</p>
+        {d.mua_do && <MuaDoDePha ds={d.mua_do} />}
         {nlLa.length > 0 && (
           <p class="nl-giai-thich khong-in">
             Chưa rõ nguyên liệu? Xem giải thích:{' '}

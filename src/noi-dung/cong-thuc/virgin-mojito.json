@@ -46,6 +46,11 @@
     {"ten": "Virgin Mojito dưa hấu", "mo_ta": "Dầm thêm 4–5 miếng dưa hấu bỏ hạt cùng bạc hà. Màu hồng đẹp, vị ngọt dịu."},
     {"ten": "Mojito có cồn", "mo_ta": "Thêm 45 ml rum trắng, giảm chanh về 20 ml và syrup về 15 ml. Xem [công thức Mojito](/cong-thuc/mojito/)."}
   ],
+  "mua_do": [
+    {"loai": "nguyen_lieu", "ten": "Soda không đường", "dung_de": "Rót cuối cùng cho đầy ly, để ly có ga mà không thêm ngọt. Để lạnh sẵn và chỉ mở ngay trước khi rót để giữ ga.", "can_cu": "soda không đường", "moi_ly": 150, "don_vi": "ml", "khoang": true, "thay_bang": "nước khoáng có ga; hoặc nước ngọt có ga vị chanh, khi đó bớt syrup đường."},
+    {"loai": "dung_cu", "ten": "Chày dầm (muddler)", "dung_de": "Dầm nhẹ bạc hà với chanh và syrup ở đáy ly cho lá dậy mùi, không giã nát lá.", "can_cu": "dầm nhẹ", "dung_chung": true, "thay_bang": "chày gỗ giã tỏi hoặc đầu cán thìa gỗ, sạch và không ám mùi.", "lien_ket": "/kien-thuc/dung-cu-pha-che-co-ban/"},
+    {"loai": "ly", "ten": "Ly highball", "dung_de": "Ly cao thành thẳng, đủ chỗ cho đá gần đầy ly và soda.", "can_cu": "highball", "moi_ly": 1, "don_vi": "cái", "thay_bang": "cốc thủy tinh cao bất kỳ.", "lien_ket": "/kien-thuc/cac-loai-ly-cocktail/#ly-highball"}
+  ],
   "nguon_goc": "Virgin Mojito là cách gọi chung cho Mojito bỏ rum. Chữ \"virgin\" trong tiếng Anh được dùng để chỉ phiên bản không cồn của một cocktail, như Virgin Piña Colada hay Virgin Mary. Ly này giữ được vị chanh và bạc hà quen thuộc của [Mojito](/cong-thuc/mojito/) mà ai cũng uống được.",
   "so_voi_iba": "IBA chỉ có công thức Mojito có rượu: 45 ml rum trắng, 20 ml nước cốt chanh, 2 thìa cà phê đường mía trắng, bạc hà và soda. Virgin Mojito ở đây bỏ rum, tăng chanh và syrup để bù vị.",
   "nguon": [

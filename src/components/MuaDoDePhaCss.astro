@@ -1,0 +1,26 @@
+---
+// CSS của mục "Mua đồ để pha" (src/components/MuaDoDePha.astro). [slug].astro chỉ đặt component này vào <head>
+// (slot "head" của layout) khi công thức có mua_do, nên các trang công thức khác không nhận thêm CSS.
+// Viết inline (không bundle) vì CSS bundle của route [slug].astro dùng chung cho mọi công thức.
+---
+
+<style is:inline>
+  .mua-do { margin-top: 18px; padding: 14px 0 4px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin-bottom: 16px; }
+  .mua-do h3 { margin: 0 0 4px; font-size: 1.05rem; }
+  .mua-do-mo { margin: 0 0 8px; font-size: .88rem; color: var(--muted); }
+  .mua-do-muc { padding: 10px 0; border-bottom: 1px dashed var(--line); }
+  .mua-do-muc:last-child { border-bottom: 0; }
+  .mua-do-muc p { margin: 0 0 4px; font-size: .92rem; overflow-wrap: anywhere; }
+  .mua-do-ten { font-weight: 600; }
+  .mua-do-loai {
+    display: inline-block; margin-right: 6px; padding: 1px 8px; border: 1px solid var(--line); border-radius: 999px;
+    font-size: .74rem; font-weight: 600; color: var(--muted); vertical-align: 1px;
+  }
+  .mua-do-luong span { font-weight: 600; color: var(--accent); }
+  .mua-do-thay { color: var(--muted); }
+  .mua-do-lk { display: inline-block; padding: 6px 0; font-size: .88rem; color: var(--accent); }
+  /* Hộp nguyên liệu dính trên màn hình rộng; có thêm mục này thì hộp dài hơn màn hình, nên bỏ dính để đọc được hết. */
+  @media (min-width: 880px) {
+    .ingredients:has(.mua-do) { position: static; }
+  }
+</style>

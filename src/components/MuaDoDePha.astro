@@ -1,0 +1,69 @@
+---
+// Mục "Mua đồ để pha" (bản thử), đặt ngay sau phần kết quả của bộ tính số ly: 2–3 món đúng công dụng trong công thức
+// (nguyên liệu, dụng cụ, ly). Chỉ bật ở công thức ghi trong src/mua-do-thu.json; scripts/kiem-tra-nguon.mjs chặn các
+// công thức khác và chặn liên kết ra ngoài website (chưa có liên kết mua hàng).
+// CSS nằm ở MuaDoDePhaCss.astro, được [slug].astro đặt vào <head> khi có mục. JS viết inline: cả hai chỉ có trong HTML
+// của trang có mục này, các trang công thức khác dùng chung route [slug].astro nhưng không nhận thêm tài nguyên nào.
+// Lượng cho 1 đến SO_LY_TOI_DA ly tính sẵn khi dựng trang, script chỉ chọn chuỗi theo số ly đang hiện ở bộ tính.
+import { SO_LY_TOI_DA, TEN_LOAI, luongCanMua } from '../lib/mua-do.js';
+
+type Muc = {
+  loai: 'nguyen_lieu' | 'dung_cu' | 'ly';
+  ten: string;
+  dung_de: string;
+  moi_ly?: number;
+  don_vi?: string;
+  khoang?: boolean;
+  dung_chung?: boolean;
+  thay_bang?: string;
+  lien_ket?: string;
+};
+interface Props {
+  ds: Muc[];
+}
+const { ds } = Astro.props;
+const theoSoLy = (m: Muc) => JSON.stringify(Array.from({ length: SO_LY_TOI_DA }, (_, i) => luongCanMua(m, i + 1)));
+---
+
+<section class="mua-do khong-in" aria-labelledby="mua-do-tieu-de">
+  <h3 id="mua-do-tieu-de">Mua đồ để pha</h3>
+  <p class="mua-do-mo">
+    Những thứ cần có cho ly này, đúng việc dùng trong các bước pha. Lượng ghi theo số ly đang chọn ở trên và là lượng để
+    pha, chưa tính phần mua dư như công cụ Danh sách mua.
+  </p>
+  <div role="list" class="mua-do-ds">
+    {ds.map((m) => (
+      <div role="listitem" class="mua-do-muc">
+        <p class="mua-do-ten"><span class="mua-do-loai">{TEN_LOAI[m.loai]}</span> {m.ten}</p>
+        <p class="mua-do-dung">{m.dung_de}</p>
+        <p class="mua-do-luong">Lượng để pha: <span data-mua-do-theo-ly={theoSoLy(m)}>{luongCanMua(m, 1)}</span></p>
+        {m.thay_bang && <p class="mua-do-thay">Chưa có thì: {m.thay_bang}</p>}
+        {m.lien_ket && <a class="mua-do-lk" href={m.lien_ket} aria-label={`Xem thêm về ${m.ten}`}>Xem thêm →</a>}
+      </div>
+    ))}
+  </div>
+</section>
+
+<script is:inline>
+  // Đổi lượng theo số ly ở bộ tính (ô <output> "4 ly"). Không có JavaScript thì giữ lượng cho 1 ly.
+  // Chỉ nhận đúng dạng bộ tính ghi ("4 ly": số nguyên không có số 0 đứng đầu, một dấu cách, chữ "ly") trong phạm vi đã tính sẵn;
+  // chữ lạ (0 ly, 04 ly, 4ly, 1,5 ly, ô rỗng, quá 20) thì ẩn dòng lượng, không hiện số sai.
+  (() => {
+    const oSoLy = document.querySelector('.ingredients [data-so-ly] output');
+    const cacLuong = [...document.querySelectorAll('[data-mua-do-theo-ly]')];
+    if (!oSoLy || !cacLuong.length) return;
+    const capNhat = () => {
+      const khop = /^([1-9]\d*) ly$/.exec((oSoLy.textContent || '').trim());
+      const soLy = khop ? Number(khop[1]) : 0;
+      for (const el of cacLuong) {
+        let ds = [];
+        try { ds = JSON.parse(el.dataset.muaDoTheoLy || '[]'); } catch { ds = []; }
+        const chu = soLy >= 1 && soLy <= ds.length ? ds[soLy - 1] : undefined;
+        el.parentElement.hidden = typeof chu !== 'string';
+        if (typeof chu === 'string') el.textContent = chu;
+      }
+    };
+    new MutationObserver(capNhat).observe(oSoLy, { childList: true, characterData: true, subtree: true });
+    capNhat();
+  })();
+</script>
