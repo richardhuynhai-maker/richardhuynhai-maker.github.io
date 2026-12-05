@@ -172,6 +172,24 @@ const CA = {
     ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, { luong: '150 g', ten: 'đá viên' }],
     mua_do: [...muaDo().slice(1), { loai: 'nguyen_lieu', ten: 'Đá viên', dung_de: 'Làm lạnh ly.', can_cu: 'đá viên', moi_ly: 150, don_vi: 'g' }],
   }],
+  // Mục Lịch sử: đoạn nguon_goc cần nguồn https (không lặp) hoặc là công thức riêng; có nguồn thì phải có đoạn.
+  't66-lich-su-khong-nguon': [true, { nguon_lich_su: [], cong_thuc_rieng: false }],
+  't67-lich-su-cong-thuc-rieng': [false, { nguon_lich_su: [], cong_thuc_rieng: true }],
+  't68-lich-su-url-http': [true, { nguon_lich_su: [{ ten: 'Nguồn thử', url: 'http://example.com/a' }] }],
+  't69-lich-su-url-lap': [true, { nguon_lich_su: [{ ten: 'Nguồn A', url: 'https://example.com/a' }, { ten: 'Nguồn B', url: 'https://example.com/a' }] }],
+  't70-lich-su-khong-doan': [true, { nguon_goc: undefined, nguon_lich_su: [{ ten: 'Nguồn A', url: 'https://example.com/a' }] }],
+  // Lượng cồn: dòng có rượu phải ghi ml, dash hay giọt; món có cồn phải ra lớn hơn 0 g; tráng ly rồi đổ bỏ thì không tính;
+  // dòng ml gặp chai chưa có độ cồn tham khảo (chỉ dùng theo dash) thì báo lỗi.
+  't71-con-khong-ghi-ml': [true, { nguyen_lieu: [{ luong: '1 chén', ten: 'gin' }, { luong: '120 ml', ten: 'nước tonic' }, da] }],
+  't72-con-chi-dash': [true, { chai: ['gin'], chai_thay: {}, trang_tri: [], nguyen_lieu: [{ luong: '2 dash', ten: 'gin' }, { luong: '120 ml', ten: 'nước tonic' }, da] }],
+  't73-con-trang-ly': [false, {
+    chai: ['gin', 'absinthe'], chai_tuy_chon: [], chai_thay: {}, trang_tri: [],
+    nguyen_lieu: [{ luong: '45 ml', ten: 'gin' }, { luong: '10 ml', ten: 'absinthe để tráng ly (đổ bỏ phần thừa)' }, { luong: '120 ml', ten: 'nước tonic' }, da],
+  }],
+  't74-con-ml-chai-chua-co-do-con': [true, {
+    chai: ['gin', 'peychaud'], chai_tuy_chon: [], chai_thay: {}, trang_tri: [],
+    nguyen_lieu: [{ luong: '45 ml', ten: 'gin' }, { luong: '5 ml', ten: 'Peychaud’s bitters' }, { luong: '120 ml', ten: 'nước tonic' }, da],
+  }],
 };
 
 // Dữ liệu thật: chủ dự án duyệt thử ở Virgin Mojito, rồi (05/12/2026) mở rộng cho đủ 10 công thức không cồn.

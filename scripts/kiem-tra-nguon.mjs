@@ -4,6 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { GIOI_HAN, baoKetQua, docHtml, giaiMaEntity, laLienKetNgoai, lietKeTep, saiDoDai } from './thu-vien-kiem-tra.mjs';
 import { laDa, phanTich, tenGoc } from '../src/lib/danh-sach-mua.js';
+import { chaiTrongDong, luongCon } from '../src/lib/ho-so-cong-thuc.js';
 
 const goc = fileURLToPath(new URL('../', import.meta.url));
 const loi = [];
@@ -23,7 +24,7 @@ const batBuoc = {
 };
 const tuyChon = {
   slug: 'chuỗi', thu_tu: 'số', tieu_de_seo: 'chuỗi', la_bien_tau: 'boolean', meo: 'mảng',
-  bien_tau: 'mảng', nguon_goc: 'chuỗi', faq: 'mảng', tu_khoa: 'mảng', anh: 'chuỗi',
+  bien_tau: 'mảng', nguon_goc: 'chuỗi', nguon_lich_su: 'mảng', cong_thuc_rieng: 'boolean', faq: 'mảng', tu_khoa: 'mảng', anh: 'chuỗi',
   khong_con: 'boolean', so_voi_iba: 'chuỗi', nguon: 'mảng', kiem_chung: 'đối tượng', da_thay: 'mảng',
   chai_tuy_chon: 'mảng', chai_thay: 'đối tượng', thoi_gian_ngam_phut: 'số', mua_do: 'mảng',
 };
@@ -388,6 +389,33 @@ function chay() {
       }
     }
   }
+  // Độ cồn tham khảo (mục Sức khỏe và dinh dưỡng, trang /cach-tinh-luong-con/): mỗi chai có do_con là một số, một cặp
+  // [thấp, cao] tăng dần hoặc null (chai chỉ dùng theo dash), co_so_do_con ghi cơ sở của con số, và nguon_do_con trỏ vào
+  // bảng nguon_do_con (null khi do_con null). Mỗi nguồn trong bảng có url https:// riêng và phải có chai dùng tới.
+  const bangNguonDoCon = laDoiTuong(dsChai.nguon_do_con) ? dsChai.nguon_do_con : {};
+  if (!laDoiTuong(dsChai.nguon_do_con)) baoLoi(tepChai, 'cần bảng nguon_do_con (đối tượng: mã → { ten, url })');
+  const urlNguonDoCon = new Map();
+  for (const [k, v] of Object.entries(bangNguonDoCon)) {
+    if (!laDoiTuong(v) || typeof v.ten !== 'string' || !v.ten.trim() || !urlHopLe(v.url, true)) baoLoi(tepChai, `nguon_do_con.${k} cần ten và url https:// hợp lệ`);
+    else if (urlNguonDoCon.has(v.url)) baoLoi(tepChai, `nguon_do_con.${k} trùng url với nguon_do_con.${urlNguonDoCon.get(v.url)}`);
+    else urlNguonDoCon.set(v.url, k);
+  }
+  const nguonDoConDung = new Set();
+  const soDoCon = (x) => typeof x === 'number' && Number.isFinite(x) && x > 0 && x <= 100;
+  for (const c of dsChai.chai) {
+    if (!laDoiTuong(c) || typeof c.ma !== 'string') continue;
+    const dc = c.do_con;
+    if (!Object.hasOwn(c, 'do_con') || !(dc === null || soDoCon(dc) || (Array.isArray(dc) && dc.length === 2 && dc.every(soDoCon) && dc[0] < dc[1]))) {
+      baoLoi(tepChai, `chai ${c.ma}: do_con phải là số trong (0, 100], cặp [thấp, cao] tăng dần, hoặc null`);
+    }
+    if (typeof c.co_so_do_con !== 'string' || !c.co_so_do_con.trim()) baoLoi(tepChai, `chai ${c.ma}: thiếu co_so_do_con (cơ sở của độ cồn tham khảo)`);
+    if (dc === null || !Object.hasOwn(c, 'do_con')) {
+      if (c.nguon_do_con != null) baoLoi(tepChai, `chai ${c.ma}: do_con null thì nguon_do_con cũng phải null`);
+    } else if (typeof c.nguon_do_con !== 'string' || !Object.hasOwn(bangNguonDoCon, c.nguon_do_con)) {
+      baoLoi(tepChai, `chai ${c.ma}: nguon_do_con ${JSON.stringify(c.nguon_do_con)} không có trong bảng nguon_do_con`);
+    } else nguonDoConDung.add(c.nguon_do_con);
+  }
+  for (const k of Object.keys(bangNguonDoCon)) if (!nguonDoConDung.has(k)) baoLoi(tepChai, `nguon_do_con.${k} không chai nào dùng`);
   const tuCoCon = dsChai.tu_co_con.map((t) => kyTu(t).join(''));
   const khongTinh = dsChai.khong_tinh.map((t) => kyTu(t).join(''));
   const dongKhongCon = dsChai.dong_khong_con.map((t) => kyTu(t).join(''));
@@ -420,6 +448,33 @@ function chay() {
       vung.push(g);
     }
     return vung;
+  }
+  // Lượng cồn của mục Sức khỏe và dinh dưỡng (src/lib/ho-so-cong-thuc.js). Thư viện có bản luật khớp chai riêng (chạy trong trang),
+  // nên phải nhận đúng các chai như bộ kiểm này, kể cả chai nào chỉ có ở phần không bắt buộc. Món có cồn phải tính ra lượng cồn
+  // lớn hơn 0, và mọi dòng có rượu phải ghi lượng bằng ml, dash hoặc giọt; món không cồn không có dòng nào được tính.
+  function kiemTraLuongCon(tep, duLieu, lanXuatHien) {
+    const theoThuVien = new Map();
+    for (const n of duLieu.nguyen_lieu) {
+      if (typeof n?.ten !== 'string') return;
+      for (const { ma, tuyChon } of chaiTrongDong(n.ten, dsChai)) {
+        if (!theoThuVien.has(ma)) theoThuVien.set(ma, []);
+        theoThuVien.get(ma).push(tuyChon);
+      }
+    }
+    const lech = [...new Set([...theoThuVien.keys(), ...lanXuatHien.keys()])]
+      .filter((ma) => !theoThuVien.has(ma) || !lanXuatHien.has(ma) || theoThuVien.get(ma).every(Boolean) !== lanXuatHien.get(ma).every(Boolean));
+    if (lech.length) baoLoi(tep, `src/lib/ho-so-cong-thuc.js nhận chai khác bộ kiểm (${lech.join(', ')}); sửa cho hai bản luật khớp nhau`);
+    if (duLieu.nguyen_lieu.some((n) => typeof n?.luong !== 'string')) return;
+    let con;
+    try { con = luongCon(duLieu, dsChai); } catch (e) { baoLoi(tep, `không tính được lượng cồn: ${e.message}`); return; }
+    if (duLieu.khong_con === true) {
+      if (con.dong.length) baoLoi(tep, 'công thức không cồn nhưng có dòng được tính lượng cồn');
+      return;
+    }
+    for (const b of con.boQua.filter((x) => x.lyDo === 'khong_ro')) {
+      baoLoi(tep, `dòng "${b.luong} ${b.ten}" có rượu nhưng không ghi lượng bằng ml, dash hay giọt; không tính được lượng cồn`);
+    }
+    if (!(con.gamThap > 0)) baoLoi(tep, 'công thức có cồn nhưng tính ra 0 g cồn (mọi dòng có rượu đều bị bỏ qua)');
   }
   // Mỗi công thức ghi chai bắt buộc (chai), chai không bắt buộc (chai_tuy_chon) và cách thay chính công thức cho phép
   // (chai_thay); các danh sách này phải khớp đúng các dòng nguyên liệu.
@@ -496,6 +551,7 @@ function chay() {
     for (const ma of tuy) {
       if (lanXuatHien.get(ma)?.some((x) => !x)) baoLoi(tep, `${ma} nằm trong "chai_tuy_chon" nhưng có dòng nguyên liệu dùng nó như bắt buộc (thiếu "không bắt buộc", "tùy chọn", "tùy thích" hoặc "nếu không có")`);
     }
+    kiemTraLuongCon(tep, duLieu, lanXuatHien);
     // chai_thay: { chai bắt buộc: [chai thay thế | "khong_can_chai"] }, chỉ ghi cách thay có trong Mẹo hoặc Hỏi đáp của chính công thức.
     // Sai kiểu (như chai_thay: null) đã báo ở kiemTraTruong; không dừng cả lượt soát.
     if (!laDoiTuong(duLieu.chai_thay)) return;
@@ -686,20 +742,29 @@ function chay() {
     }
     for (const [truong, cacKhoa] of Object.entries({
       nguyen_lieu: { luong: 'chuỗi', ten: 'chuỗi' }, bien_tau: { ten: 'chuỗi', mo_ta: 'chuỗi' },
-      nguon: { ten: 'chuỗi' }, faq: { hoi: 'chuỗi', dap: 'chuỗi' },
+      nguon: { ten: 'chuỗi' }, faq: { hoi: 'chuỗi', dap: 'chuỗi' }, nguon_lich_su: { ten: 'chuỗi', url: 'chuỗi' },
     })) {
       if (!Array.isArray(duLieu[truong])) continue;
       duLieu[truong].forEach((muc, i) => {
         const tienTo = `${truong}[${i}].`;
         if (!kiemTraTruong(tep, muc, cacKhoa, truong === 'nguon' ? { url: 'chuỗi' } : {}, tienTo)) return;
-        if (truong === 'nguyen_lieu') for (const khoa of ['luong', 'ten']) {
+        if (['nguyen_lieu', 'nguon_lich_su'].includes(truong)) for (const khoa of Object.keys(cacKhoa)) {
           if (typeof muc[khoa] === 'string' && !muc[khoa].trim()) baoLoi(tep, `${tienTo}${khoa} không được rỗng`);
         }
-        if (truong === 'nguon' && Object.hasOwn(muc, 'url') && !urlHopLe(muc.url, true)) {
+        if (['nguon', 'nguon_lich_su'].includes(truong) && Object.hasOwn(muc, 'url') && !urlHopLe(muc.url, true)) {
           baoLoi(tep, `${tienTo}url phải là URL https:// hợp lệ`);
         }
       });
     }
+    // Mục Lịch sử: đoạn nguon_goc chỉ được hiện khi mỗi ý có nguồn (nguon_lich_su), hoặc khi đây là công thức riêng của site
+    // (cong_thuc_rieng) và đoạn văn chỉ kể về chính công thức. Không có nguồn thì bỏ đoạn, không để đoạn không nguồn nằm im trong dữ liệu.
+    const nguonLichSu = Array.isArray(duLieu.nguon_lich_su) ? duLieu.nguon_lich_su : [];
+    if (typeof duLieu.nguon_goc === 'string' && !nguonLichSu.length && duLieu.cong_thuc_rieng !== true) {
+      baoLoi(tep, 'nguon_goc cần nguon_lich_su (nguồn cho các ý trong đoạn) hoặc cong_thuc_rieng: true; không tìm được nguồn thì bỏ đoạn');
+    }
+    if (nguonLichSu.length && typeof duLieu.nguon_goc !== 'string') baoLoi(tep, 'có nguon_lich_su nhưng không có đoạn nguon_goc');
+    const urlLichSu = nguonLichSu.map((x) => x?.url);
+    urlLichSu.forEach((u, i) => { if (typeof u === 'string' && urlLichSu.indexOf(u) !== i) baoLoi(tep, `nguon_lich_su[${i}].url bị lặp: ${u}`); });
     for (const truong of ['ngay_dang', 'ngay_cap_nhat']) {
       if (!ngayHopLe(duLieu[truong])) baoLoi(tep, `${truong} không phải ngày hợp lệ (YYYY-MM-DD)`);
     }

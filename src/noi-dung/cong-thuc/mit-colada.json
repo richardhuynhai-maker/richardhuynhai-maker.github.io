@@ -41,6 +41,7 @@
     {"ten": "Mít colada không cồn", "mo_ta": "Bỏ rum, thêm 30 ml nước dừa tươi rồi xay như bình thường."}
   ],
   "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên khung rum và cốt dừa của Piña Colada, dùng mít thay dứa.",
+  "cong_thuc_rieng": true,
   "so_voi_iba": "Mít colada không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir, dựa trên [Piña Colada](/cong-thuc/pina-colada/), dùng mít chín thay nước dứa và thêm chút chanh.",
   "faq": [
     {"hoi": "Dùng mít sấy được không?", "dap": "Không nên. Mít sấy khô giòn, không xay mịn được và vị khác hẳn. Hãy dùng mít tươi hoặc mít đông lạnh."},

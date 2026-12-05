@@ -46,7 +46,8 @@
     {"loai": "dung_cu", "ten": "Chày dầm (muddler)", "dung_de": "Dầm gừng với syrup trong bình lắc cho gừng dập và ra mùi.", "can_cu": "dầm cho gừng dập", "dung_chung": true, "thay_bang": "chày gỗ giã tỏi hoặc đầu cán thìa gỗ, sạch và không ám mùi.", "lien_ket": "/kien-thuc/dung-cu-pha-che-co-ban/"},
     {"loai": "dung_cu", "ten": "Bình lắc (shaker)", "dung_de": "Lắc nước dứa, chanh và phần gừng đã dầm với đá cho lạnh trước khi lọc ra ly.", "can_cu": "lắc khoảng 10 giây", "dung_chung": true, "thay_bang": "không có bình lắc thì dầm gừng ngay trong ly, thêm nước dứa, chanh và đá, khuấy đều rồi rót soda.", "lien_ket": "/kien-thuc/dung-cu-pha-che-co-ban/"}
   ],
-  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, kết hợp dứa và gừng, hai nguyên liệu quen thuộc trong bếp Việt.",
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, kết hợp dứa, gừng và soda.",
+  "cong_thuc_rieng": true,
   "so_voi_iba": "Đồ uống không cồn này không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir.",
   "faq": [
     {"hoi": "Pha sẵn cho nhiều người được không?", "dap": "Được. Dầm gừng với syrup, trộn với nước dứa và chanh trong bình, để ngăn mát; khi phục vụ mới rót ra ly đá và thêm soda."},

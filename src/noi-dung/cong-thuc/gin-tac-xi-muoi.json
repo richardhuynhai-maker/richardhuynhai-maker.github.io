@@ -41,7 +41,8 @@
   "bien_tau": [
     {"ten": "Tắc xí muội không cồn", "mo_ta": "Bỏ gin, tăng soda lên khoảng 150 ml. Xem thêm [soda tắc xí muội](/cong-thuc/soda-tac-xi-muoi/)."}
   ],
-  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, lấy ý từ ly tắc xí muội quen thuộc ở các quán nước Sài Gòn, pha theo kiểu Collins với gin và soda.",
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, lấy ý từ nước tắc xí muội, pha theo kiểu Collins với gin và soda.",
+  "cong_thuc_rieng": true,
   "so_voi_iba": "Gin tắc xí muội không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir, dựa trên khung gin, chua, ngọt và soda của [Tom Collins](/cong-thuc/tom-collins/), dùng tắc và xí muội thay chanh vàng.",
   "faq": [
     {"hoi": "Xí muội là gì?", "dap": "Là mơ hoặc mận ướp muối, đường rồi phơi khô, có vị mặn, ngọt và chua. Ở Việt Nam thường bán trong hũ ở chợ và tiệm tạp hóa."},

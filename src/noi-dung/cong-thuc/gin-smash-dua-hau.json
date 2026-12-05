@@ -41,7 +41,8 @@
   "bien_tau": [
     {"ten": "Smash dưa hấu bạc hà", "mo_ta": "Thay húng quế bằng 8 lá bạc hà. Ly mát hơn, giống kiểu Mojito dưa hấu."}
   ],
-  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên khung của Gin Basil Smash và thêm dưa hấu, loại quả rẻ và bán quanh năm ở Việt Nam.",
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên khung của Gin Basil Smash và thêm dưa hấu.",
+  "cong_thuc_rieng": true,
   "so_voi_iba": "Gin smash dưa hấu húng quế không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir, dựa trên [Gin Basil Smash](/cong-thuc/gin-basil-smash/), thêm dưa hấu và giảm gin, chanh, đường cho hợp vị trái cây.",
   "faq": [
     {"hoi": "Dùng nước dưa hấu ép thay dưa hấu cắt khối được không?", "dap": "Được. Dùng khoảng 45 ml nước dưa hấu, bỏ bước dầm dưa nhưng vẫn dầm lá húng quế."},

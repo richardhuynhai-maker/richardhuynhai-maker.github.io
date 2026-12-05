@@ -43,7 +43,8 @@
     {"ten": "Margarita dưa hấu đá xay", "mo_ta": "Thay nước dưa hấu bằng 100 g dưa hấu cắt khối để đông, xay với các nguyên liệu khác và một ít đá."},
     {"ten": "Margarita dưa hấu không viền ớt", "mo_ta": "Chỉ dùng muối hạt nhỏ để làm viền, hoặc bỏ hẳn viền nếu không thích vị mặn."}
   ],
-  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên khung của Margarita và lấy ý từ món dưa hấu chấm muối ớt quen thuộc ở Việt Nam.",
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên khung của Margarita và lấy ý từ món dưa hấu chấm muối ớt.",
+  "cong_thuc_rieng": true,
   "so_voi_iba": "Margarita dưa hấu muối ớt không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir, dựa trên khung tequila, rượu mùi cam và chanh của [Margarita](/cong-thuc/margarita/), thêm nước dưa hấu và viền muối ớt.",
   "faq": [
     {"hoi": "Không có triple sec thì sao?", "dap": "Bỏ triple sec và thêm 15 ml syrup đường. Ly sẽ mất mùi cam nhưng vẫn cân bằng chua ngọt."},

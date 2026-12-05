@@ -39,7 +39,8 @@
   "bien_tau": [
     {"ten": "Daiquiri mãng cầu đá xay", "mo_ta": "Xay tất cả với khoảng 1 cốc đá viên, rót vào ly lớn. Ly giống sinh tố mãng cầu có rượu."}
   ],
-  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên khung của Daiquiri và dùng mãng cầu xiêm, loại quả quen thuộc trong các ly sinh tố ở miền Nam.",
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên khung của Daiquiri và dùng mãng cầu xiêm.",
+  "cong_thuc_rieng": true,
   "so_voi_iba": "Daiquiri mãng cầu không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir, dựa trên khung rum trắng, chanh và đường của [Daiquiri](/cong-thuc/daiquiri/), thêm mãng cầu xiêm.",
   "faq": [
     {"hoi": "Dùng mãng cầu ta (mãng cầu na) được không?", "dap": "Được, nhưng mãng cầu ta ngọt hơn và ít chua; khi đó bỏ syrup và tăng chanh lên 25 ml."},

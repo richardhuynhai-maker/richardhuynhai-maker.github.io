@@ -43,7 +43,8 @@
   "bien_tau": [
     {"ten": "Sangria vang trắng", "mo_ta": "Dùng vang trắng khô thay vang đỏ, thêm vài lát vải hoặc chanh dây. Ly nhẹ và tươi hơn."}
   ],
-  "nguon_goc": "Sangria là đồ uống truyền thống của Tây Ban Nha và Bồ Đào Nha, có rất nhiều cách pha. Bản này là công thức của Saigon Shake & Stir, dùng trái cây nhiệt đới dễ mua ở Việt Nam.",
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir theo kiểu sangria, dùng vang đỏ, brandy, nước cam và trái cây nhiệt đới như xoài, dứa.",
+  "cong_thuc_rieng": true,
   "so_voi_iba": "Sangria không có trong danh sách cocktail chính thức của IBA. Bản trái cây nhiệt đới này là công thức của Saigon Shake & Stir.",
   "faq": [
     {"hoi": "Không có brandy thì sao?", "dap": "Có thể bỏ, hoặc thay bằng 15 ml rượu mùi cam. Ly sẽ nhẹ hơn và vẫn thơm trái cây."},

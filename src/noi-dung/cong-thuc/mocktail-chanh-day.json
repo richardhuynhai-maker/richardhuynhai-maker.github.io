@@ -50,7 +50,8 @@
     {"loai": "dung_cu", "ten": "Bình lắc (shaker)", "dung_de": "Lắc mạnh ruột chanh dây với chanh, syrup và đá để ruột chanh dây tách nước.", "can_cu": "lắc mạnh", "dung_chung": true, "thay_bang": "hũ thủy tinh có nắp vặn chặt.", "lien_ket": "/kien-thuc/dung-cu-pha-che-co-ban/"},
     {"loai": "ly", "ten": "Ly highball", "dung_de": "Ly cao thành thẳng, đủ chỗ cho đá đầy ly và soda.", "can_cu": "highball", "moi_ly": 1, "don_vi": "cái", "thay_bang": "cốc thủy tinh cao bất kỳ.", "lien_ket": "/kien-thuc/cac-loai-ly-cocktail/#ly-highball"}
   ],
-  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên kiểu nước chanh dây pha soda rất quen thuộc ở các quán nước Việt Nam. Chanh dây được trồng nhiều ở Lâm Đồng và Tây Nguyên nên quanh năm đều dễ mua.",
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, pha nước chanh dây với soda.",
+  "cong_thuc_rieng": true,
   "so_voi_iba": "Đồ uống không cồn này không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir.",
   "faq": [
     {"hoi": "Có cần lọc hạt chanh dây không?", "dap": "Không bắt buộc. Lọc thì nước mịn hơn; để lại ít hạt thì ly trông đẹp và có độ giòn khi uống."},

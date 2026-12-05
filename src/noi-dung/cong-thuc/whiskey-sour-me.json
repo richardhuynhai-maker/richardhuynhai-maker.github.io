@@ -39,7 +39,8 @@
   "bien_tau": [
     {"ten": "Rum sour me", "mo_ta": "Thay bourbon bằng rum vàng. Ly ngọt và thơm mật mía hơn, rất hợp với vị me."}
   ],
-  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên khung của Whiskey Sour và lấy ý từ ly me đá, nước me chua đường quen thuộc ở các quán nước Việt Nam.",
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên khung của Whiskey Sour và lấy ý từ ly me đá.",
+  "cong_thuc_rieng": true,
   "so_voi_iba": "Whiskey sour me không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir, dựa trên [Whiskey Sour](/cong-thuc/whiskey-sour/), thay phần lớn nước chanh bằng nước me chua và dùng syrup đường nâu.",
   "faq": [
     {"hoi": "Dùng me ngọt được không?", "dap": "Không nên. Me ngọt thiếu vị chua để cân rượu; ly sẽ ngọt ngấy. Hãy dùng me chua (me vắt)."},

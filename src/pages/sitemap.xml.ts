@@ -4,6 +4,7 @@ import { layCongThuc, layKienThuc, layTrang, moiNhat } from '../lib/du-lieu';
 import { nhomRuouNen } from '../lib/ruou-nen';
 import { TRANG_KHONG_BINH_LAC, khongCanBinhLac } from '../lib/khong-binh-lac';
 import { CONG_CU, URL_GOC, ngayIso } from '../lib/site';
+import { NGAY_CACH_TINH, TRANG_CACH_TINH } from '../lib/ho-so-cong-thuc.js';
 
 export const GET: APIRoute = async () => {
   const congThuc = await layCongThuc();
@@ -20,6 +21,7 @@ export const GET: APIRoute = async () => {
     ...congThuc.map((r): [string, Date] => [`/cong-thuc/${r.id}/`, r.data.ngay_cap_nhat]),
     ...kienThuc.map((b): [string, Date] => [`/kien-thuc/${b.id}/`, b.data.ngay_cap_nhat]),
     ...trang.map((t): [string, Date] => [`/${t.id}/`, t.data.ngay_cap_nhat]),
+    [TRANG_CACH_TINH, new Date(NGAY_CACH_TINH)],
   ];
   const dong = ds.map(([p, d]) => `  <url><loc>${URL_GOC}${p}</loc><lastmod>${ngayIso(d)}</lastmod></url>`);
   const xml =

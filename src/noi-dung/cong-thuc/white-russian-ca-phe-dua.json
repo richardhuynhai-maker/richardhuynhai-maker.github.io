@@ -39,7 +39,8 @@
   "bien_tau": [
     {"ten": "Cà phê cốt dừa đá xay có rượu", "mo_ta": "Cho tất cả vào máy xay với khoảng 1 cốc đá, xay mịn. Ly thành món đá xay béo như cà phê cốt dừa ngoài quán."}
   ],
-  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên White Russian và lấy ý từ cà phê cốt dừa, món cà phê quen thuộc ở các quán cà phê Việt Nam.",
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên White Russian và lấy ý từ cà phê cốt dừa.",
+  "cong_thuc_rieng": true,
   "so_voi_iba": "White Russian cà phê dừa không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir, dựa trên [White Russian](/cong-thuc/white-russian/), thêm cà phê phin và thay kem tươi bằng nước cốt dừa với sữa đặc.",
   "faq": [
     {"hoi": "Uống ly này buổi tối có mất ngủ không?", "dap": "Có thể, vì ly có cà phê thật. Người nhạy cảm với caffeine nên giảm cà phê hoặc uống sớm."},

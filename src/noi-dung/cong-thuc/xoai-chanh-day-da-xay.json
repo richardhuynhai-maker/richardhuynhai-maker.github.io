@@ -45,7 +45,8 @@
     {"loai": "dung_cu", "ten": "Máy xay sinh tố", "dung_de": "Xay xoài, chanh dây, syrup, nước và đá đến khi mịn và sánh.", "can_cu": "xay đến khi mịn", "dung_chung": true, "thay_bang": "dầm thật nhuyễn xoài, trộn đều với chanh dây, syrup và nước rồi rót vào ly đầy đá; ly không sánh như bản xay."},
     {"loai": "ly", "ten": "Ly highball", "dung_de": "Ly cao đủ chỗ cho phần đá xay sánh.", "can_cu": "highball", "moi_ly": 1, "don_vi": "cái", "thay_bang": "cốc thủy tinh cao bất kỳ.", "lien_ket": "/kien-thuc/cac-loai-ly-cocktail/#ly-highball"}
   ],
-  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, kết hợp xoài và chanh dây, hai loại quả nhiệt đới dễ mua ở Việt Nam.",
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, kết hợp xoài và chanh dây.",
+  "cong_thuc_rieng": true,
   "so_voi_iba": "Đồ uống không cồn này không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir.",
   "faq": [
     {"hoi": "Không có máy xay thì sao?", "dap": "Dầm thật nhuyễn xoài, trộn đều với chanh dây, syrup và nước, rồi rót vào ly đầy đá. Ly sẽ không sánh như bản xay."},

@@ -39,7 +39,8 @@
   "bien_tau": [
     {"ten": "Bia chanh muối ớt", "mo_ta": "Dầm thêm 1 lát ớt cùng chanh muối. Ly cay nhẹ, hợp đồ nhắm."}
   ],
-  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, kết hợp bia lager với chanh muối, thứ nhiều gia đình Việt ngâm sẵn trong hũ.",
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, kết hợp bia lager với chanh muối.",
+  "cong_thuc_rieng": true,
   "so_voi_iba": "Bia chanh muối không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir.",
   "faq": [
     {"hoi": "Dùng loại bia nào?", "dap": "Bia lager vàng nhẹ phổ biến ở Việt Nam là hợp nhất. Bia đen hoặc bia có vị đắng đậm sẽ át mùi chanh muối."},

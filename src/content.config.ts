@@ -85,7 +85,12 @@ const congThuc = defineCollection({
     // can_cu là chữ có trong nguyên liệu (nguyen_lieu), trong các bước (dung_cu), hoặc mã ly của món (ly); scripts/kiem-tra-nguon.mjs đối chiếu.
     // lien_ket chỉ dẫn sang trang trong website; chưa có liên kết mua hàng.
     mua_do: muaDo,
+    // Đoạn Lịch sử. Mỗi ý trong đoạn phải có trong một nguồn của nguon_lich_su (viết lại bằng lời của site, không chép);
+    // ý không tìm được nguồn thì bỏ. Công thức riêng của site (cong_thuc_rieng) chỉ kể về chính công thức, không cần nguồn ngoài.
+    // Không có nguồn và không phải công thức riêng thì trang không hiện mục Lịch sử.
     nguon_goc: z.string().optional(),
+    nguon_lich_su: z.array(z.object({ ten: z.string(), url: z.string().url() })).default([]),
+    cong_thuc_rieng: z.boolean().default(false),
     so_voi_iba: z.string().optional(),
     nguon: z.array(z.object({ ten: z.string(), url: z.string().url().optional() })).default([]),
     // Mức kiểm chứng (xem src/lib/kiem-chung.ts). Chỉ điền khi việc đó đã thật sự diễn ra.

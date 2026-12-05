@@ -41,7 +41,8 @@
     {"ten": "Daiquiri xoài đá xay", "mo_ta": "Cho tất cả vào máy xay với khoảng 1 cốc đá viên, xay mịn rồi rót vào ly lớn. Ly mát lạnh, hợp ngày nắng."},
     {"ten": "Daiquiri xoài chanh dây", "mo_ta": "Thay 15 ml nước cốt chanh bằng 15 ml ruột chanh dây. Ly thơm và chua kiểu nhiệt đới hơn."}
   ],
-  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên khung rum trắng, chanh và đường của Daiquiri, thêm xoài cát chín, loại trái cây quen thuộc ở miền Tây Nam Bộ.",
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên khung rum trắng, chanh và đường của Daiquiri, thêm xoài cát chín.",
+  "cong_thuc_rieng": true,
   "so_voi_iba": "Daiquiri xoài không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir, dựa trên khung của [Daiquiri](/cong-thuc/daiquiri/) cổ điển và thêm xoài xay.",
   "faq": [
     {"hoi": "Dùng xoài đông lạnh được không?", "dap": "Được. Rã đông rồi xay; xoài đông lạnh thường kém thơm hơn xoài tươi một chút nên có thể cần thêm 5 ml syrup."},

@@ -45,7 +45,8 @@
     {"loai": "nguyen_lieu", "ten": "Soda không đường", "dung_de": "Rót từ từ theo thành ly sau khi cho đá. Để lạnh sẵn để giữ ga.", "can_cu": "soda không đường", "moi_ly": 100, "don_vi": "ml"},
     {"loai": "ly", "ten": "Ly highball", "dung_de": "Ly cao thành thẳng, đủ chỗ cho đá đầy ly và soda.", "can_cu": "highball", "moi_ly": 1, "don_vi": "cái", "thay_bang": "cốc thủy tinh cao bất kỳ.", "lien_ket": "/kien-thuc/cac-loai-ly-cocktail/#ly-highball"}
   ],
-  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, lấy ý từ nước sả gừng mật ong quen thuộc trong nhiều gia đình Việt, thêm soda và đá cho mát.",
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, lấy ý từ nước sả gừng mật ong, thêm soda và đá.",
+  "cong_thuc_rieng": true,
   "so_voi_iba": "Đồ uống không cồn này không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir.",
   "faq": [
     {"hoi": "Uống nóng được không?", "dap": "Được. Bỏ đá và soda, pha 150 ml nước sả gừng còn ấm với mật ong và chanh; ly ấm, hợp ngày mưa."},

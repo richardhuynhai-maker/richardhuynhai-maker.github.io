@@ -39,7 +39,8 @@
   "bien_tau": [
     {"ten": "Rum nước dừa dứa", "mo_ta": "Thay 30 ml nước dừa bằng 30 ml nước ép dứa. Ly thơm và ngọt kiểu nhiệt đới hơn."}
   ],
-  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, kết hợp rum trắng với nước dừa tươi và tắc, những thứ dễ mua ở mọi khu chợ Việt Nam.",
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, kết hợp rum trắng với nước dừa tươi và tắc.",
+  "cong_thuc_rieng": true,
   "so_voi_iba": "Rum nước dừa tắc không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir.",
   "faq": [
     {"hoi": "Dùng nước dừa đóng chai được không?", "dap": "Được, nhưng chọn loại không thêm đường và bỏ syrup. Nước dừa tươi vẫn thơm hơn."},

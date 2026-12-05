@@ -40,7 +40,8 @@
   "bien_tau": [
     {"ten": "Old Fashioned rum đường thốt nốt", "mo_ta": "Thay bourbon bằng rum vàng. Ly ngọt và thơm mật mía hơn."}
   ],
-  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên Old Fashioned và dùng đường thốt nốt, đặc sản quen thuộc của vùng Bảy Núi, An Giang.",
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên Old Fashioned và dùng đường thốt nốt.",
+  "cong_thuc_rieng": true,
   "so_voi_iba": "Old Fashioned đường thốt nốt không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir, dựa trên [Old Fashioned](/cong-thuc/old-fashioned/) và dùng syrup đường thốt nốt thay đường.",
   "faq": [
     {"hoi": "Dùng đường thốt nốt dạng bánh được không?", "dap": "Được. Bào hoặc đập nhỏ bánh đường rồi đun với nước như bình thường; dạng bánh hay dạng sệt đều làm syrup được."},

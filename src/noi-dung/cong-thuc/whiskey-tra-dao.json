@@ -40,7 +40,8 @@
     {"ten": "Rum trà đào", "mo_ta": "Thay bourbon bằng rum vàng. Ly ngọt và thơm hơn, hợp với vị đào."},
     {"ten": "Trà đào không cồn", "mo_ta": "Bỏ bourbon, tăng trà lên 120 ml. Xem [trà đào cam sả](/cong-thuc/tra-dao-cam-sa/)."}
   ],
-  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, lấy ý từ ly trà đào rất phổ biến ở các quán cà phê Việt Nam.",
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, lấy ý từ ly trà đào.",
+  "cong_thuc_rieng": true,
   "so_voi_iba": "Whiskey trà đào không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir.",
   "faq": [
     {"hoi": "Dùng trà túi lọc được không?", "dap": "Được. Trà đen túi lọc thông thường là đủ; chỉ cần hãm đậm hơn một chút."},
