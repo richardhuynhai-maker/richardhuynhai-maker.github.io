@@ -41,6 +41,11 @@
   "bien_tau": [
     {"ten": "Dứa gừng bia gừng", "mo_ta": "Thay soda và syrup bằng 90 ml bia gừng không cồn. Ly cay và ngọt hơn."}
   ],
+  "mua_do": [
+    {"loai": "nguyen_lieu", "ten": "Nước dứa (thơm)", "can_cu": "nước dứa", "moi_ly": 90, "don_vi": "ml", "dung_de": "Phần chính của ly. Nước dứa ép tươi thơm và có bọt đẹp hơn loại đóng hộp.", "thay_bang": "nước dứa đóng hộp không đường."},
+    {"loai": "dung_cu", "ten": "Chày dầm (muddler)", "dung_de": "Dầm gừng với syrup trong bình lắc cho gừng dập và ra mùi.", "can_cu": "dầm cho gừng dập", "dung_chung": true, "thay_bang": "chày gỗ giã tỏi hoặc đầu cán thìa gỗ, sạch và không ám mùi.", "lien_ket": "/kien-thuc/dung-cu-pha-che-co-ban/"},
+    {"loai": "dung_cu", "ten": "Bình lắc (shaker)", "dung_de": "Lắc nước dứa, chanh và phần gừng đã dầm với đá cho lạnh trước khi lọc ra ly.", "can_cu": "lắc khoảng 10 giây", "dung_chung": true, "thay_bang": "không có bình lắc thì dầm gừng ngay trong ly, thêm nước dứa, chanh và đá, khuấy đều rồi rót soda.", "lien_ket": "/kien-thuc/dung-cu-pha-che-co-ban/"}
+  ],
   "nguon_goc": "Đây là công thức của Saigon Shake & Stir, kết hợp dứa và gừng, hai nguyên liệu quen thuộc trong bếp Việt.",
   "so_voi_iba": "Đồ uống không cồn này không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir.",
   "faq": [

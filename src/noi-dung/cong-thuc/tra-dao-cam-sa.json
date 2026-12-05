@@ -40,6 +40,11 @@
   "bien_tau": [
     {"ten": "Trà đào có rượu", "mo_ta": "Thêm 45 ml bourbon và giảm trà còn 90 ml. Xem [Whiskey trà đào](/cong-thuc/whiskey-tra-dao/)."}
   ],
+  "mua_do": [
+    {"loai": "nguyen_lieu", "ten": "Nước đào ngâm (siro trong hộp đào)", "can_cu": "nước đào ngâm", "moi_ly": 30, "don_vi": "ml", "dung_de": "Lấy phần nước trong hộp đào ngâm; miếng đào trong hộp dùng để trang trí. Nước này đã ngọt, nếm trước khi thêm đường."},
+    {"loai": "dung_cu", "ten": "Bình lắc (shaker)", "dung_de": "Lắc trà, nước đào và nước cam với đá cho trà lạnh và nổi bọt nhẹ.", "can_cu": "lắc khoảng 10 giây", "dung_chung": true, "thay_bang": "khuấy đều các nguyên liệu trong ly có đá; ly không có lớp bọt nhẹ nhưng vị như nhau.", "lien_ket": "/kien-thuc/dung-cu-pha-che-co-ban/"},
+    {"loai": "ly", "ten": "Ly highball", "dung_de": "Ly cao thành thẳng, rót được cả đá từ bình lắc.", "can_cu": "highball", "moi_ly": 1, "don_vi": "cái", "thay_bang": "cốc thủy tinh cao bất kỳ.", "lien_ket": "/kien-thuc/cac-loai-ly-cocktail/#ly-highball"}
+  ],
   "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên ly trà đào cam sả rất phổ biến ở các quán cà phê và quán trà Việt Nam.",
   "so_voi_iba": "Đồ uống không cồn này không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir.",
   "faq": [

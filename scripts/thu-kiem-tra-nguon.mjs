@@ -128,8 +128,12 @@ const CA = {
   }],
 };
 
-// Dữ liệu thật: chủ dự án duyệt thử đúng một công thức. Mở rộng phạm vi phải được duyệt lại rồi mới sửa dòng này.
-const PHAM_VI_THU = ['virgin-mojito'];
+// Dữ liệu thật: chủ dự án duyệt thử ở Virgin Mojito, rồi (05/12/2026) mở rộng cho đủ 10 công thức không cồn.
+// Mở rộng phạm vi phải được duyệt lại rồi mới sửa danh sách này (xếp theo thứ tự chữ cái).
+const PHAM_VI_THU = [
+  'ca-phe-cam-tonic', 'dua-gung-soda', 'mocktail-chanh-day', 'mocktail-dua-hau-bac-ha', 'sa-gung-mat-ong-soda',
+  'soda-chanh-muoi', 'soda-tac-xi-muoi', 'tra-dao-cam-sa', 'virgin-mojito', 'xoai-chanh-day-da-xay',
+];
 const ctThat = path.join(repo, 'src/noi-dung/cong-thuc');
 const coMucThat = fs.readdirSync(ctThat).filter((t) => t.endsWith('.json'))
   .filter((t) => Object.hasOwn(JSON.parse(fs.readFileSync(path.join(ctThat, t), 'utf8')), 'mua_do')).map((t) => t.replace(/\.json$/, '')).sort();
@@ -166,4 +170,4 @@ for (const [ten, [kyVong]] of Object.entries(CA)) {
 const khac = out.split('\n').filter((l) => /\.(json|md|ts|astro): /.test(l) && !Object.keys(CA).some((t) => l.includes(`/${t}.json`)));
 if (khac.length) console.error(`Lỗi ngoài ca thử:\n  ${khac.join('\n  ')}`);
 if (sai || khac.length || phamViSai) process.exit(1);
-console.log(`Ca hồi quy bộ kiểm tra: ${Object.keys(CA).length} ca đều đúng; phạm vi thử Mua đồ đúng ${PHAM_VI_THU.join(', ')}.`);
+console.log(`Ca hồi quy bộ kiểm tra: ${Object.keys(CA).length} ca đều đúng; phạm vi thử Mua đồ đúng ${PHAM_VI_THU.length} công thức không cồn đã duyệt.`);

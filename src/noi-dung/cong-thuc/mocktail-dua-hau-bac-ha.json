@@ -47,6 +47,11 @@
     {"ten": "Dưa hấu ruột vàng", "mo_ta": "Dùng dưa hấu ruột vàng, giữ nguyên công thức. Ly có màu vàng nhạt, vị tương tự."},
     {"ten": "Bản có cồn", "mo_ta": "Thêm 40 ml vodka hoặc gin vào bình lắc trước khi lắc."}
   ],
+  "mua_do": [
+    {"loai": "nguyen_lieu", "ten": "Nước dưa hấu tươi", "can_cu": "nước dưa hấu tươi", "moi_ly": 120, "don_vi": "ml", "dung_de": "Xay khoảng 200 g dưa hấu bỏ hạt cho mỗi ly, lọc qua rây lấy nước trong. Xay ngay trước khi pha, để lâu nước sẽ tách lớp và nhạt màu."},
+    {"loai": "dung_cu", "ten": "Bình lắc (shaker)", "dung_de": "Dầm bạc hà rồi lắc mạnh với nước dưa hấu, chanh, syrup và đá.", "can_cu": "lắc mạnh", "dung_chung": true, "thay_bang": "hũ thủy tinh nắp vặn chặt, khoảng 500 ml trở lên.", "lien_ket": "/kien-thuc/dung-cu-pha-che-co-ban/"},
+    {"loai": "ly", "ten": "Ly vang", "dung_de": "Ly chân cao miệng rộng, đủ chỗ cho đá đầy ly và phần soda nếu thêm.", "can_cu": "vang", "moi_ly": 1, "don_vi": "cái", "lien_ket": "/kien-thuc/cac-loai-ly-cocktail/#ly-vang"}
+  ],
   "nguon_goc": "Đây là công thức của Saigon Shake & Stir. Dưa hấu bán quanh năm ở Việt Nam, rẻ và nhiều nước, rất hợp để làm đồ uống không cồn cho những ngày nắng ở Sài Gòn.",
   "so_voi_iba": "Đồ uống không cồn này không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir.",
   "faq": [
