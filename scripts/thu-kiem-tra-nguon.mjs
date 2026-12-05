@@ -100,6 +100,27 @@ const CA = {
   't44-mua-do-khoang-trang': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({ thay_bang: '   ' }) }],
   't45-mua-do-lap-mon': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: [muaDo()[0], muaDo()[0], muaDo()[2]] }],
   't46-mua-do-dung-cu-la': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({}, { ten: 'Khăn lau' }) }],
+  // So trọn tên, không so chuỗi con: tên món dài hơn tên dòng, hay món chỉ chứa tên dụng cụ, đều sai.
+  't47-mua-do-ten-dai-hon-dong': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({}, {}, { ten: 'Nước tonic có đường' }) }],
+  't48-mua-do-bao-dung-cu': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({}, { ten: 'Bao đựng thìa khuấy' }) }],
+  // Thao tác phải ở dạng khẳng định và đúng là thao tác, không phải cụm danh từ ("nước lọc") hay câu phủ định.
+  't49-mua-do-can-cu-phu-dinh': [true, {
+    ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da],
+    cac_buoc: ['Rót tonic vào ly đầy đá, không lắc.', 'Khuấy nhẹ.'], mua_do: muaDo({}, { ten: 'Bình lắc', can_cu: 'không lắc' }),
+  }],
+  't50-mua-do-nuoc-loc': [true, {
+    ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da],
+    cac_buoc: ['Rót nước lọc lạnh vào ly để làm lạnh ly, rồi đổ bỏ.', 'Rót tonic vào ly đầy đá.'], mua_do: muaDo({}, { ten: 'Rây lọc', can_cu: 'lọc lạnh' }),
+  }],
+  't51-mua-do-buoc-phu-dinh': [true, {
+    ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da],
+    cac_buoc: ['Rót tonic vào ly đầy đá.', 'Không nên lắc mạnh để giữ ga.'], mua_do: muaDo({}, { ten: 'Bình lắc', can_cu: 'lắc mạnh' }),
+  }],
+  // Phủ định ở câu trước không làm hỏng thao tác khẳng định ở câu sau.
+  't52-mua-do-buoc-khang-dinh': [false, {
+    ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da],
+    cac_buoc: ['Không khuấy. Cho đá vào bình rồi lắc mạnh 10 giây.', 'Rót qua rây vào ly đầy đá.'], mua_do: muaDo({}, { ten: 'Bình lắc', can_cu: 'lắc mạnh' }),
+  }],
 };
 
 // Dữ liệu thật: chủ dự án duyệt thử đúng một công thức. Mở rộng phạm vi phải được duyệt lại rồi mới sửa dòng này.

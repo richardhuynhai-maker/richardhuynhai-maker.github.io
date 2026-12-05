@@ -46,13 +46,14 @@ const theoSoLy = (m: Muc) => JSON.stringify(Array.from({ length: SO_LY_TOI_DA },
 
 <script is:inline>
   // Đổi lượng theo số ly ở bộ tính (ô <output> "4 ly"). Không có JavaScript thì giữ lượng cho 1 ly.
-  // Chỉ nhận số ly nguyên trong phạm vi đã tính sẵn; chữ lạ (0 ly, 1,5 ly, ô rỗng, quá 20) thì ẩn dòng lượng, không hiện số sai.
+  // Chỉ nhận đúng dạng bộ tính ghi ("4 ly": số nguyên không có số 0 đứng đầu, một dấu cách, chữ "ly") trong phạm vi đã tính sẵn;
+  // chữ lạ (0 ly, 04 ly, 4ly, 1,5 ly, ô rỗng, quá 20) thì ẩn dòng lượng, không hiện số sai.
   (() => {
     const oSoLy = document.querySelector('.ingredients [data-so-ly] output');
     const cacLuong = [...document.querySelectorAll('[data-mua-do-theo-ly]')];
     if (!oSoLy || !cacLuong.length) return;
     const capNhat = () => {
-      const khop = /^\s*(\d+)\s*ly\s*$/.exec(oSoLy.textContent || '');
+      const khop = /^([1-9]\d*) ly$/.exec((oSoLy.textContent || '').trim());
       const soLy = khop ? Number(khop[1]) : 0;
       for (const el of cacLuong) {
         let ds = [];

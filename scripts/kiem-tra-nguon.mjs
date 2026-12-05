@@ -93,20 +93,42 @@ function kiemTraLienKetNoiBo(tep, lien, trangHienTai, cacTrang) {
 }
 
 // Mục "Mua đồ để pha" (bản thử): chỉ bật ở công thức ghi trong src/mua-do-thu.json, chỉ món không cồn, 2–3 món, không lặp.
-// Mỗi món có căn cứ trong chính công thức: nguyên liệu khớp tên chính của đúng một dòng nguyên liệu (bỏ phần sau dấu phẩy
-// hay ngoặc như "hoặc …", cùng cách đọc với công cụ Danh sách mua) và lượng mỗi ly khớp dòng đó; dụng cụ có trong
-// BANG_DUNG_CU và thao tác của nó có trong các bước; ly là ly của công thức. Trường theo từng loại và luật khoảng trắng
-// giống schema trong src/content.config.ts. Liên kết chỉ dẫn sang trang có thật trong website (chưa gắn liên kết mua hàng).
+// Mỗi món có căn cứ trong chính công thức, so TRỌN tên chứ không so chuỗi con:
+// - nguyên liệu: can_cu bằng đúng tên chính của một dòng nguyên liệu (tenGoc: bỏ phần sau dấu phẩy hay ngoặc như "hoặc …",
+//   cùng cách đọc với công cụ Danh sách mua), tên chính của món cũng bằng can_cu, lượng mỗi ly khớp dòng đó;
+// - dụng cụ: tên chính bằng (hoặc bắt đầu bằng) một tên trong BANG_DUNG_CU; can_cu là cụm thao tác của dụng cụ đó
+//   (mở đầu bằng động từ, ít nhất hai chữ) và có trong một bước pha ở dạng khẳng định (không có từ phủ định ngay trước);
+// - ly: can_cu là mã ly của công thức, tên chính là tên ly ("Highball" hoặc "Ly highball").
+// Trường theo từng loại và luật khoảng trắng giống schema trong src/content.config.ts.
+// Liên kết chỉ dẫn sang trang có thật trong website (chưa gắn liên kết mua hàng).
 const GOC_NOI_BO = 'https://noi-bo.invalid';
-// Dụng cụ được nhận trong mục và thao tác nó dùng; thêm dụng cụ mới thì thêm vào đây sau khi đối chiếu bài Dụng cụ pha chế.
+// Dụng cụ được nhận trong mục và động từ thao tác của nó; khong_tinh là cụm danh từ chứa động từ đó nhưng không phải thao tác
+// ("nước lọc"). Thêm dụng cụ mới thì thêm vào đây sau khi đối chiếu bài Dụng cụ pha chế.
 const BANG_DUNG_CU = [
-  { ten: ['chày dầm', 'muddler'], thao_tac: ['dầm'] },
-  { ten: ['bình lắc', 'shaker'], thao_tac: ['lắc'] },
-  { ten: ['thìa khuấy', 'thìa dài', 'bar spoon'], thao_tac: ['khuấy'] },
-  { ten: ['rây lọc', 'strainer'], thao_tac: ['lọc'] },
-  { ten: ['jigger', 'cốc đong'], thao_tac: ['đong'] },
-  { ten: ['máy xay'], thao_tac: ['xay'] },
+  { ten: ['chày dầm', 'muddler'], thao_tac: ['dầm'], khong_tinh: [] },
+  { ten: ['bình lắc', 'shaker'], thao_tac: ['lắc'], khong_tinh: [] },
+  { ten: ['thìa khuấy', 'thìa dài', 'bar spoon'], thao_tac: ['khuấy'], khong_tinh: [] },
+  { ten: ['rây lọc', 'strainer'], thao_tac: ['lọc'], khong_tinh: ['nước lọc', 'giấy lọc', 'bình lọc'] },
+  { ten: ['jigger', 'cốc đong'], thao_tac: ['đong'], khong_tinh: ['cốc đong', 'ly đong'] },
+  { ten: ['máy xay'], thao_tac: ['xay'], khong_tinh: ['máy xay', 'đá xay', 'cà phê xay'] },
 ];
+// Từ phủ định: có trong ba chữ đứng trước thao tác, cùng mệnh đề, thì thao tác thành phủ định
+// ("không lắc", "không nên lắc", "không cần phải lắc", "đừng dầm").
+const PHU_DINH_THAO_TAC = new Set(['không', 'đừng', 'chớ', 'chưa', 'khỏi', 'chẳng', 'chả']);
+const SO_CHU_XET_PHU_DINH = 3;
+const thoatRegex = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+// Bước pha có cụm thao tác ở dạng khẳng định: đúng ranh giới chữ, bỏ các cụm danh từ khong_tinh, không có từ phủ định
+// trong vài chữ đứng trước ở cùng mệnh đề (mệnh đề ngắt ở dấu câu).
+function coThaoTacKhangDinh(buoc, cum, khongTinh, thuong) {
+  let van = ` ${thuong(buoc)} `;
+  for (const k of khongTinh) van = van.replaceAll(k, ' ');
+  for (const khop of van.matchAll(new RegExp(`(?<=[^\\p{L}\\p{M}])${thoatRegex(cum)}(?=[^\\p{L}\\p{M}])`, 'gu'))) {
+    const menhDe = van.slice(0, khop.index).split(/[.,;:!?()–—\n]/u).at(-1);
+    const truoc = menhDe.split(/[^\p{L}\p{M}]+/u).filter(Boolean).slice(-SO_CHU_XET_PHU_DINH);
+    if (!truoc.some((t) => PHU_DINH_THAO_TAC.has(t))) return true;
+  }
+  return false;
+}
 // Chuỗi không rỗng, không có khoảng trắng đầu hay cuối (cùng luật với chuGon trong src/content.config.ts).
 const CHU_GON = /^\S(?:[\s\S]*\S)?$/;
 const TRUONG_MUA_DO = {
@@ -153,34 +175,46 @@ function kiemTraMuaDo(tep, duLieu, { cacTrang, choPhep, tenNganLy }) {
     }
     const canCu = thuong(m.can_cu);
     if (!canCu) return;
-    const khoaMon = [`${m.loai}|${canCu}`, `ten|${thuong(m.ten)}`];
-    if (khoaMon.some((k) => daCo.has(k))) baoLoi(tep, `${tienTo}món bị lặp (${m.ten})`);
-    for (const k of khoaMon) daCo.add(k);
+    // Tên chính của món: bỏ phần ghi thêm sau dấu phẩy hay trong ngoặc, ví dụ "Chày dầm (muddler)" → "chày dầm".
+    const tenChinh = thuong(tenGoc(m.ten));
+    const khoaMon = [`${m.loai}|${canCu}`, `ten|${tenChinh}`];
     if (m.loai === 'ly') {
+      const tenLyNgan = thuong(tenNganLy.get(duLieu.ly) ?? m.can_cu);
       if (m.can_cu !== duLieu.ly) baoLoi(tep, `${tienTo}can_cu của món ly phải là mã ly của công thức (${duLieu.ly})`);
-      else if (!thuong(m.ten).includes(thuong(tenNganLy.get(duLieu.ly) ?? m.can_cu))) {
-        baoLoi(tep, `${tienTo}ten "${m.ten}" phải chứa tên ly của công thức (${tenNganLy.get(duLieu.ly)})`);
+      else if (![tenLyNgan, `ly ${tenLyNgan}`].includes(tenChinh)) {
+        baoLoi(tep, `${tienTo}ten "${m.ten}" phải là tên ly của công thức ("${tenNganLy.get(duLieu.ly)}" hoặc "Ly ${tenNganLy.get(duLieu.ly)}")`);
       }
     }
     if (m.loai === 'dung_cu') {
-      if (!cacBuoc.some((b) => typeof b === 'string' && thuong(b).includes(canCu))) baoLoi(tep, `${tienTo}can_cu "${m.can_cu}" không có trong các bước pha`);
-      const dungCu = BANG_DUNG_CU.filter((d) => d.ten.some((t) => thuong(m.ten).includes(t)));
-      if (!dungCu.length) baoLoi(tep, `${tienTo}dụng cụ "${m.ten}" chưa có trong BANG_DUNG_CU của bộ kiểm`);
-      else if (!dungCu.some((d) => d.thao_tac.some((t) => canCu.includes(t)))) {
-        baoLoi(tep, `${tienTo}dụng cụ "${m.ten}" không dùng cho thao tác "${m.can_cu}" (cần: ${dungCu.flatMap((d) => d.thao_tac).join(', ')})`);
+      const dungCu = BANG_DUNG_CU.filter((d) => d.ten.some((t) => tenChinh === t || tenChinh.startsWith(`${t} `)));
+      const tu = canCu.split(/\s+/);
+      if (!dungCu.length) baoLoi(tep, `${tienTo}dụng cụ "${m.ten}" chưa có trong BANG_DUNG_CU của bộ kiểm (tên chính phải bắt đầu bằng tên dụng cụ)`);
+      else if (tu.length < 2 || !dungCu.some((d) => d.thao_tac.includes(tu[0]))) {
+        baoLoi(tep, `${tienTo}can_cu "${m.can_cu}" phải là cụm thao tác của "${m.ten}", mở đầu bằng ${dungCu.flatMap((d) => d.thao_tac).join('/')} và có ít nhất hai chữ`);
+      } else {
+        const khongTinh = dungCu.flatMap((d) => d.khong_tinh);
+        if (!cacBuoc.some((b) => typeof b === 'string' && coThaoTacKhangDinh(b, canCu, khongTinh, thuong))) {
+          baoLoi(tep, `${tienTo}can_cu "${m.can_cu}" không có trong các bước pha ở dạng khẳng định`);
+        }
       }
     }
     if (m.loai === 'nguyen_lieu') {
-      if (!thuong(m.ten).includes(canCu)) baoLoi(tep, `${tienTo}ten "${m.ten}" phải chứa căn cứ "${m.can_cu}" (đúng món trong dòng nguyên liệu)`);
-      // So với tên chính của dòng: "syrup đường, hoặc 3 thìa đường trắng" chỉ là syrup đường, không phải đường trắng.
-      const dong = nguyenLieu.filter((n) => typeof n?.ten === 'string' && thuong(tenGoc(n.ten)).includes(canCu));
-      if (dong.length !== 1) baoLoi(tep, `${tienTo}can_cu "${m.can_cu}" phải khớp đúng một dòng nguyên liệu (đang khớp ${dong.length})`);
-      else if (typeof dong[0].luong !== 'string') baoLoi(tep, `${tienTo}dòng nguyên liệu khớp căn cứ không có lượng`);
+      if (tenChinh !== canCu) baoLoi(tep, `${tienTo}tên chính của món "${m.ten}" phải đúng bằng căn cứ "${m.can_cu}" (ghi thêm thì để trong ngoặc)`);
+      // So trọn tên chính của dòng: "syrup đường, hoặc 3 thìa đường trắng" chỉ là syrup đường; "bạc hà để trang trí" khác "bạc hà".
+      const viTri = nguyenLieu.flatMap((n, j) => (typeof n?.ten === 'string' && thuong(tenGoc(n.ten)) === canCu ? [j] : []));
+      if (viTri.length !== 1) baoLoi(tep, `${tienTo}can_cu "${m.can_cu}" phải bằng đúng tên chính của một dòng nguyên liệu (đang khớp ${viTri.length})`);
       else {
-        const { sl, dv } = phanTich(dong[0].luong);
-        if (sl !== m.moi_ly || dv !== m.don_vi) baoLoi(tep, `${tienTo}moi_ly ${m.moi_ly} ${m.don_vi} khác dòng nguyên liệu "${dong[0].luong}" (${sl} ${dv})`);
+        khoaMon.push(`dong|${viTri[0]}`);
+        const dong = nguyenLieu[viTri[0]];
+        if (typeof dong.luong !== 'string') baoLoi(tep, `${tienTo}dòng nguyên liệu khớp căn cứ không có lượng`);
+        else {
+          const { sl, dv } = phanTich(dong.luong);
+          if (sl !== m.moi_ly || dv !== m.don_vi) baoLoi(tep, `${tienTo}moi_ly ${m.moi_ly} ${m.don_vi} khác dòng nguyên liệu "${dong.luong}" (${sl} ${dv})`);
+        }
       }
     }
+    if (khoaMon.some((k) => daCo.has(k))) baoLoi(tep, `${tienTo}món bị lặp (${m.ten})`);
+    for (const k of khoaMon) daCo.add(k);
   });
 }
 
