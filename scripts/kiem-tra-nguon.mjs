@@ -419,7 +419,11 @@ function chay() {
     // để chỗ khớp chai nằm trong cụm của loại riêng; cụm không được trùng giữa các loại riêng.
     if (!Object.hasOwn(c, 'loai_rieng')) continue;
     if (!Array.isArray(c.loai_rieng) || !c.loai_rieng.length) { baoLoi(tepChai, `chai ${c.ma}: loai_rieng phải là mảng có ít nhất một loại`); continue; }
-    const cumCuaChai = (Array.isArray(c.khop) ? c.khop : []).filter((k) => typeof k === 'string' && k.trim()).map(chuanHoa);
+    // Cụm có dấu phải khớp đúng dấu như thư viện (viTriCum): "rum trăng overproof" không chứa "rum trắng" dù bỏ dấu thì giống.
+    const cumCuaChai = (Array.isArray(c.khop) ? c.khop : []).filter((k) => typeof k === 'string' && k.trim())
+      .map((k) => ({ boDau: chuanHoa(k), coDau: kyTu(k).join('') }));
+    const chuaCum = (k, x) => timCum(chuanHoa(k), x.boDau)
+      .some(([dau, cuoi]) => !/[^\x00-\x7f]/.test(x.coDau) || kyTu(k).join('').slice(dau, cuoi) === x.coDau);
     const cumRieng = new Set();
     c.loai_rieng.forEach((r, i) => {
       const tt = `chai ${c.ma}: loai_rieng[${i}]`;
@@ -437,7 +441,7 @@ function chay() {
         const kk = chuanHoa(k);
         if (cumRieng.has(kk)) baoLoi(tepChai, `${tt}: cụm "${k}" trùng với loại riêng khác`);
         cumRieng.add(kk);
-        if (!cumCuaChai.some((x) => timCum(kk, x).length)) baoLoi(tepChai, `${tt}: cụm "${k}" không chứa cụm khớp nào của chai ${c.ma}`);
+        if (!cumCuaChai.some((x) => chuaCum(k, x))) baoLoi(tepChai, `${tt}: cụm "${k}" không chứa cụm khớp nào của chai ${c.ma} (cụm có dấu phải đúng dấu)`);
       }
     });
   }
@@ -499,6 +503,10 @@ function chay() {
     }
     for (const b of con.boQua.filter((x) => x.lyDo === 'khong_ro')) {
       baoLoi(tep, `dòng "${b.luong} ${b.ten}" có rượu nhưng không ghi lượng bằng ml, dash hay giọt; không tính được lượng cồn`);
+    }
+    // Dòng không bắt buộc cũng phải đọc được lượng, vì trang ghi lượng cồn khi pha cả phần không bắt buộc.
+    for (const b of con.tuyChonKhongRo) {
+      baoLoi(tep, `dòng không bắt buộc "${b.luong} ${b.ten}" có rượu nhưng không ghi lượng bằng ml, dash hay giọt; không tính được lượng cồn khi pha cả phần không bắt buộc`);
     }
     if (!(con.gamThap > 0)) baoLoi(tep, 'công thức có cồn nhưng tính ra 0 g cồn (mọi dòng có rượu đều bị bỏ qua)');
   }

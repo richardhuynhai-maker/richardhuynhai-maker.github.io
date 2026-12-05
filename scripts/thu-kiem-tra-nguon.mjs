@@ -26,7 +26,13 @@ const gam = (ml, dc) => (ml * dc) / 100 * lib.KHOI_LUONG_RIENG_CON;
   ky('ml-gach-cach', m.loai === 'ml' && m.thap === 15 && m.cao === 20, m);
   m = lib.mlCuaDong('1/4 thìa pha chế (khoảng 1,25 ml)');
   ky('ml-thia', m.loai === 'ml' && m.thap === 1.25 && m.cao === 1.25 && m.uocLuong, m);
-  ky('so-am', lib.coSoAm('-5 ml') && lib.coSoAm('khoảng −5 ml') && !lib.coSoAm('15–20 ml') && !lib.coSoAm('15 – 20 ml') && !lib.coSoAm('1–2 quả'), null);
+  ky('so-am', lib.coSoAm('-5 ml') && lib.coSoAm('khoảng −5 ml') && lib.coSoAm('2 × -15 ml') && !lib.coSoAm('15–20 ml') && !lib.coSoAm('15 – 20 ml')
+    && !lib.coSoAm('15 ml – 30 ml') && !lib.coSoAm('1–2 quả'), null);
+  m = lib.mlCuaDong('15 ml – 30 ml');
+  ky('ml-gach-don-vi', m.loai === 'ml' && m.thap === 15 && m.cao === 30 && m.uocLuong, m);
+  const nhan = ['2 × 15 ml', '2 x 15 ml', '15 ml × 2', '2 × 15–20 ml', '2 × 15'].map(lib.mlCuaDong);
+  ky('ml-nhan', nhan.slice(0, 3).every((x) => x.loai === 'ml' && x.thap === 30 && x.cao === 30)
+    && nhan[3].loai === 'ml' && nhan[3].thap === 30 && nhan[3].cao === 40 && nhan[4].loai === 'khong_ro', nhan);
 
   let c = con(['45 ml', 'gin'], ['10 ml', 'absinthe để tráng ly (đổ bỏ phần thừa)'], ['120 ml', 'nước tonic']);
   ky('trang-ly', gan(c.gamThap, gam(45, 40)) && gan(c.gamCao, gam(45, 40)) && c.dong.length === 1 && c.dong[0].ma.join() === 'gin'
@@ -36,6 +42,12 @@ const gam = (ml, dc) => (ml * dc) / 100 * lib.KHOI_LUONG_RIENG_CON;
     && c.boQua.some((x) => x.ma.join() === 'campari' && x.lyDo === 'tuy_chon'), c);
   c = con(['30 ml', 'Cointreau (rượu mùi cam)']);
   ky('cointreau-giai-nghia', c.dong[0].doConThap === 40 && c.dong[0].doConCao === 40 && c.dong[0].chaiDung[0].rieng === 'Cointreau', c.dong[0]);
+  // Tên chung đứng ngoài, tên loại riêng trong ngoặc: giữ tên loại riêng (cụ thể hơn).
+  c = con(['30 ml', 'rượu mùi cam (Cointreau)']);
+  ky('cointreau-trong-ngoac', c.dong[0].doConThap === 40 && c.dong[0].doConCao === 40 && c.dong[0].chaiDung.length === 1
+    && c.dong[0].chaiDung[0].rieng === 'Cointreau', c.dong[0]);
+  c = con(['30 ml', 'triple sec (rượu mùi cam)']);
+  ky('ten-chung-trong-ngoac', c.dong[0].doConThap === 20 && c.dong[0].doConCao === 40 && c.dong[0].chaiDung.length === 1, c.dong[0]);
   c = con(['30 ml', 'triple sec hoặc Cointreau (rượu mùi cam)']);
   ky('triple-sec-hoac-cointreau', c.dong[0].doConThap === 20 && c.dong[0].doConCao === 40, c.dong[0]);
   c = con(['15 ml', 'rượu mùi cam (orange curaçao, Cointreau hoặc triple sec)']);
@@ -47,6 +59,9 @@ const gam = (ml, dc) => (ml * dc) / 100 * lib.KHOI_LUONG_RIENG_CON;
   c = con(['45 ml', 'vodka'], ['15 ml', 'rượu mùi vải (lychee liqueur), không bắt buộc'], ['30 ml', 'nước đường ngâm vải đóng hộp (45 ml nếu không có rượu mùi vải)']);
   ky('tuy-chon-va-thay-the', gan(c.gamThap, gam(45, 40)) && c.boQua.length === 1 && c.boQua[0].ma.join() === 'ruou_mui_vai'
     && c.dongTuyChon.length === 1 && gan(c.gamThapDayDu, gam(45, 40) + gam(15, 24)), c);
+  // Dòng không bắt buộc có rượu mà lượng không đọc được: không lặng lẽ biến mất khỏi bản đầy đủ, mà ghi vào tuyChonKhongRo.
+  c = con(['45 ml', 'gin'], ['0 ml', 'vodka (tùy chọn)']);
+  ky('tuy-chon-khong-ro', c.dongTuyChon.length === 0 && c.tuyChonKhongRo.length === 1 && c.tuyChonKhongRo[0].ma.join() === 'vodka', c);
   c = con(['45 ml', 'vodka'], ['60 ml', 'vang nổ (prosecco, cava), rót ly nhỏ để bên cạnh, không bắt buộc'], ['50 ml', 'champagne, rót ly nhỏ để bên cạnh']);
   ky('uong-kem', gan(c.gamThap, gam(45, 40) + gam(50, 12)) && c.dong[1].uongKem && gan(c.gamCaoDayDu, gam(45, 40) + gam(50, 12) + gam(60, 12)), c);
   const v = lib.vaiTroVi({ nguyen_lieu: [{ luong: '45 ml', ten: 'vodka' }, { luong: '60 ml', ten: 'vang nổ, rót ly nhỏ để bên cạnh' }, { luong: '120 ml', ten: 'soda (tùy chọn)' }] }, dsChaiThat);
@@ -247,6 +262,16 @@ const CA = {
   // Lượng âm và đoạn lịch sử chỉ có khoảng trắng phải bị chặn.
   't75-luong-am': [true, { nguyen_lieu: [{ luong: '-5 ml', ten: 'gin' }, { luong: '120 ml', ten: 'nước tonic' }, da] }],
   't76-lich-su-khoang-trang': [true, { nguon_goc: '   ', nguon_lich_su: [{ ten: 'Nguồn A', url: 'https://example.com/a' }] }],
+  // Dòng không bắt buộc có rượu cũng phải đọc được lượng; "15 ml – 30 ml" là khoảng, không phải số âm.
+  't77-tuy-chon-0-ml': [true, {
+    chai: ['gin'], chai_tuy_chon: ['vodka'], chai_thay: {}, trang_tri: [],
+    nguyen_lieu: [{ luong: '45 ml', ten: 'gin' }, { luong: '0 ml', ten: 'vodka (tùy chọn)' }, { luong: '120 ml', ten: 'nước tonic' }, da],
+  }],
+  't78-tuy-chon-co-ml': [false, {
+    chai: ['gin'], chai_tuy_chon: ['vodka'], chai_thay: {}, trang_tri: [],
+    nguyen_lieu: [{ luong: '45 ml', ten: 'gin' }, { luong: '15 ml', ten: 'vodka (tùy chọn)' }, { luong: '120 ml', ten: 'nước tonic' }, da],
+  }],
+  't79-khoang-co-don-vi': [false, { nguyen_lieu: [{ luong: '45 ml – 60 ml', ten: 'gin' }, { luong: '120 ml', ten: 'nước tonic' }, da] }],
 };
 
 // Dữ liệu thật: chủ dự án duyệt thử ở Virgin Mojito, rồi (05/12/2026) mở rộng cho đủ 10 công thức không cồn.
@@ -274,13 +299,25 @@ for (const [ten, [, sua]] of Object.entries(CA)) {
   };
   fs.writeFileSync(path.join(ct, `${ten}.json`), JSON.stringify(r, null, 2));
 }
-let out = '';
-try {
-  out = execFileSync(process.execPath, ['scripts/kiem-tra-nguon.mjs'], { cwd: tam, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
-} catch (e) {
-  out = `${e.stdout ?? ''}${e.stderr ?? ''}`;
-}
+const chayKiem = () => {
+  try {
+    return execFileSync(process.execPath, ['scripts/kiem-tra-nguon.mjs'], { cwd: tam, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
+  } catch (e) {
+    return `${e.stdout ?? ''}${e.stderr ?? ''}`;
+  }
+};
+const out = chayKiem();
+// Cụm loại riêng viết sai dấu ("rum trăng overproof") thì thư viện không bao giờ khớp; bộ kiểm phải báo lỗi ở src/chai-ruou.json.
+const tepChaiTam = path.join(tam, 'src/chai-ruou.json');
+const chaiTam = JSON.parse(fs.readFileSync(tepChaiTam, 'utf8'));
+chaiTam.chai.find((c) => c.ma === 'rum_trang').loai_rieng[0].khop.push('rum trăng overproof');
+fs.writeFileSync(tepChaiTam, JSON.stringify(chaiTam, null, 2));
+const outSaiDau = chayKiem();
 fs.rmSync(tam, { recursive: true, force: true });
+if (!outSaiDau.split('\n').some((l) => l.includes('chai-ruou.json') && l.includes('"rum trăng overproof" không chứa'))) {
+  saiTinh++;
+  console.error('SAI loai-rieng-sai-dau: bộ kiểm không báo lỗi cụm loại riêng "rum trăng overproof" (sai dấu)');
+}
 let sai = 0;
 for (const [ten, [kyVong]] of Object.entries(CA)) {
   const dong = out.split('\n').filter((l) => l.includes(`/${ten}.json`));
