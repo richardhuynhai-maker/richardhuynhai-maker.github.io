@@ -24,7 +24,19 @@ const nguong = THANG_CON.map((m, i) => {
   return sau ? `${soVn(m.tu, 2)} đến dưới ${soVn(sau.tu, 2)} đơn vị` : `từ ${soVn(m.tu, 2)} đơn vị trở lên`;
 });
 nguong[1] = `dưới ${soVn(THANG_CON[2].tu, 2)} đơn vị`;
-const chaiTheoNhom = dsChai.nhom.map((n) => ({ ...n, ds: dsChai.chai.filter((c) => c.nhom === n.ma) }));
+// Tính sẵn từng hàng của bảng độ cồn ở đây: ép kiểu TypeScript (dấu <…>) không được đặt trong phần template của Astro.
+const chaiTheoNhom = dsChai.nhom.map((n) => ({
+  ...n,
+  ds: dsChai.chai.filter((c) => c.nhom === n.ma).map((c) => {
+    const dc = doConCua(c as Parameters<typeof doConCua>[0]);
+    return {
+      ten: c.ten,
+      doCon: dc ? `${khoangVn(dc[0], dc[1], 1)}%` : 'Không dùng',
+      coSo: c.co_so_do_con,
+      nguon: c.nguon_do_con ? nguonDoCon[c.nguon_do_con] : undefined,
+    };
+  }),
+}));
 const nguonDaDung = [...new Set(dsChai.chai.map((c) => c.nguon_do_con).filter(Boolean))] as string[];
 const duLieu = {
   '@context': 'https://schema.org',
@@ -105,17 +117,13 @@ const duLieu = {
           <div class="table-wrap stack">
             <table>
               <thead><tr><th scope="col">Loại rượu</th><th scope="col">Độ cồn dùng để tính</th><th scope="col">Cơ sở</th></tr></thead>
-              <tbody>{n.ds.map((c) => {
-                const dc = doConCua(c as Parameters<typeof doConCua>[0]);
-                const ng = c.nguon_do_con ? nguonDoCon[c.nguon_do_con] : undefined;
-                return (
-                  <tr>
-                    <th scope="row">{c.ten}</th>
-                    <td data-label="Độ cồn">{dc ? `${khoangVn(dc[0], dc[1], 1)}%` : 'Không dùng'}</td>
-                    <td data-label="Cơ sở">{c.co_so_do_con}{ng && <> (<a href={ng.url} rel="noopener">nguồn</a>)</>}</td>
-                  </tr>
-                );
-              })}</tbody>
+              <tbody>{n.ds.map((c) => (
+                <tr>
+                  <th scope="row">{c.ten}</th>
+                  <td data-label="Độ cồn">{c.doCon}</td>
+                  <td data-label="Cơ sở">{c.coSo}{c.nguon && <> (<a href={c.nguon.url} rel="noopener">nguồn</a>)</>}</td>
+                </tr>
+              ))}</tbody>
             </table>
           </div>
         </>
