@@ -39,6 +39,11 @@
   "bien_tau": [
     {"ten": "Cà phê tonic", "mo_ta": "Bỏ nước cam, dùng 150 ml tonic và 40 ml cà phê. Ly đắng và khô hơn."}
   ],
+  "mua_do": [
+    {"loai": "nguyen_lieu", "ten": "Nước tonic", "dung_de": "Rót từ từ theo thành ly, sau nước cam, để giữ ga. Để lạnh sẵn.", "can_cu": "nước tonic", "moi_ly": 120, "don_vi": "ml"},
+    {"loai": "nguyen_lieu", "ten": "Cà phê phin pha đậm", "can_cu": "cà phê phin pha đậm", "moi_ly": 40, "don_vi": "ml", "dung_de": "Rót thật chậm lên lưng thìa để nổi thành lớp trên cùng. Để nguội hẳn, cà phê nóng làm đá tan và tonic mất ga. Ly có caffeine thật.", "thay_bang": "espresso, một shot khoảng 30 ml."},
+    {"loai": "ly", "ten": "Ly highball", "dung_de": "Ly cao thành thẳng, đủ chỗ cho đá đầy ly, nước cam, tonic và lớp cà phê.", "can_cu": "highball", "moi_ly": 1, "don_vi": "cái", "thay_bang": "cốc thủy tinh cao bất kỳ.", "lien_ket": "/kien-thuc/cac-loai-ly-cocktail/#ly-highball"}
+  ],
   "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dùng cà phê phin cho kiểu cà phê pha tonic có ở nhiều quán cà phê hiện nay, thêm nước cam cho vị chua ngọt.",
   "so_voi_iba": "Đồ uống không cồn này không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir.",
   "faq": [

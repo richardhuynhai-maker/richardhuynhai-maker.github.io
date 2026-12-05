@@ -45,6 +45,11 @@
     {"ten": "Chanh dây trà", "mo_ta": "Thay soda bằng 120 ml trà xanh hoặc trà nhài pha loãng, để nguội. Không ga, vị thanh hơn."},
     {"ten": "Bản có cồn", "mo_ta": "Thêm 45 ml vodka vào bình lắc. Muốn kiểu cocktail hơn thì xem [Martini chanh dây](/cong-thuc/martini-chanh-day/)."}
   ],
+  "mua_do": [
+    {"loai": "nguyen_lieu", "ten": "Ruột chanh dây (khoảng 2 quả mỗi ly)", "can_cu": "ruột chanh dây", "moi_ly": 40, "don_vi": "ml", "khoang": true, "dung_de": "Phần chính của ly. Chọn chanh dây tím, vỏ hơi nhăn: quả chín kỹ thơm và ngọt hơn quả vỏ căng bóng.", "thay_bang": "chanh dây đông lạnh, rã đông trong ngăn mát rồi dùng như chanh dây tươi; nếm trước vì độ chua có thể khác."},
+    {"loai": "dung_cu", "ten": "Bình lắc (shaker)", "dung_de": "Lắc mạnh ruột chanh dây với chanh, syrup và đá để ruột chanh dây tách nước.", "can_cu": "lắc mạnh", "dung_chung": true, "thay_bang": "hũ thủy tinh có nắp vặn chặt.", "lien_ket": "/kien-thuc/dung-cu-pha-che-co-ban/"},
+    {"loai": "ly", "ten": "Ly highball", "dung_de": "Ly cao thành thẳng, đủ chỗ cho đá đầy ly và soda.", "can_cu": "highball", "moi_ly": 1, "don_vi": "cái", "thay_bang": "cốc thủy tinh cao bất kỳ.", "lien_ket": "/kien-thuc/cac-loai-ly-cocktail/#ly-highball"}
+  ],
   "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên kiểu nước chanh dây pha soda rất quen thuộc ở các quán nước Việt Nam. Chanh dây được trồng nhiều ở Lâm Đồng và Tây Nguyên nên quanh năm đều dễ mua.",
   "so_voi_iba": "Đồ uống không cồn này không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir.",
   "faq": [
