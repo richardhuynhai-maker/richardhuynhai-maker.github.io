@@ -112,10 +112,11 @@ const BANG_DUNG_CU = [
   { ten: ['jigger', 'cốc đong'], thao_tac: ['đong'], khong_tinh: ['cốc đong', 'ly đong'] },
   { ten: ['máy xay'], thao_tac: ['xay'], khong_tinh: ['máy xay', 'đá xay', 'cà phê xay'] },
 ];
-// Từ phủ định: có trong ba chữ đứng trước thao tác, cùng mệnh đề, thì thao tác thành phủ định
-// ("không lắc", "không nên lắc", "không cần phải lắc", "đừng dầm").
-const PHU_DINH_THAO_TAC = new Set(['không', 'đừng', 'chớ', 'chưa', 'khỏi', 'chẳng', 'chả']);
-const SO_CHU_XET_PHU_DINH = 3;
+// Từ phủ định: có trong bốn chữ đứng trước thao tác, cùng mệnh đề, thì thao tác thành phủ định
+// ("không lắc", "không cần thiết phải lắc", "tránh lắc", "khuấy thay vì lắc", "đừng dầm").
+const PHU_DINH_THAO_TAC = new Set(['không', 'đừng', 'chớ', 'chưa', 'khỏi', 'chẳng', 'chả', 'tránh']);
+const CUM_PHU_DINH_THAO_TAC = ['thay vì', 'thay cho'];
+const SO_CHU_XET_PHU_DINH = 4;
 const thoatRegex = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 // Bước pha có cụm thao tác ở dạng khẳng định: đúng ranh giới chữ, bỏ các cụm danh từ khong_tinh, không có từ phủ định
 // trong vài chữ đứng trước ở cùng mệnh đề (mệnh đề ngắt ở dấu câu).
@@ -125,7 +126,8 @@ function coThaoTacKhangDinh(buoc, cum, khongTinh, thuong) {
   for (const khop of van.matchAll(new RegExp(`(?<=[^\\p{L}\\p{M}])${thoatRegex(cum)}(?=[^\\p{L}\\p{M}])`, 'gu'))) {
     const menhDe = van.slice(0, khop.index).split(/[.,;:!?()–—\n]/u).at(-1);
     const truoc = menhDe.split(/[^\p{L}\p{M}]+/u).filter(Boolean).slice(-SO_CHU_XET_PHU_DINH);
-    if (!truoc.some((t) => PHU_DINH_THAO_TAC.has(t))) return true;
+    const ghep = ` ${truoc.join(' ')} `;
+    if (!truoc.some((t) => PHU_DINH_THAO_TAC.has(t)) && !CUM_PHU_DINH_THAO_TAC.some((c) => ghep.includes(` ${c} `))) return true;
   }
   return false;
 }

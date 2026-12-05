@@ -116,6 +116,11 @@ const CA = {
     ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da],
     cac_buoc: ['Rót tonic vào ly đầy đá.', 'Không nên lắc mạnh để giữ ga.'], mua_do: muaDo({}, { ten: 'Bình lắc', can_cu: 'lắc mạnh' }),
   }],
+  't53-mua-do-phu-dinh-xa': [true, {
+    ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da],
+    cac_buoc: ['Không cần thiết phải lắc mạnh.', 'Tránh lắc mạnh vì tonic sẽ mất ga.', 'Khuấy nhẹ thay vì lắc mạnh.'],
+    mua_do: muaDo({}, { ten: 'Bình lắc', can_cu: 'lắc mạnh' }),
+  }],
   // Phủ định ở câu trước không làm hỏng thao tác khẳng định ở câu sau.
   't52-mua-do-buoc-khang-dinh': [false, {
     ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da],
