@@ -126,6 +126,52 @@ const CA = {
     ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da],
     cac_buoc: ['Không khuấy. Cho đá vào bình rồi lắc mạnh 10 giây.', 'Rót qua rây vào ly đầy đá.'], mua_do: muaDo({}, { ten: 'Bình lắc', can_cu: 'lắc mạnh' }),
   }],
+  // Lượt soát thứ tư: phủ định cả mệnh đề (kể cả khoảng số "3–4"), mệnh đề ngắt ở "thì"; cụm danh từ theo ranh giới chữ.
+  't54-mua-do-phu-dinh-nam-chu': [true, {
+    ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da],
+    cac_buoc: ['Rót tonic vào ly đầy đá.', 'Không bao giờ được phép lắc mạnh.'], mua_do: muaDo({}, { ten: 'Bình lắc', can_cu: 'lắc mạnh' }),
+  }],
+  't55-mua-do-phu-dinh-khoang-so': [true, {
+    ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da],
+    cac_buoc: ['Rót tonic vào ly đầy đá.', 'Tránh 3–4 nhịp lắc mạnh.'], mua_do: muaDo({}, { ten: 'Bình lắc', can_cu: 'lắc mạnh' }),
+  }],
+  't56-mua-do-neu-thi': [false, {
+    ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da],
+    cac_buoc: ['Nếu không có bình thì lắc mạnh trong hũ có nắp.', 'Rót qua rây vào ly đầy đá.'], mua_do: muaDo({}, { ten: 'Bình lắc', can_cu: 'lắc mạnh' }),
+  }],
+  't57-mua-do-danh-tu-sau-dong-tu': [false, {
+    ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da],
+    cac_buoc: ['Xay cà phê xay thô thành bột mịn.', 'Rót tonic vào ly đầy đá.'], mua_do: muaDo({}, { ten: 'Máy xay sinh tố', can_cu: 'xay cà phê' }),
+  }],
+  't58-mua-do-danh-tu-binh-lac': [true, {
+    ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da],
+    cac_buoc: ['Cho bình lắc vào tủ lạnh.', 'Rót tonic vào ly đầy đá.'], mua_do: muaDo({}, { ten: 'Bình lắc', can_cu: 'lắc vào' }),
+  }],
+  // Tên dụng cụ so trọn với tên đã duyệt; mỗi dụng cụ một lần (chày dầm và muddler là một).
+  't59-mua-do-ten-dung-cu-dai': [true, {
+    ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da],
+    cac_buoc: ['Lắc mạnh 10 giây.', 'Rót qua rây vào ly đầy đá.'], mua_do: muaDo({}, { ten: 'Bình lắc hỏng', can_cu: 'lắc mạnh' }),
+  }],
+  't60-mua-do-lap-dung-cu': [true, {
+    ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], cac_buoc: ['Dầm nhẹ chanh.', 'Dầm kỹ đường rồi rót tonic.'],
+    mua_do: [muaDo()[0], { ...muaDo()[1], ten: 'Chày dầm', can_cu: 'dầm nhẹ' }, { ...muaDo()[1], ten: 'Muddler', can_cu: 'dầm kỹ' }],
+  }],
+  // Tên ly đã mở đầu bằng "Ly" thì không nhận thêm "Ly"; tên đúng vẫn qua.
+  't61-mua-do-ly-lap-chu-ly': [true, {
+    ...mock, ly: 'vang', nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da],
+    mua_do: muaDo({ ten: 'Ly Ly vang', can_cu: 'vang', lien_ket: '/kien-thuc/cac-loai-ly-cocktail/#ly-vang' }),
+  }],
+  't62-mua-do-ly-vang': [false, {
+    ...mock, ly: 'vang', nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da],
+    mua_do: muaDo({ ten: 'Ly vang', can_cu: 'vang', lien_ket: '/kien-thuc/cac-loai-ly-cocktail/#ly-vang' }),
+  }],
+  // Cờ khoang khớp dòng nguồn; đá không vào mục Mua đồ.
+  't63-mua-do-thieu-khoang': [true, { ...mock, nguyen_lieu: [{ luong: 'Khoảng 150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo() }],
+  't64-mua-do-thua-khoang': [true, { ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, da], mua_do: muaDo({}, {}, { khoang: true }) }],
+  't65-mua-do-da': [true, {
+    ...mock, nguyen_lieu: [{ luong: '150 ml', ten: 'nước tonic để lạnh' }, { luong: '150 g', ten: 'đá viên' }],
+    mua_do: [...muaDo().slice(1), { loai: 'nguyen_lieu', ten: 'Đá viên', dung_de: 'Làm lạnh ly.', can_cu: 'đá viên', moi_ly: 150, don_vi: 'g' }],
+  }],
 };
 
 // Dữ liệu thật: chủ dự án duyệt thử ở Virgin Mojito, rồi (05/12/2026) mở rộng cho đủ 10 công thức không cồn.
