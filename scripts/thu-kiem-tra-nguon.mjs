@@ -38,6 +38,10 @@ const gam = (ml, dc) => (ml * dc) / 100 * lib.KHOI_LUONG_RIENG_CON;
   ky('ml-nhan-2', nhan2.slice(0, 2).every((x) => x.loai === 'ml' && x.thap === 30 && x.cao === 30)
     && nhan2[2].loai === 'ml' && nhan2[2].thap === 30 && nhan2[2].cao === 45 && nhan2[3].loai === 'ml' && nhan2[3].thap === 30
     && nhan2[4].loai === 'khong_ro', nhan2);
+  // Số lần viết bằng chữ, phân số, hay khoảng số lần viết bằng chữ "đến": đọc trọn hoặc báo không đọc được, không lấy một nửa.
+  const nhan3 = ['15 ml x hai', '15 ml × 1/2', '2 đến 3 × 15 ml', '15 ml × 2 đến 3', '1/2 × 30 ml'].map(lib.mlCuaDong);
+  ky('ml-nhan-3', nhan3[0].loai === 'khong_ro' && nhan3[1].loai === 'khong_ro' && nhan3.slice(2, 4).every((x) => x.loai === 'ml' && x.thap === 30 && x.cao === 45)
+    && nhan3[4].loai === 'khong_ro', nhan3);
 
   let c = con(['45 ml', 'gin'], ['10 ml', 'absinthe để tráng ly (đổ bỏ phần thừa)'], ['120 ml', 'nước tonic']);
   ky('trang-ly', gan(c.gamThap, gam(45, 40)) && gan(c.gamCao, gam(45, 40)) && c.dong.length === 1 && c.dong[0].ma.join() === 'gin'
@@ -67,11 +71,20 @@ const gam = (ml, dc) => (ml * dc) / 100 * lib.KHOI_LUONG_RIENG_CON;
   // Nhiều ngoặc giải nghĩa nối tiếp đều thuộc tên đứng trước: Cointreau 40%.
   c = con(['30 ml', 'Cointreau (triple sec) (rượu mùi cam)']);
   ky('cointreau-hai-ngoac', c.dong[0].doConThap === 40 && c.dong[0].doConCao === 40 && c.dong[0].chaiDung.length === 1, c.dong[0]);
+  // Dấu phẩy trong ngoặc chỉ là danh sách lựa chọn khi ngoặc có từ hai tên chai; "(triple sec, 40%)" vẫn là giải nghĩa.
+  c = con(['30 ml', 'Cointreau (triple sec, 40%)']);
+  ky('ngoac-phay-giai-nghia', c.dong[0].doConThap === 40 && c.dong[0].doConCao === 40 && c.dong[0].chaiDung.length === 1, c.dong[0]);
+  // Tên đứng trước ngoặc giải nghĩa là cả cụm loại riêng.
+  c = con(['15 ml', 'rum trắng Jamaica loại overproof (rum trắng)']);
+  ky('overproof-giai-nghia', c.dong[0].doConThap === 63 && c.dong[0].doConCao === 63 && c.dong[0].chaiDung.length === 1, c.dong[0]);
   // Cụm loại riêng lồng nhau: lấy cụm dài nhất, không phụ thuộc thứ tự khai báo.
   const dsLong = structuredClone(dsChaiThat);
   dsLong.chai.find((x) => x.ma === 'sherry').loai_rieng.push({ ten: 'Sherry Amontillado thử', khop: ['sherry Amontillado thử'], do_con: 19, nguon_do_con: 'wiki_sherry', co_so_do_con: 'thử' });
   c = lib.luongCon({ nguyen_lieu: [{ luong: '45 ml', ten: 'sherry Amontillado thử' }] }, dsLong);
   ky('loai-rieng-dai-nhat', c.dong[0].doConThap === 19 && c.dong[0].doConCao === 19, c.dong[0]);
+  // Phần đuôi dùng chung tên chai cũng lấy cụm dài nhất: Palo Cortado 17–22 hoặc Amontillado thử 19, không lấy Amontillado 16–17.
+  c = lib.luongCon({ nguyen_lieu: [{ luong: '45 ml', ten: 'sherry Palo Cortado hoặc Amontillado thử' }] }, dsLong);
+  ky('duoi-dai-nhat', c.dong[0].doConThap === 17 && c.dong[0].doConCao === 22 && c.dong[0].chaiDung.length === 2, c.dong[0]);
   c = con(['45 ml', 'vodka'], ['15 ml', 'rượu mùi vải (lychee liqueur), không bắt buộc'], ['30 ml', 'nước đường ngâm vải đóng hộp (45 ml nếu không có rượu mùi vải)']);
   ky('tuy-chon-va-thay-the', gan(c.gamThap, gam(45, 40)) && c.boQua.length === 1 && c.boQua[0].ma.join() === 'ruou_mui_vai'
     && c.dongTuyChon.length === 1 && gan(c.gamThapDayDu, gam(45, 40) + gam(15, 24)) && c.boQua[0].tinhDayDu === true, c);
@@ -89,7 +102,23 @@ const gam = (ml, dc) => (ml * dc) / 100 * lib.KHOI_LUONG_RIENG_CON;
   ky('vai-tro-uong-kem', !v.some((x) => x.ma === 'co_ga') && v.khongXep.length === 2, { v, khongXep: v.khongXep });
   // "uống kèm" trong ngoặc chú thích về chai khác không loại vị của nguyên liệu chính.
   const v2 = lib.vaiTroVi({ nguyen_lieu: [{ luong: '45 ml', ten: 'vodka' }, { luong: '15 ml', ten: 'siro đường (champagne uống kèm ở ly riêng)' }] }, dsChaiThat);
-  ky('uong-kem-trong-ngoac', v2.some((x) => x.ma === 'ngot') && v2.khongXep.length === 0, { v2, khongXep: v2.khongXep });
+  ky('uong-kem-trong-ngoac', v2.some((x) => x.ma === 'ngot') && v2.khongXep.length === 0 && !v2.some((x) => x.ma === 'co_ga'), { v2, khongXep: v2.khongXep });
+  // Champagne chỉ nhắc trong ghi chú uống kèm của dòng siro: không cộng cồn vào siro, ghi lý do để bộ kiểm báo.
+  c = con(['45 ml', 'vodka'], ['15 ml', 'siro đường (champagne uống kèm ở ly riêng)']);
+  ky('ghi-chu-uong-kem', gan(c.gamThap, gam(45, 40)) && c.dong.length === 1
+    && c.boQua.some((x) => x.ma.join() === 'vang_no' && x.lyDo === 'ghi_chu_uong_kem'), c);
+  // Ghi chú đứng một mình trong ngoặc áp cho cả dòng: champagne vẫn tính cồn nhưng không xếp vị "Có ga" cho ly chính.
+  c = con(['50 ml', 'champagne (uống kèm)']);
+  const v3 = lib.vaiTroVi({ nguyen_lieu: [{ luong: '50 ml', ten: 'champagne (uống kèm)' }] }, dsChaiThat);
+  ky('uong-kem-ngoac-rieng', c.dong.length === 1 && c.dong[0].uongKem && !v3.some((x) => x.ma === 'co_ga') && v3.khongXep[0]?.lyDo === 'uong_kem', { c, v3 });
+  // "tráng ly" trong ngoặc về absinthe chỉ bỏ absinthe, không bỏ vodka của dòng.
+  c = con(['45 ml', 'gin'], ['30 ml', 'vodka (absinthe để tráng ly), không bắt buộc']);
+  ky('trang-ly-trong-ngoac-tuy-chon', c.dongTuyChon.length === 1 && c.dongTuyChon[0].ma.join() === 'vodka' && gan(c.gamThapDayDu, gam(45, 40) + gam(30, 40))
+    && c.boQua.some((x) => x.ma.join() === 'absinthe' && x.lyDo === 'trang_ly'), c);
+  c = con(['30 ml', 'vodka (absinthe để tráng ly)']);
+  ky('trang-ly-trong-ngoac', c.dong.length === 1 && gan(c.gamThap, gam(30, 40)) && c.boQua.some((x) => x.ma.join() === 'absinthe' && x.lyDo === 'trang_ly'), c);
+  ky('hoi-do-manh', ['A có mạnh không?', 'A mạnh cỡ nào?', 'A có nặng lắm không', 'A mạnh thế nào?'].every((q) => lib.HOI_DO_MANH.test(q))
+    && !lib.HOI_DO_MANH.test('A mạnh hơn B?'), null);
   ky('muc-it-con', lib.mucCon(0) === 0 && lib.mucCon(gam(0.2, 40) / lib.GAM_MOI_DON_VI) === 1 && lib.mucCon(2.25) === 4, null);
   // Dữ liệu thật: hai món ghi đích danh Cointreau 40%.
   const that = (slug) => lib.luongCon(JSON.parse(fs.readFileSync(path.join(repo, `src/noi-dung/cong-thuc/${slug}.json`), 'utf8')), dsChaiThat);
@@ -106,8 +135,7 @@ const ct = path.join(tam, 'src/noi-dung/cong-thuc');
 const goc = JSON.parse(fs.readFileSync(path.join(ct, 'gin-tonic.json'), 'utf8'));
 const da = { luong: 'Đầy ly', ten: 'đá viên' };
 // FAQ độ mạnh phải theo mức tính từ định lượng; ca thử đổi định lượng nên bỏ câu này khỏi bản gốc (ca t80, t81 kiểm riêng).
-const HOI_DO_MANH = /(mạnh|nặng)( lắm)? không\??$/iu;
-const gocFaq = goc.faq.filter((q) => !HOI_DO_MANH.test(q.hoi.trim()));
+const gocFaq = goc.faq.filter((q) => !lib.HOI_DO_MANH.test(q.hoi.trim()));
 const mock = { khong_con: true, ruou_nen: 'Không cồn', chai: [], chai_tuy_chon: [], trang_tri: [] };
 
 // Ba món mẫu cho mục Mua đồ để pha trên nền Gin Tonic (ly highball, bước "Khuấy nhẹ"); tham số đổi món ly, dụng cụ và nguyên liệu.
@@ -308,6 +336,21 @@ const CA = {
     nguyen_lieu: [{ luong: '45 ml', ten: 'gin' }, { luong: '120 ml', ten: 'nước tonic' }, da],
     faq: [...gocFaq, { hoi: 'Ly này có mạnh không?', dap: 'Mức Vừa trên thang lượng cồn của trang. Hãy uống có chừng mực.' }],
   }],
+  // Cách hỏi "mạnh cỡ nào?" cũng là câu hỏi độ mạnh.
+  't82-faq-manh-co-nao': [true, {
+    nguyen_lieu: [{ luong: '45 ml', ten: 'gin' }, { luong: '120 ml', ten: 'nước tonic' }, da],
+    faq: [...gocFaq, { hoi: 'Ly này mạnh cỡ nào?', dap: 'Rất mạnh. Hãy uống có chừng mực.' }],
+  }],
+  // Phần uống kèm chỉ ghi trong ngoặc của dòng siro: không có lượng để tính cồn, bộ kiểm báo phải tách dòng.
+  't83-ghi-chu-uong-kem': [true, {
+    chai: ['gin', 'vang_no'], chai_tuy_chon: [], chai_thay: {}, trang_tri: [],
+    nguyen_lieu: [{ luong: '45 ml', ten: 'gin' }, { luong: '15 ml', ten: 'siro đường (champagne uống kèm ở ly riêng)' }, { luong: '120 ml', ten: 'nước tonic' }, da],
+  }],
+  // "tráng ly" trong ngoặc chỉ nói về absinthe; vodka của dòng không bắt buộc vẫn được tính vào bản đầy đủ.
+  't84-trang-ly-trong-ngoac': [false, {
+    chai: ['gin'], chai_tuy_chon: ['vodka', 'absinthe'], chai_thay: {}, trang_tri: [],
+    nguyen_lieu: [{ luong: '45 ml', ten: 'gin' }, { luong: '15 ml', ten: 'vodka (absinthe để tráng ly), không bắt buộc' }, { luong: '120 ml', ten: 'nước tonic' }, da],
+  }],
 };
 
 // Dữ liệu thật: chủ dự án duyệt thử ở Virgin Mojito, rồi (05/12/2026) mở rộng cho đủ 10 công thức không cồn.
@@ -355,6 +398,11 @@ if (!outSaiDau.split('\n').some((l) => l.includes('chai-ruou.json') && l.include
   console.error('SAI loai-rieng-sai-dau: bộ kiểm không báo lỗi cụm loại riêng "rum trăng overproof" (sai dấu)');
 }
 let sai = 0;
+// Ca t83 phải lỗi đúng vì phần uống kèm, không vì lý do khác.
+if (!out.split('\n').some((l) => l.includes('/t83-ghi-chu-uong-kem.json') && l.includes('tách phần uống kèm'))) {
+  sai++;
+  console.error('SAI t83-ghi-chu-uong-kem: bộ kiểm không báo lỗi phần uống kèm ghi trong ngoặc');
+}
 for (const [ten, [kyVong]] of Object.entries(CA)) {
   const dong = out.split('\n').filter((l) => l.includes(`/${ten}.json`));
   if (kyVong === dong.length > 0) continue;

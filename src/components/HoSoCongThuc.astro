@@ -25,7 +25,7 @@ const chaiDaTinh = [...[...chaiBatBuoc.values()].map((c) => ({ c, tuyChon: false
   .map(({ c, tuyChon }) => ({ ten: tuyChon ? `${c.ten} (phần không bắt buộc)` : c.ten, doCon: `${khoangVn(c.doCon![0], c.doCon![1], 1)}%`, coSo: c.coSo }));
 const tron5 = (n: number) => Math.round(n / 5) * 5;
 const tenNgan = (ten: string) => ten.split(/[,(]/)[0].trim();
-const LY_DO: Record<string, string> = { it: 'dash hay giọt không quy ra ml', tuy_chon: 'không bắt buộc', khong_ro: 'không ghi lượng ml', trang_ly: 'chỉ tráng ly rồi đổ bỏ phần thừa' };
+const LY_DO: Record<string, string> = { it: 'dash hay giọt không quy ra ml', tuy_chon: 'không bắt buộc', khong_ro: 'không ghi lượng ml', trang_ly: 'chỉ tráng ly rồi đổ bỏ phần thừa', ghi_chu_uong_kem: 'phần uống kèm chưa ghi lượng ml' };
 const lyDoBoQua = (x: { lyDo: string; tinhDayDu?: boolean }) => (x.tinhDayDu ? 'không bắt buộc; đã tính vào lượng cồn khi pha cả phần không bắt buộc' : LY_DO[x.lyDo]);
 const uongKem = con.dong.filter((x) => x.uongKem).map((x) => tenNgan(x.ten));
 const coDayDu = con.dongTuyChon.length > 0;
