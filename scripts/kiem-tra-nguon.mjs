@@ -4,7 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { GIOI_HAN, baoKetQua, docHtml, giaiMaEntity, laLienKetNgoai, lietKeTep, saiDoDai } from './thu-vien-kiem-tra.mjs';
 import { laDa, phanTich, tenGoc } from '../src/lib/danh-sach-mua.js';
-import { GAM_MOI_DON_VI, HOI_DO_MANH, THANG_CON, chaiTrongDong, coSoAm, luongCon, mucCon } from '../src/lib/ho-so-cong-thuc.js';
+import { GAM_MOI_DON_VI, HOI_DO_MANH, THANG_CON, chaiTrongDong, coSoAm, luongCon, mucCon, vungPhuDinh } from '../src/lib/ho-so-cong-thuc.js';
 
 const goc = fileURLToPath(new URL('../', import.meta.url));
 const loi = [];
@@ -503,7 +503,7 @@ function chay() {
       return;
     }
     for (const b of con.boQua.filter((x) => x.lyDo === 'khong_ro')) {
-      baoLoi(tep, `dòng "${b.luong} ${b.ten}" có rượu nhưng không ghi lượng bằng ml, dash hay giọt; không tính được lượng cồn`);
+      baoLoi(tep, `dòng "${b.luong} ${b.ten}" có rượu nhưng không đọc được lượng (ghi ml, dash hoặc giọt; lượng ml và dash ghi ở hai dòng riêng); không tính được lượng cồn`);
     }
     // Chai chỉ nhắc trong ghi chú uống kèm của dòng khác ("siro đường (champagne uống kèm ở ly riêng)") không có lượng để tính cồn.
     for (const b of con.boQua.filter((x) => x.lyDo === 'ghi_chu_uong_kem')) {
@@ -511,7 +511,7 @@ function chay() {
     }
     // Dòng không bắt buộc cũng phải đọc được lượng, vì trang ghi lượng cồn khi pha cả phần không bắt buộc.
     for (const b of con.tuyChonKhongRo) {
-      baoLoi(tep, `dòng không bắt buộc "${b.luong} ${b.ten}" có rượu nhưng không ghi lượng bằng ml, dash hay giọt; không tính được lượng cồn khi pha cả phần không bắt buộc`);
+      baoLoi(tep, `dòng không bắt buộc "${b.luong} ${b.ten}" có rượu nhưng không đọc được lượng (ghi ml, dash hoặc giọt; lượng ml và dash ghi ở hai dòng riêng); không tính được lượng cồn khi pha cả phần không bắt buộc`);
     }
     if (!(con.gamThap > 0)) baoLoi(tep, 'công thức có cồn nhưng tính ra 0 g cồn (mọi dòng có rượu đều bị bỏ qua)');
     // FAQ hỏi ly có mạnh (nặng) không phải mở đầu đúng mức trên thang lượng cồn mà trang tính cho công thức (mục Hồ sơ hương vị),
@@ -535,16 +535,24 @@ function chay() {
     if ((duLieu.khong_con === true) !== (duLieu.ruou_nen === 'Không cồn')) {
       baoLoi(tep, 'khong_con: true phải đi cùng ruou_nen "Không cồn", và ngược lại');
     }
+    // Chai chỉ dùng để tráng ly ở mọi chỗ (cả dòng tráng ly, hoặc ghi chú tráng ly trong ngoặc) vẫn phải ghi trong "chai" vì cần có,
+    // nhưng không tính là rượu nền của ly. Phân loại lấy từ thư viện, cùng kết quả với phần tính lượng cồn.
+    const coTrangLy = new Set();
+    const coDungThat = new Set();
+    for (const n of duLieu.nguyen_lieu) {
+      if (typeof n?.ten === 'string') for (const c of chaiTrongDong(n.ten, dsChai)) (c.trangLy ? coTrangLy : coDungThat).add(c.ma);
+    }
+    const batNen = bat.filter((x) => !coTrangLy.has(x) || coDungThat.has(x));
     if (duLieu.khong_con === true) {
       if (tatCa.length) baoLoi(tep, 'công thức không cồn không được ghi chai');
     } else if (!bat.length) {
       baoLoi(tep, 'công thức có cồn cần ít nhất một chai bắt buộc trong "chai"');
     } else if (duLieu.ruou_nen === 'Nhiều loại rượu') {
-      if (bat.filter((x) => nhomCuaChai.get(x) === 'ruou_nen').length < 2) baoLoi(tep, 'ruou_nen "Nhiều loại rượu" cần ít nhất hai chai rượu nền trong "chai"');
+      if (batNen.filter((x) => nhomCuaChai.get(x) === 'ruou_nen').length < 2) baoLoi(tep, 'ruou_nen "Nhiều loại rượu" cần ít nhất hai chai rượu nền trong "chai", không tính chai chỉ để tráng ly');
     } else if (!Object.hasOwn(dsChai.ruou_nen, duLieu.ruou_nen)) {
       baoLoi(tep, `ruou_nen "${duLieu.ruou_nen}" chưa có trong mục ruou_nen của src/chai-ruou.json`);
-    } else if (Array.isArray(dsChai.ruou_nen[duLieu.ruou_nen]) && !dsChai.ruou_nen[duLieu.ruou_nen].some((x) => bat.includes(x))) {
-      baoLoi(tep, `"chai" thiếu chai rượu nền ${duLieu.ruou_nen} (một trong: ${dsChai.ruou_nen[duLieu.ruou_nen].join(', ')})`);
+    } else if (Array.isArray(dsChai.ruou_nen[duLieu.ruou_nen]) && !dsChai.ruou_nen[duLieu.ruou_nen].some((x) => batNen.includes(x))) {
+      baoLoi(tep, `"chai" thiếu chai rượu nền ${duLieu.ruou_nen} (một trong: ${dsChai.ruou_nen[duLieu.ruou_nen].join(', ')}), không tính chai chỉ để tráng ly`);
     }
     // Mã chai → mỗi lần xuất hiện trong nguyên liệu có thuộc phần không bắt buộc hay không.
     const lanXuatHien = new Map();
@@ -572,7 +580,9 @@ function chay() {
         const chuRuou = tuCon.find((x) => x.t === 'rượu' && x.vt[1] + 1 === dau0 && coDau[x.vt[1]] === ' ');
         vungKhongCon.push([chuRuou ? chuRuou.vt[0] : dau0, cuoi]);
       }
-      const coCon = (vt) => !boQua.some((b) => nam(vt, b)) && !vungKhongCon.some((v) => nam(vt, v));
+      // Phần phủ định ("không dùng absinthe") chỉ nhắc tên chai; dùng chung vungPhuDinh với thư viện.
+      const phuDinh = vungPhuDinh(coDau);
+      const coCon = (vt) => !boQua.some((b) => nam(vt, b)) && !vungKhongCon.some((v) => nam(vt, v)) && !phuDinh.some((v) => nam(vt, v));
       const cacKhop = khopDai.filter((x) => coCon(x.vt));
       for (const { ma, vt } of cacKhop) {
         if (!lanXuatHien.has(ma)) lanXuatHien.set(ma, []);
@@ -620,7 +630,7 @@ function chay() {
         if (x !== KHONG_CAN_CHAI && !tenChai.has(x)) baoLoi(tep, `chai_thay.${ma}[${i}] có mã lạ: ${JSON.stringify(x)}`);
         else if (x === ma || tatCa.includes(x)) baoLoi(tep, `chai_thay.${ma}[${i}]: ${x} trùng chai đã có trong công thức`);
         else if (cacThay.indexOf(x) !== i) baoLoi(tep, `chai_thay.${ma}[${i}] bị lặp: ${x}`);
-        else if (x === KHONG_CAN_CHAI && nenCuaMon.includes(ma) && !bat.some((b) => b !== ma && nenCuaMon.includes(b))) {
+        else if (x === KHONG_CAN_CHAI && nenCuaMon.includes(ma) && !batNen.some((b) => b !== ma && nenCuaMon.includes(b))) {
           baoLoi(tep, `chai_thay.${ma}[${i}]: không thể bỏ ${tenChai.get(ma)}, chai rượu nền duy nhất của món`);
         } else if (x === KHONG_CAN_CHAI && !cacMuc.some((muc, j) => nhac(muc, ma) && choBo(j))) {
           baoLoi(tep, `chai_thay.${ma}[${i}]: không mục Mẹo hay câu Hỏi đáp nào nói pha được khi không có ${tenChai.get(ma)}`);
