@@ -4,7 +4,9 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { GIOI_HAN, baoKetQua, docHtml, giaiMaEntity, laLienKetNgoai, lietKeTep, saiDoDai } from './thu-vien-kiem-tra.mjs';
 import { laDa, phanTich, tenGoc } from '../src/lib/danh-sach-mua.js';
-import { chaiTrongDong, coSoAm, luongCon } from '../src/lib/ho-so-cong-thuc.js';
+import { GAM_MOI_DON_VI, THANG_CON, chaiTrongDong, coSoAm, luongCon, mucCon } from '../src/lib/ho-so-cong-thuc.js';
+// Câu hỏi FAQ về độ mạnh của ly ("… có mạnh không?", "… có nặng không?").
+const HOI_DO_MANH = /(mạnh|nặng)( lắm)? không\??$/iu;
 
 const goc = fileURLToPath(new URL('../', import.meta.url));
 const loi = [];
@@ -509,6 +511,13 @@ function chay() {
       baoLoi(tep, `dòng không bắt buộc "${b.luong} ${b.ten}" có rượu nhưng không ghi lượng bằng ml, dash hay giọt; không tính được lượng cồn khi pha cả phần không bắt buộc`);
     }
     if (!(con.gamThap > 0)) baoLoi(tep, 'công thức có cồn nhưng tính ra 0 g cồn (mọi dòng có rượu đều bị bỏ qua)');
+    // FAQ hỏi ly có mạnh (nặng) không phải mở đầu đúng mức trên thang lượng cồn mà trang tính cho công thức (mục Hồ sơ hương vị),
+    // để câu trả lời không nói ngược con số trên cùng trang, kể cả khi định lượng hay độ cồn tham khảo đổi về sau.
+    const dauFaq = `Mức ${THANG_CON[mucCon((con.gamThap + con.gamCao) / 2 / GAM_MOI_DON_VI)].ten} trên thang lượng cồn của trang`;
+    for (const q of Array.isArray(duLieu.faq) ? duLieu.faq : []) {
+      if (typeof q?.hoi !== 'string' || typeof q?.dap !== 'string' || !HOI_DO_MANH.test(q.hoi.normalize('NFC').trim())) continue;
+      if (!q.dap.normalize('NFC').startsWith(dauFaq)) baoLoi(tep, `FAQ "${q.hoi}" phải mở đầu bằng "${dauFaq}" (mức tính từ công thức)`);
+    }
   }
   // Mỗi công thức ghi chai bắt buộc (chai), chai không bắt buộc (chai_tuy_chon) và cách thay chính công thức cho phép
   // (chai_thay); các danh sách này phải khớp đúng các dòng nguyên liệu.

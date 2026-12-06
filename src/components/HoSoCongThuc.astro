@@ -17,11 +17,16 @@ const donVi = (con.gamThap + con.gamCao) / 2 / GAM_MOI_DON_VI;
 const muc = d.khong_con ? 0 : mucCon(donVi);
 // Độ cồn tham khảo đã dùng, mỗi chai (hoặc loại riêng như Cointreau) một lần, kèm cơ sở của con số để người đọc biết đó là số theo nhãn,
 // khoảng chung của cả loại hay mức điển hình.
-const chaiDaTinh = [...new Map(con.dong.flatMap((x) => x.chaiDung).map((c) => [`${c.ma}|${c.rieng ?? ''}`, c])).values()]
-  .map((c) => ({ ten: c.ten, doCon: `${khoangVn(c.doCon![0], c.doCon![1], 1)}%`, coSo: c.coSo }));
+// Chai chỉ có ở phần không bắt buộc (đã cộng vào lượng cồn khi pha cả phần đó) ghi thêm "(phần không bắt buộc)".
+const khoaChai = (c: { ma: string; rieng: string | null }) => `${c.ma}|${c.rieng ?? ''}`;
+const chaiBatBuoc = new Map(con.dong.flatMap((x) => x.chaiDung).map((c) => [khoaChai(c), c]));
+const chaiChiTuyChon = new Map(con.dongTuyChon.flatMap((x) => x.chaiDung).filter((c) => !chaiBatBuoc.has(khoaChai(c))).map((c) => [khoaChai(c), c]));
+const chaiDaTinh = [...[...chaiBatBuoc.values()].map((c) => ({ c, tuyChon: false })), ...[...chaiChiTuyChon.values()].map((c) => ({ c, tuyChon: true }))]
+  .map(({ c, tuyChon }) => ({ ten: tuyChon ? `${c.ten} (phần không bắt buộc)` : c.ten, doCon: `${khoangVn(c.doCon![0], c.doCon![1], 1)}%`, coSo: c.coSo }));
 const tron5 = (n: number) => Math.round(n / 5) * 5;
 const tenNgan = (ten: string) => ten.split(/[,(]/)[0].trim();
 const LY_DO: Record<string, string> = { it: 'dash hay giọt không quy ra ml', tuy_chon: 'không bắt buộc', khong_ro: 'không ghi lượng ml', trang_ly: 'chỉ tráng ly rồi đổ bỏ phần thừa' };
+const lyDoBoQua = (x: { lyDo: string; tinhDayDu?: boolean }) => (x.tinhDayDu ? 'không bắt buộc; đã tính vào lượng cồn khi pha cả phần không bắt buộc' : LY_DO[x.lyDo]);
 const uongKem = con.dong.filter((x) => x.uongKem).map((x) => tenNgan(x.ten));
 const coDayDu = con.dongTuyChon.length > 0;
 const tenTuyChon = con.dongTuyChon.map((x) => tenNgan(x.ten)).join(', ');
@@ -65,7 +70,7 @@ const phaThu = d.kiem_chung.pha_thu;
         <p>Độ cồn tham khảo dùng để tính (độ cồn thật khác nhau tùy nhãn chai, hãy xem nhãn chai bạn dùng):</p>
         <ul>{chaiDaTinh.map((c) => <li>{c.ten}: {c.doCon}. Cơ sở: {c.coSo}</li>)}</ul>
         <p>
-          {con.boQua.length > 0 && <>Không tính: {con.boQua.map((x) => `${tenNgan(x.ten)} (${LY_DO[x.lyDo]})`).join('; ')}. </>}
+          {con.boQua.length > 0 && <>Không tính trong lượng cồn của phần bắt buộc: {con.boQua.map((x) => `${tenNgan(x.ten)} (${lyDoBoQua(x)})`).join('; ')}. </>}
           <a href={TRANG_CACH_TINH}>Cách tính</a>
         </p>
       </div>

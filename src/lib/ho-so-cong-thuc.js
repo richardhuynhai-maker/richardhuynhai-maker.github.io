@@ -11,7 +11,7 @@ export const KCAL_MOI_GAM_CON = 7;
 export const GAM_MOI_DON_VI = 10;
 export const TRANG_CACH_TINH = '/cach-tinh-luong-con/';
 /** Ngày cập nhật trang Cách tính (đổi khi sửa cách tính, nguồn hoặc độ cồn tham khảo). */
-export const NGAY_CACH_TINH = '2026-12-05';
+export const NGAY_CACH_TINH = '2026-12-06';
 
 // Nguồn của các hằng số và quy định ở trên; trang Cách tính liệt kê đủ.
 export const NGUON = {
@@ -48,7 +48,8 @@ function timCum(van, cum, coDau = false) {
 const nam = (vt, [dau, cuoi]) => dau <= vt[0] && vt[1] <= cuoi;
 
 // Dấu hiệu dòng không bắt buộc, giống bộ kiểm: nằm ngoài ngoặc hoặc đứng một mình trong ngoặc thì áp cho cả dòng,
-// nằm trong ngoặc cùng chữ khác thì chỉ áp cho phần trong ngoặc đó.
+// nằm trong ngoặc cùng chữ khác thì chỉ áp cho phần trong ngoặc đó. Giữ cả vùng trong ngoặc khi đã có vùng cả dòng,
+// để biết chai nào chỉ là cách thay trong ngoặc của một dòng không bắt buộc ("siro vải (nếu không có rượu mùi vải), không bắt buộc").
 const DAU_TUY_CHON = /khong bat buoc|tuy chon|tuy thich|neu khong co/g;
 function vungTuyChon(van) {
   const ngoac = [];
@@ -62,17 +63,23 @@ function vungTuyChon(van) {
   for (const m of van.matchAll(DAU_TUY_CHON)) {
     const vt = [m.index, m.index + m[0].length];
     let g = nhoNhat(ngoac.filter((n) => nam(vt, n)));
-    if (!g) return [[0, van.length]];
+    if (!g) { vung.push([0, van.length]); continue; }
     const conLai = (van.slice(g[0] + 1, vt[0]) + van.slice(vt[1], g[1] - 1)).replace(/[\s,.;:–-]/g, '');
     if (!conLai) {
       const cha = nhoNhat(ngoac.filter((n) => n !== g && nam(g, n)));
-      if (!cha) return [[0, van.length]];
+      if (!cha) { vung.push([0, van.length]); continue; }
       g = cha;
     }
     vung.push(g);
   }
   return vung;
 }
+/** Bỏ mọi cụm trong ngoặc (kể cả ngoặc lồng), thay bằng khoảng trắng. */
+const boNgoac = (s) => {
+  let t = s;
+  for (let truoc = ''; t !== truoc;) { truoc = t; t = t.replace(/\([^()]*\)/g, ' '); }
+  return t;
+};
 
 /** Vị trí các lần cụm `k` (viết như trong src/chai-ruou.json) xuất hiện trong dòng; cụm có dấu phải khớp đúng dấu. */
 function viTriCum(coDau, van, k) {
@@ -85,11 +92,12 @@ function viTriCum(coDau, van, k) {
 /**
  * Mọi chỗ khớp chai trong một dòng (đã bỏ cụm không tính và phần "không cồn"), kèm vị trí và cờ thuộc phần không bắt buộc.
  * caDongTuyChon: dấu hiệu không bắt buộc áp cho cả dòng (nằm ngoài ngoặc, hoặc đứng một mình trong ngoặc).
+ * Mỗi chỗ khớp có tuy (thuộc phần không bắt buộc nào đó) và tuyTrong (thuộc phần không bắt buộc trong ngoặc, không tính vùng cả dòng).
  */
 function khopTrongDong(ten, dsChai) {
   const coDau = kyTu(ten).join('');
   const van = kyTu(ten).map(boDau1).join('');
-  if (coDau.length !== van.length) return { coDau, van, khop: [], caDongTuyChon: false };
+  if (coDau.length !== van.length) return { coDau, van, khop: [], caDongTuyChon: false, vungTuy: [] };
   const moiKhop = [];
   for (const c of dsChai.chai) for (const k of c.khop) for (const vt of viTriCum(coDau, van, k)) moiKhop.push({ ma: c.ma, vt });
   const doDai = ({ vt }) => vt[1] - vt[0];
@@ -103,11 +111,12 @@ function khopTrongDong(ten, dsChai) {
     }
   }
   const vungTuy = vungTuyChon(van);
-  const caDongTuyChon = vungTuy.some(([dau, cuoi]) => dau === 0 && cuoi === van.length);
+  const caDong = ([dau, cuoi]) => dau === 0 && cuoi === van.length;
+  const caDongTuyChon = vungTuy.some(caDong);
   const khop = khopDai
     .filter((x) => !boQua.some((b) => nam(x.vt, b)) && !vungKhongCon.some((v) => nam(x.vt, v)))
-    .map((x) => ({ ...x, tuy: vungTuy.some((v) => nam(x.vt, v)) }));
-  return { coDau, van, khop, caDongTuyChon };
+    .map((x) => ({ ...x, tuy: vungTuy.some((v) => nam(x.vt, v)), tuyTrong: vungTuy.some((v) => !caDong(v) && nam(x.vt, v)) }));
+  return { coDau, van, khop, caDongTuyChon, vungTuy };
 }
 
 /**
@@ -127,62 +136,89 @@ export function chaiTrongDong(ten, dsChai) {
  * từng loại sherry) dùng độ cồn của loại riêng khi chỗ khớp nằm trong cụm của loại đó; tên chung ("triple sec") dùng độ cồn của cả chai.
  * Ngoặc chỉ giải nghĩa cho tên chai đứng ngay trước, như "Cointreau (rượu mùi cam)", không được tính thành một lựa chọn khác;
  * ngoặc có "hoặc" hay dấu phẩy là danh sách lựa chọn nên vẫn tính. Trong cặp tên chung và tên loại riêng ("rượu mùi cam (Cointreau)"),
- * tên loại riêng là tên cụ thể hơn nên được giữ, dù đứng trong ngoặc; tên chung đứng ngoài là phần được giải nghĩa.
+ * tên loại riêng là tên cụ thể hơn nên được giữ, dù đứng trong ngoặc; tên chung đứng ngoài là phần được giải nghĩa. Nhiều ngoặc giải nghĩa
+ * nối tiếp ("Cointreau (triple sec) (rượu mùi cam)") đều thuộc tên đứng trước chúng. Chỗ khớp nằm trong nhiều cụm loại riêng thì lấy cụm dài nhất.
+ * Lựa chọn dùng chung tên chai ("sherry Amontillado hoặc Palo Cortado") được tính như viết đủ ("… hoặc sherry Palo Cortado").
  * @returns {{ ma: string, rieng: string | null, ten: string, doCon: [number, number] | null, coSo: string, nguon: string | null }[]}
  */
 function doConTrongDong(kd, dsChai) {
-  const { coDau, van, khop } = kd;
+  const { coDau, van, khop, vungTuy } = kd;
   const chaiTheoMa = new Map(dsChai.chai.map((c) => [c.ma, c]));
   const batBuoc = khop.filter((x) => !x.tuy);
-  const riengCua = (x) => (chaiTheoMa.get(x.ma).loai_rieng ?? [])
-    .find((r) => r.khop.some((k) => viTriCum(coDau, van, k).some((vt) => nam(x.vt, vt)))) ?? null;
+  const riengCua = (x) => {
+    let tot = null;
+    let dai = -1;
+    for (const r of chaiTheoMa.get(x.ma).loai_rieng ?? []) {
+      for (const k of r.khop) for (const vt of viTriCum(coDau, van, k)) if (nam(x.vt, vt) && vt[1] - vt[0] > dai) { tot = r; dai = vt[1] - vt[0]; }
+    }
+    return tot;
+  };
   const ngoac = [];
   const mo = [];
   for (let i = 0; i < coDau.length; i++) {
     if (coDau[i] === '(') mo.push(i);
     else if (coDau[i] === ')' && mo.length) ngoac.push([mo.pop(), i + 1]);
   }
-  // Cặp giải nghĩa: x nằm trong ngoặc không phải danh sách lựa chọn, y cùng chai đứng ngay trước ngoặc đó. Bỏ một trong hai.
+  // Cặp giải nghĩa: x nằm trong ngoặc không phải danh sách lựa chọn, y cùng chai đứng trước ngoặc đó (giữa hai bên chỉ có khoảng trắng
+  // hoặc các ngoặc giải nghĩa khác). Bỏ một trong hai.
   const bo = new Set();
   for (const x of batBuoc) {
     for (const [dau, cuoi] of ngoac) {
       if (!nam(x.vt, [dau, cuoi]) || /(?<![\p{L}])hoặc(?![\p{L}])|,/u.test(coDau.slice(dau + 1, cuoi - 1))) continue;
-      const y = batBuoc.find((z) => z !== x && z.ma === x.ma && z.vt[1] <= dau && !coDau.slice(z.vt[1], dau).trim());
+      const y = batBuoc.find((z) => z !== x && z.ma === x.ma && z.vt[1] <= dau && !boNgoac(coDau.slice(z.vt[1], dau)).trim());
       if (y) bo.add(riengCua(x) && !riengCua(y) ? y : x);
     }
   }
   const kq = new Map();
-  for (const x of batBuoc) {
-    if (bo.has(x)) continue;
-    const c = chaiTheoMa.get(x.ma);
-    const rieng = riengCua(x);
-    const nguon = rieng ?? c;
-    const khoa = `${x.ma}|${rieng ? rieng.ten : ''}`;
-    if (!kq.has(khoa)) kq.set(khoa, { ma: x.ma, rieng: rieng ? rieng.ten : null, ten: nguon.ten, doCon: doConCua(nguon), coSo: nguon.co_so_do_con, nguon: nguon.nguon_do_con });
+  const them = (ma, rieng) => {
+    const nguon = rieng ?? chaiTheoMa.get(ma);
+    const khoa = `${ma}|${rieng ? rieng.ten : ''}`;
+    if (!kq.has(khoa)) kq.set(khoa, { ma, rieng: rieng ? rieng.ten : null, ten: nguon.ten, doCon: doConCua(nguon), coSo: nguon.co_so_do_con, nguon: nguon.nguon_do_con });
+  };
+  for (const x of batBuoc) if (!bo.has(x)) them(x.ma, riengCua(x));
+  // Lựa chọn dùng chung tên chai: phần đuôi của cụm loại riêng (bỏ tên chai đứng đầu, như "Palo Cortado" của "sherry Palo Cortado")
+  // được tính khi đứng ngay sau "hoặc" hay dấu phẩy, sau một lần nhắc chai đó ở phần bắt buộc, và không thuộc phần không bắt buộc.
+  for (const ma of new Set(batBuoc.map((x) => x.ma))) {
+    const c = chaiTheoMa.get(ma);
+    for (const r of c.loai_rieng ?? []) {
+      const duoi = r.khop.flatMap((k) => c.khop.map((b) => kyTu(b).join('')).filter((b) => kyTu(k).join('').startsWith(`${b} `))
+        .map((b) => kyTu(k).join('').slice(b.length + 1)));
+      const co = duoi.some((d) => viTriCum(coDau, van, d).some((vt) => /(?:(?<![\p{L}])hoặc|,)\s*$/u.test(coDau.slice(0, vt[0]))
+        && batBuoc.some((x) => x.ma === ma && x.vt[1] <= vt[0]) && !vungTuy.some((v) => nam(vt, v))));
+      if (co) them(ma, r);
+    }
   }
   return [...kq.values()];
 }
 
 /**
- * Chuỗi lượng có số âm ("-5 ml", "khoảng −5 ml"). Dấu gạch đứng sau một số, có thể kèm đơn vị ("15–20 ml", "15 – 20 ml",
- * "15 ml – 30 ml"), là khoảng, không phải số âm.
+ * Chuỗi lượng có số âm ("-5 ml", "khoảng −5 ml", "2 × -15 ml"). Dấu gạch đứng sau một số, có thể kèm đơn vị ("15–20 ml",
+ * "15 – 20 ml", "15 ml – 30 ml"), là khoảng, không phải số âm; dấu gạch đứng ngay sau dấu nhân là dấu âm.
  */
 export const coSoAm = (luong) => {
   const s = kyTu(luong).join('');
-  return [...s.matchAll(/[-–−]\s*\d/gu)].some((m) => !/\p{N}(?:\s*\p{L}+)?$/u.test(s.slice(0, m.index).trimEnd()));
+  return [...s.matchAll(/[-–−]\s*\d/gu)].some((m) => {
+    const truoc = s.slice(0, m.index).trimEnd();
+    return !/\p{N}(?:\s*\p{L}+)?$/u.test(truoc) || /(?:^|[^\p{L}])x$|[×*]$/u.test(truoc);
+  });
 };
 
 const SO_ML = String.raw`\d+(?:[.,]\d+)?`;
 const KHOANG_ML = String.raw`(${SO_ML})(?:\s*(?:ml\s*)?(?:[–-]|đến|tới)\s*(${SO_ML}))?\s*ml(?![\p{L}])`;
 const LUONG_ML = new RegExp(String.raw`(?<![\d.,/])${KHOANG_ML}`, 'gu');
-// Lượng ghi dạng nhân: "2 × 15 ml", "2 x 15 ml" (số lần đứng trước) hoặc "15 ml × 2" (số lần đứng sau).
-const NHAN_TRUOC = new RegExp(String.raw`(?<![\d.,/])(\d+)\s*[×x*]\s*${KHOANG_ML}`, 'gu');
-const NHAN_SAU = new RegExp(String.raw`(?<![\d.,/])${KHOANG_ML}\s*[×x*]\s*(\d+)(?![\d.,\p{L}])`, 'gu');
+// Lượng ghi dạng nhân: "2 × 15 ml", "2 x 15 ml", "2–3 × 15 ml" (số lần đứng trước) hoặc "15 ml × 2", "20 ml x 1,5" (số lần đứng sau).
+const LAN = String.raw`(${SO_ML})(?:\s*[–-]\s*(${SO_ML}))?`;
+const NHAN_TRUOC = new RegExp(String.raw`(?<![\d.,/])${LAN}\s*[×x*]\s*${KHOANG_ML}`, 'gu');
+const NHAN_SAU = new RegExp(String.raw`(?<![\d.,/])${KHOANG_ML}\s*[×x*]\s*${LAN}(?![\p{L}\d]|[.,]\d)`, 'gu');
 const docSo = (x) => Number(x.replace(',', '.'));
-/** Đổi lượng dạng nhân thành lượng thường: "2 × 15–20 ml" thành "30–40 ml". */
+/** Đổi lượng dạng nhân thành lượng thường: "2 × 15–20 ml" thành "30–40 ml", "2–3 × 15 ml" thành "30–45 ml". */
 const boNhan = (s) => {
-  const ra = (lan, a, b) => (b ? `${lan * docSo(a)}–${lan * docSo(b)} ml` : `${lan * docSo(a)} ml`);
-  return s.replace(NHAN_TRUOC, (_, lan, a, b) => ra(Number(lan), a, b)).replace(NHAN_SAU, (_, a, b, lan) => ra(Number(lan), a, b));
+  const ra = (l1, l2, a, b) => {
+    const thap = docSo(l1) * docSo(a);
+    const cao = docSo(l2 ?? l1) * docSo(b ?? a);
+    return thap === cao ? `${thap} ml` : `${thap}–${cao} ml`;
+  };
+  return s.replace(NHAN_TRUOC, (_, l1, l2, a, b) => ra(l1, l2, a, b)).replace(NHAN_SAU, (_, a, b, l1, l2) => ra(l1, l2, a, b));
 };
 /**
  * Lượng ml của một dòng có cồn. "40 ml", "Khoảng 60 ml", "15–20 ml", "15 ml – 30 ml", "15 đến 30 ml", "2 × 15 ml",
@@ -197,7 +233,7 @@ export function mlCuaDong(luong) {
   if (/(?<![\p{L}])(dash|giọt)(?![\p{L}])/u.test(goc)) return { loai: 'it' };
   if (coSoAm(goc)) return { loai: 'khong_ro' };
   const s = boNhan(goc);
-  if (/×|\d\s*[x*]\s*\d/u.test(s)) return { loai: 'khong_ro' };
+  if (/×|(?:\d|(?<![\p{L}])ml)\s*[x*]\s*\d/u.test(s)) return { loai: 'khong_ro' };
   const so = [...s.matchAll(LUONG_ML)].flatMap((m) => [m[1], m[2]].filter(Boolean).map(docSo));
   if (!so.length || so.some((x) => !(x > 0))) return { loai: 'khong_ro' };
   const thap = Math.min(...so);
@@ -207,8 +243,14 @@ export function mlCuaDong(luong) {
 
 /** Dòng chỉ dùng để tráng ly rồi đổ bỏ phần thừa: lượng còn bám lại trong ly không đo được. */
 const laTrangLy = (ten) => timCum(kyTu(ten).join(''), 'tráng ly', true).length > 0;
-/** Phần rót ly riêng để uống kèm ("rót ly nhỏ để bên cạnh"): người uống vẫn uống nên vẫn tính cồn, nhưng không xếp vào vị của ly chính. */
-export const laUongKem = (ten) => ['để bên cạnh', 'uống kèm', 'ly riêng'].some((k) => timCum(kyTu(ten).join(''), k, true).length > 0);
+/**
+ * Phần rót ly riêng để uống kèm ("rót ly nhỏ để bên cạnh"): người uống vẫn uống nên vẫn tính cồn, nhưng không xếp vào vị của ly chính.
+ * Chỉ xét phần ngoài ngoặc: chú thích trong ngoặc về một chai khác ("siro đường (champagne uống kèm ở ly riêng)") không làm dòng thành phần uống kèm.
+ */
+export const laUongKem = (ten) => {
+  const s = boNgoac(kyTu(ten).join(''));
+  return ['để bên cạnh', 'uống kèm', 'ly riêng'].some((k) => timCum(s, k, true).length > 0);
+};
 
 /**
  * Lượng cồn của 1 ly theo phần bắt buộc của công thức. Mỗi dòng có chai tính ml × độ cồn tham khảo × khối lượng riêng của cồn.
@@ -247,10 +289,19 @@ export function luongCon(d, dsChai) {
     const l = mlCuaDong(n.luong);
     if (kd.khop.every((x) => x.tuy)) {
       if (kd.caDongTuyChon) {
-        boQua.push({ ten: n.ten, luong: n.luong, ma, lyDo: 'tuy_chon' });
-        if (laTrangLy(n.ten)) continue;
-        if (l.loai === 'ml') dongTuyChon.push(tinhDong(n, { ...kd, khop: kd.khop.map((x) => ({ ...x, tuy: false })) }, l));
-        else if (l.loai === 'khong_ro') tuyChonKhongRo.push({ ten: n.ten, luong: n.luong, ma });
+        const muc = { ten: n.ten, luong: n.luong, ma, lyDo: 'tuy_chon', tinhDayDu: false };
+        boQua.push(muc);
+        // Khi pha cả phần không bắt buộc chỉ tính chai của chính dòng, không tính chai chỉ là cách thay trong ngoặc
+        // ("15 ml siro vải (nếu không có rượu mùi vải), không bắt buộc" không có rượu mùi vải).
+        const khopDayDu = kd.khop.filter((x) => !x.tuyTrong).map((x) => ({ ...x, tuy: false }));
+        if (!khopDayDu.length) continue;
+        // Lượng không đọc được thì báo trước, kể cả dòng tráng ly, như dòng bắt buộc.
+        if (l.loai === 'khong_ro') tuyChonKhongRo.push({ ten: n.ten, luong: n.luong, ma: [...new Set(khopDayDu.map((x) => x.ma))] });
+        else if (l.loai === 'ml' && !laTrangLy(n.ten)) {
+          const vungTrong = kd.vungTuy.filter(([dau, cuoi]) => !(dau === 0 && cuoi === kd.van.length));
+          dongTuyChon.push(tinhDong(n, { ...kd, khop: khopDayDu, vungTuy: vungTrong }, l));
+          muc.tinhDayDu = true;
+        }
       } else chiNhac.push(...ma);
       continue;
     }
