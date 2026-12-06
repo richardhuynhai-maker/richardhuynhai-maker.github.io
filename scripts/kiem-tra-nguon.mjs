@@ -4,7 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { GIOI_HAN, baoKetQua, docHtml, giaiMaEntity, laLienKetNgoai, lietKeTep, saiDoDai } from './thu-vien-kiem-tra.mjs';
 import { laDa, phanTich, tenGoc } from '../src/lib/danh-sach-mua.js';
-import { GAM_MOI_DON_VI, HOI_DO_MANH, THANG_CON, chaiTrongDong, coSoAm, luongCon, mucCon, vungPhuDinh } from '../src/lib/ho-so-cong-thuc.js';
+import { GAM_MOI_DON_VI, HOI_DO_MANH, THANG_CON, chaiTrongDong, coSoAm, luongCon, mucCon, vungTuyChon } from '../src/lib/ho-so-cong-thuc.js';
 
 const goc = fileURLToPath(new URL('../', import.meta.url));
 const loi = [];
@@ -455,34 +455,18 @@ function chay() {
   // Dấu hiệu dòng không bắt buộc. Nằm ngoài ngoặc, hoặc đứng một mình trong ngoặc như "(tùy chọn)", thì áp cho cả dòng;
   // nằm trong ngoặc cùng chữ khác, như "(45 ml nếu không có rượu mùi vải)", thì chỉ áp cho chai trong ngoặc đó.
   // Ngoặc lồng nhau: "(tùy chọn)" đứng một mình trong ngoặc con chỉ áp cho ngoặc cha, không lan ra cả dòng.
-  // Giữ mọi vùng (cả vùng cả dòng lẫn vùng trong ngoặc), giống vungTuyChon của src/lib/ho-so-cong-thuc.js.
-  const DAU_TUY_CHON = /khong bat buoc|tuy chon|tuy thich|neu khong co/g;
-  function vungTuyChon(van) {
-    const ngoac = [];
-    const mo = [];
-    for (let i = 0; i < van.length; i++) {
-      if (van[i] === '(') mo.push(i);
-      else if (van[i] === ')' && mo.length) ngoac.push([mo.pop(), i + 1]);
-    }
-    const nhoNhat = (ds) => ds.sort((a, b) => (a[1] - a[0]) - (b[1] - b[0]))[0];
-    const vung = [];
-    for (const m of van.matchAll(DAU_TUY_CHON)) {
-      const vt = [m.index, m.index + m[0].length];
-      let g = nhoNhat(ngoac.filter((n) => nam(vt, n)));
-      if (!g) { vung.push([0, van.length]); continue; }
-      const conLai = (van.slice(g[0] + 1, vt[0]) + van.slice(vt[1], g[1] - 1)).replace(/[\s,.;:–-]/g, '');
-      if (!conLai) {
-        const cha = nhoNhat(ngoac.filter((n) => n !== g && nam(g, n)));
-        if (!cha) { vung.push([0, van.length]); continue; }
-        g = cha;
-      }
-      vung.push(g);
-    }
-    return vung;
-  }
+  // Vùng tính bằng vungTuyChon của src/lib/ho-so-cong-thuc.js (dùng chung, để bộ kiểm và trang xét cùng một vùng).
   // Lượng cồn của mục Sức khỏe và dinh dưỡng (src/lib/ho-so-cong-thuc.js). Thư viện có bản luật khớp chai riêng (chạy trong trang),
   // nên phải nhận đúng các chai như bộ kiểm này, kể cả chai nào chỉ có ở phần không bắt buộc. Món có cồn phải tính ra lượng cồn
   // lớn hơn 0, và mọi dòng có rượu phải ghi lượng bằng ml, dash hoặc giọt; món không cồn không có dòng nào được tính.
+  const CACH_GHI_LUONG = 'chỉ đọc các cách ghi "30 ml", "khoảng 30 ml", "15–20 ml", "1 thìa canh (15 ml)", "1/2 thìa pha chế (khoảng 2,5 ml)", '
+    + '"2 dash", "2–3 giọt", "vài giọt"; không ghi phép nhân hay phân số trước ml, lượng ml và dash ghi ở hai dòng riêng';
+  const VIET_LAI = {
+    ghi_chu_trong_ngoac: 'ghi chú tráng ly hay uống kèm nằm trong ngoặc; ghi chú phải viết ngoài ngoặc, sau dấu phẩy, và áp cho cả dòng (như "absinthe, để tráng ly"); chai khác tách thành dòng riêng',
+    phu_dinh: 'dòng có cụm "không dùng", "không cần", "không thêm", "không phải", "không pha", "thay cho" hoặc "thay vì"; bỏ tên chai không dùng khỏi dòng, ghi cách thay ở Mẹo',
+    ngoac_nhieu_loai: 'ngoặc có từ hai loại chai mà không có chữ "hoặc"; nếu là lựa chọn thì viết "A hoặc B", nếu không thì chỉ giữ một tên',
+    ngoac_khong_dau: 'ngoặc có chai khác loại với chai đứng trước ngoặc mà không có chữ "hoặc"; nếu là lựa chọn thì viết "A hoặc B", nếu là chai khác thì tách thành dòng riêng có lượng',
+  };
   function kiemTraLuongCon(tep, duLieu, lanXuatHien) {
     const theoThuVien = new Map();
     for (const n of duLieu.nguyen_lieu) {
@@ -503,15 +487,15 @@ function chay() {
       return;
     }
     for (const b of con.boQua.filter((x) => x.lyDo === 'khong_ro')) {
-      baoLoi(tep, `dòng "${b.luong} ${b.ten}" có rượu nhưng không đọc được lượng (ghi ml, dash hoặc giọt; lượng ml và dash ghi ở hai dòng riêng); không tính được lượng cồn`);
+      baoLoi(tep, `dòng "${b.luong} ${b.ten}" có rượu nhưng không đọc được lượng (${CACH_GHI_LUONG}); không tính được lượng cồn`);
     }
-    // Chai chỉ nhắc trong ghi chú uống kèm của dòng khác ("siro đường (champagne uống kèm ở ly riêng)") không có lượng để tính cồn.
-    for (const b of con.boQua.filter((x) => x.lyDo === 'ghi_chu_uong_kem')) {
-      baoLoi(tep, `dòng "${b.luong} ${b.ten}" ghi phần uống kèm (${b.ma.join(', ')}) trong ngoặc; tách phần uống kèm thành dòng riêng có lượng ml để tính lượng cồn`);
+    // Luật nghiêm: dòng ghi chưa rõ thì không đoán, yêu cầu viết lại.
+    for (const b of con.boQua.filter((x) => x.lyDo === 'mo_ho')) {
+      baoLoi(tep, `dòng "${b.luong} ${b.ten}" ghi chưa rõ nên không tính được lượng cồn: ${VIET_LAI[b.chiTiet] ?? b.chiTiet}`);
     }
     // Dòng không bắt buộc cũng phải đọc được lượng, vì trang ghi lượng cồn khi pha cả phần không bắt buộc.
     for (const b of con.tuyChonKhongRo) {
-      baoLoi(tep, `dòng không bắt buộc "${b.luong} ${b.ten}" có rượu nhưng không đọc được lượng (ghi ml, dash hoặc giọt; lượng ml và dash ghi ở hai dòng riêng); không tính được lượng cồn khi pha cả phần không bắt buộc`);
+      baoLoi(tep, `dòng không bắt buộc "${b.luong} ${b.ten}" có rượu nhưng không đọc được lượng (${CACH_GHI_LUONG}); không tính được lượng cồn khi pha cả phần không bắt buộc`);
     }
     if (!(con.gamThap > 0)) baoLoi(tep, 'công thức có cồn nhưng tính ra 0 g cồn (mọi dòng có rượu đều bị bỏ qua)');
     // FAQ hỏi ly có mạnh (nặng) không phải mở đầu đúng mức trên thang lượng cồn mà trang tính cho công thức (mục Hồ sơ hương vị),
@@ -535,14 +519,13 @@ function chay() {
     if ((duLieu.khong_con === true) !== (duLieu.ruou_nen === 'Không cồn')) {
       baoLoi(tep, 'khong_con: true phải đi cùng ruou_nen "Không cồn", và ngược lại');
     }
-    // Chai chỉ dùng để tráng ly ở mọi chỗ (cả dòng tráng ly, hoặc ghi chú tráng ly trong ngoặc) vẫn phải ghi trong "chai" vì cần có,
-    // nhưng không tính là rượu nền của ly. Phân loại lấy từ thư viện, cùng kết quả với phần tính lượng cồn.
-    const coTrangLy = new Set();
+    // Chai chỉ dùng để tráng ly vẫn phải ghi trong "chai" vì cần có, nhưng không tính là rượu nền của ly. Rượu nền phải có ít nhất
+    // một lần dùng bắt buộc và không phải để tráng ly (dòng "gin (tùy chọn)" không đủ). Phân loại lấy từ thư viện, như phần tính lượng cồn.
     const coDungThat = new Set();
     for (const n of duLieu.nguyen_lieu) {
-      if (typeof n?.ten === 'string') for (const c of chaiTrongDong(n.ten, dsChai)) (c.trangLy ? coTrangLy : coDungThat).add(c.ma);
+      if (typeof n?.ten === 'string') for (const c of chaiTrongDong(n.ten, dsChai)) if (!c.tuyChon && !c.trangLy) coDungThat.add(c.ma);
     }
-    const batNen = bat.filter((x) => !coTrangLy.has(x) || coDungThat.has(x));
+    const batNen = bat.filter((x) => coDungThat.has(x));
     if (duLieu.khong_con === true) {
       if (tatCa.length) baoLoi(tep, 'công thức không cồn không được ghi chai');
     } else if (!bat.length) {
@@ -580,9 +563,7 @@ function chay() {
         const chuRuou = tuCon.find((x) => x.t === 'rượu' && x.vt[1] + 1 === dau0 && coDau[x.vt[1]] === ' ');
         vungKhongCon.push([chuRuou ? chuRuou.vt[0] : dau0, cuoi]);
       }
-      // Phần phủ định ("không dùng absinthe") chỉ nhắc tên chai; dùng chung vungPhuDinh với thư viện.
-      const phuDinh = vungPhuDinh(coDau);
-      const coCon = (vt) => !boQua.some((b) => nam(vt, b)) && !vungKhongCon.some((v) => nam(vt, v)) && !phuDinh.some((v) => nam(vt, v));
+      const coCon = (vt) => !boQua.some((b) => nam(vt, b)) && !vungKhongCon.some((v) => nam(vt, v));
       const cacKhop = khopDai.filter((x) => coCon(x.vt));
       for (const { ma, vt } of cacKhop) {
         if (!lanXuatHien.has(ma)) lanXuatHien.set(ma, []);
