@@ -155,6 +155,8 @@ const gam = (ml, dc) => (ml * dc) / 100 * lib.KHOI_LUONG_RIENG_CON;
     ['45 ml', 'nước ép nho (nếu không có thì dùng Palo-Cortado)', 'ten_loai_rieng'],
     ['45 ml', 'nước ép nho (nếu không có thì dùng Jamaica loai overproof)', 'ten_loai_rieng'],
     ['30 ml', 'sherry Palo-Cortado', 'ten_loai_rieng'],
+    // Soát lần 11: dò trên chữ hiện trên trang, dấu in đậm không che tên loại riêng viết thiếu.
+    ['45 ml', '**Palo** Cortado', 'ten_loai_rieng'],
   ];
   for (const [luong, ten, lyDo] of MO_HO) {
     c = con([luong, ten]);
@@ -197,6 +199,21 @@ const gam = (ml, dc) => (ml * dc) / 100 * lib.KHOI_LUONG_RIENG_CON;
   ky('duoi-thieu-ten', JSON.stringify(lib.chaiTrongDong('45 ml Amontillado', dsChaiThat)) === JSON.stringify([{ ma: 'sherry', tuyChon: false, trangLy: false, uongKem: false }])
     && lib.duoiThieuTen('sherry Amontillado hoặc Palo Cortado', dsChaiThat).length === 0, null);
   ky('ngoac-can-bang', ['gin (a)', 'gin (a (b))', ''].every(lib.ngoacCanBang) && !['gin (a', 'gin) (a', ')('].some(lib.ngoacCanBang), null);
+  // Soát lần 11: dò trên chữ hiện trên trang (như tron trong src/lib/site.ts). Đường dẫn của liên kết nội bộ không phải chữ;
+  // liên kết không bắt đầu bằng "/" hiện nguyên văn nên được đọc nguyên văn; chữ đậm vẫn là tên viết đủ.
+  ky('chu-hien-thi', lib.chuHienThi('**gin** và [rum trắng](/ruou/rum/)') === 'gin và rum trắng'
+    && lib.chuHienThi('[gin](https://vi.wikipedia.org/)') === '[gin](https://vi.wikipedia.org/)', null);
+  c = con(['45 ml', '[nước ép nho](/cach-tinh-luong-con/#palo-cortado)']);
+  ky('lien-ket-noi-bo', c.boQua.length === 0 && c.dong.length === 0
+    && lib.chaiTrongDong('[nước ép nho](/cach-tinh-luong-con/#palo-cortado)', dsChaiThat).length === 0, c);
+  c = con(['45 ml', 'sherry **Palo Cortado**']);
+  ky('chu-dam-ten-du', c.boQua.length === 0 && c.dong[0]?.doConThap === 17 && c.dong[0]?.doConCao === 22, c);
+  // Lựa chọn viết tắt ngay sau "hoặc" trong ngoặc lựa chọn được tính như viết đủ: gin 40%, Amontillado 16–17%, Palo Cortado 17–22%.
+  for (const ten of ['gin hoặc (sherry Amontillado hoặc Palo Cortado)', 'gin hoặc (sherry Amontillado hoặc sherry Palo Cortado)']) {
+    c = con(['30 ml', ten]);
+    ky(`viet-tat-ngoac-lua-chon ${ten}`, c.boQua.length === 0 && c.dong[0]?.doConThap === 16 && c.dong[0]?.doConCao === 40
+      && c.dong[0]?.chaiDung.length === 3, c);
+  }
   // Dòng ghi chưa rõ không xếp vai trò theo chai (vang nổ không thành "Có ga"), vẫn xếp theo tên chính (siro là "Ngọt").
   const v2 = lib.vaiTroVi({ nguyen_lieu: [{ luong: '15 ml', ten: 'siro đường (champagne uống kèm ở ly riêng)' }, { luong: '50 ml', ten: 'vang nổ (champagne hoặc prosecco, uống kèm)' }] }, dsChaiThat);
   ky('vai-tro-mo-ho', v2.some((x) => x.ma === 'ngot') && !v2.some((x) => x.ma === 'co_ga') && v2.khongXep.length === 0, { v2, khongXep: v2.khongXep });
@@ -525,6 +542,14 @@ const CA = {
   't102-khong-con-duoi-viet-lech': [true, {
     ...mock, nguyen_lieu: [{ luong: '120 ml', ten: 'nước tonic' }, { luong: '45 ml', ten: 'nước ép nho (nếu không có thì dùng Palo-Cortado)' }, da],
   }],
+  // Dấu in đậm không che tên loại riêng viết thiếu trong món không cồn (trang hiện "Palo Cortado").
+  't103-khong-con-chu-dam': [true, {
+    ...mock, nguyen_lieu: [{ luong: '120 ml', ten: 'nước tonic' }, { luong: '45 ml', ten: '**Palo** Cortado' }, da],
+  }],
+  // Đường dẫn của liên kết nội bộ không hiện trên trang nên không phải tên rượu.
+  't104-lien-ket-noi-bo': [false, {
+    ...mock, nguyen_lieu: [{ luong: '120 ml', ten: 'nước tonic' }, { luong: '45 ml', ten: '[nước ép nho](/cach-tinh-luong-con/#palo-cortado)' }, da],
+  }],
 };
 
 // Dữ liệu thật: chủ dự án duyệt thử ở Virgin Mojito, rồi (05/12/2026) mở rộng cho đủ 10 công thức không cồn.
@@ -587,6 +612,7 @@ for (const [ca, chu] of [
   ['t100-khong-con-duoi-tuy-chon', 'tên loại riêng viết thiếu tên chai'], ['t100-khong-con-duoi-tuy-chon', 'chưa ghi sherry'],
   ['t101-ruou-trong-luong', 'cột lượng chỉ ghi lượng'], ['t102-khong-con-duoi-viet-lech', 'tên loại riêng viết thiếu tên chai hay viết sai'],
   ['t102-khong-con-duoi-viet-lech', 'chưa ghi sherry'],
+  ['t103-khong-con-chu-dam', 'tên loại riêng viết thiếu tên chai hay viết sai'], ['t103-khong-con-chu-dam', 'chưa ghi sherry'],
 ]) {
   if (out.split('\n').some((l) => l.includes(`/${ca}.json`) && l.includes(chu))) continue;
   sai++;

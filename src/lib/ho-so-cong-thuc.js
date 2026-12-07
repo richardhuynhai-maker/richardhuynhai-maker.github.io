@@ -31,8 +31,16 @@ export const NGUON = {
  */
 export const doConCua = (c) => (c.do_con == null ? null : Array.isArray(c.do_con) ? [c.do_con[0], c.do_con[1]] : [c.do_con, c.do_con]);
 
+/**
+ * Chữ người đọc thấy của một tên nguyên liệu, cùng cách với tron trong src/lib/site.ts (trang công thức hiện tên bằng fmt):
+ * bỏ dấu ** của chữ đậm và phần đường dẫn của liên kết nội bộ ("[nước ép nho](/duong-dan/)" chỉ hiện "nước ép nho").
+ * Liên kết không bắt đầu bằng "/" không được đổi thành liên kết nên hiện nguyên văn và được đọc nguyên văn.
+ * @param {string} s
+ */
+export const chuHienThi = (s) => String(s).replace(/\*\*(.+?)\*\*/g, '$1').replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, '$1');
+
 // Chuẩn hóa giống scripts/kiem-tra-nguon.mjs: NFC, chữ thường, gộp khoảng trắng; bản bỏ dấu giữ nguyên số ký tự.
-const kyTu = (s) => [...String(s).normalize('NFC').toLowerCase().replace(/\s+/gu, ' ').trim()];
+const kyTu =(s) => [...String(s).normalize('NFC').toLowerCase().replace(/\s+/gu, ' ').trim()];
 const boDau1 = (ch) => {
   const x = ch.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd');
   return x.length === 1 ? x : ch;
@@ -229,7 +237,7 @@ function duoiLoaiRieng(coDau, van, mocs, loaiTru, dsChai) {
  * Cách viết khác trả lý do để dòng bị coi là ghi chưa rõ.
  * @returns {'ngoac_nhieu_loai' | 'ngoac_khong_dau' | null}
  */
-function xetNgoac(khop, coDau, van, ngoac, dsChai) {
+function xetNgoac(khop, coDau, van, ngoac, dsChai, vietTat = []) {
   const tinh = khop.filter((x) => !x.tuyTrong);
   const riengVt = (x) => riengVtCua(x, coDau, van, dsChai);
   const loaiCua = (x) => `${x.ma}|${riengVt(x)?.r.ten ?? ''}`;
@@ -243,9 +251,11 @@ function xetNgoac(khop, coDau, van, ngoac, dsChai) {
     // phải giải nghĩa của rum A.
     const y = tinh.filter((z) => z.vt[1] <= g[0] && !ngoac.some((n) => nam(z.vt, n) && n[1] <= g[0])).sort((a, b) => b.vt[0] - a.vt[0])[0];
     const sauTen = y && cuoiTen(y) <= g[0] && !TU_NOI.test(boNgoac(coDau.slice(cuoiTen(y), g[0])));
-    // Danh sách lựa chọn: "hoặc" đứng ngay trước một tên chai nằm trực tiếp trong ngoặc này (không tính "hoặc" của ngoặc con).
+    // Danh sách lựa chọn: "hoặc" đứng ngay trước một tên chai nằm trực tiếp trong ngoặc này (không tính "hoặc" của ngoặc con),
+    // kể cả lựa chọn viết tắt hợp lệ ("(sherry Amontillado hoặc Palo Cortado)", vietTat: vị trí các lựa chọn đó).
+    const dauTen = [...trong.map((x) => x.vt), ...vietTat.filter((vt) => nhoNhat(ngoac.filter((n) => nam(vt, n))) === g)].map((vt) => vt[0]);
     const luaChon = [...coDau.slice(g[0], g[1]).matchAll(/(?<![\p{L}])hoặc /gu)]
-      .some((m) => trong.some((x) => x.vt[0] === g[0] + m.index + m[0].length));
+      .some((m) => dauTen.includes(g[0] + m.index + m[0].length));
     if (luaChon) {
       // Tên chung đứng ngay trước một danh sách toàn loại riêng của chính chai đó ("sherry (sherry Amontillado hoặc sherry Palo Cortado)")
       // chỉ là tên gọi chung của các lựa chọn, không phải một lựa chọn nữa.
@@ -274,7 +284,9 @@ function xetNgoac(khop, coDau, van, ngoac, dsChai) {
  * thiếu tên chai mà không phải lựa chọn sau "hoặc" (ten_loai_rieng, kể cả dòng không có tên chai nào; duoi ghi các chỗ đó)
  * thì moHo ghi lý do; dòng đó không được tính và bộ kiểm nguồn báo lỗi để người viết viết lại.
  */
-function khopTrongDong(ten, dsChai) {
+function khopTrongDong(tenGoc, dsChai) {
+  // Đọc đúng chữ hiện trên trang: "**Palo** Cortado" là "Palo Cortado", đường dẫn của liên kết nội bộ không phải chữ.
+  const ten = chuHienThi(tenGoc);
   const coDau = kyTu(ten).join('');
   const van = kyTu(ten).map(boDau1).join('');
   if (coDau.length !== van.length) return { coDau, van, khop: [], duoi: [], caDongTuyChon: false, vungTuy: [], trangLy: false, uongKem: false, moHo: null };
@@ -298,8 +310,10 @@ function khopTrongDong(ten, dsChai) {
   const ngoaiVungThay = (m) => !vungThay.some((v) => nam([m.index, m.index + m[0].length], v));
   // Tên loại riêng viết thiếu tên chai ("sherry (Amontillado)", "45 ml Amontillado"): dòng ghi chưa rõ, kể cả khi dòng không có tên chai
   // và kể cả khi tên nằm trong phần không bắt buộc ("nước ép nho (nếu không có thì dùng Amontillado)"): dò trước khi tách phần đó ra.
-  const duoi = duoiLoaiRieng(coDau, van, khop, [...vungKC, ...boQua], dsChai)
-    .filter((d) => !d.tinh).map(({ ma, vt }) => ({ ma, vt, tuy: vungTuy.some((v) => nam(vt, v)) }));
+  const moiDuoi = duoiLoaiRieng(coDau, van, khop, [...vungKC, ...boQua], dsChai);
+  const duoi = moiDuoi.filter((d) => !d.tinh).map(({ ma, vt }) => ({ ma, vt, tuy: vungTuy.some((v) => nam(vt, v)) }));
+  // Lựa chọn viết tắt hợp lệ ("Palo Cortado" trong "(sherry Amontillado hoặc Palo Cortado)"): xetNgoac coi là một tên rượu trong ngoặc.
+  const vietTat = moiDuoi.filter((d) => d.tinh).map(({ vt }) => vt);
   const ngoaiNgoac = ({ vt }) => !ngoac.some((n) => nam(vt, n));
   // Có cả chai có cồn và chai trong vùng không cồn ("gin hoặc gin không cồn"): không tính được phương án 0 g, không đoán.
   const coChaiKhongCon = khopDai.some((x) => vungKC.some((v) => nam(x.vt, v)));
@@ -309,7 +323,7 @@ function khopTrongDong(ten, dsChai) {
     : coPhuDinh(coDau, vungKC, ghiChu.some((g) => g.loai === 'trang_ly' && ngoaiNgoac(g))) ? 'phu_dinh'
     : [...coDau.matchAll(LUONG_TRONG_TEN)].some(ngoaiVungThay) ? 'luong_trong_ten'
     : coChaiKhongCon && khop.length ? 'lua_chon_khong_con'
-    : xetNgoac(khop, coDau, van, ngoac, dsChai) ?? (duoi.length ? 'ten_loai_rieng' : null);
+    : xetNgoac(khop, coDau, van, ngoac, dsChai, vietTat) ?? (duoi.length ? 'ten_loai_rieng' : null);
   // Ghi chú áp cho cả dòng khi nằm ngoài ngoặc; dòng không có chai thì ghi chú trong ngoặc ("soda (uống kèm)") cũng áp cho cả dòng.
   const coGhiChu = (loai) => ghiChu.some((g) => g.loai === loai && (!khop.length || ngoaiNgoac(g)));
   return { coDau, van, khop, duoi, caDongTuyChon, vungTuy, trangLy: coGhiChu('trang_ly'), uongKem: coGhiChu('uong_kem'), moHo };

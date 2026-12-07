@@ -4,7 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { GIOI_HAN, baoKetQua, docHtml, giaiMaEntity, laLienKetNgoai, lietKeTep, saiDoDai } from './thu-vien-kiem-tra.mjs';
 import { laDa, phanTich, tenGoc } from '../src/lib/danh-sach-mua.js';
-import { GAM_MOI_DON_VI, HOI_DO_MANH, THANG_CON, chaiTrongDong, coSoAm, duoiThieuTen, luongCon, mucCon, ngoacCanBang, vungKhongCon, vungTuyChon } from '../src/lib/ho-so-cong-thuc.js';
+import { GAM_MOI_DON_VI, HOI_DO_MANH, THANG_CON, chaiTrongDong, chuHienThi, coSoAm, duoiThieuTen, luongCon, mucCon, ngoacCanBang, vungKhongCon, vungTuyChon } from '../src/lib/ho-so-cong-thuc.js';
 
 const goc = fileURLToPath(new URL('../', import.meta.url));
 const loi = [];
@@ -551,7 +551,7 @@ function chay() {
     const lanTheoDong = [];
     duLieu.nguyen_lieu.forEach((n, i) => {
       if (typeof n?.ten !== 'string') return;
-      if (!ngoacCanBang(n.ten)) baoLoi(tep, `nguyen_lieu[${i}] "${n.ten}": ngoặc mở và đóng không khớp`);
+      if (!ngoacCanBang(chuHienThi(n.ten))) baoLoi(tep, `nguyen_lieu[${i}] "${n.ten}": ngoặc mở và đóng không khớp`);
       // Cột lượng chỉ ghi lượng: tên rượu ở đây ("45 ml (hoặc 30 ml Amontillado)") không được dò hay tính ở đâu cả.
       if (typeof n.luong === 'string') {
         const coDauLuong = kyTu(n.luong).join('');
@@ -561,8 +561,10 @@ function chay() {
           baoLoi(tep, `nguyen_lieu[${i}] lượng "${n.luong}" có tên rượu (${[...new Set(ruouTrongLuong)].join(', ')}); cột lượng chỉ ghi lượng, tên rượu ghi ở cột tên (lựa chọn khác tách thành dòng riêng)`);
         }
       }
-      const coDau = kyTu(n.ten).join('');
-      const van = chuanHoa(n.ten);
+      // Dò trên chữ hiện trên trang (bỏ dấu in đậm, đường dẫn liên kết nội bộ), cùng cách với thư viện.
+      const hienThi = chuHienThi(n.ten);
+      const coDau = kyTu(hienThi).join('');
+      const van = chuanHoa(hienThi);
       if (coDau.length !== van.length) { baoLoi(tep, `nguyen_lieu[${i}] có ký tự lạ, không đối chiếu được chai`); return; }
       const vungTuy = vungTuyChon(van);
       // Cụm khớp nằm trọn trong cụm dài hơn của chai khác thì bỏ: "orange bitters" chỉ tính bitters cam,
