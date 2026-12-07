@@ -147,6 +147,8 @@ const gam = (ml, dc) => (ml * dc) / 100 * lib.KHOI_LUONG_RIENG_CON;
     ['30 ml', 'gin, thêm ½ oz champagne', 'luong_trong_ten'],
     ['30 ml', 'gin (thêm 15 ml champagne tùy chọn)', 'luong_trong_ten'],
     ['30 ml', 'gin hoặc gin không cồn', 'lua_chon_khong_con'],
+    // Soát lần 9: tên loại riêng viết thiếu nằm trong phần không bắt buộc cũng là dòng ghi chưa rõ.
+    ['45 ml', 'nước ép nho (nếu không có thì dùng Amontillado)', 'ten_loai_rieng'],
   ];
   for (const [luong, ten, lyDo] of MO_HO) {
     c = con([luong, ten]);
@@ -505,6 +507,10 @@ const CA = {
     ruou_nen: 'Nhiều loại rượu', chai: ['gin', 'vodka'], chai_tuy_chon: [], chai_thay: {}, trang_tri: [],
     nguyen_lieu: [{ luong: '30 ml', ten: 'gin' }, { luong: '30 ml', ten: 'vodka, rót ly riêng uống kèm' }, { luong: '120 ml', ten: 'nước tonic' }, da],
   }],
+  // Tên loại riêng viết thiếu nằm trong ngoặc "nếu không có" của món không cồn: vẫn là rượu, bộ kiểm phải chặn.
+  't100-khong-con-duoi-tuy-chon': [true, {
+    ...mock, nguyen_lieu: [{ luong: '120 ml', ten: 'nước tonic' }, { luong: '45 ml', ten: 'nước ép nho (nếu không có thì dùng Amontillado)' }, da],
+  }],
 };
 
 // Dữ liệu thật: chủ dự án duyệt thử ở Virgin Mojito, rồi (05/12/2026) mở rộng cho đủ 10 công thức không cồn.
@@ -526,7 +532,7 @@ dsBat.cong_thuc.push(...Object.keys(CA).filter((t) => CA[t][1].mua_do && t !== '
 fs.writeFileSync(tepBat, JSON.stringify(dsBat, null, 2));
 for (const [ten, [, sua]] of Object.entries(CA)) {
   const r = {
-    ...goc, faq: gocFaq, ...sua, slug: ten, thu_tu: 900 + Number(ten.slice(1, 3)),
+    ...goc, faq: gocFaq, ...sua, slug: ten, thu_tu: 900 + Number(/^t(\d+)/.exec(ten)[1]),
     tieu_de_seo: `Thử ${ten} | Saigon Shake & Stir`,
     mo_ta: `Ca thử ${ten} cho bộ kiểm tra nội dung, đủ dài để qua giới hạn mô tả của trang web.`,
   };
@@ -564,6 +570,7 @@ for (const [ca, chu] of [
   ['t92-mot-dong-hai-nen', 'dùng cùng lúc ở hai dòng khác nhau'], ['t93-faq-khong-con', 'Mức Không cồn'], ['t95-ngoac-lech', 'ngoặc mở và đóng không khớp'],
   ['t97-khong-con-amontillado', 'tên loại riêng viết thiếu tên chai'], ['t97-khong-con-amontillado', 'chưa ghi sherry'],
   ['t98-nen-gin-gin-vodka', 'chọn cách nào ly cũng phải có hai rượu nền khác nhau'], ['t99-nen-uong-kem', 'rót ly riêng uống kèm hay không bắt buộc'],
+  ['t100-khong-con-duoi-tuy-chon', 'tên loại riêng viết thiếu tên chai'], ['t100-khong-con-duoi-tuy-chon', 'chưa ghi sherry'],
 ]) {
   if (out.split('\n').some((l) => l.includes(`/${ca}.json`) && l.includes(chu))) continue;
   sai++;

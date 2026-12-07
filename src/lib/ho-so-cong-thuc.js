@@ -287,8 +287,9 @@ function khopTrongDong(ten, dsChai) {
   // Lượng thay cho cả dòng chỉ được ghi trong ngoặc "nếu không có" ("(45 ml nếu không có rượu mùi vải)").
   const vungThay = vungTuyTrong.filter(([dau, cuoi]) => van.slice(dau, cuoi).includes('neu khong co'));
   const ngoaiVungThay = (m) => !vungThay.some((v) => nam([m.index, m.index + m[0].length], v));
-  // Tên loại riêng viết thiếu tên chai ("sherry (Amontillado)", "45 ml Amontillado"): dòng ghi chưa rõ, kể cả khi dòng không có tên chai.
-  const duoi = duoiLoaiRieng(coDau, van, khop.filter((x) => !x.tuyTrong), [...vungTuyTrong, ...vungKC, ...boQua], dsChai)
+  // Tên loại riêng viết thiếu tên chai ("sherry (Amontillado)", "45 ml Amontillado"): dòng ghi chưa rõ, kể cả khi dòng không có tên chai
+  // và kể cả khi tên nằm trong phần không bắt buộc ("nước ép nho (nếu không có thì dùng Amontillado)"): dò trước khi tách phần đó ra.
+  const duoi = duoiLoaiRieng(coDau, van, khop, [...vungKC, ...boQua], dsChai)
     .filter((d) => !d.tinh).map(({ ma, vt }) => ({ ma, vt, tuy: vungTuy.some((v) => nam(vt, v)) }));
   const ngoaiNgoac = ({ vt }) => !ngoac.some((n) => nam(vt, n));
   // Có cả chai có cồn và chai trong vùng không cồn ("gin hoặc gin không cồn"): không tính được phương án 0 g, không đoán.
