@@ -180,13 +180,20 @@ function riengVtCua(x, coDau, van, dsChai) {
 /**
  * Phần đuôi của cụm loại riêng (bỏ tên chai đứng đầu, như "Palo Cortado" của "sherry Palo Cortado") đứng riêng trong dòng, của mọi chai
  * có loại riêng, kể cả khi dòng không có tên chai ("45 ml Amontillado"). Phần đuôi nằm trong cụm loại riêng viết đủ, hay trong vùng
- * loại trừ (phần không bắt buộc), không tính; phần đuôi nằm trong một phần đuôi dài hơn chỉ lấy phần dài hơn. tinh: phần đuôi là một
- * lựa chọn dùng chung tên chai ("sherry Amontillado hoặc Palo Cortado"), tức đứng ngay sau "hoặc" hay dấu phẩy và sau một chỗ khớp
- * của chai đó trong mocs; phần đuôi khác là tên loại riêng viết thiếu (dòng ghi chưa rõ).
+ * loại trừ (phần không bắt buộc), không tính; phần đuôi nằm trong một phần đuôi dài hơn chỉ lấy phần dài hơn. Phần đuôi được dò cả khi
+ * viết lệch (thiếu dấu, có gạch nối: "Jamaica loai overproof", "Palo-Cortado"). tinh: phần đuôi viết đúng là một lựa chọn dùng chung tên
+ * chai ("sherry Amontillado hoặc Palo Cortado"), tức đứng ngay sau "hoặc" hay dấu phẩy và sau một chỗ khớp của chai đó trong mocs nằm
+ * cùng ngoặc với nó (hay cùng nằm ngoài ngoặc); phần đuôi khác là tên loại riêng viết thiếu hay viết sai (dòng ghi chưa rõ).
  * @returns {{ ma: string, r: object, vt: [number, number], tinh: boolean }[]}
  */
 function duoiLoaiRieng(coDau, van, mocs, loaiTru, dsChai) {
   const kq = [];
+  const ngoac = ngoacCua(coDau);
+  // Phạm vi của một chỗ: đầu ngoặc trong cùng chứa nó, -1 khi nằm ngoài mọi ngoặc. Tên viết tắt chỉ mượn tên chai trong cùng phạm vi:
+  // "gin (nếu không có thì dùng sherry Amontillado) hoặc Palo Cortado" không mượn được chữ sherry nằm trong ngoặc.
+  const phamVi = (vt) => nhoNhat(ngoac.filter((n) => nam(vt, n)))?.[0] ?? -1;
+  // Bản dò lỏng: bỏ dấu (đã có trong van) và coi gạch nối là khoảng trắng; độ dài giữ nguyên.
+  const vanLong = van.replace(/[-‐‑‒–—]/g, ' ');
   for (const c of dsChai.chai.filter((z) => z.loai_rieng)) {
     const { ma } = c;
     const dauChai = c.khop.map((b) => kyTu(b).join(''));
@@ -196,9 +203,11 @@ function duoiLoaiRieng(coDau, van, mocs, loaiTru, dsChai) {
       for (const k of r.khop) {
         const kk = kyTu(k).join('');
         for (const b of dauChai.filter((b) => kk.startsWith(`${b} `))) {
-          for (const vt of viTriCum(coDau, van, kk.slice(b.length + 1))) {
+          const dk = kk.slice(b.length + 1);
+          for (const vt of timCum(vanLong, [...dk].map(boDau1).join(''))) {
             if (vietDu.some((v) => nam(vt, v)) || loaiTru.some((v) => nam(vt, v))) continue;
-            const tinh = /(?:(?<![\p{L}])hoặc|,)\s*$/u.test(coDau.slice(0, vt[0])) && mocs.some((x) => x.ma === ma && x.vt[1] <= vt[0]);
+            const tinh = coDau.slice(vt[0], vt[1]) === dk && /(?:(?<![\p{L}])hoặc|,)\s*$/u.test(coDau.slice(0, vt[0]))
+              && mocs.some((x) => x.ma === ma && x.vt[1] <= vt[0] && phamVi(x.vt) === phamVi(vt));
             duoi.push({ ma, r, vt, tinh });
           }
         }

@@ -468,7 +468,7 @@ function chay() {
     ngoac_lech: 'ngoặc mở và đóng không khớp; sửa cho đủ cặp ngoặc',
     luong_trong_ten: 'tên nguyên liệu có ghi lượng (ml, oz, dash, giọt, thìa, kể cả phân số như ½); mỗi dòng chỉ ghi một lượng ở cột lượng, lượng khác (kể cả phần rót thêm tùy chọn) tách thành dòng riêng; chỉ ngoặc "nếu không có" được ghi lượng thay cho cả dòng',
     lua_chon_khong_con: 'dòng có cả rượu và rượu ghi "không cồn" (như "gin hoặc gin không cồn"), không tính được phương án không cồn; dòng ghi bản có cồn, cách pha không cồn ghi ở Mẹo',
-    ten_loai_rieng: 'tên loại riêng viết thiếu tên chai (như "Amontillado" thay cho "sherry Amontillado") mà không phải lựa chọn sau "hoặc" hay dấu phẩy; viết đủ tên loại riêng',
+    ten_loai_rieng: 'tên loại riêng viết thiếu tên chai hay viết sai (như "Amontillado", "Palo-Cortado" thay cho "sherry Amontillado", "sherry Palo Cortado") mà không phải lựa chọn viết tắt ngay sau "hoặc" hay dấu phẩy, cùng ngoặc với tên chai; viết đủ và đúng tên loại riêng',
   };
   // lanTheoDong: với mỗi dòng nguyên liệu, mã chai → các lần xuất hiện có thuộc phần không bắt buộc hay không (theo bộ kiểm).
   // So từng dòng với thư viện, để một dòng lệch không bị dòng khác cùng chai che mất.
@@ -552,6 +552,15 @@ function chay() {
     duLieu.nguyen_lieu.forEach((n, i) => {
       if (typeof n?.ten !== 'string') return;
       if (!ngoacCanBang(n.ten)) baoLoi(tep, `nguyen_lieu[${i}] "${n.ten}": ngoặc mở và đóng không khớp`);
+      // Cột lượng chỉ ghi lượng: tên rượu ở đây ("45 ml (hoặc 30 ml Amontillado)") không được dò hay tính ở đâu cả.
+      if (typeof n.luong === 'string') {
+        const coDauLuong = kyTu(n.luong).join('');
+        const chaiTrongLuong = chaiTrongDong(n.luong, dsChai).map((c) => tenChai.get(c.ma) ?? c.ma);
+        const ruouTrongLuong = chaiTrongLuong.length ? chaiTrongLuong : tuCoCon.filter((t) => timCum(coDauLuong, t, true).length);
+        if (ruouTrongLuong.length) {
+          baoLoi(tep, `nguyen_lieu[${i}] lượng "${n.luong}" có tên rượu (${[...new Set(ruouTrongLuong)].join(', ')}); cột lượng chỉ ghi lượng, tên rượu ghi ở cột tên (lựa chọn khác tách thành dòng riêng)`);
+        }
+      }
       const coDau = kyTu(n.ten).join('');
       const van = chuanHoa(n.ten);
       if (coDau.length !== van.length) { baoLoi(tep, `nguyen_lieu[${i}] có ký tự lạ, không đối chiếu được chai`); return; }
