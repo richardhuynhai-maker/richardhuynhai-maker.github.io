@@ -37,7 +37,10 @@
   "bien_tau": [
     {"ten":"Paradise","mo_ta":"Bỏ calvados, thêm nước cam. Ly nhẹ và chua ngọt hơn. Xem [Paradise](/cong-thuc/paradise/)."}
   ],
-  "nguon_goc": "Angel Face có trong The Savoy Cocktail Book của Harry Craddock (1930); người tạo ra ly không rõ.",
+  "nguon_goc": "Angel Face là cocktail gồm gin, apricot brandy và calvados bằng nhau. Ly xuất hiện lần đầu trong The Savoy Cocktail Book do Harry Craddock biên soạn năm 1930.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Angel face (cocktail)", "url": "https://en.wikipedia.org/wiki/Angel_face_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 30 ml gin, 30 ml apricot brandy và 30 ml calvados, lắc với đá, lọc vào ly cocktail đã làm lạnh, không trang trí.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Angel Face","url":"https://iba-world.com/iba-cocktail/angel-face/"}
@@ -45,9 +48,9 @@
   "faq": [
     {"hoi":"Calvados là gì?","dap":"Là brandy chưng cất từ rượu táo (cider) ở vùng Normandy, Pháp, thường được ủ trong thùng gỗ. Calvados cho ly mùi táo chín."},
     {"hoi":"Vì sao lắc mà không khuấy dù ly toàn rượu?","dap":"IBA ghi lắc với đá. Lắc làm ly lạnh và loãng nhanh hơn, hơi đục và có chút bọt nhỏ; khuấy thì ly trong hơn và đậm hơn."},
-    {"hoi":"Angel Face có mạnh không?","dap":"Có. Ly chỉ có rượu: gin, calvados và rượu mùi mơ, không có nước ép. Hãy uống chậm và uống có chừng mực."}
+    {"hoi":"Angel Face có mạnh không?","dap":"Mức Rất mạnh trên thang lượng cồn của trang. Ly chỉ có rượu: gin, calvados và rượu mùi mơ, không có nước ép. Hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["cách pha angel face","angel face cocktail","cocktail calvados","cocktail apricot brandy"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

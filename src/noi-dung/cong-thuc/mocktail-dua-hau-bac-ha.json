@@ -52,7 +52,8 @@
     {"loai": "dung_cu", "ten": "Bình lắc (shaker)", "dung_de": "Dầm bạc hà rồi lắc mạnh với nước dưa hấu, chanh, syrup và đá.", "can_cu": "lắc mạnh", "dung_chung": true, "thay_bang": "hũ thủy tinh nắp vặn chặt, khoảng 500 ml trở lên.", "lien_ket": "/kien-thuc/dung-cu-pha-che-co-ban/"},
     {"loai": "ly", "ten": "Ly vang", "dung_de": "Ly chân cao miệng rộng, đủ chỗ cho đá đầy ly và phần soda nếu thêm.", "can_cu": "vang", "moi_ly": 1, "don_vi": "cái", "lien_ket": "/kien-thuc/cac-loai-ly-cocktail/#ly-vang"}
   ],
-  "nguon_goc": "Đây là công thức của Saigon Shake & Stir. Dưa hấu bán quanh năm ở Việt Nam, rẻ và nhiều nước, rất hợp để làm đồ uống không cồn cho những ngày nắng ở Sài Gòn.",
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, một ly không cồn từ dưa hấu, bạc hà và soda.",
+  "cong_thuc_rieng": true,
   "so_voi_iba": "Đồ uống không cồn này không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir.",
   "faq": [
     {"hoi": "Có cần lọc nước dưa hấu không?", "dap": "Nên lọc để nước trong và mịn. Không lọc vẫn uống được, nhưng xác dưa sẽ nổi thành lớp trên mặt ly."},
@@ -61,5 +62,5 @@
   ],
   "tu_khoa": ["mocktail dưa hấu", "nước dưa hấu bạc hà", "đồ uống giải nhiệt", "mocktail dễ làm"],
   "ngay_dang": "2026-12-02",
-  "ngay_cap_nhat": "2026-12-02"
+  "ngay_cap_nhat": "2026-12-05"
 }

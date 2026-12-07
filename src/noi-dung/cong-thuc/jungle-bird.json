@@ -41,7 +41,10 @@
   "bien_tau": [
     {"ten": "Jungle Bird Aperol", "mo_ta": "Thay Campari bằng Aperol. Ly ngọt hơn, bớt đắng và có màu cam sáng hơn."}
   ],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, Jungle Bird ra đời vào những năm 1970 ở quầy bar của khách sạn Hilton tại Kuala Lumpur (Malaysia).",
+  "nguon_goc": "Jungle Bird ra mắt ngày 6/7/1973 ở quầy Aviary Bar của khách sạn Hilton tại Kuala Lumpur (Malaysia), do quản lý đồ uống Jeffrey Ong sáng tạo làm ly chào khách. Tên ly lấy cảm hứng từ những con chim nhiệt đới sặc sỡ trong chuồng chim nhìn thấy từ quầy bar. Ly được biết đến rộng rãi sau khi có trong cuốn The New American Bartender's Guide (1989); năm 2010, bartender Giuseppe González ở New York định hình công thức ngày nay với rum blackstrap và ít nước dứa hơn. IBA công nhận Jungle Bird là cocktail chính thức từ năm 2024.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Jungle Bird", "url": "https://en.wikipedia.org/wiki/Jungle_Bird"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 45 ml rum blackstrap, 22,5 ml Campari, 45 ml nước ép dứa, 15 ml nước cốt chanh và 15 ml syrup đường demerara, lắc với đá rồi lọc vào ly rocks đầy đá, trang trí miếng dứa. Ở đây dùng đường nâu thông thường để làm syrup.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Jungle Bird", "url": "https://iba-world.com/iba-cocktail/jungle-bird/"}
@@ -49,9 +52,9 @@
   "faq": [
     {"hoi": "Dùng syrup đường trắng được không?", "dap": "Được. Ly vẫn cân bằng, chỉ thiếu chút mùi mật mía của đường nâu."},
     {"hoi": "Jungle Bird có giống Negroni không?", "dap": "Chỉ chung Campari. Jungle Bird là ly rum chua ngọt kiểu nhiệt đới với dứa và chanh; Negroni là ly khuấy chỉ có rượu, đắng và đậm hơn nhiều."},
-    {"hoi": "Jungle Bird có mạnh không?", "dap": "Vừa phải: 45 ml rum và 22,5 ml Campari, được pha với nước dứa và chanh. Vị ngọt dễ uống, nên hãy uống chậm và uống có chừng mực."}
+    {"hoi": "Jungle Bird có mạnh không?", "dap": "Mức Mạnh trên thang lượng cồn của trang: 45 ml rum và 22,5 ml Campari, được pha với nước dứa và chanh. Vị ngọt dễ uống, nên hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["cách pha jungle bird", "cocktail rum campari", "jungle bird cocktail", "cocktail rum dứa"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

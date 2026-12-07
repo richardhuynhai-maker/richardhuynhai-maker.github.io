@@ -43,7 +43,10 @@
     {"ten": "French 75 không cồn", "mo_ta": "Bỏ gin, thay vang nổ bằng nước có ga hoặc vang nổ không cồn, giữ chanh vàng và syrup."},
     {"ten": "French 75 tắc", "mo_ta": "Thay chanh vàng bằng nước cốt tắc (quất), giữ nguyên lượng, thêm vài giọt syrup nếu cần. Thơm và hợp dịp Tết."}
   ],
-  "nguon_goc": "Tên French 75 lấy từ khẩu pháo 75 mm của quân đội Pháp thời Thế chiến I, ý nói ly rượu \"mạnh như trúng pháo\". Những công thức đầu tiên mang tên này xuất hiện vào đầu thập niên 1920 và khác hẳn bây giờ. Phiên bản gin, chanh, đường và champagne quen thuộc được in trong The Savoy Cocktail Book năm 1930.",
+  "nguon_goc": "Đồ uống này đã phổ biến thời Thế chiến thứ nhất ở dạng pha với brandy. Bartender Harry MacElhone cho rằng tên ly lấy từ Canon de 75 modèle 1897, khẩu pháo dã chiến 75 mm của Pháp. Ly được ghi lại lần đầu với tên \"75\" năm 1922, trong sách của MacElhone, nhưng công thức khi đó khác bây giờ. Dạng gin, đường, nước cốt chanh và champagne cùng tên French 75 xuất hiện trong cuốn Here's How (1927), rồi được in lại trong The Savoy Cocktail Book (1930), giúp ly trở nên phổ biến.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: French 75 (cocktail)", "url": "https://en.wikipedia.org/wiki/French_75_(cocktail)"}
+  ],
   "so_voi_iba": "Gin, chanh vàng và vang nổ giống công thức IBA (30 ml, 15 ml, 60 ml). IBA dùng 15 ml syrup đường; ở đây dùng 10 ml cho bớt ngọt, muốn đúng bản IBA thì tăng lên 15 ml.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): French 75", "url": "https://iba-world.com/iba-cocktail/french-75/"},
@@ -52,9 +55,9 @@
   "faq": [
     {"hoi": "Không có ly flute thì dùng ly gì?", "dap": "Ly coupe hoặc ly vang trắng đều được. Ly flute cao và hẹp giúp giữ ga lâu hơn."},
     {"hoi": "Champagne, prosecco và cava khác nhau thế nào?", "dap": "Đều là vang nổ. Champagne đến từ vùng Champagne của Pháp và thường đắt nhất. Prosecco từ Ý thơm mùi trái cây, cava từ Tây Ban Nha khô hơn. Cả ba đều dùng được."},
-    {"hoi": "French 75 có mạnh không?", "dap": "Mạnh hơn vẻ ngoài: 30 ml gin cộng thêm vang nổ trong cùng một ly. Vị chua ngọt, có ga nên dễ uống nhanh; hãy uống chậm và uống có chừng mực."}
+    {"hoi": "French 75 có mạnh không?", "dap": "Mức Mạnh trên thang lượng cồn của trang, mạnh hơn vẻ ngoài: 30 ml gin cộng thêm vang nổ trong cùng một ly. Vị chua ngọt, có ga nên dễ uống nhanh; hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["cách pha french 75", "công thức french 75", "cocktail champagne", "cocktail vang nổ"],
   "ngay_dang": "2026-12-02",
-  "ngay_cap_nhat": "2026-12-02"
+  "ngay_cap_nhat": "2026-12-05"
 }

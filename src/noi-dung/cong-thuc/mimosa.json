@@ -40,7 +40,10 @@
     {"ten": "Mimosa bưởi", "mo_ta": "Thay nước cam bằng nước bưởi hồng vắt tươi. Vị hơi đắng nhẹ, rất thanh."},
     {"ten": "Mimosa không cồn", "mo_ta": "Thay vang nổ bằng nước có ga hoặc vang nổ không cồn."}
   ],
-  "nguon_goc": "Mimosa thường được cho là ra đời ở Paris vào giữa thập niên 1920, và mang tên loài hoa mimosa có màu vàng giống màu ly rượu. IBA ghi chú rằng ly này còn được gọi là Buck's Fizz, tên của một ly tương tự xuất hiện ở London cùng thời kỳ.",
+  "nguon_goc": "Mimosa mang tên loài hoa mimosa (Acacia dealbata) màu vàng tươi, thơm. Nguồn gốc ly không rõ, và ban đầu ly được gọi là \"champagne orange\". Có người ghi công cho Frank Meier, bartender khách sạn Ritz ở Paris, nhưng cuốn sách pha chế năm 1934 của ông, vốn có ký hiệu riêng cho những ly ông sáng tạo, không dùng ký hiệu đó cho Mimosa. Mimosa có thể xem là biến thể của Buck's Fizz hoặc ngược lại; Buck's Fizz có vẻ có từ năm 1921. IBA chỉ ghi rằng Mimosa còn được gọi là Buck's Fizz.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Mimosa (cocktail)", "url": "https://en.wikipedia.org/wiki/Mimosa_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 75 ml nước cam vắt tươi và 75 ml prosecco, rót nước cam vào ly flute trước rồi rót vang nổ, khuấy nhẹ. Vỏ cam trang trí là tùy chọn, giống IBA.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Mimosa", "url": "https://iba-world.com/iba-cocktail/mimosa/"}
@@ -48,9 +51,9 @@
   "faq": [
     {"hoi": "Mimosa có cần đá không?", "dap": "Không. Đá làm loãng và làm vang nổ mất ga. Hãy để nước cam và vang nổ thật lạnh trước khi pha."},
     {"hoi": "Tỉ lệ nước cam và vang nổ là bao nhiêu?", "dap": "IBA dùng tỉ lệ 1:1, mỗi thứ 75 ml. Bạn có thể tăng nước cam nếu muốn nhẹ hơn."},
-    {"hoi": "Mimosa có mạnh không?", "dap": "Nhẹ. Một ly chỉ có khoảng 75 ml vang nổ, tức chừng nửa ly vang. Tuy vậy đây vẫn là đồ uống có cồn."}
+    {"hoi": "Mimosa có mạnh không?", "dap": "Mức Nhẹ trên thang lượng cồn của trang. Một ly chỉ có khoảng 75 ml vang nổ, tức chừng nửa ly vang. Tuy vậy đây vẫn là đồ uống có cồn."}
   ],
   "tu_khoa": ["mimosa", "cách pha mimosa", "cocktail nước cam", "cocktail vang nổ"],
   "ngay_dang": "2026-12-02",
-  "ngay_cap_nhat": "2026-12-02"
+  "ngay_cap_nhat": "2026-12-05"
 }

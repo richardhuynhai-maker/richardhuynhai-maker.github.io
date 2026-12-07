@@ -46,18 +46,21 @@
     {"ten": "Mojito dâu", "mo_ta": "Dầm thêm 2–3 quả dâu tây cùng bạc hà ở bước 2."},
     {"ten": "Virgin Mojito (không cồn)", "mo_ta": "Bỏ rum, thêm soda cho đầy ly. Hợp với người không uống rượu và người phải lái xe."}
   ],
-  "nguon_goc": "Mojito ra đời ở Cuba, quê hương của rum, và nổi tiếng nhất ở các quán bar tại thủ đô Havana. Ngày nay đây là một trong những cocktail được gọi nhiều nhất thế giới nhờ vị chua ngọt, mát lạnh, rất hợp với thời tiết nóng như Sài Gòn.",
+  "nguon_goc": "Havana (Cuba) là nơi ra đời của Mojito, dù nguồn gốc chính xác vẫn còn tranh cãi. Một giả thuyết kể rằng một nhóm nhỏ từ tàu lên bờ Cuba và mang về nguyên liệu làm thuốc: aguardiente de caña (một loại rượu thô làm từ mía) pha với chanh, nước mía và bạc hà. Một giả thuyết khác gắn với Sir Francis Drake và ly \"El Draque\" pha bằng brandy, dù khi đó ly chưa mang tên Mojito. Tên gọi có thể đến từ mojo, một loại gia vị Cuba làm từ chanh, hoặc từ mojadito, nghĩa là \"hơi ướt\" trong tiếng Tây Ban Nha. Mojito hay được giới thiệu là đồ uống ưa thích của nhà văn Ernest Hemingway, nhưng những người viết tiểu sử ông đã nghi ngờ chuyện này.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Mojito", "url": "https://en.wikipedia.org/wiki/Mojito"}
+  ],
   "so_voi_iba": "Rum và nước cốt chanh giống công thức IBA (45 ml và 20 ml). IBA dùng 2 thìa cà phê đường mía trắng và 6 nhánh bạc hà; ở đây dùng 15 ml syrup đường cho dễ tan (vẫn ghi cách dùng đường thay thế) và lá húng lủi, loại bạc hà dễ mua nhất ở Việt Nam.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Mojito", "url": "https://iba-world.com/iba-cocktail/mojito/"}
   ],
   "faq": [
-    {"hoi": "Mojito có nặng không?", "dap": "Mojito thuộc nhóm cocktail nhẹ và dễ uống vì được pha loãng bằng soda và đá. Tuy vậy mỗi ly vẫn có khoảng 45 ml rum, nên hãy uống có chừng mực."},
+    {"hoi": "Mojito có nặng không?", "dap": "Mức Vừa trên thang lượng cồn của trang. Mojito dễ uống vì được pha loãng bằng soda và đá, nhưng mỗi ly vẫn có khoảng 45 ml rum, nên hãy uống có chừng mực."},
     {"hoi": "Dùng chanh vàng thay chanh xanh được không?", "dap": "Được, nhưng vị sẽ khác. Công thức gốc dùng chanh xanh (lime) cho vị chua gắt và thơm hơn. Chanh vàng cho vị dịu và ít thơm hơn."},
     {"hoi": "Không có syrup đường thì dùng gì?", "dap": "Dùng 2 thìa cà phê đường trắng, dầm cùng bạc hà và nước cốt chanh cho đường tan hết rồi mới cho đá vào."},
     {"hoi": "Pha Mojito dùng lá bạc hà nào?", "dap": "Ở Việt Nam, loại dễ mua và hợp nhất là húng lủi: mùi bạc hà rõ, lá mềm, dễ dậy mùi khi dầm."}
   ],
   "tu_khoa": ["cách pha mojito", "công thức mojito", "mojito chanh bạc hà", "cocktail rum dễ làm"],
   "ngay_dang": "2026-12-01",
-  "ngay_cap_nhat": "2026-12-02"
+  "ngay_cap_nhat": "2026-12-05"
 }

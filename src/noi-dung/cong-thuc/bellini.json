@@ -40,7 +40,10 @@
     {"ten": "Rossini", "mo_ta": "Thay đào xay bằng dâu tây xay nhuyễn."},
     {"ten": "Tintoretto", "mo_ta": "Thay đào xay bằng nước lựu vắt tươi."}
   ],
-  "nguon_goc": "Theo câu chuyện phổ biến, Giuseppe Cipriani pha ly này ở Harry's Bar tại Venice (Ý) vào khoảng những năm 1930–1940. Ông đặt tên theo họa sĩ thời Phục Hưng Giovanni Bellini, vì màu hồng đào của ly gợi nhớ một sắc màu trong tranh của ông.",
+  "nguon_goc": "Bellini do Giuseppe Cipriani, người sáng lập Harry's Bar ở Venice (Ý), sáng tạo trong khoảng từ năm 1934 đến 1948. Ông đặt tên ly theo Giovanni Bellini, họa sĩ Venice thế kỷ 15, vì màu hồng của ly gợi ông nhớ tới một bức tranh của họa sĩ này. Ban đầu Bellini chỉ có theo mùa ở Harry's Bar; sau khi một doanh nhân người Pháp lập dịch vụ chở đào trắng xay nhuyễn tươi tới quán, ly được phục vụ quanh năm.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Bellini (cocktail)", "url": "https://en.wikipedia.org/wiki/Bellini_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 100 ml prosecco và 50 ml đào trắng xay nhuyễn, khuấy nhẹ với đá rồi rót vào ly flute đã làm lạnh, không trang trí. Cách dùng đào hộp là thêm cho dễ làm ở nhà, không có trong công thức IBA. Ba biến tấu Puccini, Rossini và Tintoretto lấy theo ghi chú của IBA.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Bellini", "url": "https://iba-world.com/iba-cocktail/bellini/"}
@@ -48,9 +51,9 @@
   "faq": [
     {"hoi": "Bellini khác Mimosa thế nào?", "dap": "Mimosa là nước cam pha vang nổ, rót thẳng vào ly. Bellini dùng đào xay nhuyễn với prosecco, sánh hơn, ngọt dịu và thơm đào. Xem [cách pha Mimosa](/cong-thuc/mimosa/)."},
     {"hoi": "Dùng champagne hay cava thay prosecco được không?", "dap": "Được. Champagne và cava thường khô hơn và ít mùi trái cây hơn prosecco, nên ly sẽ bớt ngọt và vị đào nhẹ đi."},
-    {"hoi": "Bellini có mạnh không?", "dap": "Nhẹ hơn các cocktail pha rượu mạnh vì chỉ có vang nổ và đào. Nhưng vẫn là đồ uống có cồn, và vị ngọt dịu dễ uống nhanh. Hãy uống chậm và uống có chừng mực."}
+    {"hoi": "Bellini có mạnh không?", "dap": "Mức Vừa trên thang lượng cồn của trang, nhẹ hơn các cocktail pha rượu mạnh vì chỉ có vang nổ và đào. Nhưng vẫn là đồ uống có cồn, và vị ngọt dịu dễ uống nhanh. Hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["cách pha bellini", "cocktail đào prosecco", "bellini cocktail", "cocktail vang sủi đào"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

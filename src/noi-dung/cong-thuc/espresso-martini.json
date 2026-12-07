@@ -40,7 +40,10 @@
   "bien_tau": [
     {"ten":"Espresso Martini cà phê phin","mo_ta":"Thay espresso bằng 30 ml cà phê phin robusta pha đậm. Xem [Espresso Martini cà phê phin](/cong-thuc/espresso-martini-ca-phe-phin/)."}
   ],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, Espresso Martini do bartender Dick Bradsell tạo ra ở London vào thập niên 1980.",
+  "nguon_goc": "Có nhiều giả thuyết về nguồn gốc Espresso Martini. Một trong những giả thuyết phổ biến cho rằng bartender Dick Bradsell pha ly này ở London vào thập niên 1980, cho một vị khách muốn một ly vừa giúp tỉnh táo vừa có rượu; quán được nhắc tới là Soho Brasserie, tức khoảng năm 1983. Dù tên có chữ \"martini\", ly không có gin hay vermouth nên không phải Martini thật.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Espresso martini", "url": "https://en.wikipedia.org/wiki/Espresso_martini"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 50 ml vodka, 30 ml Kahlúa (rượu mùi cà phê), 10 ml syrup đường và 1 shot espresso đậm, lắc với đá, lọc vào ly cocktail đã làm lạnh, trang trí 3 hạt cà phê.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Espresso Martini","url":"https://iba-world.com/iba-cocktail/espresso-martini/"}
@@ -48,9 +51,9 @@
   "faq": [
     {"hoi":"Uống Espresso Martini buổi tối có mất ngủ không?","dap":"Có thể, vì ly có một shot espresso thật. Người nhạy cảm với caffeine nên uống sớm hoặc dùng cà phê ít caffeine."},
     {"hoi":"Vì sao ly của tôi không có bọt?","dap":"Thường do cà phê đã nguội lâu hoặc lắc chưa đủ mạnh. Dùng espresso mới pha, đổ đầy đá và lắc mạnh ít nhất 15 giây."},
-    {"hoi":"Espresso Martini có mạnh không?","dap":"Có. Ly có 50 ml vodka và 30 ml rượu mùi; cà phê làm vị dịu và khiến người uống tỉnh táo nhưng không làm giảm lượng cồn. Hãy uống chậm và uống có chừng mực."}
+    {"hoi":"Espresso Martini có mạnh không?","dap":"Mức Mạnh trên thang lượng cồn của trang. Ly có 50 ml vodka và 30 ml rượu mùi; cà phê làm vị dịu và khiến người uống tỉnh táo nhưng không làm giảm lượng cồn. Hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["cách pha espresso martini","espresso martini","cocktail cà phê","espresso martini iba"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

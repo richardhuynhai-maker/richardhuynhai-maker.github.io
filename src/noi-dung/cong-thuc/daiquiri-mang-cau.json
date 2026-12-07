@@ -39,14 +39,15 @@
   "bien_tau": [
     {"ten": "Daiquiri mãng cầu đá xay", "mo_ta": "Xay tất cả với khoảng 1 cốc đá viên, rót vào ly lớn. Ly giống sinh tố mãng cầu có rượu."}
   ],
-  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên khung của Daiquiri và dùng mãng cầu xiêm, loại quả quen thuộc trong các ly sinh tố ở miền Nam.",
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên khung của Daiquiri và dùng mãng cầu xiêm.",
+  "cong_thuc_rieng": true,
   "so_voi_iba": "Daiquiri mãng cầu không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir, dựa trên khung rum trắng, chanh và đường của [Daiquiri](/cong-thuc/daiquiri/), thêm mãng cầu xiêm.",
   "faq": [
     {"hoi": "Dùng mãng cầu ta (mãng cầu na) được không?", "dap": "Được, nhưng mãng cầu ta ngọt hơn và ít chua; khi đó bỏ syrup và tăng chanh lên 25 ml."},
     {"hoi": "Dùng mãng cầu đông lạnh được không?", "dap": "Được. Thịt mãng cầu đông lạnh xay lọc vẫn thơm, còn làm ly lạnh nhanh hơn."},
-    {"hoi": "Daiquiri mãng cầu có mạnh không?", "dap": "Vừa phải: 45 ml rum, được làm dịu bởi mãng cầu và chanh. Vị chua ngọt dễ uống, nên hãy uống chậm và uống có chừng mực."}
+    {"hoi": "Daiquiri mãng cầu có mạnh không?", "dap": "Mức Vừa trên thang lượng cồn của trang: 45 ml rum, được làm dịu bởi mãng cầu và chanh. Vị chua ngọt dễ uống, nên hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["cocktail mãng cầu", "daiquiri mãng cầu", "cocktail mãng cầu xiêm", "cocktail rum trái cây"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

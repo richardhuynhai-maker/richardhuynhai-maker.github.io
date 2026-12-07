@@ -45,7 +45,6 @@
   "bien_tau": [
     {"ten":"Mai Tai","mo_ta":"Một ly tiki kinh điển với rum, rượu mùi cam, orgeat và chanh. Xem [Mai Tai](/cong-thuc/mai-tai/)."}
   ],
-  "nguon_goc": "IBA Tiki là một công thức theo phong cách tiki trong danh sách cocktail chính thức của IBA.",
   "so_voi_iba": "Giống công thức IBA về định lượng: 30 ml rum Havana Club Profundo, 30 ml rum Havana Club Smoky, 15 ml amaretto, 5 ml Frangelico, 5 giọt maraschino, 30 ml chanh dây xay, 90 ml nước dứa, 30 ml chanh xanh và 1 lát gừng, dầm gừng, lắc, lọc vào ly tiki đầy đá vụn. Ở đây ghi loại rum thay cho nhãn cụ thể và dùng ly cao.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): IBA Tiki","url":"https://iba-world.com/iba-cocktail/iba-tiki/"}
@@ -53,9 +52,9 @@
   "faq": [
     {"hoi":"Frangelico là gì?","dap":"Là rượu mùi Ý vị hạt phỉ (hazelnut), ngọt và thơm như bánh hạt. Ở đây chỉ dùng 5 ml."},
     {"hoi":"Ly tiki là gì?","dap":"Là ly hoặc cốc gốm cao, thường tạo hình mặt tượng, dùng cho cocktail rum nhiệt đới. Ở nhà dùng ly cao là được."},
-    {"hoi":"IBA Tiki có mạnh không?","dap":"Khá mạnh: 60 ml rum cùng hai loại rượu mùi, pha với nhiều nước trái cây nên rất dễ uống. Hãy uống chậm và uống có chừng mực."}
+    {"hoi":"IBA Tiki có mạnh không?","dap":"Mức Rất mạnh trên thang lượng cồn của trang: 60 ml rum cùng 15 ml amaretto và 5 ml Frangelico. Nước trái cây làm ly rất dễ uống nhưng không làm bớt lượng cồn. Hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["iba tiki","cocktail tiki","cocktail rum chanh dây","cocktail rum dứa"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

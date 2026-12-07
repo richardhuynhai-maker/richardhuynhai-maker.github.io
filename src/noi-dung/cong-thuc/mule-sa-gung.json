@@ -41,14 +41,15 @@
   "bien_tau": [
     {"ten": "Mule sả gừng không cồn", "mo_ta": "Bỏ vodka, tăng bia gừng lên khoảng 150 ml. Chọn chai bia gừng ghi rõ 0,0% trên nhãn, vì có loại bia gừng có cồn."}
   ],
-  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên Moscow Mule và thêm sả, gừng tươi, hai gia vị quen thuộc trong bếp Việt.",
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên Moscow Mule và thêm sả, gừng tươi.",
+  "cong_thuc_rieng": true,
   "so_voi_iba": "Mule sả gừng không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir, dựa trên khung vodka, chanh xanh và bia gừng của [Moscow Mule](/cong-thuc/moscow-mule/), thêm sả và gừng tươi.",
   "faq": [
     {"hoi": "Bia gừng có cồn không?", "dap": "Phần lớn bia gừng (ginger beer) bán sẵn là nước ngọt có ga vị gừng, không có cồn hoặc có rất ít, nhưng cũng có loại có cồn. Hãy đọc nhãn; khi pha bản không cồn, chọn chai ghi 0,0%."},
     {"hoi": "Dùng gin hoặc rum thay vodka được không?", "dap": "Được. Gin làm ly thơm thảo mộc hơn, rum vàng làm ly ngọt và ấm hơn."},
-    {"hoi": "Mule sả gừng có mạnh không?", "dap": "Vừa phải: 45 ml vodka pha với nhiều bia gừng. Vị cay ngọt dễ uống, nên hãy uống chậm và uống có chừng mực."}
+    {"hoi": "Mule sả gừng có mạnh không?", "dap": "Mức Vừa trên thang lượng cồn của trang: 45 ml vodka pha với nhiều bia gừng. Vị cay ngọt dễ uống, nên hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["mule sả gừng", "moscow mule sả", "cocktail sả gừng", "cocktail vodka bia gừng"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

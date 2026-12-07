@@ -41,7 +41,10 @@
   "bien_tau": [
     {"ten":"Whiskey Sour","mo_ta":"Cùng khung rượu, chanh vàng, đường và lòng trắng trứng, dùng bourbon. Xem [Whiskey Sour](/cong-thuc/whiskey-sour/)."}
   ],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, Pisco Sour gắn với quầy bar của Victor Morris, một người Mỹ ở Lima (Peru), vào thập niên 1920. Cả Peru và Chile đều xem pisco là rượu truyền thống của mình.",
+  "nguon_goc": "Đồ uống pha từ pisco có thể đã có từ thế kỷ 18. Đa số sử gia cho rằng Pisco Sour như ngày nay ra đời đầu thập niên 1920 ở Lima (Peru), do bartender người Mỹ Victor Vaughen Morris sáng tạo; cũng có nhà nghiên cứu cho rằng ly có thể bắt nguồn từ một cocktail truyền thống của Lima có từ trước đó. Morris sang Peru làm việc ở Cerro de Pasco, rồi năm 1916 mở Morris' Bar ở Lima. Những lần nhắc đến Pisco Sour sớm nhất được biết là trong quảng cáo cho Morris và quán của ông trên báo, tạp chí ở Peru và Chile đầu thập niên 1920. Cuối thập niên 1920, Mario Bruiget, một bartender người Peru làm ở Morris' Bar, tạo ra công thức Peru hiện đại bằng cách thêm bitters Angostura và lòng trắng trứng. Cả Chile và Peru đều nhận Pisco Sour là quốc tửu của mình, và đều nhận pisco là rượu của mình.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Pisco sour", "url": "https://en.wikipedia.org/wiki/Pisco_sour"}
+  ],
   "so_voi_iba": "Giống công thức IBA về định lượng: 60 ml pisco, 30 ml chanh vàng, 20 ml syrup đường và 1 lòng trắng trứng sống, lắc với đá, lọc vào ly lạnh, nhỏ vài giọt bitters (IBA ghi Amargo bitters) lên mặt. IBA dùng ly goblet; ở đây dùng ly coupe, và vài giọt bitters trên bọt là tùy chọn.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Pisco Sour","url":"https://iba-world.com/iba-cocktail/pisco-sour/"}
@@ -49,9 +52,9 @@
   "faq": [
     {"hoi":"Pisco là gì?","dap":"Là rượu chưng cất từ rượu nho của Peru và Chile, thường không ủ thùng gỗ nên trong suốt, thơm hoa và trái cây."},
     {"hoi":"Uống trứng sống trong cocktail có an toàn không?","dap":"Lòng trắng trứng sống có thể mang vi khuẩn Salmonella; trứng tươi hay rửa sạch vỏ cũng không loại bỏ được nguy cơ này. Nên dùng lòng trắng trứng đã thanh trùng (bán dạng hộp) hoặc aquafaba (nước luộc đậu gà), hoặc bỏ trứng. Người lớn tuổi hoặc có sức đề kháng yếu không nên dùng trứng sống. Phụ nữ mang thai không nên uống ly này, dù có trứng hay không, vì đây vẫn là đồ uống có cồn."},
-    {"hoi":"Pisco Sour có mạnh không?","dap":"Khá mạnh: 60 ml pisco, chua ngọt và mượt nên rất dễ uống. Hãy uống chậm và uống có chừng mực."}
+    {"hoi":"Pisco Sour có mạnh không?","dap":"Mức Mạnh trên thang lượng cồn của trang: 60 ml pisco, chua ngọt và mượt nên rất dễ uống. Hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["cách pha pisco sour","pisco sour","cocktail pisco","cocktail lòng trắng trứng"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

@@ -45,7 +45,10 @@
     {"ten": "Whiskey Collins", "mo_ta": "Thay gin bằng bourbon, giữ nguyên chanh, syrup và soda. Vị ấm và ngọt hơn. Một số nơi gọi bản này là John Collins, nhưng IBA lại dùng tên John Collins cho bản pha bằng gin."},
     {"ten": "Collins tắc", "mo_ta": "Thay nước cốt chanh vàng bằng 25 ml nước cốt tắc (quất) và thêm 5 ml syrup. Thơm mùi vỏ tắc rất Việt Nam."}
   ],
-  "nguon_goc": "Tên gọi Tom Collins có hai giả thuyết chính. Một là theo tên John Collins, bồi bàn trưởng ở quán Limmer's, London, thế kỷ 19. Hai là gắn với trò đùa \"Bạn đã gặp Tom Collins chưa?\" lan khắp New York năm 1874. Công thức Tom Collins có trong sách pha chế của Jerry Thomas năm 1876.",
+  "nguon_goc": "Tom Collins là biến thể của ly John Collins. Công thức Collins và công thức Fizz đều được in lần đầu trong cùng một cuốn sách: Harry Johnson's New and Improved Bartender's Manual (1882) của bartender người Mỹ Harry Johnson, trong đó Tom Collins dùng gin Old Tom còn John Collins dùng gin Hà Lan. Theo nhà sử học cocktail David Wondrich, đồ uống này còn được nhắc đến ở vài nơi sớm hơn, và rất giống các ly gin punch ở những câu lạc bộ London như Garrick trong nửa đầu thế kỷ 19. Về sau nguồn gốc ly dần bị lãng quên; đến thập niên 1920, nhà báo Mỹ H. L. Mencken vẫn viết rằng nguồn gốc Tom Collins chưa được xác định.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Tom Collins", "url": "https://en.wikipedia.org/wiki/Tom_Collins"}
+  ],
   "so_voi_iba": "IBA không có mục Tom Collins riêng mà xếp công thức gin, chanh vàng, đường và soda dưới tên John Collins: 45 ml gin, 30 ml nước cốt chanh vàng, 15 ml syrup đường, 60 ml soda. Ở đây dùng 25 ml chanh cho bớt chua; muốn đúng bản IBA thì dùng 30 ml.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): John Collins", "url": "https://iba-world.com/iba-cocktail/john-collins/"},
@@ -54,9 +57,9 @@
   "faq": [
     {"hoi": "Tom Collins khác Gin Tonic thế nào?", "dap": "[Gin Tonic](/cong-thuc/gin-tonic/) chỉ có gin và nước tonic, vị đắng nhẹ. Tom Collins có nước cốt chanh và đường, pha với soda không đường, vị chua ngọt như nước chanh."},
     {"hoi": "Soda là loại nào?", "dap": "Soda không đường, không vị (nước có ga). Đừng dùng nước ngọt có ga vì sẽ quá ngọt."},
-    {"hoi": "Tom Collins có mạnh không?", "dap": "Vừa phải. Một ly có 45 ml gin pha với nhiều nước chanh và soda, dễ uống trong ngày nóng."}
+    {"hoi": "Tom Collins có mạnh không?", "dap": "Mức Vừa trên thang lượng cồn của trang. Một ly có 45 ml gin pha với nhiều nước chanh và soda, dễ uống trong ngày nóng."}
   ],
   "tu_khoa": ["cách pha tom collins", "công thức tom collins", "cocktail gin chanh soda", "cocktail gin dễ làm"],
   "ngay_dang": "2026-12-02",
-  "ngay_cap_nhat": "2026-12-02"
+  "ngay_cap_nhat": "2026-12-05"
 }

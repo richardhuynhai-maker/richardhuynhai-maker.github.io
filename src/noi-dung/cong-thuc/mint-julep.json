@@ -42,7 +42,10 @@
     {"ten": "Julep cognac", "mo_ta": "Thay bourbon bằng cognac hoặc brandy, giữ nguyên bạc hà, đường và đá vụn. Vị trái cây, mềm hơn."},
     {"ten": "Julep đường thốt nốt", "mo_ta": "Thay đường trắng bằng 10 ml syrup đường thốt nốt (nấu đường thốt nốt với nước tỉ lệ 1:1) và bỏ phần nước. Vị caramel, rất hợp với bourbon."}
   ],
-  "nguon_goc": "Chữ julep bắt nguồn từ tiếng Ả Rập julab và tiếng Ba Tư gulab (nước hoa hồng), ban đầu chỉ một loại nước ngọt pha thuốc. Ở miền Nam nước Mỹ, julep dần thành đồ uống rượu pha đường và bạc hà trên đá vụn, và bản dùng bourbon trở thành đồ uống truyền thống của giải đua ngựa Kentucky Derby từ thế kỷ 20.",
+  "nguon_goc": "Chữ julep thường chỉ một thức uống ngọt, nhất là loại từng dùng để pha thuốc; từ này đến từ tiếng Tây Ban Nha julepe, qua tiếng Ả Rập ở Tây Ban Nha, gốc là chữ golâb trong tiếng Ba Tư nghĩa là nước hoa hồng. Mint Julep ra đời ở miền Nam nước Mỹ, có lẽ trong thế kỷ 18; những lần nhắc đến sớm nhất được biết là từ năm 1770. Một cuốn sách của John Davis in ở London năm 1803 tả julep là một ngụm rượu mạnh ngâm bạc hà mà người Virginia uống vào buổi sáng. Bản in năm 1862 của sách pha chế của Jerry Thomas có năm công thức Mint Julep, dùng cognac, brandy, gin, whiskey hoặc vang nổ Moselle. Ngày nay bản bourbon gắn với miền Nam nước Mỹ và là biểu tượng của giải đua ngựa Kentucky Derby.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Mint julep", "url": "https://en.wikipedia.org/wiki/Mint_julep"}
+  ],
   "so_voi_iba": "Bourbon, bạc hà, đường và nước giống công thức IBA (60 ml bourbon, 4 nhánh bạc hà, 1 thìa cà phê đường bột, 2 thìa cà phê nước), dầm nhẹ rồi khuấy với đá vụn đến khi ly đọng sương. IBA pha trong cốc julep bằng thép không gỉ; ở đây dùng ly rocks cho dễ tìm, và thêm cách dùng syrup thay đường bột.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Mint Julep", "url": "https://iba-world.com/iba-cocktail/mint-julep/"}
@@ -50,9 +53,9 @@
   "faq": [
     {"hoi": "Mint Julep khác Mojito thế nào?", "dap": "Mojito dùng rum trắng, nước cốt chanh và soda trong ly cao, chua ngọt và nhẹ. Mint Julep dùng bourbon, không có chanh hay soda, chỉ có đường và đá vụn, nên đậm vị rượu hơn nhiều. Xem [cách pha Mojito](/cong-thuc/mojito/)."},
     {"hoi": "Dùng whiskey khác thay bourbon được không?", "dap": "Được. Rye cho vị cay và khô hơn. Whiskey khác cũng pha được nhưng vị sẽ khác bản gốc dùng bourbon."},
-    {"hoi": "Mint Julep có mạnh không?", "dap": "Có. Một ly chứa 60 ml bourbon, chỉ được làm dịu bởi chút đường và phần đá tan. Hãy uống chậm và uống có chừng mực."}
+    {"hoi": "Mint Julep có mạnh không?", "dap": "Mức Mạnh trên thang lượng cồn của trang. Một ly chứa 60 ml bourbon, chỉ được làm dịu bởi chút đường và phần đá tan. Hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["cách pha mint julep", "công thức mint julep", "cocktail bourbon bạc hà", "mint julep đá vụn"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

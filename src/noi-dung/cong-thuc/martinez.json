@@ -39,7 +39,10 @@
     "**Khuấy, không lắc** để ly trong và mượt."
   ],
   "bien_tau": [],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, Martinez đã có trong sách pha chế ở Mỹ từ những năm 1880. Ly này thường được xem là bước trung gian trước khi có Dry Martini khô như ngày nay.",
+  "nguon_goc": "Martinez thường được xem là tiền thân trực tiếp của Martini. Nguồn gốc thật của ly không rõ: hai câu chuyện sớm gán ly cho bartender Jerry Thomas ở khách sạn Occidental, hoặc cho một bartender tên Richelieue làm ở một quán rượu tại thị trấn Martinez, California (Mỹ); cả hai đều khó kiểm chứng vì ghi chép đồ uống thời đó thiếu hoặc không đầy đủ. Sách pha chế năm 1884 của O.H. Byron đã có ly tên Martinez, chỉ ghi là giống Manhattan nhưng thay whisky bằng gin. Bản năm 1887 của cuốn The Bar-Tender's Guide của Thomas có công thức Martinez với gin Old Tom, vermouth, maraschino và bitters Boker's.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Martinez (cocktail)", "url": "https://en.wikipedia.org/wiki/Martinez_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 45 ml London dry gin, 45 ml vermouth đỏ ngọt, 1 thìa pha chế maraschino Luxardo, 2 dash bitters vị cam, khuấy với đá rồi lọc vào ly cocktail đã làm lạnh, trang trí vỏ chanh vàng. Ở đây dùng ly coupe.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Martinez", "url": "https://iba-world.com/iba-cocktail/martinez/"}
@@ -47,9 +50,9 @@
   "faq": [
     {"hoi": "Martinez khác Manhattan thế nào?", "dap": "Cùng khung rượu nền với vermouth đỏ ngọt, khuấy lạnh. Manhattan dùng whiskey; Martinez dùng gin và thêm chút maraschino, nên nhẹ hơn và thơm thảo mộc hơn. Xem [cách pha Manhattan](/cong-thuc/manhattan/)."},
     {"hoi": "Không có maraschino thì sao?", "dap": "Có thể bỏ. Ly sẽ mất chút mùi anh đào và hơi khô hơn, nhưng vẫn cân bằng nhờ vermouth ngọt."},
-    {"hoi": "Martinez có mạnh không?", "dap": "Có. Ly chỉ có rượu, không có nước ép, tuy vermouth làm ly dịu hơn Dry Martini. Hãy uống chậm và uống có chừng mực."}
+    {"hoi": "Martinez có mạnh không?", "dap": "Mức Mạnh trên thang lượng cồn của trang. Ly chỉ có rượu, không có nước ép, tuy vermouth làm ly dịu hơn Dry Martini. Hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["cách pha martinez", "cocktail gin vermouth đỏ", "martinez cocktail", "tiền thân martini"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

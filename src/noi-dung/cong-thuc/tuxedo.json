@@ -41,7 +41,10 @@
   "bien_tau": [
     {"ten":"Dry Martini","mo_ta":"Bỏ maraschino, absinthe và bitters, tăng gin. Xem [Dry Martini](/cong-thuc/dry-martini/)."}
   ],
-  "nguon_goc": "Tuxedo xuất hiện trong các sách pha chế Mỹ cuối thế kỷ 19; tên thường được gắn với câu lạc bộ ở Tuxedo Park (New York), nhưng nguồn gốc chính xác không rõ.",
+  "nguon_goc": "Tuxedo có họ hàng với Martini và đã có nhiều biến thể kể từ khi ra đời vào thập niên 1880. Ly mang tên câu lạc bộ Tuxedo Club ở quận Orange, New York (Mỹ), nơi ly được pha lần đầu; Tuxedo Park, khu dân cư nơi câu lạc bộ được xây, có tên bắt nguồn từ chữ tucseto của người Lenape. Kiểu lễ phục nam cùng tên cũng ra đời ở câu lạc bộ này vào khoảng cùng thời gian.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Tuxedo (cocktail)", "url": "https://en.wikipedia.org/wiki/Tuxedo_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 30 ml gin Old Tom, 30 ml vermouth khô, 1/2 thìa pha chế maraschino, 1/4 thìa pha chế absinthe và 3 dash orange bitters, khuấy với đá, lọc vào ly martini đã làm lạnh, trang trí cherry và vỏ chanh vàng. Khác IBA ở một điểm: không có gin Old Tom thì dùng London dry gin, ly sẽ khô hơn.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Tuxedo","url":"https://iba-world.com/iba-cocktail/tuxedo/"}
@@ -50,9 +53,9 @@
   "faq": [
     {"hoi":"Không có orange bitters thì sao?","dap":"Dùng 1–2 dash Angostura bitters. Ly sẽ thơm gia vị hơn và hơi đậm màu, mất chút mùi vỏ cam."},
     {"hoi":"Tuxedo khác Dry Martini thế nào?","dap":"Tuxedo dùng gin và vermouth khô bằng nhau, thêm maraschino, absinthe và bitters, nên mềm và thơm hơn. Dry Martini nhiều gin hơn và khô hơn."},
-    {"hoi":"Tuxedo có mạnh không?","dap":"Có. Ly chỉ có rượu: gin, vermouth, một chút maraschino và absinthe, không có nước ép. Hãy uống chậm và uống có chừng mực."}
+    {"hoi":"Tuxedo có mạnh không?","dap":"Mức Vừa trên thang lượng cồn của trang. Ly chỉ có rượu: gin, vermouth, một chút maraschino và absinthe, không có nước ép. Hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["cách pha tuxedo","tuxedo cocktail","cocktail gin vermouth khô","cocktail old tom gin"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

@@ -3,7 +3,7 @@
   "anh": "mai-tai.jpg",
   "thu_tu": 19,
   "ten": "Mai Tai",
-  "tieu_de_seo": "Cách pha Mai Tai chuẩn kiểu tiki | Saigon Shake & Stir",
+  "tieu_de_seo": "Cách pha Mai Tai kiểu tiki | Saigon Shake & Stir",
   "ten_phu": "Cocktail tiki với hai loại rum, chanh và siro hạnh nhân",
   "mo_ta": "Mai Tai: 30 ml rum Jamaica, 30 ml rum Martinique, 15 ml rượu mùi cam, 15 ml siro hạnh nhân, 30 ml nước cốt chanh, 7,5 ml syrup đường, lắc, lọc lên đá bào.",
   "tom_tat": "Mai Tai gồm **60 ml rum vàng (lý tưởng là 30 ml rum Jamaica và 30 ml rum Martinique), 15 ml rượu mùi cam, 15 ml siro hạnh nhân (orgeat), 30 ml nước cốt chanh và 7,5 ml syrup đường**, lắc với đá rồi rót vào ly rocks đầy đá bào, trang trí nhánh bạc hà. Vị rum đậm, chua thanh và thơm hạnh nhân.",
@@ -20,7 +20,7 @@
   "trang_tri": ["bac_ha", "trai_cay", "vo_cam_chanh"],
   "nguyen_lieu": [
     {"luong": "30 ml", "ten": "rum vàng Jamaica (aged rum)"},
-    {"luong": "30 ml", "ten": "rum Martinique, hoặc thêm 30 ml rum vàng bất kỳ"},
+    {"luong": "30 ml", "ten": "rum Martinique hoặc rum vàng bất kỳ"},
     {"luong": "15 ml", "ten": "rượu mùi cam (orange curaçao, Cointreau hoặc triple sec)"},
     {"luong": "15 ml", "ten": "siro hạnh nhân (orgeat)"},
     {"luong": "30 ml", "ten": "nước cốt chanh xanh vắt tươi"},
@@ -46,7 +46,10 @@
     {"ten": "Mai Tai kiểu Hawaii", "mo_ta": "Thêm 30 ml nước dứa và 30 ml nước cam vào bình lắc, sau khi rót thì rưới 15 ml rum đậm lên mặt. Ngọt, nhiều trái cây và có hai lớp màu."},
     {"ten": "Mai Tai một loại rum", "mo_ta": "Dùng 60 ml một loại rum vàng bất kỳ thay cho hai loại rum. Dễ mua nguyên liệu hơn, vị vẫn cân bằng."}
   ],
-  "nguon_goc": "Victor Bergeron, chủ chuỗi nhà hàng Trader Vic's, kể rằng ông pha ly Mai Tai đầu tiên năm 1944 tại nhà hàng ở Oakland, California. Một người bạn đến từ Tahiti nếm thử và thốt lên \"Maita'i roa ae!\", nghĩa là \"Ngon nhất!\", và ly rượu có tên từ đó. Donn Beach (Don the Beachcomber) cũng nhận đã có ly cùng tên từ thập niên 1930, nhưng công thức của ông khác hẳn.",
+  "nguon_goc": "Victor J. Bergeron nói ông sáng tạo Mai Tai năm 1944 tại nhà hàng Trader Vic's của mình ở Oakland, California (Mỹ). Donn Beach, người đi trước Trader Vic's, lại nhận đã tạo ra ly này năm 1933, dù một đồng nghiệp lâu năm cho biết thực ra Beach chỉ cho rằng Mai Tai dựa trên ly Q.B. Cooler của mình. Mai Tai đến Hawaii năm 1953, khi Bergeron soạn thực đơn cocktail cho hai khách sạn Royal Hawaiian và Moana của công ty Matson. Tên ly được cho là lấy từ maitaʻi, từ tiếng Tahiti nghĩa là \"tốt\" hay \"tuyệt\".",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Mai Tai", "url": "https://en.wikipedia.org/wiki/Mai_Tai"}
+  ],
   "so_voi_iba": "Định lượng giống công thức IBA: 30 ml rum Jamaica, 30 ml rhum Martinique, 15 ml orange curaçao, 15 ml orgeat, 30 ml nước cốt chanh, 7,5 ml syrup đường.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Mai Tai", "url": "https://iba-world.com/iba-cocktail/mai-tai/"}
@@ -54,9 +57,9 @@
   "faq": [
     {"hoi": "Không có siro hạnh nhân (orgeat) thì thay bằng gì?", "dap": "Có thể dùng syrup đường với vài giọt tinh chất hạnh nhân, nhưng vị sẽ kém béo và kém thơm. Nên mua orgeat nếu muốn đúng vị Mai Tai."},
     {"hoi": "Vì sao Mai Tai dùng đá bào?", "dap": "Đá bào làm ly rượu lạnh rất nhanh và loãng vừa đủ, đúng phong cách tiki. Có thể dùng đá viên nhỏ nếu không có đá bào."},
-    {"hoi": "Mai Tai có mạnh không?", "dap": "Rất mạnh. Một ly có 60 ml rum và 15 ml rượu mùi cam, nhưng vị chua ngọt dễ uống. Hãy nhâm nhi chậm."}
+    {"hoi": "Mai Tai có mạnh không?", "dap": "Mức Mạnh trên thang lượng cồn của trang. Một ly có 60 ml rum và 15 ml rượu mùi cam, nhưng vị chua ngọt dễ uống. Hãy nhâm nhi chậm."}
   ],
   "tu_khoa": ["cách pha mai tai", "công thức mai tai", "cocktail rum tiki", "mai tai cocktail"],
   "ngay_dang": "2026-12-02",
-  "ngay_cap_nhat": "2026-12-02"
+  "ngay_cap_nhat": "2026-12-05"
 }

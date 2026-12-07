@@ -43,14 +43,15 @@
   "bien_tau": [
     {"ten": "Sangria vang trắng", "mo_ta": "Dùng vang trắng khô thay vang đỏ, thêm vài lát vải hoặc chanh dây. Ly nhẹ và tươi hơn."}
   ],
-  "nguon_goc": "Sangria là đồ uống truyền thống của Tây Ban Nha và Bồ Đào Nha, có rất nhiều cách pha. Bản này là công thức của Saigon Shake & Stir, dùng trái cây nhiệt đới dễ mua ở Việt Nam.",
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir theo kiểu sangria, dùng vang đỏ, brandy, nước cam và trái cây nhiệt đới như xoài, dứa.",
+  "cong_thuc_rieng": true,
   "so_voi_iba": "Sangria không có trong danh sách cocktail chính thức của IBA. Bản trái cây nhiệt đới này là công thức của Saigon Shake & Stir.",
   "faq": [
     {"hoi": "Không có brandy thì sao?", "dap": "Có thể bỏ, hoặc thay bằng 15 ml rượu mùi cam. Ly sẽ nhẹ hơn và vẫn thơm trái cây."},
     {"hoi": "Sangria để được bao lâu?", "dap": "Hỗn hợp đã ngâm nên dùng trong ngày. Chỉ thêm đá và soda khi rót ra ly để không bị nhạt."},
-    {"hoi": "Sangria có mạnh không?", "dap": "Vừa phải, gần một ly vang có thêm chút brandy. Vị trái cây ngọt rất dễ uống liền nhiều ly ở tiệc; hãy uống chậm và uống có chừng mực."}
+    {"hoi": "Sangria có mạnh không?", "dap": "Mức Mạnh trên thang lượng cồn của trang: 120 ml vang đỏ cùng 15 ml brandy, gần một ly vang có thêm chút brandy. Vị trái cây ngọt rất dễ uống liền nhiều ly ở tiệc; hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["sangria", "cách làm sangria", "sangria trái cây", "cocktail vang đỏ"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

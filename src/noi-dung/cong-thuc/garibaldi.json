@@ -39,7 +39,10 @@
     {"ten": "Garibaldi Aperol", "mo_ta": "Thay Campari bằng Aperol. Ly ngọt hơn, ít đắng hơn và màu cam sáng hơn."},
     {"ten": "Garibaldi bưởi", "mo_ta": "Thay nước cam bằng nước bưởi vắt tươi. Vị chua và đắng nhẹ hơn, hợp với người thích vị the của bưởi."}
   ],
-  "nguon_goc": "Ly này mang tên Giuseppe Garibaldi, vị tướng gắn với công cuộc thống nhất nước Ý ở thế kỷ 19. Theo cách giải thích phổ biến, Campari của Milano ở miền Bắc pha với cam của miền Nam nước Ý tượng trưng cho sự thống nhất hai miền. Ly này còn được gọi đơn giản là Campari Orange.",
+  "nguon_goc": "Garibaldi mang tên Giuseppe Garibaldi, vị tướng Ý thế kỷ 19 gắn với phong trào thống nhất nước Ý. Ly được ưa chuộng từ khoảng năm 1960. Người ta cho rằng nguyên liệu của ly tượng trưng cho sự thống nhất: Campari của thành phố Milano ở miền Bắc, cam của đảo Sicily ở miền Nam. Garibaldi có trong danh sách cocktail chính thức của IBA năm 1986 và 1993, bị bỏ ra mấy chục năm, rồi được đưa trở lại năm 2024.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Garibaldi (cocktail)", "url": "https://en.wikipedia.org/wiki/Garibaldi_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 45 ml Campari và 120 ml nước cam vắt tươi, rót thẳng vào ly highball đầy đá, trang trí bằng miếng cam. Cách đánh nước cam cho bông xốp là thêm, không có trong công thức IBA.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Garibaldi", "url": "https://iba-world.com/iba-cocktail/garibaldi/"}
@@ -47,9 +50,9 @@
   "faq": [
     {"hoi": "Thay Campari bằng Aperol được không?", "dap": "Được. Aperol ngọt hơn, ít đắng hơn và nhẹ cồn hơn Campari, nên ly sẽ dịu hơn và không còn đúng vị Garibaldi gốc."},
     {"hoi": "Garibaldi có đắng không?", "dap": "Có vị đắng nhẹ của Campari, nhưng nước cam làm dịu đi nhiều. Đây là ly dễ uống nhất để làm quen với Campari trước khi thử [Americano](/cong-thuc/americano/) hay [Negroni](/cong-thuc/negroni/)."},
-    {"hoi": "Garibaldi có mạnh không?", "dap": "Nhẹ hơn nhiều cocktail khác vì chỉ có 45 ml Campari và nhiều nước cam. Nhưng ly vẫn có cồn, và vị cam dễ uống nên càng dễ uống nhanh. Hãy uống chậm và uống có chừng mực."}
+    {"hoi": "Garibaldi có mạnh không?", "dap": "Mức Vừa trên thang lượng cồn của trang: rượu duy nhất trong ly là 45 ml Campari. Nước cam làm ly dễ uống nhưng không làm bớt lượng cồn, nên càng dễ uống nhanh. Hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["cách pha garibaldi", "cocktail campari nước cam", "campari orange", "garibaldi cocktail"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

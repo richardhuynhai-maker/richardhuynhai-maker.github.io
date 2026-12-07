@@ -43,14 +43,15 @@
     {"ten": "Martini vải hoa hồng", "mo_ta": "Thêm 2–3 giọt nước hoa hồng dùng cho thực phẩm (rose water) vào bình lắc. Mùi vải và hoa hồng rất hợp nhau."},
     {"ten": "Martini vải sả", "mo_ta": "Đập dập một khúc sả dài khoảng 5 cm, dầm nhẹ trong bình lắc trước khi cho các nguyên liệu khác. Thơm mát kiểu Việt."}
   ],
-  "nguon_goc": "Lychee Martini là cocktail hiện đại, không phải một ly Martini cổ điển. Tên gọi \"martini\" chỉ vì ly được rót vào ly martini, giống nhiều cocktail kiểu \"-tini\" khác. Không rõ ai là người pha ly đầu tiên; ngày nay ly này thường có mặt ở các nhà hàng và quầy bar phong cách châu Á. Ở Việt Nam, vải thiều Lục Ngạn (Bắc Giang) và Thanh Hà (Hải Dương) là lựa chọn tuyệt vời cho ly cocktail này.",
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir theo kiểu Lychee Martini, với vodka, rượu mùi vải và quả vải.",
+  "cong_thuc_rieng": true,
   "so_voi_iba": "Lychee Martini không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir, dùng vải đóng hộp dễ mua ở Việt Nam.",
   "faq": [
     {"hoi": "Lychee Martini có phải là Martini không?", "dap": "Không hẳn. [Dry Martini](/cong-thuc/dry-martini/) cổ điển là gin khuấy với vermouth khô. Lychee Martini là vodka lắc với vải và chanh, chỉ giống ở chiếc ly."},
     {"hoi": "Mua rượu mùi vải ở đâu?", "dap": "Rượu mùi vải có ở một số cửa hàng rượu nhập khẩu và cửa hàng nguyên liệu pha chế. Không có cũng không sao, chỉ cần tăng nước ngâm vải lên 45 ml."},
-    {"hoi": "Lychee Martini có mạnh không?", "dap": "Khá mạnh dù vị ngọt dễ uống: một ly có 45 ml vodka. Hãy uống chậm và có chừng mực."}
+    {"hoi": "Lychee Martini có mạnh không?", "dap": "Mức Vừa trên thang lượng cồn của trang: một ly có 45 ml vodka, vị ngọt nên dễ uống nhanh. Hãy uống chậm và có chừng mực."}
   ],
   "tu_khoa": ["lychee martini", "cocktail vải", "cách pha cocktail vải", "martini vải"],
   "ngay_dang": "2026-12-02",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

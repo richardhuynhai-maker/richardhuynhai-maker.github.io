@@ -43,7 +43,10 @@
     {"ten": "Cuba Libre rum vàng", "mo_ta": "Dùng rum vàng hoặc rum ủ lâu năm. Vị đậm, thơm mùi đường nâu."},
     {"ten": "Cuba Libre ít ngọt", "mo_ta": "Dùng cola không đường, giữ nguyên lượng chanh."}
   ],
-  "nguon_goc": "Cuba Libre được cho là ra đời ở Havana (Cuba) khoảng năm 1900, ngay sau cuộc chiến giành độc lập khỏi Tây Ban Nha. \"Cuba libre\" (Cuba tự do) là khẩu hiệu của phong trào độc lập. Theo giai thoại phổ biến, lính Mỹ ở Havana đã gọi rum pha cola với chanh và nâng ly với khẩu hiệu này. Câu chuyện chưa được kiểm chứng đầy đủ, nhưng tên gọi đã gắn liền với thức uống.",
+  "nguon_goc": "Cuba Libre ra đời ở Cuba vào đầu những năm 1900, nhưng nguồn gốc chính xác chưa chắc chắn. Ly trở nên phổ biến ngay sau năm 1900, khi Coca-Cola đóng chai bắt đầu được nhập vào Cuba từ Mỹ, trong thời gian Mỹ hiện diện đông đảo ở Cuba sau Chiến tranh Tây Ban Nha – Mỹ năm 1898. Tên ly, \"Cuba libre\" (Cuba tự do), là khẩu hiệu của phong trào giành độc lập của Cuba. Fausto Rodriguez, người làm quảng cáo cho hãng Bacardi, kể rằng ông có mặt khi ly đầu tiên được rót ở Havana vào tháng 8 năm 1900.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Rum and Coke", "url": "https://en.wikipedia.org/wiki/Rum_and_Coke"}
+  ],
   "so_voi_iba": "Định lượng giống công thức IBA: 50 ml rum trắng, 120 ml cola, 10 ml nước cốt chanh.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Cuba Libre", "url": "https://iba-world.com/iba-cocktail/cuba-libre/"}
@@ -51,9 +54,9 @@
   "faq": [
     {"hoi": "Cuba Libre khác Rum Coke thế nào?", "dap": "Cuba Libre có thêm nước cốt chanh. Chút chanh này làm vị cola bớt ngọt và thơm hơn. Rum Coke chỉ có rum và cola."},
     {"hoi": "Tỉ lệ rum và cola bao nhiêu là vừa?", "dap": "Khoảng 1:2 đến 1:3. Người mới nên bắt đầu với 1:3, ví dụ 40–50 ml rum với 120–150 ml cola, cho nhẹ."},
-    {"hoi": "Cuba Libre có mạnh không?", "dap": "Vừa phải, vì được pha loãng với nhiều cola. Nhưng vị ngọt dễ uống khiến nhiều người uống nhanh hơn dự định, hãy uống có chừng mực."}
+    {"hoi": "Cuba Libre có mạnh không?", "dap": "Mức Mạnh trên thang lượng cồn của trang. Cola làm ly loãng và dễ uống nhưng không bớt lượng cồn; vị ngọt khiến nhiều người uống nhanh hơn dự định, hãy uống có chừng mực."}
   ],
   "tu_khoa": ["cách pha cuba libre", "rum coca", "cuba libre", "cocktail rum cola"],
   "ngay_dang": "2026-12-02",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

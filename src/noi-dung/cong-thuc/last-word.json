@@ -39,7 +39,10 @@
   "bien_tau": [
     {"ten":"Naked and Famous","mo_ta":"Cùng kiểu bốn phần bằng nhau nhưng dùng mezcal, Chartreuse vàng, Aperol và chanh. Xem [Naked and Famous](/cong-thuc/naked-and-famous/)."}
   ],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, Last Word gắn với Detroit Athletic Club (Mỹ) từ đầu thế kỷ 20, rồi được nhiều quầy bar biết lại từ đầu những năm 2000.",
+  "nguon_goc": "Last Word ra đời ở Detroit Athletic Club (Mỹ) vào thập niên 1910, ngay trước thời kỳ cấm rượu. Hồ sơ lưu trữ của câu lạc bộ cho thấy ly này có trong thực đơn từ năm 1916, khi đó là cocktail đắt nhất ở đây với giá 35 xu; người sáng tạo thì không rõ. Cuốn Bottoms Up! (1951) của Ted Saucier kể rằng nghệ sĩ tạp kỹ Frank Fogarty đã mang ly này tới New York vào cuối thập niên 1910. Sau Thế chiến thứ hai, Last Word bị quên lãng, cho đến năm 2003 khi bartender Murray Stenson thấy công thức trong Bottoms Up! và đưa vào thực đơn quán Zig Zag Café ở Seattle; từ đó ly được biết đến lại trên khắp nước Mỹ.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Last Word (cocktail)", "url": "https://en.wikipedia.org/wiki/Last_Word_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 22,5 ml gin, 22,5 ml Chartreuse xanh, 22,5 ml maraschino và 22,5 ml nước cốt chanh xanh, lắc với đá, lọc vào ly cocktail đã làm lạnh, không trang trí.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Last Word","url":"https://iba-world.com/iba-cocktail/last-word/"}
@@ -47,9 +50,9 @@
   "faq": [
     {"hoi":"Chartreuse là gì?","dap":"Là rượu mùi thảo mộc của Pháp, có hai loại chính: Chartreuse xanh mạnh và đậm hơn, Chartreuse vàng ngọt và dịu hơn. Last Word dùng loại xanh."},
     {"hoi":"Dùng Chartreuse vàng được không?","dap":"Pha được nhưng ly sẽ ngọt và dịu hơn, không còn đúng Last Word theo IBA."},
-    {"hoi":"Last Word có mạnh không?","dap":"Có. Ba phần trên bốn là rượu, trong đó Chartreuse xanh khá nặng độ. Hãy uống chậm và uống có chừng mực."}
+    {"hoi":"Last Word có mạnh không?","dap":"Mức Rất mạnh trên thang lượng cồn của trang. Ba phần trên bốn là rượu, trong đó Chartreuse xanh khá nặng độ. Hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["cách pha last word","last word cocktail","cocktail chartreuse","cocktail gin maraschino"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

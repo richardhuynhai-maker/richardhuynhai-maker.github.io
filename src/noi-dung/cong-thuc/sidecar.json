@@ -5,7 +5,7 @@
   "ten": "Sidecar",
   "tieu_de_seo": "Cách pha Sidecar: cognac và chanh vàng | Saigon Shake & Stir",
   "ten_phu": "Cognac, rượu mùi cam và chanh vàng, viền đường lấp lánh",
-  "mo_ta": "Công thức Sidecar chuẩn: 50 ml cognac hoặc brandy, 20 ml Cointreau, 20 ml nước cốt chanh vàng, lắc với đá rồi lọc vào ly coupe đã viền đường nếu thích.",
+  "mo_ta": "Công thức Sidecar: 50 ml cognac hoặc brandy, 20 ml Cointreau, 20 ml nước cốt chanh vàng, lắc với đá rồi lọc vào ly coupe đã viền đường nếu thích.",
   "tom_tat": "Sidecar gồm **50 ml cognac (hoặc brandy), 20 ml Cointreau và 20 ml nước cốt chanh vàng**, lắc mạnh với đá rồi lọc vào ly coupe lạnh, có thể làm viền đường. Vị ấm của cognac, thơm cam và chua thanh.",
   "ly": "coupe",
   "nhom": "sour",
@@ -44,7 +44,10 @@
     {"ten": "Between the Sheets", "mo_ta": "Chia đôi phần cognac thành 25 ml cognac và 25 ml rum trắng, giữ nguyên Cointreau và chanh. Nhẹ và thơm hơn."},
     {"ten": "Sidecar rượu nếp", "mo_ta": "Thay một nửa cognac bằng rượu nếp cái hoa vàng, thêm 5 ml syrup. Thơm mùi nếp rất Việt Nam."}
   ],
-  "nguon_goc": "Sidecar xuất hiện khoảng cuối Thế chiến I, nhưng không rõ ra đời ở Paris hay London. Hai cuốn sách pha chế năm 1922 đã in công thức này, một trong số đó của Harry MacElhone, chủ Harry's New York Bar ở Paris. Câu chuyện về một sĩ quan hay đi xe mô tô có thùng bên cạnh (sidecar) đến quán thường được kể kèm, nhưng chưa được kiểm chứng.",
+  "nguon_goc": "Nguồn gốc chính xác của Sidecar không rõ; ly được cho là ra đời khoảng cuối Thế chiến thứ nhất ở London hoặc Paris, và mang tên chiếc thùng xe gắn bên mô tô (sidecar), rất phổ biến thời đó. Khách sạn Ritz ở Paris nhận là nơi ra đời của ly. Công thức Sidecar đầu tiên xuất hiện năm 1922 trong hai cuốn sách: Cocktails and How to Mix Them của Robert Vermeire và Harry's ABC of Mixing Cocktails của Harry MacElhone. Những bản đầu của sách MacElhone ghi người sáng tạo là Pat MacGarry, bartender ở Buck's Club (London), nhưng các bản sau lại ghi chính ông. David A. Embury thì cho rằng ly do một đại úy quân đội Mỹ ở Paris thời Thế chiến thứ nhất nghĩ ra và đặt theo chiếc mô tô có thùng bên mà ông này dùng; Embury cũng xếp Sidecar vào sáu đồ uống cơ bản trong sách The Fine Art of Mixing Drinks (1948).",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Sidecar (cocktail)", "url": "https://en.wikipedia.org/wiki/Sidecar_(cocktail)"}
+  ],
   "so_voi_iba": "Định lượng giống công thức IBA: 50 ml cognac, 20 ml triple sec, 20 ml nước cốt chanh vàng. Viền đường không có trong bản IBA, nên ở đây để tùy chọn.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Sidecar", "url": "https://iba-world.com/iba-cocktail/sidecar/"}
@@ -52,9 +55,9 @@
   "faq": [
     {"hoi": "Cognac và brandy khác nhau thế nào?", "dap": "Brandy là rượu chưng cất từ rượu vang hoặc nước trái cây lên men. Cognac là brandy làm từ nho ở vùng Cognac của Pháp, theo quy định riêng. Mọi cognac đều là brandy, nhưng không phải brandy nào cũng là cognac."},
     {"hoi": "Không có Cointreau thì sao?", "dap": "Dùng triple sec hoặc rượu mùi cam khác với cùng lượng. Nếu triple sec ngọt hơn, tăng chút nước cốt chanh. Blue curaçao cũng là rượu mùi cam, nhưng ly sẽ chuyển màu xanh lục."},
-    {"hoi": "Sidecar có mạnh không?", "dap": "Khá mạnh. Một ly có 50 ml cognac và 20 ml rượu mùi cam. Hãy nhâm nhi chậm."}
+    {"hoi": "Sidecar có mạnh không?", "dap": "Mức Mạnh trên thang lượng cồn của trang. Một ly có 50 ml cognac và 20 ml rượu mùi cam. Hãy nhâm nhi chậm."}
   ],
   "tu_khoa": ["cách pha sidecar", "công thức sidecar", "cocktail cognac", "cocktail brandy"],
   "ngay_dang": "2026-12-02",
-  "ngay_cap_nhat": "2026-12-02"
+  "ngay_cap_nhat": "2026-12-05"
 }

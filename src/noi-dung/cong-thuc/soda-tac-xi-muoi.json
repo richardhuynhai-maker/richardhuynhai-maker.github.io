@@ -45,7 +45,8 @@
     {"loai": "dung_cu", "ten": "Chày dầm (muddler)", "dung_de": "Dầm xí muội với nước cốt tắc và syrup ở đáy ly cho xí muội tan bớt.", "can_cu": "dầm cho xí muội tan bớt", "dung_chung": true, "thay_bang": "chày gỗ giã tỏi hoặc đầu cán thìa gỗ, sạch và không ám mùi.", "lien_ket": "/kien-thuc/dung-cu-pha-che-co-ban/"},
     {"loai": "ly", "ten": "Ly highball", "dung_de": "Ly cao thành thẳng, đủ chỗ cho đá đầy ly và soda.", "can_cu": "highball", "moi_ly": 1, "don_vi": "cái", "thay_bang": "cốc thủy tinh cao bất kỳ.", "lien_ket": "/kien-thuc/cac-loai-ly-cocktail/#ly-highball"}
   ],
-  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên ly tắc xí muội quen thuộc ở các quán nước Sài Gòn, thêm soda cho mát và sủi bọt.",
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, lấy ý từ ly tắc xí muội, thêm soda cho sủi bọt.",
+  "cong_thuc_rieng": true,
   "so_voi_iba": "Đồ uống không cồn này không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir.",
   "faq": [
     {"hoi": "Xí muội mua ở đâu?", "dap": "Xí muội bán trong hũ ở chợ, tiệm tạp hóa và cửa hàng ô mai. Chọn loại mơ muối mềm, có nhiều thịt quả."},
@@ -54,5 +55,5 @@
   ],
   "tu_khoa": ["soda tắc xí muội", "tắc xí muội", "mocktail tắc", "đồ uống không cồn việt nam"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

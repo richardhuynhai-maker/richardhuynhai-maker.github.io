@@ -44,14 +44,17 @@
     {"ten": "Blue Lagoon gin", "mo_ta": "Thay vodka bằng gin. Thơm mùi thảo mộc hơn, hợp với người thích Gin Tonic."},
     {"ten": "Blue Lagoon không cồn", "mo_ta": "Bỏ vodka, thay blue curaçao bằng 15 ml siro curaçao xanh không cồn, giữ nước cốt chanh và soda chanh."}
   ],
-  "nguon_goc": "Blue Lagoon thường được cho là do Andy MacElhone, con trai của Harry MacElhone, pha tại Harry's New York Bar ở Paris vào khoảng năm 1960, nhưng chưa có tài liệu nào xác nhận chắc chắn. Đây không phải cocktail có công thức chuẩn quốc tế; công thức ở trên là phiên bản phổ biến, mỗi quầy bar có thể pha hơi khác.",
+  "nguon_goc": "Harry's New York Bar ở Paris cho rằng quán đã sáng tạo ra Blue Lagoon. Ở Đan Mạch, ly này được gọi là Isbjørn (gấu Bắc Cực).",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Blue Lagoon (cocktail)", "url": "https://en.wikipedia.org/wiki/Blue_Lagoon_(cocktail)"}
+  ],
   "so_voi_iba": "Blue Lagoon không có trong danh sách cocktail chính thức của IBA. Công thức ở đây là cách pha phổ biến với vodka, blue curaçao và nước có ga vị chanh.",
   "faq": [
     {"hoi": "Blue curaçao có vị gì?", "dap": "Vị cam ngọt đắng nhẹ, khá giống triple sec. Màu xanh là phẩm màu, không phải từ trái cây màu xanh."},
     {"hoi": "Không có blue curaçao thì sao?", "dap": "Dùng siro curaçao xanh không cồn, giảm bớt soda chanh vì siro đã ngọt. Màu vẫn xanh nhưng ly rượu nhẹ hơn."},
-    {"hoi": "Blue Lagoon có mạnh không?", "dap": "Vừa phải, nhưng vị ngọt mát rất dễ uống nên dễ quá chén. Một ly có 40 ml vodka và 20 ml rượu mùi."}
+    {"hoi": "Blue Lagoon có mạnh không?", "dap": "Mức Mạnh trên thang lượng cồn của trang: một ly có 40 ml vodka và 20 ml rượu mùi. Vị ngọt mát rất dễ uống nên dễ quá chén."}
   ],
   "tu_khoa": ["cách pha blue lagoon", "công thức blue lagoon", "cocktail màu xanh", "cocktail blue curaçao"],
   "ngay_dang": "2026-12-02",
-  "ngay_cap_nhat": "2026-12-02"
+  "ngay_cap_nhat": "2026-12-05"
 }

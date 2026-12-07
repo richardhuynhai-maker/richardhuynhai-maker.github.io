@@ -46,17 +46,20 @@
     {"ten": "Kiểu cà phê muối", "mo_ta": "Thêm vài hạt muối vào bình lắc. Muối làm dịu vị đắng và gợi nhớ ly cà phê muối quen thuộc."},
     {"ten": "Dùng cà phê hòa tan", "mo_ta": "Khi vội, hòa 2 thìa cà phê bột cà phê hòa tan đen (không đường) với 30 ml nước nóng, để nguội rồi dùng. Vị sẽ kém hơn cà phê phin."}
   ],
-  "nguon_goc": "Espresso Martini do bartender người Anh Dick Bradsell sáng tạo ở London vào cuối thập niên 1980. Giai thoại kể rằng một vị khách muốn một thức uống vừa giúp tỉnh táo vừa có rượu. Dù tên có chữ \"Martini\", cocktail này không có vermouth như Martini cổ điển; chữ này chủ yếu chỉ kiểu ly chữ V thường dùng để phục vụ.",
+  "nguon_goc": "Có nhiều giả thuyết về nguồn gốc Espresso Martini. Một trong những giả thuyết phổ biến cho rằng bartender Dick Bradsell pha ly này ở London vào thập niên 1980, cho một vị khách muốn một ly vừa giúp tỉnh táo vừa có rượu; quán được nhắc tới là Soho Brasserie, tức khoảng năm 1983. Dù tên có chữ \"martini\", ly không có gin hay vermouth nên không phải Martini thật.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Espresso martini", "url": "https://en.wikipedia.org/wiki/Espresso_martini"}
+  ],
   "so_voi_iba": "Công thức gốc theo IBA (tên Espresso Martini) gồm 50 ml vodka, 30 ml Kahlúa (rượu mùi cà phê), 10 ml syrup đường và 1 shot espresso. Bản ở đây giữ nguyên vodka, rượu mùi và syrup, chỉ thay espresso bằng 30 ml cà phê phin robusta, nên đây là bản biến tấu. Xem bản theo IBA: [Espresso Martini](/cong-thuc/espresso-martini/).",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Espresso Martini", "url": "https://iba-world.com/iba-cocktail/espresso-martini/"}
   ],
   "faq": [
-    {"hoi": "Tại sao gọi là Espresso Martini khi không có vermouth?", "dap": "Khoảng thập niên 1980–1990, nhiều cocktail phục vụ trong ly Martini được gọi kèm chữ \"Martini\" dù công thức khác hẳn. Espresso Martini là một ví dụ."},
+    {"hoi": "Tại sao gọi là Espresso Martini khi không có vermouth?", "dap": "Nguồn đang dẫn không giải thích vì sao ly mang tên này. Dù tên có chữ \"Martini\", ly không có gin hay vermouth nên không phải Martini thật."},
     {"hoi": "Uống Espresso Martini buổi tối có bị mất ngủ không?", "dap": "Có thể, vì mỗi ly có caffeine từ cà phê. Người nhạy cảm với caffeine nên tránh uống muộn. Caffeine cũng có thể khiến bạn thấy tỉnh táo hơn thực tế, nên hãy uống có chừng mực."},
     {"hoi": "Không có rượu mùi cà phê thì sao?", "dap": "Có thể thay bằng 20 ml syrup đường nâu và tăng cà phê lên 40 ml. Ly cocktail sẽ thiếu vị ngọt béo của rượu mùi nhưng vẫn ngon."}
   ],
   "tu_khoa": ["cách pha espresso martini", "espresso martini cà phê phin", "cocktail cà phê", "cocktail cà phê việt nam"],
   "ngay_dang": "2026-12-01",
-  "ngay_cap_nhat": "2026-12-02"
+  "ngay_cap_nhat": "2026-12-05"
 }

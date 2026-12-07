@@ -42,7 +42,10 @@
     {"ten": "Sunrise chanh dây", "mo_ta": "Thêm 15 ml nước cốt chanh dây vào cùng nước cam. Thơm và chua hơn, hợp khẩu vị miền Nam."},
     {"ten": "Sunrise không cồn", "mo_ta": "Bỏ tequila, dùng 120 ml nước cam và thêm chút soda cho sủi nhẹ. Vẫn giữ được lớp màu bình minh."}
   ],
-  "nguon_goc": "Phiên bản quen thuộc ngày nay (tequila, nước cam, siro lựu) thường được cho là của hai bartender Bobby Lozoff và Billy Rice ở quán The Trident, Sausalito, California, đầu thập niên 1970. Ly rượu nổi tiếng khắp nước Mỹ sau khi ban nhạc Rolling Stones uống nó trong chuyến lưu diễn năm 1972. Trước đó đã có một ly cùng tên ở khách sạn Arizona Biltmore, nhưng công thức khác hẳn: tequila, rượu mùi lý chua đen, nước cốt chanh và soda.",
+  "nguon_goc": "Tequila Sunrise đầu tiên gồm tequila, crème de cassis, nước cốt chanh và soda, do Gene Sulit pha ở khách sạn Arizona Biltmore (Phoenix, Mỹ) vào thập niên 1930 hoặc 1940. Bản phổ biến hiện nay với tequila, nước cam và grenadine do Bobby Lozoff và Billy Rice sáng tạo đầu thập niên 1970, khi họ làm bartender ở quán The Trident tại Sausalito, California. Tại bữa tiệc ở The Trident mở màn chuyến lưu diễn Mỹ năm 1972 của Rolling Stones, Mick Jagger uống thử và thích ly này, rồi cả đoàn gọi nó suốt chuyến đi. Theo Lozoff, năm 1973 hãng Jose Cuervo in công thức lên mặt sau chai tequila của mình. Tên ly đến từ các lớp màu trong ly, trông như cảnh bình minh lộn ngược.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Tequila sunrise", "url": "https://en.wikipedia.org/wiki/Tequila_sunrise"}
+  ],
   "so_voi_iba": "Định lượng giống công thức IBA: 45 ml tequila, 90 ml nước cam tươi, 15 ml grenadine.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Tequila Sunrise", "url": "https://iba-world.com/iba-cocktail/tequila-sunrise/"}
@@ -54,5 +57,5 @@
   ],
   "tu_khoa": ["cách pha tequila sunrise", "công thức tequila sunrise", "cocktail tequila nước cam", "cocktail bình minh"],
   "ngay_dang": "2026-12-02",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

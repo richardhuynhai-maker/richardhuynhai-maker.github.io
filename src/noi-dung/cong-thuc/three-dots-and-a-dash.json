@@ -44,7 +44,6 @@
   "bien_tau": [
     {"ten":"Zombie","mo_ta":"Một ly tiki khác dùng ba loại rum và falernum, mạnh hơn nhiều. Xem [Zombie](/cong-thuc/zombie/)."}
   ],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, ly này do Donn Beach (Don the Beachcomber) tạo ra vào thập niên 1940; tên là chữ V trong mã Morse (ba chấm, một gạch), ý chỉ chiến thắng, và cách trang trí mô phỏng ký hiệu đó.",
   "so_voi_iba": "Giống công thức IBA: 45 ml rhum agricole Martinique, 15 ml rum vàng pha trộn, 7,5 ml falernum, 7,5 ml allspice dram, 15 ml chanh xanh, 15 ml nước cam, 15 ml syrup mật ong và 2 dash Angostura, xay nhanh với đá vụn, rót vào ly có chân rồi thêm đá vụn; ở đây dùng ly cao. Trang trí ba quả cherry và một miếng dứa. IBA ghi 12 ounce đá vụn mà không nói theo khối lượng hay thể tích; ở đây quy theo khối lượng thành khoảng 340 g.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Three Dots and a Dash","url":"https://iba-world.com/iba-cocktail/three-dots-and-a-dash/"}
@@ -52,9 +51,9 @@
   "faq": [
     {"hoi":"Allspice dram là gì?","dap":"Là rượu mùi làm từ hạt tiêu Jamaica (allspice), có mùi giống quế, đinh hương và nhục đậu khấu cộng lại. Chỉ cần lượng nhỏ vì mùi rất mạnh."},
     {"hoi":"Falernum là gì?","dap":"Là rượu mùi (hoặc siro) vùng Caribe vị chanh, gừng, đinh hương và hạnh nhân, dùng nhiều trong cocktail tiki. Có loại có cồn nhẹ và loại siro không cồn; loại siro ngọt hơn nên giảm bớt đường."},
-    {"hoi":"Three Dots and a Dash có mạnh không?","dap":"Khá mạnh: 60 ml rum cùng hai loại rượu mùi, được làm dịu bởi nước trái cây và đá. Vị ngọt dễ uống, nên hãy uống chậm và uống có chừng mực."}
+    {"hoi":"Three Dots and a Dash có mạnh không?","dap":"Mức Mạnh trên thang lượng cồn của trang: 60 ml rum cùng hai loại rượu mùi, được làm dịu bởi nước trái cây và đá. Vị ngọt dễ uống, nên hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["three dots and a dash","cocktail tiki","cocktail rhum agricole","cocktail falernum"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

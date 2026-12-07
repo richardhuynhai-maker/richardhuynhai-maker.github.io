@@ -39,14 +39,15 @@
   "bien_tau": [
     {"ten": "Rum sour me", "mo_ta": "Thay bourbon bằng rum vàng. Ly ngọt và thơm mật mía hơn, rất hợp với vị me."}
   ],
-  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên khung của Whiskey Sour và lấy ý từ ly me đá, nước me chua đường quen thuộc ở các quán nước Việt Nam.",
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên khung của Whiskey Sour và lấy ý từ ly me đá.",
+  "cong_thuc_rieng": true,
   "so_voi_iba": "Whiskey sour me không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir, dựa trên [Whiskey Sour](/cong-thuc/whiskey-sour/), thay phần lớn nước chanh bằng nước me chua và dùng syrup đường nâu.",
   "faq": [
     {"hoi": "Dùng me ngọt được không?", "dap": "Không nên. Me ngọt thiếu vị chua để cân rượu; ly sẽ ngọt ngấy. Hãy dùng me chua (me vắt)."},
     {"hoi": "Không có đường nâu thì sao?", "dap": "Dùng syrup đường trắng cùng lượng. Ly sẽ nhẹ hơn, thiếu chút mùi mật mía hợp với me."},
-    {"hoi": "Whiskey sour me có mạnh không?", "dap": "Vừa phải: 45 ml bourbon, được làm dịu bởi me, chanh và đường. Vị chua ngọt dễ uống, nên hãy uống chậm và uống có chừng mực."}
+    {"hoi": "Whiskey sour me có mạnh không?", "dap": "Mức Vừa trên thang lượng cồn của trang: 45 ml bourbon, được làm dịu bởi me, chanh và đường. Vị chua ngọt dễ uống, nên hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["whiskey sour me", "cocktail me", "cocktail whiskey me chua", "cocktail me đá"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

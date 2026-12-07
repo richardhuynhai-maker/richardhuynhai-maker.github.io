@@ -41,7 +41,10 @@
   "bien_tau": [
     {"ten":"Caipirinha","mo_ta":"Ly cachaça nổi tiếng nhất của Brazil: cachaça, chanh và đường dầm. Xem [Caipirinha](/cong-thuc/caipirinha/)."}
   ],
-  "nguon_goc": "Rabo de Galo là ly quen thuộc ở các quầy bar Brazil. Tên tiếng Bồ Đào Nha nghĩa là \"đuôi gà trống\", thường được giải thích là cách dịch chữ \"cocktail\".",
+  "nguon_goc": "Rabo de Galo (tiếng Bồ Đào Nha nghĩa là \"đuôi gà trống\") trở nên phổ biến ở São Paulo (Brazil) giữa thập niên 1950, sau khi hãng vermouth Ý Cinzano mở nhà máy ở thành phố này. Để khuyến khích người Brazil pha cachaça trong nước với vermouth nhập khẩu, hãng quảng bá việc kết hợp hai loại rượu trong cùng một ly. Từ đó Rabo de Galo trở thành một trong những cocktail được uống nhiều nhất ở Brazil, và IBA xếp ly này vào nhóm Contemporary Classics.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Rabo de Galo", "url": "https://en.wikipedia.org/wiki/Rabo_de_Galo"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 60 ml cachaça, 20 ml vermouth đỏ ngọt (IBA ghi Cinzano Rosso), 15 ml Cynar và 2 giọt Angostura (tùy chọn), rót vào ly rocks, thêm đá, khuấy nhẹ, trang trí vỏ cam.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Rabo de Galo","url":"https://iba-world.com/iba-cocktail/rabo-de-galo/"}
@@ -49,9 +52,9 @@
   "faq": [
     {"hoi":"Cachaça là gì?","dap":"Là rượu chưng cất từ nước mía ép tươi của Brazil, khác rum thường làm từ mật rỉ đường. Cachaça thơm mía và cỏ."},
     {"hoi":"Cynar là gì?","dap":"Là một loại amaro (rượu thảo mộc đắng) của Ý có atisô trong công thức, đắng nhẹ và ngọt, độ cồn thấp hơn rượu mạnh."},
-    {"hoi":"Rabo de Galo có mạnh không?","dap":"Có. Ly chỉ có rượu: 60 ml cachaça, vermouth và Cynar, không có nước ép. Hãy uống chậm và uống có chừng mực."}
+    {"hoi":"Rabo de Galo có mạnh không?","dap":"Mức Rất mạnh trên thang lượng cồn của trang. Ly chỉ có rượu: 60 ml cachaça, vermouth và Cynar, không có nước ép. Hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["rabo de galo","cocktail cachaça","cocktail cynar","cocktail brazil"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

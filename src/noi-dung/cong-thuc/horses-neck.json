@@ -42,7 +42,10 @@
     {"ten": "Horse's Neck không cồn", "mo_ta": "Bỏ cognac và bitters, chỉ giữ ginger ale, đá và dải vỏ chanh vàng. Đây là dạng ban đầu của ly này."},
     {"ten": "Horse's Neck bourbon", "mo_ta": "Thay cognac bằng bourbon. Vị vani và gỗ rõ hơn, hợp với vị gừng."}
   ],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, Horse's Neck xuất hiện ở Mỹ vào cuối thế kỷ 19, ban đầu là đồ uống không cồn gồm ginger ale và một dải vỏ chanh dài. Về sau người ta thêm brandy hoặc bourbon. Cái tên được cho là gợi hình dải vỏ chanh vắt qua miệng ly như chiếc cổ ngựa.",
+  "nguon_goc": "Horse's Neck có từ ít nhất thập niên 1900, ban đầu là đồ uống không cồn gồm ginger ale, đá và vỏ chanh. Đến thập niên 1910, người ta thêm brandy hoặc bourbon vào. Tổng thống Mỹ Franklin Roosevelt thỉnh thoảng gọi bản không cồn trong những buổi tiệc có rượu kéo dài.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Horse's neck", "url": "https://en.wikipedia.org/wiki/Horse's_neck"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 40 ml cognac và 120 ml ginger ale rót thẳng vào ly highball có đá, khuấy nhẹ, 1 dash Angostura bitters (tùy chọn; ở đây ghi vài giọt), trang trí bằng một dải vỏ chanh vàng xoắn ốc.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Horse's Neck", "url": "https://iba-world.com/iba-cocktail/horses-neck/"}
@@ -50,9 +53,9 @@
   "faq": [
     {"hoi": "Dùng bourbon thay cognac được không?", "dap": "Được. Nhiều nơi pha Horse's Neck bằng bourbon. Ly sẽ có vị vani và gỗ rõ hơn, bớt mùi trái cây của rượu nho."},
     {"hoi": "Không có ginger ale thì dùng gì?", "dap": "Có thể dùng bia gừng (ginger beer). Ly sẽ cay nồng hơn và không còn đúng vị Horse's Neck gốc."},
-    {"hoi": "Horse's Neck có mạnh không?", "dap": "Nhẹ hơn nhiều cocktail khác vì chỉ có 40 ml cognac pha với nhiều ginger ale. Nhưng ly vẫn có cồn và vị ngọt dễ uống, nên hãy uống chậm và uống có chừng mực."}
+    {"hoi": "Horse's Neck có mạnh không?", "dap": "Mức Vừa trên thang lượng cồn của trang: một ly có 40 ml cognac. Ginger ale làm ly nhạt vị rượu và ngọt dễ uống nhưng không làm bớt lượng cồn, nên hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["cách pha horse's neck", "cocktail cognac ginger ale", "horse's neck cocktail", "cocktail brandy dễ pha"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

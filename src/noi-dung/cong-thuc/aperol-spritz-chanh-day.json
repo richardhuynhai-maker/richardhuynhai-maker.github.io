@@ -40,14 +40,15 @@
   "bien_tau": [
     {"ten": "Spritz chanh dây không cồn", "mo_ta": "Bỏ Aperol và prosecco; dùng 20 ml siro chanh dây, vài giọt nước cam và 150 ml soda."}
   ],
-  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên Aperol Spritz và thêm chanh dây, loại quả trồng nhiều ở Tây Nguyên, trong đó có Lâm Đồng.",
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên Aperol Spritz và thêm chanh dây.",
+  "cong_thuc_rieng": true,
   "so_voi_iba": "Aperol Spritz chanh dây không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir, dựa trên [Aperol Spritz](/cong-thuc/aperol-spritz/), thêm chanh dây và giảm Aperol cho cân vị chua.",
   "faq": [
     {"hoi": "Dùng Campari thay Aperol được không?", "dap": "Được, nhưng Campari đắng và mạnh hơn nhiều; giảm còn 30 ml và thêm 5–10 ml syrup đường."},
     {"hoi": "Dùng siro chanh dây được không?", "dap": "Được, dùng khoảng 10 ml. Siro ngọt hơn ruột tươi, nên ly sẽ bớt chua."},
-    {"hoi": "Aperol Spritz chanh dây có mạnh không?", "dap": "Nhẹ hơn cocktail pha rượu mạnh: Aperol ít cồn hơn rượu mạnh, pha với vang nổ và soda. Ly mát, có ga và dễ uống nhanh, nên hãy uống chậm và uống có chừng mực."}
+    {"hoi": "Aperol Spritz chanh dây có mạnh không?", "dap": "Mức Vừa trên thang lượng cồn của trang: 45 ml Aperol và 75 ml prosecco, đều ít cồn hơn rượu mạnh. Soda làm ly mát, có ga và dễ uống nhanh nhưng không làm bớt lượng cồn, nên hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["aperol spritz chanh dây", "spritz chanh dây", "cocktail aperol", "cocktail chanh dây"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

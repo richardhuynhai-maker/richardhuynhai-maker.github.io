@@ -39,7 +39,10 @@
   "bien_tau": [
     {"ten":"French Martini nhiều dứa","mo_ta":"Tăng nước dứa lên 45 ml, như nhiều quầy bar vẫn pha. Ly dịu, nhiều bọt và dễ uống hơn."}
   ],
-  "nguon_goc": "French Martini phổ biến từ khoảng cuối thế kỷ 20. Tên thường được giải thích là vì dùng rượu mùi mâm xôi của Pháp; người tạo ra ly không rõ.",
+  "nguon_goc": "French Martini ra đời vào thập niên 1980 tại một quán bar của Keith McNally ở New York, rồi có mặt trong thực đơn nhà hàng Balthazar của ông ở SoHo năm 1996. Ly không phải Martini thật; chữ \"French\" đến từ Chambord, rượu mùi mâm xôi đen làm theo công thức có ở Pháp từ năm 1685.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: French martini", "url": "https://en.wikipedia.org/wiki/French_martini"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 45 ml vodka, 15 ml rượu mùi mâm xôi và 15 ml nước dứa ép tươi, lắc với đá, lọc vào ly cocktail đã làm lạnh, bóp tinh dầu vỏ chanh vàng lên mặt.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): French Martini","url":"https://iba-world.com/iba-cocktail/french-martini/"}
@@ -47,9 +50,9 @@
   "faq": [
     {"hoi":"French Martini có phải Martini không?","dap":"Không hẳn. Martini cổ điển là gin hoặc vodka với vermouth khô. Nhiều cocktail lọc vào ly martini được gọi là \"martini\" như French Martini, Espresso Martini."},
     {"hoi":"Không có rượu mùi mâm xôi thì sao?","dap":"Có thể dùng crème de cassis (rượu mùi lý chua đen); ly đậm màu và vị chua hơn một chút."},
-    {"hoi":"French Martini có mạnh không?","dap":"Khá mạnh: 45 ml vodka và 15 ml rượu mùi, chỉ có ít nước dứa. Vị ngọt dễ uống, nên hãy uống chậm và uống có chừng mực."}
+    {"hoi":"French Martini có mạnh không?","dap":"Mức Mạnh trên thang lượng cồn của trang: 45 ml vodka và 15 ml rượu mùi. Vị ngọt dễ uống, nên hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["cách pha french martini","french martini","cocktail mâm xôi","cocktail vodka nước dứa"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

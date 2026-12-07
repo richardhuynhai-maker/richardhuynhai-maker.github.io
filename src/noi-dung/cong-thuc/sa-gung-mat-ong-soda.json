@@ -41,18 +41,18 @@
     {"ten": "Mule sả gừng", "mo_ta": "Bản có cồn với vodka và bia gừng; xem [Mule sả gừng](/cong-thuc/mule-sa-gung/)."}
   ],
   "mua_do": [
-    {"loai": "nguyen_lieu", "ten": "Mật ong", "can_cu": "mật ong", "moi_ly": 20, "don_vi": "ml", "dung_de": "Khuấy tan trong nước sả gừng trước khi thêm đá, vì mật ong gặp lạnh sẽ đặc lại. Không cho trẻ dưới 1 tuổi dùng mật ong."},
+    {"loai": "nguyen_lieu", "ten": "Mật ong", "can_cu": "mật ong", "moi_ly": 20, "don_vi": "ml", "dung_de": "Khuấy tan trong nước sả gừng trước khi thêm đá, vì mật ong gặp lạnh sẽ đặc lại."},
     {"loai": "nguyen_lieu", "ten": "Soda không đường", "dung_de": "Rót từ từ theo thành ly sau khi cho đá. Để lạnh sẵn để giữ ga.", "can_cu": "soda không đường", "moi_ly": 100, "don_vi": "ml"},
     {"loai": "ly", "ten": "Ly highball", "dung_de": "Ly cao thành thẳng, đủ chỗ cho đá đầy ly và soda.", "can_cu": "highball", "moi_ly": 1, "don_vi": "cái", "thay_bang": "cốc thủy tinh cao bất kỳ.", "lien_ket": "/kien-thuc/cac-loai-ly-cocktail/#ly-highball"}
   ],
-  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, lấy ý từ nước sả gừng mật ong quen thuộc trong nhiều gia đình Việt, thêm soda và đá cho mát.",
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, lấy ý từ nước sả gừng mật ong, thêm soda và đá.",
+  "cong_thuc_rieng": true,
   "so_voi_iba": "Đồ uống không cồn này không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir.",
   "faq": [
     {"hoi": "Uống nóng được không?", "dap": "Được. Bỏ đá và soda, pha 150 ml nước sả gừng còn ấm với mật ong và chanh; ly ấm, hợp ngày mưa."},
-    {"hoi": "Trẻ em uống được không?", "dap": "Không có cồn nên uống được. Không cho trẻ dưới 1 tuổi dùng mật ong."},
     {"hoi": "Sả gừng mật ong soda có cồn không?", "dap": "Không. Ly chỉ có sả, gừng, mật ong, chanh và soda, hợp cho người không uống rượu hoặc phải lái xe."}
   ],
   "tu_khoa": ["sả gừng mật ong", "nước sả gừng", "mocktail sả gừng", "đồ uống không cồn việt nam"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

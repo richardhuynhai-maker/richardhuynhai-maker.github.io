@@ -40,17 +40,20 @@
   "bien_tau": [
     {"ten":"Corpse Reviver #2 tráng absinthe","mo_ta":"Bỏ dash absinthe trong bình lắc; tráng ly coupe bằng vài giọt absinthe rồi đổ ra trước khi lọc rượu vào. Mùi hồi nhẹ hơn."}
   ],
-  "nguon_goc": "Corpse Reviver là một nhóm cocktail \"giải rượu\" từ thế kỷ 19; tên chỉ là cách gọi đùa. Bản số 2 có trong The Savoy Cocktail Book của Harry Craddock (1930). Uống thêm rượu không giúp hết say hay giải rượu.",
+  "nguon_goc": "Corpse Reviver là một họ cocktail được gọi đùa là \"thuốc giải rượu\", ý nói đủ mạnh để làm người chết sống lại; tên gọi chỉ là cách nói đùa. Cụm từ này đã được dùng để chỉ đồ uống pha từ năm 1861, trên tạp chí Punch. Những bản còn được pha đến nay thường được gắn với American Bar của khách sạn Savoy, nhất là các bản do Harry Craddock giới thiệu, có từ ít nhất năm 1930.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Corpse reviver", "url": "https://en.wikipedia.org/wiki/Corpse_reviver"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 30 ml gin, 30 ml Cointreau, 30 ml Lillet Blanc, 30 ml nước cốt chanh vàng và 1 dash absinthe, lắc với đá, lọc vào ly cocktail đã làm lạnh, trang trí vỏ cam.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Corpse Reviver #2","url":"https://iba-world.com/iba-cocktail/corpse-reviver-2/"}
   ],
   "faq": [
-    {"hoi":"Corpse Reviver có giúp giải rượu không?","dap":"Không. Tên ly chỉ là cách gọi đùa từ thế kỷ 19. Uống thêm rượu không làm hết say; nghỉ ngơi, uống nước và chờ thời gian mới là cách duy nhất."},
+    {"hoi":"Corpse Reviver có giúp giải rượu không?","dap":"Không. Tên ly (\"hồi sinh xác chết\") không phải công dụng thật. Uống thêm rượu không làm hết say."},
     {"hoi":"Không có Lillet Blanc thì sao?","dap":"Có thể dùng Cocchi Americano, một loại rượu khai vị gốc vang tương tự. Dùng vermouth trắng ngọt thì ly ngọt hơn và mất vị đắng nhẹ."},
-    {"hoi":"Corpse Reviver #2 có mạnh không?","dap":"Có. Ba phần trên bốn là rượu: gin, rượu mùi cam và Lillet. Vị chua dễ uống nên hãy uống chậm và uống có chừng mực."}
+    {"hoi":"Corpse Reviver #2 có mạnh không?","dap":"Mức Rất mạnh trên thang lượng cồn của trang. Ba phần trên bốn là rượu: gin, rượu mùi cam và Lillet. Vị chua dễ uống nên hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["corpse reviver 2","cách pha corpse reviver","cocktail lillet","cocktail gin absinthe"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

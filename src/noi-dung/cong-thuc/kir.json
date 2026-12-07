@@ -35,7 +35,10 @@
     {"ten": "Kir Royal", "mo_ta": "Dùng champagne thay vang trắng. IBA ghi biến tấu này ngay trong công thức Kir."},
     {"ten": "Kir với vang đỏ", "mo_ta": "Dùng vang đỏ nhẹ thay vang trắng. Ly đậm màu và chát hơn."}
   ],
-  "nguon_goc": "Ly mang tên Félix Kir, thị trưởng thành phố Dijon ở vùng Burgundy (Pháp) sau Thế chiến thứ hai, người được cho là hay mời khách thức uống này.",
+  "nguon_goc": "Kir trước đây gọi là blanc-cassis, nay mang tên Félix Kir (1876–1968), thị trưởng thành phố Dijon ở vùng Burgundy (Pháp). Sau Thế chiến thứ hai, ông làm ly này phổ biến bằng cách mời các đoàn khách quốc tế trong tiệc chiêu đãi, đồng thời quảng bá hai sản phẩm của vùng. Ban đầu Kir được pha với Bourgogne Aligoté, một loại vang trắng Burgundy.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Kir (cocktail)", "url": "https://en.wikipedia.org/wiki/Kir_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 10 ml crème de cassis rót vào ly trước, rồi rót 90 ml vang trắng khô, không trang trí. Cách làm Kir Royal lấy theo ghi chú trong chính công thức IBA. IBA không ghi kiểu ly; ở đây dùng ly vang.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Kir", "url": "https://iba-world.com/iba-cocktail/kir/"}
@@ -43,9 +46,9 @@
   "faq": [
     {"hoi": "Kir khác Kir Royal thế nào?", "dap": "Kir dùng vang trắng khô; Kir Royal dùng champagne nên có ga, khô và sang hơn. Lượng cassis giống nhau."},
     {"hoi": "Crème de cassis là gì?", "dap": "Là rượu mùi làm từ quả lý chua đen (blackcurrant), rất ngọt, màu tím đậm. Chỉ cần một chút để tạo màu và vị quả mọng."},
-    {"hoi": "Kir có mạnh không?", "dap": "Nhẹ, gần như uống một ly vang. Nhưng vẫn là đồ uống có cồn; hãy uống chậm và uống có chừng mực."}
+    {"hoi": "Kir có mạnh không?", "dap": "Mức Vừa trên thang lượng cồn của trang, gần như uống một ly vang. Nhưng vẫn là đồ uống có cồn; hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["cách pha kir", "kir royal", "cocktail vang trắng", "crème de cassis"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

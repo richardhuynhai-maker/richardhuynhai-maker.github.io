@@ -37,7 +37,10 @@
   "bien_tau": [
     {"ten": "Stinger trên đá", "mo_ta": "Rót thẳng vào ly rocks đầy đá đập vụn rồi khuấy. Ly mát và nhẹ hơn khi uống lâu."}
   ],
-  "nguon_goc": "Theo các tài liệu thường được dẫn, Stinger xuất hiện ở Mỹ vào đầu thế kỷ 20 và thường được uống sau bữa tối.",
+  "nguon_goc": "Stinger bắt nguồn từ Mỹ vào khoảng năm 1890, và có thể phát triển từ ly The Judge (brandy, crème de menthe và siro đường) trong cuốn The Flowing Bowl (1892) của William Schmidt. Ly nhanh chóng được ưa chuộng ở New York và được xem là đồ uống của giới thượng lưu. Ban đầu Stinger là đồ uống sau bữa tối (digestif), chứ không phải cocktail trước bữa ăn. Trong thời kỳ cấm rượu ở Mỹ, ly được ưa chuộng vì crème de menthe che được vị của những loại brandy kém chất lượng thời đó; từ cuối thập niên 1970, Stinger dần mất chỗ đứng ở Mỹ.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Stinger (cocktail)", "url": "https://en.wikipedia.org/wiki/Stinger_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 50 ml cognac và 20 ml crème de menthe trắng, khuấy với đá trong ly khuấy rồi lọc vào ly martini đã làm lạnh, lá bạc hà để trang trí không bắt buộc.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Stinger", "url": "https://iba-world.com/iba-cocktail/stinger/"}
@@ -45,9 +48,9 @@
   "faq": [
     {"hoi": "Stinger khác Grasshopper thế nào?", "dap": "Cả hai đều có rượu mùi bạc hà. Stinger dùng cognac, khuấy và không có kem nên khô và mạnh hơn. Grasshopper dùng rượu mùi ca cao và kem tươi, ngọt và béo như món tráng miệng. Xem [cách pha Grasshopper](/cong-thuc/grasshopper/)."},
     {"hoi": "Dùng brandy thường thay cognac được không?", "dap": "Được. Cognac là một loại brandy nho; một chai brandy nho bình thường cũng pha được, chỉ kém thơm hơn một chút."},
-    {"hoi": "Stinger có mạnh không?", "dap": "Có. Ly chỉ có rượu: 50 ml cognac và 20 ml rượu mùi, không có nước ép pha loãng. Hãy uống chậm và uống có chừng mực."}
+    {"hoi": "Stinger có mạnh không?", "dap": "Mức Mạnh trên thang lượng cồn của trang. Ly chỉ có rượu: 50 ml cognac và 20 ml rượu mùi. Hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["cách pha stinger", "cocktail cognac bạc hà", "stinger cocktail", "cocktail sau bữa ăn"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

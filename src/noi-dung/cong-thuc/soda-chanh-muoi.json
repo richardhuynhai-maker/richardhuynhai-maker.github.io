@@ -45,7 +45,8 @@
     {"loai": "dung_cu", "ten": "Chày dầm (muddler)", "dung_de": "Dầm chanh muối với syrup ở đáy ly cho chanh nát và ra nước.", "can_cu": "dầm cho chanh nát", "dung_chung": true, "thay_bang": "chày gỗ giã tỏi hoặc đầu cán thìa gỗ, sạch và không ám mùi.", "lien_ket": "/kien-thuc/dung-cu-pha-che-co-ban/"},
     {"loai": "ly", "ten": "Ly highball", "dung_de": "Ly cao thành thẳng, đủ chỗ cho đá đầy ly và soda.", "can_cu": "highball", "moi_ly": 1, "don_vi": "cái", "thay_bang": "cốc thủy tinh cao bất kỳ.", "lien_ket": "/kien-thuc/cac-loai-ly-cocktail/#ly-highball"}
   ],
-  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên ly chanh muối quen thuộc ở các quán nước Việt Nam, thêm soda cho sủi bọt.",
+  "nguon_goc": "Đây là công thức của Saigon Shake & Stir, lấy ý từ ly chanh muối, thêm soda cho sủi bọt.",
+  "cong_thuc_rieng": true,
   "so_voi_iba": "Đồ uống không cồn này không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir.",
   "faq": [
     {"hoi": "Không có chanh muối thì sao?", "dap": "Dùng 20 ml nước cốt chanh tươi và một nhúm muối. Vị tươi hơn nhưng thiếu mùi chanh muối lâu ngày."},
@@ -54,5 +55,5 @@
   ],
   "tu_khoa": ["soda chanh muối", "chanh muối", "mocktail chanh", "đồ uống không cồn việt nam"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

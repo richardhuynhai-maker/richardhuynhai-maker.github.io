@@ -872,6 +872,35 @@ a.card:hover .card-img { transform: scale(1.035); }
 .verify-steps .ct { font-size: .85rem; line-height: 1.5; color: var(--muted); }
 .chip.ok { border-color: rgba(205, 164, 104, .6); color: var(--accent); }
 
+/* Hồ sơ hương vị, Sức khỏe và dinh dưỡng, Ghi chú pha thử (src/components/HoSoCongThuc.astro) */
+.ho-so { margin-top: 32px; padding: 18px 20px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); }
+.ho-so + .ho-so { margin-top: 14px; }
+.ho-so h2 { margin-top: 0; font-size: 1.3rem; }
+.ho-so > :last-child { margin-bottom: 0; }
+.thang-con p { margin: 0 0 8px; }
+/* Thang 5 mức lượng cồn: mức của ly này tô màu nhấn, các mức khác chỉ có viền. Màn hình hẹp hoặc chữ phóng to thì ô tự xuống hàng. */
+.thang { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 16px; padding: 0; list-style: none; }
+.thang li {
+  flex: 1 1 5.5em;
+  padding: 6px 4px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-size: .78rem;
+  line-height: 1.3;
+  text-align: center;
+  color: var(--muted);
+}
+.thang li.dang { border-color: var(--accent); background: var(--accent); color: var(--accent-ink); font-weight: 600; }
+.vai-tro { display: grid; gap: 8px; margin: 0 0 14px; }
+.vai-tro div { display: grid; grid-template-columns: minmax(0, 9.5em) minmax(0, 1fr); gap: 12px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.vai-tro dt { font-weight: 600; }
+.vai-tro dd { margin: 0; color: var(--muted); }
+.so-lieu { margin: 0 0 12px; padding-left: 1.2em; }
+.so-lieu li { margin-bottom: 6px; }
+.ho-so .note a { color: var(--accent); }
+.ho-so div.note p, .ho-so div.note ul { margin: 0 0 6px; }
+.ho-so div.note ul { padding-left: 1.2em; }
+
 /* Bản in (nút "In hoặc lưu PDF" trên trang công thức): nền trắng, chữ đen, chỉ giữ phần cần khi pha.
    .khong-in: phần chỉ dùng trên màn hình; .chi-in: dòng chỉ hiện trên bản in (tên website và đường dẫn). */
 .chi-in { display: none; }

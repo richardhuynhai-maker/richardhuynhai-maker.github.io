@@ -43,13 +43,14 @@
     {"ten": "Paloma ổi không viền ớt", "mo_ta": "Chỉ dùng muối hạt nhỏ làm viền, hoặc bỏ viền và thêm 1 nhúm muối vào bình lắc như Paloma cổ điển."}
   ],
   "nguon_goc": "Đây là công thức của Saigon Shake & Stir, dựa trên khung tequila, chanh và soda của Paloma, dùng ổi hồng thay bưởi và lấy ý từ món ổi chấm muối ớt.",
+  "cong_thuc_rieng": true,
   "so_voi_iba": "Paloma ổi hồng muối ớt không có trong danh sách cocktail chính thức của IBA. Đây là công thức của Saigon Shake & Stir, dựa trên [Paloma](/cong-thuc/paloma/) và dùng nước ép ổi hồng thay soda bưởi.",
   "faq": [
     {"hoi": "Dùng ổi ruột trắng được không?", "dap": "Được, vị vẫn thơm nhưng ly sẽ có màu trắng đục thay vì hồng."},
     {"hoi": "Không có soda thì sao?", "dap": "Bỏ soda và lọc thẳng vào ly có đá. Ly sẽ đậm vị ổi hơn và mạnh hơn một chút."},
-    {"hoi": "Paloma ổi hồng có mạnh không?", "dap": "Vừa phải: 45 ml tequila pha với nước ổi và soda. Vị trái cây dễ uống, nên hãy uống chậm và uống có chừng mực."}
+    {"hoi": "Paloma ổi hồng có mạnh không?", "dap": "Mức Vừa trên thang lượng cồn của trang: 45 ml tequila pha với nước ổi và soda. Vị trái cây dễ uống, nên hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["cocktail ổi", "paloma ổi", "cocktail ổi hồng", "cocktail tequila trái cây"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }

@@ -42,17 +42,20 @@
     {"ten": "White Russian cà phê phin", "mo_ta": "Thêm 20 ml cà phê phin pha đậm, để nguội, cùng lúc với rượu mùi. Đậm vị cà phê Việt hơn."},
     {"ten": "White Russian dừa", "mo_ta": "Thay kem tươi bằng nước cốt dừa. Béo theo kiểu khác, thơm mùi dừa."}
   ],
-  "nguon_goc": "White Russian là Black Russian thêm kem. Black Russian thường được cho là do bartender Gustave Tops pha ở khách sạn Metropole tại Brussels (Bỉ) năm 1949. White Russian nổi tiếng trở lại nhờ bộ phim The Big Lebowski (1998), trong đó nhân vật chính uống White Russian ở nhiều cảnh.",
+  "nguon_goc": "White Russian là Black Russian, ly xuất hiện lần đầu năm 1949, có thêm kem; không rõ ly nào có trước. Chưa có ghi nhận nào cho thấy hai ly bắt nguồn từ Nga; tên gọi như vậy là vì vodka là nguyên liệu chính. Theo Từ điển Oxford, lần đầu White Russian được nhắc tới với nghĩa một cocktail là trên tờ Oakland Tribune (California, Mỹ) ngày 21/11/1965, với công thức dùng Coffee Southern, một loại rượu mùi cà phê chỉ bán trong thời gian ngắn. Ly được ưa chuộng hẳn lên sau bộ phim The Big Lebowski (1998), trong đó đây là đồ uống quen thuộc của nhân vật chính.",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: White Russian (cocktail)", "url": "https://en.wikipedia.org/wiki/White_Russian_(cocktail)"}
+  ],
   "so_voi_iba": "IBA có công thức Black Russian: 50 ml vodka và 20 ml rượu mùi cà phê trên đá, và ghi chú rằng White Russian là Black Russian có thêm kem tươi rót nổi trên mặt rồi khuấy nhẹ. IBA không ghi lượng kem; ở đây dùng khoảng 30 ml.",
   "nguon": [
     {"ten": "IBA (Hiệp hội Bartender Quốc tế): Black Russian, mục ghi chú về White Russian", "url": "https://iba-world.com/iba-cocktail/black-russian/"}
   ],
   "faq": [
-    {"hoi": "White Russian có mạnh không?", "dap": "Khá mạnh dù uống béo và ngọt: một ly có 50 ml vodka và 20 ml rượu mùi. Hãy uống chậm."},
+    {"hoi": "White Russian có mạnh không?", "dap": "Mức Mạnh trên thang lượng cồn của trang, dù uống béo và ngọt: một ly có 50 ml vodka và 20 ml rượu mùi. Hãy uống chậm."},
     {"hoi": "Không có Kahlúa thì dùng gì?", "dap": "Dùng bất kỳ loại rượu mùi cà phê nào. Nếu không có, có thể pha 30 ml cà phê phin đậm với 15 ml syrup đường, vị sẽ khác nhưng vẫn ngon."},
-    {"hoi": "Vì sao gọi là \"Russian\"?", "dap": "Vì nguyên liệu chính là vodka, loại rượu gắn với nước Nga. Ly cocktail này không ra đời ở Nga."}
+    {"hoi": "Vì sao gọi là \"Russian\"?", "dap": "Vì nguyên liệu chính là vodka. Chưa có ghi nhận nào cho thấy ly bắt nguồn từ Nga."}
   ],
   "tu_khoa": ["white russian", "cách pha white russian", "cocktail kahlua", "cocktail vodka kem"],
   "ngay_dang": "2026-12-02",
-  "ngay_cap_nhat": "2026-12-02"
+  "ngay_cap_nhat": "2026-12-05"
 }

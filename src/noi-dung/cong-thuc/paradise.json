@@ -37,7 +37,10 @@
   "bien_tau": [
     {"ten":"Angel Face","mo_ta":"Thay nước cam bằng calvados (brandy táo), chia ba phần bằng nhau. Xem [Angel Face](/cong-thuc/angel-face/)."}
   ],
-  "nguon_goc": "Paradise có trong các sách pha chế đầu thế kỷ 20, như The Savoy Cocktail Book của Harry Craddock (1930); người tạo ra ly không rõ.",
+  "nguon_goc": "Công thức Paradise in sớm nhất được biết là của Harry MacElhone năm 1922. Bản được xem là kinh điển gắn với Harry Craddock năm 1930. IBA xếp Paradise vào nhóm đồ uống trước bữa tối (apéritif).",
+  "nguon_lich_su": [
+    {"ten": "Wikipedia: Paradise (cocktail)", "url": "https://en.wikipedia.org/wiki/Paradise_(cocktail)"}
+  ],
   "so_voi_iba": "Giống công thức IBA: 30 ml gin, 20 ml apricot brandy và 15 ml nước cam vắt tươi, lắc với đá, lọc vào ly cocktail đã làm lạnh, không trang trí.",
   "nguon": [
     {"ten":"IBA (Hiệp hội Bartender Quốc tế): Paradise","url":"https://iba-world.com/iba-cocktail/paradise/"}
@@ -45,9 +48,9 @@
   "faq": [
     {"hoi":"Apricot brandy là gì?","dap":"Trong cocktail, apricot brandy thường là rượu mùi mơ: rượu nền brandy hoặc rượu trung tính ngâm mơ và thêm đường, nên ngọt và thơm mơ."},
     {"hoi":"Dùng nước cam đóng hộp được không?","dap":"Được, nhưng nước cam vắt tươi thơm và ít ngọt gắt hơn. Nếu dùng loại đóng hộp có đường, ly sẽ ngọt hơn."},
-    {"hoi":"Paradise có mạnh không?","dap":"Vừa phải: 30 ml gin và 20 ml rượu mùi, ly nhỏ. Vị ngọt dễ uống nên hãy uống chậm và uống có chừng mực."}
+    {"hoi":"Paradise có mạnh không?","dap":"Mức Vừa trên thang lượng cồn của trang: 30 ml gin và 20 ml rượu mùi, ly nhỏ. Vị ngọt dễ uống nên hãy uống chậm và uống có chừng mực."}
   ],
   "tu_khoa": ["cách pha paradise","paradise cocktail","cocktail apricot brandy","cocktail gin nước cam"],
   "ngay_dang": "2026-12-04",
-  "ngay_cap_nhat": "2026-12-04"
+  "ngay_cap_nhat": "2026-12-05"
 }
