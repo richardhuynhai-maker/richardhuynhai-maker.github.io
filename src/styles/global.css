@@ -242,6 +242,163 @@ p { margin: 0 0 1em; }
   .stage-ct .stage-side .btn { padding: 10px 16px; }
 }
 
+/* Trang công thức có ly tách nền: đầu trang mang màu riêng của ly (biến --ly-* đặt trên <body>, xem src/lib/bang-mau.js),
+   như sân khấu trang chủ. Chữ --ly-muc trên nền --ly-nen luôn đạt tương phản 7:1, nút --ly-tren-nhan trên --ly-nhan đạt 4.5:1. */
+.co-mau-ly .site-header.overlay { background: none; }
+.co-mau-ly .site-header.overlay .brand,
+.co-mau-ly .site-header.overlay .logo,
+.co-mau-ly .site-header.overlay .nav a { color: var(--ly-muc); }
+.ct-san {
+  --e-mem: cubic-bezier(.16, 1, .3, 1);
+  position: relative;
+  z-index: 1;
+  min-height: clamp(560px, 86svh, 900px);
+  display: flex;
+  align-items: stretch;
+  /* chữ nền nở ra khi cuộn không được làm trang cuộn ngang; chiều dọc để giọt thò xuống */
+  overflow-x: clip;
+  background: radial-gradient(ellipse 60% 56% at 62% 46%, rgb(255 255 255 / .2), transparent 72%), var(--ly-nen);
+  color: var(--ly-muc);
+}
+.ct-chu-nen {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+.ct-chu-nen span {
+  /* tên ngắn in to, tên dài nhỏ dần (--n là số ký tự), nhưng vẫn tràn ra hai bên */
+  font: 900 clamp(4.6rem, calc(150vw / var(--n, 8)), 19vw)/1 "Archivo", var(--font-body);
+  font-stretch: 125%;
+  letter-spacing: -.035em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--ly-chu);
+}
+.ct-san-trong {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  align-items: center;
+  gap: 8px 40px;
+  width: 100%;
+  padding-top: 120px;
+  padding-bottom: 56px;
+}
+.ct-san .crumbs, .ct-san .crumbs a, .ct-san .eyebrow, .ct-san .eyebrow a, .ct-san .stage-note { color: var(--ly-muc); }
+.ct-san .crumbs { margin-bottom: 22px; }
+.ct-san .eyebrow { font-family: "JetBrains Mono", ui-monospace, monospace; font-weight: 500; letter-spacing: .14em; }
+.ct-h1 {
+  margin: 0;
+  max-width: 11em;
+  font: 500 clamp(2.5rem, 5.6vw, 4.9rem)/1.02 "Fraunces", var(--font-head);
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+.ct-phu { margin: 18px 0 0; max-width: 30em; font-size: clamp(1rem, 1.5vw, 1.15rem); font-weight: 500; line-height: 1.55; }
+.ct-san-nut { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin-top: 30px; }
+.ct-nut {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 24px;
+  border-radius: 999px;
+  background: var(--ly-nhan);
+  color: var(--ly-tren-nhan);
+  font-weight: 700;
+  font-size: .8rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: transform .4s var(--e-mem);
+}
+.ct-nut:hover { transform: translateY(-2px); }
+.ct-nut:focus-visible { outline-color: var(--ly-muc); }
+.ct-ly {
+  position: relative;
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  place-items: end center;
+  height: min(64svh, 620px);
+  margin: 0;
+}
+.ct-ly img {
+  width: auto;
+  height: calc(96% * var(--cao-ly, 1));
+  max-width: 100%;
+  object-fit: contain;
+  object-position: 50% 100%;
+  filter: drop-shadow(0 30px 30px rgb(0 0 0 / .3)) drop-shadow(0 3px 4px rgb(0 0 0 / .22));
+}
+.ct-ly--cat img { height: 100%; }
+.ct-ly::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -10px;
+  z-index: -1;
+  width: min(60%, 300px);
+  height: 26px;
+  translate: -50% 0;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgb(0 0 0 / .32), transparent);
+}
+/* Giọt màu treo dưới mép đầu trang, chảy xuống phần công thức (nằm sau thẻ thông số). */
+/* Cắt hai bên để giọt sát mép không làm trang cuộn ngang; chiều dọc vẫn để giọt thò xuống dưới. */
+.ct-giot { position: absolute; left: 0; right: 0; top: 100%; height: 130px; overflow: hidden; pointer-events: none; }
+.ct-giot i {
+  position: absolute;
+  top: -1px;
+  translate: -50% 0;
+  border-radius: 0 0 999px 999px;
+  background: var(--ly-nen);
+  transform-origin: 50% 0;
+}
+.co-mau-ly .recipe-top { position: relative; z-index: 2; padding-top: 64px; }
+@media (min-width: 860px) {
+  .ct-san-trong { grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); padding-top: 110px; }
+  .ct-ly { order: 0; }
+}
+@media (max-width: 859px) {
+  .ct-san { min-height: 0; }
+  .ct-san-trong { padding-top: 132px; padding-bottom: 40px; }
+  .ct-ly { order: -1; height: min(40svh, 330px); margin-bottom: 18px; }
+  .ct-chu-nen { align-items: flex-start; padding-top: calc(132px + min(40svh, 330px) * .3); }
+  .ct-chu-nen span { font-size: clamp(3.4rem, calc(140vw / var(--n, 8)), 24vw); }
+  .ct-san .crumbs li[aria-current] { display: none; }
+  .ct-h1 { font-size: clamp(2.1rem, 9vw, 3rem); }
+}
+/* Chuyển động khi mở trang: ly trượt lên từ nhòe sang rõ, chữ nền trượt vào, giọt chảy xuống. Không cần JavaScript. */
+@media (prefers-reduced-motion: no-preference) {
+  .ct-ly img { animation: ct-ly-vao 1.2s var(--e-mem) .1s both; }
+  .ct-chu-nen span { animation: ct-chu-vao 1.4s var(--e-mem) both; }
+  .ct-san-chu > * { animation: ct-len 1s var(--e-mem) both; }
+  .ct-san-chu > :nth-child(2) { animation-delay: .08s; }
+  .ct-san-chu > :nth-child(3) { animation-delay: .16s; }
+  .ct-san-chu > :nth-child(4) { animation-delay: .24s; }
+  .ct-san-chu > :nth-child(5) { animation-delay: .32s; }
+  .ct-giot i { animation: ct-chay 1.6s cubic-bezier(.5, 0, .2, 1) calc(.5s + var(--tre, 0ms)) both; }
+  .ct-nut:hover > span { display: inline-block; animation: ct-nhun .9s var(--e-mem); }
+  /* Cuộn xuống thì ly đi chậm hơn trang và chữ nền nở ra (trình duyệt có hoạt ảnh theo cuộn). */
+  @supports (animation-timeline: scroll()) {
+    .ct-ly { animation: ct-ly-cuon linear both; animation-timeline: scroll(root); animation-range: 0 90svh; }
+    .ct-chu-nen { animation: ct-chu-cuon linear both; animation-timeline: scroll(root); animation-range: 0 90svh; }
+  }
+}
+@keyframes ct-ly-vao { from { opacity: 0; transform: translate3d(0, 12%, 0) rotate(4deg) scale(.94); filter: blur(16px); } }
+@keyframes ct-chu-vao { from { opacity: 0; transform: translate3d(14vw, 0, 0); filter: blur(18px); } }
+@keyframes ct-len { from { opacity: 0; transform: translate3d(0, 22px, 0); filter: blur(6px); } }
+@keyframes ct-chay { from { transform: scaleY(0); } }
+@keyframes ct-nhun { 40% { transform: translateY(4px); } }
+@keyframes ct-ly-cuon { to { transform: translate3d(0, 14svh, 0); } }
+@keyframes ct-chu-cuon { to { transform: translate3d(0, 8svh, 0) scale(1.12); opacity: .4; } }
+
 .quick-find { display: flex; flex-wrap: wrap; gap: 10px; max-width: 34em; margin-top: 26px; }
 .quick-find input { flex: 1 1 220px; }
 
@@ -348,6 +505,59 @@ a.card:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-co
   transition: transform .5s ease;
 }
 a.card:hover .card-img { transform: scale(1.035); }
+/* Thẻ có ly tách nền (public/anh/ly/ hoặc ảnh Nano Banana): ly đứng trên màu riêng của nó, tên ly in rất to,
+   mờ phía sau, như sân khấu trang chủ. Màu đặt từng thẻ qua --ly-nen, --ly-chu; --cao-ly thu nhỏ ly thấp. */
+.card-ly {
+  position: relative;
+  container-type: inline-size;
+  aspect-ratio: 3 / 2;
+  margin: -22px -22px 6px;
+  overflow: hidden;
+  background: radial-gradient(ellipse 72% 62% at 50% 38%, rgb(255 255 255 / .17), transparent 72%), var(--ly-nen);
+}
+.card-chu {
+  position: absolute;
+  left: 50%;
+  top: 40%;
+  translate: -50% -50%;
+  /* tên ngắn in to, tên dài nhỏ dần (--n là số ký tự) nhưng vẫn tràn ra hai bên như trang chủ */
+  font: 700 clamp(11cqi, calc(150cqi / var(--n, 8)), 21cqi)/1 var(--font-body);
+  letter-spacing: -.045em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--ly-chu);
+  transition: translate .7s cubic-bezier(.16, 1, .3, 1);
+}
+.card-ly img {
+  position: absolute;
+  left: 50%;
+  bottom: 8%;
+  width: auto;
+  height: calc(86% * var(--cao-ly, 1));
+  max-width: 84%;
+  object-fit: contain;
+  object-position: 50% 100%;
+  translate: -50% 0;
+  transform-origin: 50% 100%;
+  filter: drop-shadow(0 14px 14px rgb(0 0 0 / .3)) drop-shadow(0 2px 2px rgb(0 0 0 / .22));
+  transition: transform .7s cubic-bezier(.16, 1, .3, 1);
+}
+/* Ảnh Nano Banana nhỏ có sẵn khung 4:5, ly đứng sát đáy khung */
+.card-ly--cat img { bottom: 0; height: 100%; }
+.card-ly::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: calc(8% - 6px);
+  width: 46%;
+  height: 14px;
+  translate: -50% 0;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgb(0 0 0 / .3), transparent);
+}
+.card-ly--cat::after { display: none; }
+a.card:hover .card-ly img { transform: translateY(-5px) rotate(-3deg) scale(1.04); }
+a.card:hover .card-chu { translate: -46% -50%; }
 .card h3, .card h2 { margin: 0; }
 .card h2 { font-size: 1.3rem; }
 .card p { margin: 0; color: var(--muted); font-size: .95rem; }
@@ -914,6 +1124,10 @@ a.card:hover .card-img { transform: scale(1.035); }
   body { background: #fff; color: #000; font-size: 11pt; line-height: 1.5; }
   a { color: inherit; text-decoration: none; }
   .site-header, .skip, .crumbs, .khong-in, .recipe-body .faq, .stage-img, .stage::after, .stage-side, .scaler { display: none !important; }
+  .ct-chu-nen, .ct-ly, .ct-giot, .ct-san-nut { display: none !important; }
+  .ct-san { display: block; min-height: 0 !important; background: none; color: #000; }
+  .ct-san-trong { display: block; padding: 0 !important; }
+  .ct-san .eyebrow { color: #000; }
   .stage { display: block; min-height: 0 !important; background: none; color: #000; }
   /* Giữ lề ngang của .wrap, chỉ bỏ khoảng trống dành cho ảnh. */
   .stage-body, .stage-ct .stage-body { display: block; padding-top: 0 !important; padding-bottom: 0 !important; }

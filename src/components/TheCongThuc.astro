@@ -3,6 +3,8 @@ import type { CollectionEntry } from 'astro:content';
 import Ly from './Ly.astro';
 import { KIEU, khongDau, tron } from '../lib/site';
 import { kiemChung } from '../lib/kiem-chung';
+import { layMauLy } from '../lib/mau-ly.js';
+import { CAO_LY, boNgoac, hinhCua } from '../lib/san-khau';
 
 interface Props {
   r: CollectionEntry<'congThuc'>;
@@ -12,18 +14,31 @@ const d = r.data;
 // Chữ dùng cho bộ tìm công thức: tên, mô tả ngắn, rượu nền và nguyên liệu, đã bỏ dấu.
 const kc = kiemChung(d);
 const tim = khongDau([d.ten, d.ten_phu, d.ruou_nen, ...d.nguyen_lieu.map((x) => tron(x.ten))].join(' '));
+// Có ảnh ly tách nền thì ly đứng trên màu riêng của nó, như trang chủ; chưa có thì dùng ảnh công thức như cũ.
+const hinh = d.anh ? hinhCua(r.id, d.anh) : null;
+const coLy = hinh && hinh.kieu !== 'anh';
+const mau = coLy ? await layMauLy({ slug: r.id, anh: d.anh }) : null;
+const kieuLy = mau ? `--ly-nen:${mau.nen};--ly-chu:${mau.chu_nen};--cao-ly:${CAO_LY[d.ly] ?? 0.9}` : undefined;
 ---
 <a
   class:list={['card', { 'has-img': d.anh }]}
   href={`/cong-thuc/${r.id}/`}
+  style={kieuLy}
   data-ruou={d.ruou_nen}
   data-kieu={d.kieu}
   data-tim={tim}
   data-kiem-chung={kc.muc}
 >
-  {d.anh
-    ? <img class="card-img" src={`/anh/nho/${d.anh}`} srcset={`/anh/nho/${d.anh} 600w, /anh/${d.anh} 1200w`} sizes="(min-width: 1100px) 360px, (min-width: 600px) 45vw, 100vw" alt="" width="600" height="400" loading="lazy" decoding="async" />
-    : <Ly ly={d.ly} />}
+  {coLy
+    ? (
+      <div class:list={['card-ly', `card-ly--${hinh.kieu}`]}>
+        <span class="card-chu" aria-hidden="true" style={`--n:${[...boNgoac(d.ten)].length}`}>{boNgoac(d.ten)}</span>
+        <img src={hinh.nho} alt="" loading="lazy" decoding="async" />
+      </div>
+    )
+    : d.anh
+      ? <img class="card-img" src={`/anh/nho/${d.anh}`} srcset={`/anh/nho/${d.anh} 600w, /anh/${d.anh} 1200w`} sizes="(min-width: 1100px) 360px, (min-width: 600px) 45vw, 100vw" alt="" width="600" height="400" loading="lazy" decoding="async" />
+      : <Ly ly={d.ly} />}
   <h3>{d.ten}</h3>
   <p>{d.ten_phu}</p>
   <div class="chips">

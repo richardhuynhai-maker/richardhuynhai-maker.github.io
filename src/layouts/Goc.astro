@@ -15,8 +15,10 @@ interface Props {
   phuDau?: boolean;
   /** Class gắn lên <body>, để một trang (như trang chủ) chỉnh riêng đầu trang. */
   lopThan?: string;
+  /** Biến CSS gắn lên <body> (như màu riêng của ly trên trang công thức), để đầu trang và nội dung cùng dùng. */
+  kieuThan?: string;
 }
-const { tieuDe, moTa, loaiOg = 'website', muc, lapChiMuc = true, anhOg, phuDau = false, lopThan } = Astro.props;
+const { tieuDe, moTa, loaiOg = 'website', muc, lapChiMuc = true, anhOg, phuDau = false, lopThan, kieuThan } = Astro.props;
 const urlDayDu = URL_GOC + Astro.url.pathname;
 const kenh = mangXaHoi();
 // Thống kê Cloudflare Web Analytics: không dùng cookie, chỉ gắn khi đã điền mã hợp lệ trong cau-hinh.json.
@@ -51,7 +53,7 @@ const maThongKe = /^[0-9a-f]{32}$/i.test(CH.cloudflare_analytics ?? '') ? CH.clo
       <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: maThongKe })}></script>
     )}
   </head>
-  <body class={lopThan}>
+  <body class={lopThan} style={kieuThan}>
     <a class="skip" href="#noi-dung">Bỏ qua, đến nội dung chính</a>
     <header class:list={['site-header', { overlay: phuDau }]}>
       <div class="wrap">

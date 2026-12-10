@@ -15,7 +15,7 @@ export const boNgoac = (s: string) => s.split(' (')[0];
 export const cham = (s: string) => (/[.!?…]$/.test(s) ? s : `${s}.`);
 const tuyChon = /không bắt buộc|tùy chọn|tùy thích/i;
 /** Chiều cao ly trên sân khấu so với khung (ly thấp như rocks không bị phóng to bằng ly cao). */
-const CAO_LY: Record<string, number> = { highball: 1, flute: 1, vang: 0.94, coupe: 0.86, martini: 0.86, coc_nong: 0.84, rocks: 0.7 };
+export const CAO_LY: Record<string, number> = { highball: 1, flute: 1, vang: 0.94, coupe: 0.86, martini: 0.86, coc_nong: 0.84, rocks: 0.7 };
 
 export type MauLy = { nen: string; chay: string; chu_nen: string; muc: string; nhan: string; tren_nhan: string };
 /** Biến CSS màu của một ly, như trang chủ dùng. */

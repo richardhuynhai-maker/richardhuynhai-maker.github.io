@@ -15,6 +15,8 @@ import { BAI_NGUYEN_LIEU, dungNguyenLieu, layMucNguyenLieu } from '../../lib/ngu
 import { BAI_THUAT_NGU, layTuTheoKieu } from '../../lib/thuat-ngu';
 import { BAI_DA, BAI_LY, BAI_NHOM, TEN, TEN_DA, TEN_LY, TEN_NHOM, URL_GOC, chuThoiGian, fmt, ngayIso, ngayVn, tongPhut, toChuc, tron } from '../../lib/site';
 import { type DoanTrangTri, trangTriCuaMon } from '../../lib/trang-tri';
+import { layMauLy } from '../../lib/mau-ly.js';
+import { CAO_LY, boNgoac, hinhCua } from '../../lib/san-khau';
 
 export async function getStaticPaths() {
   const ds = await layCongThuc();
@@ -71,14 +73,64 @@ const anhDayDu = d.anh ? `${URL_GOC}/anh/${d.anh}` : undefined;
 if (anhDayDu) duLieu.image = [anhDayDu];
 const trichDan = d.nguon.map((x) => x.url ?? x.ten);
 if (trichDan.length) duLieu.citation = trichDan;
+
+// Đầu trang kiểu sân khấu trang chủ: có ảnh ly tách nền thì cả đầu trang mang màu riêng của ly,
+// tên ly in rất to phía sau, mép dưới chảy thành giọt xuống phần công thức. Chưa có thì dùng ảnh công thức như cũ.
+const hinh = d.anh ? hinhCua(r.id, d.anh) : null;
+const coLy = Boolean(d.anh && hinh && hinh.kieu !== 'anh');
+const mau = coLy && d.anh ? await layMauLy({ slug: r.id, anh: d.anh }) : null;
+const kieuThan = mau
+  ? `--ly-nen:${mau.nen};--ly-chu:${mau.chu_nen};--ly-muc:${mau.muc};--ly-nhan:${mau.nhan};--ly-tren-nhan:${mau.tren_nhan};--cao-ly:${CAO_LY[d.ly] ?? 0.9}`
+  : undefined;
+const tenNen = boNgoac(d.ten);
+// Giọt dưới mép: vị trí và độ dài cố định theo tên file, nên mỗi lần build giọt vẫn ở đúng chỗ cũ.
+let hat = [...r.id].reduce((a, c) => (Math.imul(a, 31) + c.charCodeAt(0)) >>> 0, 7);
+const ngau = () => (hat = (Math.imul(hat, 1664525) + 1013904223) >>> 0) / 2 ** 32;
+const SO_GIOT = 18;
+const giot = Array.from({ length: SO_GIOT }, (_, k) => ({
+  x: (((k + 0.15 + ngau() * 0.7) / SO_GIOT) * 100).toFixed(2),
+  w: Math.round(12 + ngau() * 22),
+  h: Math.round(14 + ngau() ** 2 * 96),
+  tre: Math.round(ngau() * 420),
+}));
 ---
-<Goc tieuDe={d.tieu_de_seo ?? `Cách pha ${d.ten} | ${TEN}`} moTa={d.mo_ta} loaiOg="article" muc="/cong-thuc/" anhOg={anhDayDu} phuDau={Boolean(d.anh)}>
+<Goc
+  tieuDe={d.tieu_de_seo ?? `Cách pha ${d.ten} | ${TEN}`}
+  moTa={d.mo_ta}
+  loaiOg="article"
+  muc="/cong-thuc/"
+  anhOg={anhDayDu}
+  phuDau={Boolean(d.anh)}
+  lopThan={coLy ? 'co-mau-ly' : undefined}
+  kieuThan={kieuThan}
+>
   <Fragment slot="head">
     <JsonLd data={duLieu} />
     {d.mua_do && <MuaDoDePhaCss />}
+    {coLy && <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..500&family=JetBrains+Mono:wght@400;500&display=swap" />}
   </Fragment>
   <article>
-    {d.anh ? (
+    {coLy && hinh ? (
+      <header class="ct-san">
+        <p class="ct-chu-nen" aria-hidden="true"><span style={`--n:${[...tenNen].length}`}>{tenNen}</span></p>
+        <div class="wrap ct-san-trong">
+          <div class="ct-san-chu">
+            <DuongDan muc={duongDan} />
+            <p class="eyebrow">/ {loai} · {trangNen ? <a href={trangNen.duongDan}>{d.ruou_nen}</a> : d.ruou_nen}</p>
+            <h1 class="ct-h1">Cách pha {d.ten}</h1>
+            <p class="ct-phu">{d.ten_phu}</p>
+            <div class="ct-san-nut">
+              <a class="ct-nut" href="#nguyen-lieu">Xem công thức <span aria-hidden="true">↓</span></a>
+              <p class="stage-note">Ảnh minh họa tạo bằng AI</p>
+            </div>
+          </div>
+          <figure class:list={['ct-ly', `ct-ly--${hinh.kieu}`]}>
+            <img src={hinh.src} srcset={hinh.srcset || undefined} sizes={hinh.srcset ? '(min-width: 860px) 520px, 80vw' : undefined} alt={`Ly ${d.ten}`} fetchpriority="high" decoding="async" />
+          </figure>
+        </div>
+        <div class="ct-giot" aria-hidden="true">{giot.map((g) => <i style={`left:${g.x}%;width:${g.w}px;height:${g.h}px;--tre:${g.tre}ms`} />)}</div>
+      </header>
+    ) : d.anh ? (
       <header class="stage stage-ct">
         <img class="stage-img" src={`/anh/${d.anh}`} alt={`Ly ${d.ten}`} width="1200" height="800" fetchpriority="high" decoding="async" />
         <div class="wrap stage-body">
