@@ -48,12 +48,12 @@ const chuLon = [...ND.ket.chu_lon];
   moTa="Công thức cocktail chuẩn định lượng theo ml, hướng dẫn pha chế dễ hiểu cho người mới và cẩm nang quán bar cocktail ở Sài Gòn."
   muc="/"
   phuDau
+  phongTruoc={['be-vietnam-pro-400', 'archivo-900']}
   lopThan="trang-chu"
 >
   <JsonLd slot="head" data={duLieuWeb} />
   <JsonLd slot="head" data={duLieuToChuc} />
   <script slot="head" is:inline>document.documentElement.classList.add('js');</script>
-  <link slot="head" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..500&family=JetBrains+Mono:wght@400;500&display=swap" />
   <style slot="head" is:inline set:html={`:root{${kieuMau(dau.mau)};--san-nen:${dau.mau.nen}}`}></style>
   <a slot="dau-trang" class="tc-dau-nut" href="/cong-thuc/">Tìm công thức</a>
 
@@ -160,7 +160,7 @@ const chuLon = [...ND.ket.chu_lon];
               {dsTatCa.map((x) => (
                 <li>
                   <a class={`tc-chon tc-chon--${x.hinh.kieu}`} href={x.duongDan} data-chon={x.i} aria-current={x.i === 0 ? 'true' : undefined} style={`--c:${x.mau.nen};--td:${x.tieuDiem}`}>
-                    <img src={x.hinh.nho} alt="" loading={x.i < SO_ANH_NHO_NGAY ? undefined : 'lazy'} decoding="async" />
+                    <img src={x.hinh.ti} alt="" loading={x.i < SO_ANH_NHO_NGAY ? undefined : 'lazy'} decoding="async" />
                     <span class="sr-only">{x.ten}</span>
                   </a>
                 </li>

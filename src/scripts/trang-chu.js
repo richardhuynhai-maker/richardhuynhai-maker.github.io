@@ -197,6 +197,15 @@ function sanKhau(san) {
     chuNen.style.fontSize = `${Math.min((THU * dich) / rong, innerHeight * (lon ? 0.3 : 0.2))}px`;
   };
 
+  /* Dữ liệu 139 ly chỉ tải khi cần: khách chạm vào hàng chọn ly, hoặc sân khấu sắp chạy hết sáu ly có sẵn. */
+  const canDuLieu = () =>
+    taiDuLieu()
+      .then(() => {
+        napAnh(hienTai + 1);
+        napAnh(hienTai - 1);
+      })
+      .catch(() => {});
+
   /* Ảnh của các ly chưa xem chỉ tải khi sắp cần. */
   const napAnh = (i) => {
     const k = vongQuanh(i);
@@ -471,6 +480,8 @@ function sanKhau(san) {
     capNhatBoChon();
     napAnh(moi + 1);
     napAnh(moi - 1);
+    // Sắp hết sáu ly có sẵn trong trang thì tải dữ liệu các ly còn lại.
+    if (!DL[vongQuanh(moi + 2)] || !DL[vongQuanh(moi - 1)]) canDuLieu();
   };
 
   /* Bấm ảnh nhỏ, mũi tên, nút ly ngẫu nhiên, phím trái/phải, hoặc kéo ngang ảnh ly. */
@@ -639,13 +650,9 @@ function sanKhau(san) {
   }).observe(san);
   veBang();
   capNhatBoChon(false);
-  // Khi trình duyệt rảnh: tải sẵn dữ liệu mọi ly và ảnh hai ly kề bên.
-  (window.requestIdleCallback ?? ((fn) => setTimeout(fn, 1200)))(() => {
-    napAnh(1);
-    taiDuLieu()
-      .then(() => napAnh(-1))
-      .catch(() => {});
-  });
+  for (const su of ['pointerenter', 'focusin', 'touchstart']) dsChon.parentElement.addEventListener(su, canDuLieu, { once: true, passive: true });
+  // Khi trình duyệt rảnh: tải sẵn ảnh ly kế tiếp (ly tự đổi sang sau vài giây).
+  (window.requestIdleCallback ?? ((fn) => setTimeout(fn, 1200)))(() => napAnh(1));
 }
 
 /* ------------------------------------------------------------ vòng tròn đi theo con trỏ */

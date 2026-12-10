@@ -3,7 +3,8 @@
 // Đầu vào: public/anh/<anh> của từng công thức (src/noi-dung/cong-thuc/*.json, trường "anh").
 // Đầu ra (lưu vào git, website dùng thẳng, không cần chạy lại khi build):
 //   public/anh/ly/<slug>.webp      ly đã tách nền, cắt sát, cao tối đa CAO_LON px
-//   public/anh/ly/nho/<slug>.webp  bản nhỏ cao CAO_NHO px, cho thẻ danh sách và hàng chọn ly
+//   public/anh/ly/nho/<slug>.webp  bản nhỏ cao CAO_NHO px, cho thẻ danh sách
+//   public/anh/ly/ti/<slug>.webp   bản tí hon cao CAO_TI px, cho hàng chọn ly ở trang chủ (vòng tròn 52 px)
 //
 // Tách nền bằng mô hình AI chạy ngay trên máy (thư viện @imgly/background-removal-node, không gửi ảnh đi đâu).
 // Thư viện này rất nặng (gần 800 MB) nên không nằm trong package.json; cài riêng trước khi chạy:
@@ -12,6 +13,7 @@
 // Không ghi slug thì làm mọi công thức chưa có ảnh tách nền (thêm --lai để làm lại cả ảnh đã có).
 // --chi-ly: chỉ giữ đúng cái ly, bỏ mọi vật rời bên cạnh (lá, lát gừng nằm trên quầy...).
 //   Đã dùng cho: gin-smash-dua-hau, dua-gung-soda.
+// --chi-ti: chỉ làm lại bản tí hon từ ảnh tách nền đã có (không cần thư viện tách nền, chỉ cần sharp).
 // Công thức mới chưa tách nền thì website vẫn dùng ảnh công thức như cũ.
 //
 // Sau khi mô hình tách nền, script dọn thêm: bỏ các đốm sáng rời (đèn mờ phía sau) và vật đứng tách xa ly,
@@ -21,12 +23,23 @@ import path from 'node:path';
 
 const CAO_LON = 900;
 const CAO_NHO = 300;
+const CAO_TI = 128;
 const THU_MUC_CT = 'src/noi-dung/cong-thuc';
 const RA = 'public/anh/ly';
 const thamSo = process.argv.slice(2);
 const LAM_LAI = thamSo.includes('--lai');
 const CHI_LY = thamSo.includes('--chi-ly');
 const chiLam = thamSo.filter((t) => !t.startsWith('--'));
+const TI = { quality: 78, alphaQuality: 85, effort: 6 };
+
+if (thamSo.includes('--chi-ti')) {
+  const sharp = (await import('sharp')).default;
+  mkdirSync(path.join(RA, 'ti'), { recursive: true });
+  const tep = readdirSync(RA).filter((t) => t.endsWith('.webp') && (!chiLam.length || chiLam.includes(t.slice(0, -5))));
+  for (const t of tep) await sharp(path.join(RA, t)).resize({ height: CAO_TI, withoutEnlargement: true }).webp(TI).toFile(path.join(RA, 'ti', t));
+  console.log(`tach-nen-ly: đã làm ${tep.length} ảnh tí hon trong ${RA}/ti`);
+  process.exit(0);
+}
 
 let tachNen, sharp;
 try {
@@ -159,8 +172,10 @@ async function lamMot(ct) {
   const sach = sharp(px, { raw: { width: w, height: h, channels: 4 } }).extract(cat);
   const goc = await sach.png().toBuffer();
   mkdirSync(path.join(RA, 'nho'), { recursive: true });
+  mkdirSync(path.join(RA, 'ti'), { recursive: true });
   await sharp(goc).resize({ height: Math.min(CAO_LON, cat.height), withoutEnlargement: true }).webp({ quality: 82, alphaQuality: 90, effort: 6 }).toFile(path.join(RA, `${ct.slug}.webp`));
   await sharp(goc).resize({ height: CAO_NHO, withoutEnlargement: true }).webp({ quality: 80, alphaQuality: 90, effort: 6 }).toFile(path.join(RA, 'nho', `${ct.slug}.webp`));
+  await sharp(goc).resize({ height: CAO_TI, withoutEnlargement: true }).webp(TI).toFile(path.join(RA, 'ti', `${ct.slug}.webp`));
   return cat;
 }
 

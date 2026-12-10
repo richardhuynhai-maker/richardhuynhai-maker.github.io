@@ -875,6 +875,12 @@ body.trang-chu .site-header .logo { color: currentColor; }
   .tc-nut:hover, .tc-chon:hover, .tc-bai a:hover, .tc-dau-nut:hover, .tc-tim button:hover { transform: none; }
   .tc-bai a:hover .tc-bai-anh { transform: rotate(var(--xoay)); }
   .tc-the:hover .tc-the-anh img { transform: none; }
+  /* Điện thoại: bỏ hiệu ứng làm mờ (rất tốn máy). Sau bảng chỉ có nền trơn nên nhìn gần như không khác. */
+  .tc-bang { -webkit-backdrop-filter: none; backdrop-filter: none; }
+  @keyframes tc-len {
+    from { opacity: 0; transform: translate3d(0, 18px, 0); }
+    to { opacity: 1; transform: none; }
+  }
 }
 
 /* ------------------------------------------------------------ Vòng tròn đi theo con trỏ (chỉ máy có chuột) */

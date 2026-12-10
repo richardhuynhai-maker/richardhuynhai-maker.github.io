@@ -394,6 +394,12 @@ p { margin: 0 0 1em; }
 @keyframes ct-ly-vao { from { opacity: 0; transform: translate3d(0, 12%, 0) rotate(4deg) scale(.94); filter: blur(16px); } }
 @keyframes ct-chu-vao { from { opacity: 0; transform: translate3d(14vw, 0, 0); filter: blur(18px); } }
 @keyframes ct-len { from { opacity: 0; transform: translate3d(0, 22px, 0); filter: blur(6px); } }
+/* Điện thoại: cùng chuyển động nhưng không làm mờ, cho máy yếu đỡ giật lúc mở trang */
+@media (hover: none) {
+  @keyframes ct-ly-vao { from { opacity: 0; transform: translate3d(0, 12%, 0) rotate(4deg) scale(.94); } }
+  @keyframes ct-chu-vao { from { opacity: 0; transform: translate3d(14vw, 0, 0); } }
+  @keyframes ct-len { from { opacity: 0; transform: translate3d(0, 22px, 0); } }
+}
 @keyframes ct-chay { from { transform: scaleY(0); } }
 @keyframes ct-nhun { 40% { transform: translateY(4px); } }
 @keyframes ct-ly-cuon { to { transform: translate3d(0, 14svh, 0); } }

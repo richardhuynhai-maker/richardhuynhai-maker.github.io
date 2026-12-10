@@ -3,6 +3,7 @@
 // Đầu vào (anh-goc/trang-chu/, đuôi .png, .jpg hoặc .webp), ảnh nào cũng trên nền phẳng một màu:
 //   <slug>            một ly           -> public/anh/cat/<slug>.webp (1120×1400, ly đứng sát đáy khung)
 //                                         và public/anh/cat/nho/<slug>.webp (480×600, cho thẻ thực đơn)
+//                                         và public/anh/cat/ti/<slug>.webp (128×160, cho hàng chọn ly)
 //   <slug>-noi        tấm 3 nguyên liệu xếp một hàng ngang -> public/anh/cat/<slug>-1.webp, -2, -3
 //                     (đếm từ trái sang phải)
 //   <slug>-1, -2, -3  từng nguyên liệu riêng lẻ (thay cho tấm -noi)
@@ -36,6 +37,7 @@ const LAM_LAI = co('lai');
 
 const KHUNG = { rong: 1120, cao: 1400 };
 const KHUNG_NHO = { rong: 480, cao: 600 };
+const KHUNG_TI = { rong: 128, cao: 160 };
 const CANH_NOI = 420; // cạnh dài nhất của ảnh nguyên liệu bay
 const CANH_KT = 560; // cạnh dài nhất của ảnh vật trên thẻ kiến thức
 const CANH_LY_TRONG = 900;
@@ -418,6 +420,8 @@ function keHoach(goc) {
         ghi: async (anh, ra) => {
           await ghiKhung(anh, KHUNG, ra);
           await ghiKhung(anh, KHUNG_NHO, tep('nho', `${goc}.webp`));
+          mkdirSync(tep('ti'), { recursive: true });
+          await ghiKhung(anh, KHUNG_TI, tep('ti', `${goc}.webp`));
         },
       },
     ],

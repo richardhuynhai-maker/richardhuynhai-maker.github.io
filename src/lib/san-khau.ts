@@ -81,14 +81,16 @@ async function dung() {
  *   "cat": ảnh Nano Banana tách nền (anh-goc/trang-chu/ → public/anh/cat/, scripts/cat-nen.mjs), có hai cỡ 1120×1400 và 480×600;
  *   "ly":  ly tách tự động khỏi ảnh công thức (public/anh/ly/, scripts/tach-nen-ly.mjs), cắt sát ly;
  *   "anh": ảnh công thức nguyên khung (còn nền tường và quầy), chỉ dùng khi chưa có hai loại trên.
- * nho là bản nhỏ cho thẻ và hàng chọn ly.
+ * nho là bản nhỏ cho thẻ, ti là bản tí hon cho hàng chọn ly ở trang chủ (chưa có thì dùng nho).
  */
+const tiHon = (thuMuc: string, slug: string) => (coTep(`anh/${thuMuc}/ti/${slug}.webp`) ? `/anh/${thuMuc}/ti/${slug}.webp` : `/anh/${thuMuc}/nho/${slug}.webp`);
+
 export function hinhCua(slug: string, anh: string) {
   if (coTep(`anh/cat/${slug}.webp`) && coTep(`anh/cat/nho/${slug}.webp`))
-    return { kieu: 'cat' as const, src: `/anh/cat/${slug}.webp`, srcset: `/anh/cat/nho/${slug}.webp 480w, /anh/cat/${slug}.webp 1120w`, nho: `/anh/cat/nho/${slug}.webp` };
+    return { kieu: 'cat' as const, src: `/anh/cat/${slug}.webp`, srcset: `/anh/cat/nho/${slug}.webp 480w, /anh/cat/${slug}.webp 1120w`, nho: `/anh/cat/nho/${slug}.webp`, ti: tiHon('cat', slug) };
   if (coTep(`anh/ly/${slug}.webp`) && coTep(`anh/ly/nho/${slug}.webp`))
-    return { kieu: 'ly' as const, src: `/anh/ly/${slug}.webp`, srcset: '', nho: `/anh/ly/nho/${slug}.webp` };
-  return { kieu: 'anh' as const, src: `/anh/${anh}`, srcset: `/anh/nho/${anh} 600w, /anh/${anh} 1200w`, nho: `/anh/nho/${anh}` };
+    return { kieu: 'ly' as const, src: `/anh/ly/${slug}.webp`, srcset: '', nho: `/anh/ly/nho/${slug}.webp`, ti: tiHon('ly', slug) };
+  return { kieu: 'anh' as const, src: `/anh/${anh}`, srcset: `/anh/nho/${anh} 600w, /anh/${anh} 1200w`, nho: `/anh/nho/${anh}`, ti: `/anh/nho/${anh}` };
 }
 
 export type LySanKhau = Awaited<ReturnType<typeof layDsSanKhau>>[number];

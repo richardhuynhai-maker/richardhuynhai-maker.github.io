@@ -75,11 +75,11 @@ Trang chủ (`src/pages/index.astro`) là một "sân khấu" ly: chọn ly nào
 
 - `src/trang-chu.json`: toàn bộ chữ riêng của trang chủ, danh sách sáu ly nổi bật (`"slug"` trùng tên file công thức), chữ nền lớn, câu khẩu hiệu, ba nhãn và bộ màu viết tay của từng ly. `"tu_doi_giay"` trong `"san_khau"` là số giây trước khi tự đổi ly (ghi `0` để tắt). Tên ly, mô tả, nguyên liệu, thời gian và độ khó lấy thẳng từ file công thức, nên sửa công thức là trang chủ đổi theo.
 - `src/lib/san-khau.ts`: dựng dữ liệu từng ly cho sân khấu. Ly ngoài sáu ly nổi bật tự lấy chữ từ file công thức: tên (cũng là chữ nền lớn), nhóm cocktail và kiểu ly, mô tả, ba nguyên liệu chính.
-- `/du-lieu/san-khau.json` (sinh ra lúc build, từ `src/pages/du-lieu/san-khau.json.ts`): dữ liệu mọi ly. Trang chủ chỉ nhúng sẵn sáu ly đầu; trình duyệt tải file này khi rảnh hoặc khi khách chọn ly khác.
+- `/du-lieu/san-khau.json` (sinh ra lúc build, từ `src/pages/du-lieu/san-khau.json.ts`): dữ liệu mọi ly. Trang chủ chỉ nhúng sẵn sáu ly đầu; trình duyệt chỉ tải file này khi khách chạm vào hàng chọn ly, hoặc khi sân khấu tự đổi gần hết sáu ly đầu.
 - Màu từng ly: `src/lib/mau-ly.js` đọc màu nước trong ảnh công thức (bỏ tường, quầy và đèn phía sau), `src/lib/bang-mau.js` dựng bộ màu (nền, chữ nền, chữ, nút) và tự chỉnh độ sáng để chữ đủ tương phản (chữ ít nhất 7:1, nút ít nhất 4.5:1). Ly nào màu tự lấy chưa đúng thì ghi màu nước đúng vào `src/mau-ly.json`, ví dụ `"cuba-libre": "#4a2618"`. Sáu ly nổi bật dùng bộ màu viết tay trong `src/trang-chu.json`.
 - Ảnh ly trên sân khấu, lấy theo thứ tự:
   1. Ảnh Nano Banana đặt trong `anh-goc/trang-chu/<tên file công thức>.png` (hoặc `.jpg`, `.webp`). Bước `prebuild` (`scripts/cat-nen.mjs`) tự tách nền ra `public/anh/cat/` trước mỗi lần build; thư mục này là đồ sinh ra, không lưu vào git. Cách tạo ảnh, nguyên liệu bay, vật trên thẻ kiến thức và ly rỗng cuối trang: xem `PROMPT-ANH-TRANG-CHU.md`.
-  2. Ảnh tách nền tự động từ ảnh công thức: `public/anh/ly/<tên file công thức>.webp` và bản nhỏ trong `public/anh/ly/nho/` (có lưu vào git). Tạo bằng `scripts/tach-nen-ly.mjs` (cách chạy ghi ở đầu file).
+  2. Ảnh tách nền tự động từ ảnh công thức: `public/anh/ly/<tên file công thức>.webp`, bản nhỏ cho thẻ trong `public/anh/ly/nho/` và bản tí hon (vài KB) cho hàng chọn ly trong `public/anh/ly/ti/` (có lưu vào git). Tạo bằng `scripts/tach-nen-ly.mjs` (cách chạy ghi ở đầu file).
   3. Ảnh công thức đặt trong khung vòm, khi ly chưa có hai loại ảnh trên.
 - `src/styles/trang-chu.css` và `src/scripts/trang-chu.js`: giao diện và chuyển động, chỉ dùng cho trang chủ. Các trang khác vẫn dùng `src/styles/global.css`.
 - `src/lib/nhan-luong.js`: nhân định lượng theo số ly và đổi ml sang oz cho bảng "Pha ly này".
@@ -88,6 +88,12 @@ Trang chủ (`src/pages/index.astro`) là một "sân khấu" ly: chọn ly nào
 Đổi một ly trong sáu ly nổi bật: sửa `"slug"` trong `src/trang-chu.json` sang công thức khác (công thức đó phải có `"anh"`), rồi sửa chữ nền, khẩu hiệu, nhãn và màu cho hợp. Sai `"slug"` thì build báo lỗi ngay.
 
 Thêm công thức mới thì sân khấu tự có thêm ly đó, với màu lấy từ ảnh. Ảnh ly tách nền thì phải tạo thêm: nhờ Claude chạy `scripts/tach-nen-ly.mjs` cho ly mới (lệnh này cần thư viện gần 800 MB nên không chạy lúc build), hoặc tạo ảnh Nano Banana theo mục E của `PROMPT-ANH-TRANG-CHU.md`. Chưa có thì ly mới hiện bằng ảnh công thức trong khung vòm.
+
+## Phông chữ
+Phông chữ nằm ngay trên website (`public/phong-chu/`, khai báo trong `src/styles/phong-chu.css`), không tải từ Google Fonts nữa: trang mở nhanh hơn vì không phải gọi thêm tên miền khác, và mỗi file chỉ chứa chữ Latin, toàn bộ chữ tiếng Việt cùng các ký tự website đang dùng (cả bộ khoảng 230 KB, trước đây trang chủ tải gần 700 KB phông).
+
+- Phông cần ngay khi mở trang được tải trước bằng thuộc tính `phongTruoc` của `src/layouts/Goc.astro` (mặc định chữ thân bài; trang chủ và trang công thức thêm chữ tiêu đề).
+- Đổi phông, thêm độ đậm, hay nội dung có ký tự lạ (ký hiệu, chữ nước ngoài) thì chạy lại `scripts/tai-phong-chu.mjs` (cần `pip install fonttools brotli`; cách chạy ghi ở đầu file). Ký tự chưa có trong phông vẫn hiện, bằng phông dự phòng của máy.
 
 ## Đăng thay đổi
 Lưu thay đổi bằng git rồi đẩy lên GitHub:

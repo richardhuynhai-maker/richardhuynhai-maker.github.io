@@ -1,5 +1,6 @@
 ---
 // Khung chung của mọi trang: thẻ head (SEO), đầu trang, chân trang.
+import '../styles/phong-chu.css';
 import '../styles/global.css';
 import Ly from '../components/Ly.astro';
 import { CH, MENU, TEN, URL_GOC, mangXaHoi } from '../lib/site';
@@ -17,8 +18,10 @@ interface Props {
   lopThan?: string;
   /** Biến CSS gắn lên <body> (như màu riêng của ly trên trang công thức), để đầu trang và nội dung cùng dùng. */
   kieuThan?: string;
+  /** Phông cần ngay khi mở trang (tên file trong public/phong-chu, bỏ đuôi), tải trước để chữ không nhảy. */
+  phongTruoc?: string[];
 }
-const { tieuDe, moTa, loaiOg = 'website', muc, lapChiMuc = true, anhOg, phuDau = false, lopThan, kieuThan } = Astro.props;
+const { tieuDe, moTa, loaiOg = 'website', muc, lapChiMuc = true, anhOg, phuDau = false, lopThan, kieuThan, phongTruoc = ['be-vietnam-pro-400'] } = Astro.props;
 const urlDayDu = URL_GOC + Astro.url.pathname;
 const kenh = mangXaHoi();
 // Thống kê Cloudflare Web Analytics: không dùng cookie, chỉ gắn khi đã điền mã hợp lệ trong cau-hinh.json.
@@ -45,9 +48,7 @@ const maThongKe = /^[0-9a-f]{32}$/i.test(CH.cloudflare_analytics ?? '') ? CH.clo
     <meta name="theme-color" content="#12100d" />
     <meta name="msvalidate.01" content="3552E770EF05A5E756C6E0F9DC4DE99F" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:wght@600;700&display=swap" />
+    {phongTruoc.map((ten) => <link rel="preload" href={`/phong-chu/${ten}.woff2`} as="font" type="font/woff2" crossorigin />)}
     <slot name="head" />
     {maThongKe && (
       <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: maThongKe })}></script>

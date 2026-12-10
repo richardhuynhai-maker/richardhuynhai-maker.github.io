@@ -103,11 +103,11 @@ const giot = Array.from({ length: SO_GIOT }, (_, k) => ({
   phuDau={Boolean(d.anh)}
   lopThan={coLy ? 'co-mau-ly' : undefined}
   kieuThan={kieuThan}
+  phongTruoc={coLy ? ['be-vietnam-pro-400', 'archivo-900', 'fraunces-400-500'] : undefined}
 >
   <Fragment slot="head">
     <JsonLd data={duLieu} />
     {d.mua_do && <MuaDoDePhaCss />}
-    {coLy && <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..500&family=JetBrains+Mono:wght@400;500&display=swap" />}
   </Fragment>
   <article>
     {coLy && hinh ? (
