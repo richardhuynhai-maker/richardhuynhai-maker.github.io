@@ -1,10 +1,18 @@
 ---
+// Trang chủ kiểu "sân khấu chọn ly": chọn một ly, cả trang đổi màu theo ly đó; cuộn xuống thì màu
+// của ly chảy thành giọt lên phần thực đơn bên dưới.
+// Chữ và màu riêng của trang chủ nằm trong src/trang-chu.json. Tên ly, nguyên liệu, thời gian, độ khó
+// lấy thẳng từ file công thức, nên sửa công thức là trang chủ tự đổi theo.
+import { existsSync } from 'node:fs';
+import path from 'node:path';
 import Goc from '../layouts/Goc.astro';
 import JsonLd from '../components/JsonLd.astro';
-import TheCongThuc from '../components/TheCongThuc.astro';
-import TheBai from '../components/TheBai.astro';
+import Ly from '../components/Ly.astro';
 import { layCongThuc, layKienThuc } from '../lib/du-lieu';
-import { CH, TEN, URL_GOC, toChuc } from '../lib/site';
+import { tenGoc } from '../lib/danh-sach-mua.js';
+import { CH, CONG_CU, KIEU, TEN, TEN_DA, TEN_LY, URL_GOC, chuThoiGian, toChuc, tron } from '../lib/site';
+import ND from '../trang-chu.json';
+import '../styles/trang-chu.css';
 
 const congThuc = await layCongThuc();
 const kienThuc = await layKienThuc();
@@ -18,75 +26,304 @@ const duLieuWeb = {
   publisher: toChuc(),
 };
 const duLieuToChuc = { '@context': 'https://schema.org', ...toChuc(), description: CH.gioi_thieu_ngan };
-// Ly cocktail nổi bật ở đầu trang chủ: Espresso Martini cà phê phin, công thức mang dấu ấn Việt Nam.
-const noiBat = congThuc.find((r) => r.id === 'espresso-martini-ca-phe-phin' && r.data.anh) ?? congThuc.find((r) => r.data.anh);
+
+// Ảnh ly tách nền: ảnh gốc đặt trong anh-goc/trang-chu/, scripts/cat-nen.mjs tách nền trước mỗi lần
+// build và ghi ra public/anh/cat/. Ly nào có ảnh tách nền thì trang dùng ảnh đó; ly nào chưa có thì
+// dùng ảnh công thức hiện tại đặt trong khung vòm. Xem PROMPT-ANH-TRANG-CHU.md.
+const coTep = (duongDan: string) => existsSync(path.join(process.cwd(), 'public', duongDan));
+const haiSo = (n: number) => String(n).padStart(2, '0');
+const boNgoac = (s: string) => s.split(' (')[0];
+const cham = (s: string) => (/[.!?…]$/.test(s) ? s : `${s}.`);
+const kieuMau = (m: (typeof ND.ly)[number]['mau']) =>
+  `--tc-bg:${m.nen};--tc-ghost:${m.chu_nen};--tc-ink:${m.muc};--tc-acc:${m.nhan};--tc-on-acc:${m.tren_nhan}`;
+const tuyChon = /không bắt buộc|tùy chọn|tùy thích/i;
+
+const dsLy = ND.ly.map((c, i) => {
+  const r = congThuc.find((x) => x.id === c.slug);
+  if (!r) throw new Error(`src/trang-chu.json: không tìm thấy công thức "${c.slug}" trong src/noi-dung/cong-thuc/`);
+  const d = r.data;
+  if (!d.anh) throw new Error(`src/trang-chu.json: công thức "${c.slug}" chưa có ảnh ("anh")`);
+  return {
+    ...c,
+    i,
+    so: haiSo(i + 1),
+    id: r.id,
+    d,
+    ten: boNgoac(d.ten),
+    duongDan: `/cong-thuc/${r.id}/`,
+    dongNhan: `${d.ruou_nen} · ${KIEU[d.kieu]} · ${chuThoiGian(d)}`,
+    cat: coTep(`anh/cat/${c.slug}.webp`) && coTep(`anh/cat/nho/${c.slug}.webp`),
+    noi: [1, 2, 3].filter((n) => coTep(`anh/cat/${c.slug}-${n}.webp`)),
+    nguyenLieu: d.nguyen_lieu.map((n) => {
+      const ten = tron(n.ten);
+      return { luong: n.luong, ten: tenGoc(ten) + (tuyChon.test(ten) ? ' (tùy chọn)' : '') };
+    }),
+    thongSo: [KIEU[d.kieu], boNgoac(TEN_LY[d.ly]), TEN_DA[d.da]],
+  };
+});
+const dau = dsLy[0];
+// Các cách pha có trong sáu ly, theo thứ tự xuất hiện: dùng cho hàng nút lọc.
+const kieuCo = [...new Set(dsLy.map((x) => x.d.kieu))];
+// Dữ liệu cho trình duyệt: đủ để đổi ly và tính lại định lượng, không cần tải thêm gì.
+const duLieuSan = dsLy.map((x) => ({
+  slug: x.id,
+  ten: x.ten,
+  duongDan: x.duongDan,
+  chuNen: x.chu_nen,
+  mau: x.mau,
+  kieu: x.d.kieu,
+  thongSo: x.thongSo,
+  nl: x.nguyenLieu,
+}));
+// Tiêu đề bài rút gọn cho thẻ: phần trước dấu ":" hoặc "(" đầu tiên, hoặc hết câu hỏi đầu tiên.
+const tieuDeNgan = (s: string) => (/^[^:?(]+\??/.exec(s)?.[0] ?? s).trim();
+const tuCau = ND.cau_noi.cau.split(' ');
+const chuLon = [...ND.ket.chu_lon];
+// Ảnh tách nền luôn có hai cỡ cố định do scripts/cat-nen.mjs xuất ra: 1120×1400 và 480×600.
+const anhCat = (x: (typeof dsLy)[number]) => ({ src: `/anh/cat/${x.id}.webp`, srcset: `/anh/cat/nho/${x.id}.webp 480w, /anh/cat/${x.id}.webp 1120w` });
+const anhLon = (x: (typeof dsLy)[number]) => ({ src: `/anh/${x.d.anh}`, srcset: `/anh/nho/${x.d.anh} 600w, /anh/${x.d.anh} 1200w` });
 ---
 <Goc
   tieuDe={`${TEN}: Học pha cocktail tại nhà`}
   moTa="Công thức cocktail chuẩn định lượng theo ml, hướng dẫn pha chế dễ hiểu cho người mới và cẩm nang quán bar cocktail ở Sài Gòn."
   muc="/"
-  phuDau={Boolean(noiBat)}
+  phuDau
+  lopThan="trang-chu"
 >
   <JsonLd slot="head" data={duLieuWeb} />
   <JsonLd slot="head" data={duLieuToChuc} />
+  <script slot="head" is:inline>document.documentElement.classList.add('js');</script>
+  <link slot="head" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..500&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <style slot="head" is:inline set:html={`:root{${kieuMau(dau.mau)};--san-nen:${dau.mau.nen}}`}></style>
+  <a slot="dau-trang" class="tc-dau-nut" href="/cong-thuc/">Tìm công thức</a>
 
-  <section class="stage">
-    {noiBat && <img class="stage-img" src={`/anh/${noiBat.data.anh}`} alt={`Ly ${noiBat.data.ten}`} width="1200" height="800" fetchpriority="high" decoding="async" />}
-    <div class="wrap stage-body">
-      <div>
-        <p class="eyebrow">/ {TEN}</p>
-        <h1 class="display">Học pha cocktail tại nhà, khám phá quầy bar Sài Gòn</h1>
-        <p class="kicker">Công thức chuẩn · định lượng theo ml · dễ hiểu cho người mới</p>
-        <form class="quick-find" action="/cong-thuc/" method="get" role="search">
-          <label class="sr-only" for="tim-nhanh">Tìm công thức theo tên hoặc nguyên liệu</label>
-          <input id="tim-nhanh" name="q" type="search" placeholder="Nhà bạn có gì? Chanh dây, cà phê, gin..." autocomplete="off" />
-          <button class="btn" type="submit">Tìm công thức</button>
-        </form>
-      </div>
-      <div class="stage-side">
-        <a class="btn ghost" href="/cong-thuc/">Xem tất cả công thức</a>
-        <a class="btn ghost" href="/kien-thuc/khi-nao-lac-khi-nao-khuay/">Lắc hay khuấy?</a>
-        {CH.threads && <a class="btn ghost" href={CH.threads} rel="me noopener">Theo dõi trên Threads</a>}
-        {noiBat && <p class="stage-note">Trong ảnh: <a href={`/cong-thuc/${noiBat.id}/`}>{noiBat.data.ten}</a> · Ảnh minh họa tạo bằng AI</p>}
-      </div>
-    </div>
-  </section>
+  <div class="tc" data-tc>
+    <section class="tc-san" data-san data-nen="mau" aria-label="Chọn một ly để xem nhanh công thức">
+      <svg class="tc-phu" data-phu aria-hidden="true"><path d="" /></svg>
+      <p class="tc-chu-nen" aria-hidden="true"><span data-chu-nen>{dau.chu_nen}</span></p>
 
-  <section class="section">
-    <div class="wrap">
-      <div class="section-head"><h2>Mới bắt đầu? Đi theo 3 bước</h2></div>
-      <ol class="start">
-        <li><a href="/kien-thuc/dung-cu-pha-che-co-ban/"><span class="num">1</span><strong>Chuẩn bị dụng cụ</strong><span class="desc">Dùng đồ có sẵn trong nhà, chưa cần mua gì.</span></a></li>
-        <li><a href="/kien-thuc/khi-nao-lac-khi-nao-khuay/"><span class="num">2</span><strong>Hiểu lắc và khuấy</strong><span class="desc">Một quy tắc ngắn giúp bạn pha đúng phần lớn công thức.</span></a></li>
-        <li><a href="/cong-thuc/mojito/"><span class="num">3</span><strong>Pha ly đầu tiên</strong><span class="desc">Mojito: dễ pha, mát lạnh, chanh và bạc hà mua ở chợ là có.</span></a></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="section alt">
-    <div class="wrap">
-      <div class="section-head"><h2>Công thức cocktail</h2><a href="/cong-thuc/">Xem tất cả →</a></div>
-      <div class="grid">{congThuc.slice(0, 6).map((r) => <TheCongThuc r={r} />)}</div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <div class="section-head"><h2>Kiến thức pha chế</h2><a href="/kien-thuc/">Xem tất cả →</a></div>
-      <div class="grid">{kienThuc.map((b) => <TheBai b={b} />)}</div>
-    </div>
-  </section>
-
-  <section class="section" style="padding-top:0">
-    <div class="wrap">
-      <div class="banner">
-        <div>
-          <p class="eyebrow">Đang xây dựng</p>
-          <h2>Cẩm nang quán bar cocktail Sài Gòn</h2>
-          <p>Speakeasy, rooftop, quán giá mềm cho người mới. Mỗi quán đều được kiểm tra thông tin trước khi đăng.</p>
+      <div class="tc-san-trong">
+        <div class="tc-trai">
+          <h1 class="tc-h1">Học pha cocktail tại nhà, khám phá quầy bar Sài Gòn</h1>
+          <div class="tc-loi-khung">
+            {dsLy.map((x) => (
+              <article class="tc-loi" data-loi={x.i} hidden={x.i !== 0}>
+                <p class="tc-so"><span>{x.so}</span><i></i><span>{x.dongNhan}</span></p>
+                <h2 class="tc-ten"><a href={x.duongDan}>{x.ten}</a></h2>
+                <p class="tc-khau">{x.khau_hieu}</p>
+                <p class="tc-mo-ta">{cham(x.d.ten_phu)}</p>
+                <ul class="tc-nhan">{x.nhan.map((n) => <li>{n}</li>)}</ul>
+                <p class="tc-do-kho"><span>Độ khó</span><strong>{x.d.do_kho}</strong></p>
+              </article>
+            ))}
+          </div>
         </div>
-        <a class="btn" href="/quan-bar/">Xem cẩm nang</a>
+
+        <div class="tc-giua" data-keo>
+          {dsLy.map((x) => (
+            <figure class="tc-anh" data-anh={x.i} hidden={x.i !== 0}>
+              {x.cat ? (
+                <>
+                  {x.noi.map((n) => x.i === 0
+                    ? <img class={`tc-noi tc-noi-${n}`} src={`/anh/cat/${x.id}-${n}.webp`} alt="" decoding="async" />
+                    : <img class={`tc-noi tc-noi-${n}`} data-src={`/anh/cat/${x.id}-${n}.webp`} alt="" decoding="async" />)}
+                  {x.i === 0
+                    ? <img class="tc-cat" src={anhCat(x).src} srcset={anhCat(x).srcset} sizes="(min-width: 1100px) 520px, 330px" alt={`Ly ${x.ten}`} width="1120" height="1400" fetchpriority="high" decoding="async" />
+                    : <img class="tc-cat" data-src={anhCat(x).src} data-srcset={anhCat(x).srcset} sizes="(min-width: 1100px) 520px, 330px" alt={`Ly ${x.ten}`} width="1120" height="1400" decoding="async" />}
+                </>
+              ) : (
+                <span class="tc-cua" style={`--td:${x.tieu_diem}`}>
+                  {x.i === 0
+                    ? <img src={anhLon(x).src} srcset={anhLon(x).srcset} sizes="(min-width: 1100px) 780px, 520px" alt={`Ly ${x.ten}`} width="1200" height="800" fetchpriority="high" decoding="async" />
+                    : <img data-src={anhLon(x).src} data-srcset={anhLon(x).srcset} sizes="(min-width: 1100px) 780px, 520px" alt={`Ly ${x.ten}`} width="1200" height="800" decoding="async" />}
+                </span>
+              )}
+            </figure>
+          ))}
+        </div>
+
+        <aside class="tc-bang" aria-label={ND.san_khau.nhan_bang}>
+          <header class="tc-bang-dau">
+            <p class="tc-bang-h">{ND.san_khau.nhan_bang}</p>
+            <p class="tc-bang-ten" data-b-ten>{dau.ten}</p>
+          </header>
+          <div class="tc-nhom tc-can-js">
+            <p class="tc-lbl" id="tc-lbl-so-ly">Số ly</p>
+            <div class="tc-seg" role="group" aria-labelledby="tc-lbl-so-ly">
+              {[1, 2, 4].map((n) => <button type="button" data-so-ly={n} aria-pressed={n === 1 ? 'true' : 'false'}>{n} ly</button>)}
+            </div>
+            <p class="tc-ghi" data-b-ghi hidden>Bình lắc thường chỉ đủ chỗ cho 2 ly, hãy lắc thành nhiều mẻ.</p>
+          </div>
+          <div class="tc-nhom tc-can-js">
+            <p class="tc-lbl" id="tc-lbl-don-vi">Đơn vị</p>
+            <div class="tc-seg" role="group" aria-labelledby="tc-lbl-don-vi">
+              <button type="button" data-don-vi="ml" aria-pressed="true">ml</button>
+              <button type="button" data-don-vi="oz" aria-pressed="false">oz</button>
+            </div>
+            <p class="tc-ghi">Quy ước pha chế: 30 ml = 1 oz.</p>
+          </div>
+          <div class="tc-nhom">
+            <p class="tc-lbl">Cách pha</p>
+            <ul class="tc-thong-so" data-b-thong-so>{dau.thongSo.map((t) => <li>{t}</li>)}</ul>
+          </div>
+          <div class="tc-nhom">
+            <p class="tc-lbl">Nguyên liệu <span data-b-cho>cho 1 ly</span></p>
+            <ul class="tc-nl" data-b-nl>
+              {dau.nguyenLieu.map((n) => <li><span>{n.ten}</span><span>{n.luong}</span></li>)}
+            </ul>
+          </div>
+          <footer class="tc-bang-cuoi">
+            <a class="tc-nut vien" data-b-mua href={`/cong-cu/danh-sach-mua/?ct=${dau.id}:1`}>{ND.san_khau.nut_mua}</a>
+            <a class="tc-nut dac" data-b-xem href={dau.duongDan}>{ND.san_khau.nut_xem} <span aria-hidden="true">→</span></a>
+          </footer>
+        </aside>
+
+        <div class="tc-bo-chon">
+          <div class="tc-hang-chon">
+            <button type="button" class="tc-mui tc-can-js" data-lui aria-label="Ly trước"><span aria-hidden="true">‹</span></button>
+            <ul class="tc-ds-chon" aria-label="Sáu ly trên quầy">
+              {dsLy.map((x) => (
+                <li>
+                  <a class="tc-chon" href={x.duongDan} data-chon={x.i} aria-current={x.i === 0 ? 'true' : undefined} style={`--c:${x.mau.nen};--td:${x.tieu_diem}`}>
+                    <img src={`/anh/nho/${x.d.anh}`} alt="" width="600" height="400" decoding="async" />
+                    <span class="sr-only">{x.ten}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <button type="button" class="tc-mui tc-can-js" data-toi aria-label="Ly tiếp theo"><span aria-hidden="true">›</span></button>
+          </div>
+          <p class="tc-dem tc-can-js" aria-hidden="true">
+            <span><b data-dem>01</b> / {haiSo(dsLy.length)}</span>
+            <span class="tc-thanh"><i data-thanh style={`--k:${1 / dsLy.length}`}></i></span>
+            <span>{ND.san_khau.keo}</span>
+          </p>
+        </div>
+      </div>
+      <p class="tc-ghi-anh">{ND.san_khau.ghi_chu_anh}</p>
+    </section>
+
+    <section class="tc-quay" id="tren-quay" data-nen="sang" data-quay>
+      <svg class="tc-giot" data-giot aria-hidden="true"><path d="" /></svg>
+      <div class="tc-khung">
+        <p class="tc-nhan-muc" data-reveal>{ND.tren_quay.nhan} · {congThuc.length} công thức</p>
+        <h2 class="tc-lon tc-lon--giay" data-reveal>{ND.tren_quay.tieu_de[0]}<br />{ND.tren_quay.tieu_de[1]}</h2>
+        <div class="tc-loc" data-reveal>
+          <div class="tc-loc-nut tc-can-js" role="group" aria-label="Lọc sáu ly theo cách pha" data-loc>
+            <button type="button" data-kieu="" aria-pressed="true">{ND.tren_quay.tat_ca}</button>
+            {kieuCo.map((k) => <button type="button" data-kieu={k} aria-pressed="false">{KIEU[k]}</button>)}
+          </div>
+          <a class="tc-xem-het" href="/cong-thuc/">Xem cả {congThuc.length} công thức <span aria-hidden="true">+</span></a>
+        </div>
+        <ul class="tc-luoi" data-luoi>
+          {dsLy.map((x, i) => (
+            <li class="tc-the" data-kieu={x.d.kieu} data-reveal style={`${kieuMau(x.mau)};--i:${i % 3};--n:${[...x.chu_nen].length}`}>
+              <span class="tc-the-chu" aria-hidden="true">{x.chu_nen}</span>
+              <div class={x.cat ? 'tc-the-anh cat' : 'tc-the-anh'} style={`--td:${x.tieu_diem}`}>
+                {x.cat
+                  ? <img src={`/anh/cat/nho/${x.id}.webp`} alt="" width="480" height="600" loading="lazy" decoding="async" />
+                  : <img src={`/anh/nho/${x.d.anh}`} alt="" width="600" height="400" loading="lazy" decoding="async" />}
+              </div>
+              <div class="tc-the-than">
+                <p class="tc-the-nhan"><span>{x.d.ruou_nen} · {KIEU[x.d.kieu]}</span><strong>{chuThoiGian(x.d)}</strong></p>
+                <h3 class="tc-the-ten"><a href={x.duongDan}>{x.ten}</a></h3>
+                <p class="tc-the-mo-ta">{cham(x.d.ten_phu)}</p>
+                <div class="tc-the-nut">
+                  <a class="tc-nut vien" href={x.duongDan} aria-label={`${ND.tren_quay.nut_xem} ${x.ten}`}>{ND.tren_quay.nut_xem}</a>
+                  <a class="tc-nut dac" href={`/cong-cu/danh-sach-mua/?ct=${x.id}:1`} aria-label={`Danh sách mua cho ${x.ten}`}>{ND.tren_quay.nut_mua} <span aria-hidden="true">+</span></a>
+                </div>
+              </div>
+            </li>
+          ))}
+        </ul>
+        <p class="tc-rong" data-rong hidden>Không có ly nào trong sáu ly này pha theo cách đó.</p>
+      </div>
+    </section>
+
+    <section class="tc-hoc" data-nen="toi">
+      <div class="tc-khung">
+        <p class="tc-nhan-muc" data-reveal>{ND.kien_thuc.nhan} · {kienThuc.length} bài</p>
+        <h2 class="tc-lon tc-lon--cau-vong" data-reveal>{ND.kien_thuc.tieu_de[0]}<br />{ND.kien_thuc.tieu_de[1]}</h2>
+        <div class="tc-buoc-khung" data-reveal>
+          <h3 class="tc-buoc-h">Mới bắt đầu? Đi theo 3 bước</h3>
+          <ol class="tc-buoc">
+            {ND.kien_thuc.ba_buoc.map((b, i) => (
+              <li><a href={b.duong_dan}><span class="so" aria-hidden="true">{i + 1}</span><strong>{b.ten}</strong><span class="mo-ta">{b.mo_ta}</span></a></li>
+            ))}
+          </ol>
+        </div>
+        <ul class="tc-luoi tc-luoi--bai">
+          {kienThuc.map((b, i) => (
+            <li class="tc-bai" data-reveal style={`${kieuMau(dsLy[i % dsLy.length].mau)};--i:${i % 3}`}>
+              <a href={`/kien-thuc/${b.id}/`}>
+                <span class="tc-bai-so" aria-hidden="true">{haiSo(i + 1)}</span>
+                <h3>{tieuDeNgan(b.data.tieu_de)}</h3>
+                <p>{b.data.mo_ta}</p>
+                <span class="tc-bai-phut">{b.data.thoi_gian_doc} phút đọc</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+
+    <div class="tc-chay" data-nen="toi" data-chay aria-hidden="true">
+      <div class="tc-chay-dai" data-chay-dai>
+        {[0, 1, 2].map(() => dsLy.map((x, i) => (
+          <>
+            <span class={i % 2 ? 'rong' : 'dac'} style={`--c:${x.mau.chay}`}>{x.chu_nen}</span>
+            <svg class="giot" viewBox="0 0 20 28" style={`--c:${x.mau.chay}`}><path d="M10 1C10 1 2 12 2 18a8 8 0 0 0 16 0C18 12 10 1 10 1z" /></svg>
+          </>
+        )))}
       </div>
     </div>
-  </section>
+
+    <section class="tc-cau" data-nen="toi">
+      <div class="tc-khung tc-cau-luoi">
+        <p class="tc-cau-nhan">{ND.cau_noi.nhan}</p>
+        <p class="tc-cau-chu" data-cau>{tuCau.map((t) => <><span>{t}</span>{' '}</>)}</p>
+        <p class="tc-cau-ben">{congThuc.length} công thức, định lượng theo ml. {ND.cau_noi.ben_canh} <a href={ND.cau_noi.lien_ket.duong_dan}>{ND.cau_noi.lien_ket.chu} →</a></p>
+      </div>
+    </section>
+
+    <section class="tc-ket" data-nen="toi">
+      <div class="tc-khung tc-ket-luoi">
+        <div class="tc-ket-trai">
+          <h2 class="tc-lon tc-lon--nho">{ND.ket.tieu_de[0]}<br />{ND.ket.tieu_de[1]}</h2>
+          <p class="tc-ket-mo-ta">{ND.ket.mo_ta}</p>
+          <form class="tc-tim" action="/cong-thuc/" method="get" role="search">
+            <label class="sr-only" for="tim-nhanh">Tìm công thức theo tên hoặc nguyên liệu</label>
+            <input id="tim-nhanh" name="q" type="search" placeholder={ND.ket.goi_y} autocomplete="off" />
+            <button type="submit">{ND.ket.nut}</button>
+          </form>
+        </div>
+        <div class="tc-ket-ly">
+          <Ly ly="coupe" lop="tc-ly-trong" />
+          <p>{congThuc.length + 1} / ??? · {ND.ket.ly_trong}</p>
+        </div>
+        <div class="tc-ket-cot">
+          <div>
+            <h3>Công cụ</h3>
+            <ul>{CONG_CU.map((c) => <li><a href={c.duongDan}>{c.ten}</a></li>)}</ul>
+          </div>
+          <div>
+            <h3>Khám phá</h3>
+            <ul>
+              <li><a href={ND.ket.quan_bar.duong_dan}>{ND.ket.quan_bar.ten}</a> <span class="tc-moi">{ND.ket.quan_bar.nhan}</span></li>
+              <li><a href="/cong-thuc/khong-can-binh-lac/">Cocktail không cần bình lắc</a></li>
+              <li><a href="/cach-tinh-luong-con/">Cách tính lượng cồn</a></li>
+              {CH.threads && <li><a href={CH.threads} rel="me noopener">Theo dõi trên Threads</a></li>}
+            </ul>
+          </div>
+        </div>
+      </div>
+      <p class="tc-chu-lon" aria-hidden="true"><span data-vua>{chuLon.map((k) => (k === ' ' ? ' ' : <b data-chu={k.toUpperCase()}>{k}</b>))}</span></p>
+    </section>
+  </div>
+
+  <script type="application/json" id="tc-du-lieu" set:html={JSON.stringify(duLieuSan).replace(/</g, '\\u003c')}></script>
 </Goc>
+
+<script>
+  import '../scripts/trang-chu.js';
+</script>

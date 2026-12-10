@@ -70,6 +70,17 @@ Bản in dùng `@media print` ở cuối `src/styles/global.css`. Phần có cla
 
 Trang [Cocktail không cần bình lắc](/cong-thuc/khong-can-binh-lac/) tự liệt kê mọi công thức có `"kieu"` là `rot`, `khuay` hoặc `dam` (xem `src/lib/khong-binh-lac.ts`). Thêm một công thức rót thẳng, khuấy hay dầm thì trang tự cập nhật. Các dòng Chày dầm, Ly khuấy và Dụng cụ lọc đá trong bảng dụng cụ chỉ hiện khi có công thức cần: hàng Chày dầm gồm mọi món `dam` cộng món kiểu khác có bước nhắc "chày dầm"; hàng Ly khuấy lấy món có bước nhắc "ly khuấy"; hàng Dụng cụ lọc đá lấy món có bước nhắc "lọc". Vì vậy hãy viết bước pha cho đúng tên dụng cụ. Cột "Thay bằng" trong bảng dụng cụ của trang này phải khớp với bảng trong bài Dụng cụ pha chế cơ bản.
 
+## Trang chủ
+Trang chủ (`src/pages/index.astro`) là một "sân khấu" sáu ly: chọn ly nào thì cả trang đổi màu theo ly đó, cuộn xuống thì màu chảy thành giọt lên phần thực đơn.
+
+- `src/trang-chu.json`: toàn bộ chữ riêng của trang chủ, danh sách sáu ly (`"slug"` trùng tên file công thức), chữ nền lớn, câu khẩu hiệu, ba nhãn và bộ màu của từng ly. Tên ly, mô tả, nguyên liệu, thời gian và độ khó lấy thẳng từ file công thức, nên sửa công thức là trang chủ đổi theo.
+- `src/styles/trang-chu.css` và `src/scripts/trang-chu.js`: giao diện và chuyển động, chỉ dùng cho trang chủ. Các trang khác vẫn dùng `src/styles/global.css`.
+- `src/lib/nhan-luong.js`: nhân định lượng theo số ly và đổi ml sang oz cho bảng "Pha ly này".
+- Ảnh ly đứng riêng trên nền màu: xem `PROMPT-ANH-TRANG-CHU.md`. Đặt ảnh vào `anh-goc/trang-chu/`, bước `prebuild` (`scripts/cat-nen.mjs`) tự tách nền ra `public/anh/cat/` trước mỗi lần build. Thư mục `public/anh/cat/` là đồ sinh ra, không lưu vào git.
+- Trang vẫn đọc được khi tắt JavaScript, và bỏ hết chuyển động khi máy bật "giảm chuyển động".
+
+Đổi một ly trong sáu ly: sửa `"slug"` trong `src/trang-chu.json` sang công thức khác (công thức đó phải có `"anh"`), rồi sửa chữ nền, khẩu hiệu, nhãn và màu cho hợp. Sai `"slug"` thì build báo lỗi ngay.
+
 ## Đăng thay đổi
 Lưu thay đổi bằng git rồi đẩy lên GitHub:
 

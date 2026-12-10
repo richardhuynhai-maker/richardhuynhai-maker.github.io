@@ -1,0 +1,91 @@
+{
+  "ghi_chu": "Toàn bộ chữ và màu riêng của trang chủ. Tên ly, nguyên liệu, thời gian, độ khó lấy từ file công thức (src/noi-dung/cong-thuc/), không ghi lại ở đây. Màu mỗi ly: nen = màu nền, chay = màu chữ trên dải chữ chạy nền tối, chu_nen = màu chữ lớn sau ly, muc = màu chữ, nhan/tren_nhan = màu nút. tieu_diem = điểm giữ trong khung khi cắt ảnh.",
+  "san_khau": {
+    "nhan_bang": "Pha ly này",
+    "keo": "Kéo để đổi ly",
+    "nut_xem": "Xem cách pha",
+    "nut_mua": "Danh sách mua",
+    "ghi_chu_anh": "Ảnh minh họa tạo bằng AI"
+  },
+  "ly": [
+    {
+      "slug": "negroni",
+      "chu_nen": "NEGRONI",
+      "khau_hieu": "Đắng, ngọt, đỏ ruby.",
+      "nhan": ["Gin", "Campari", "Vermouth đỏ"],
+      "mau": { "nen": "#7a1420", "chay": "#ef3b52", "chu_nen": "#63101a", "muc": "#fff3e8", "nhan": "#ffb9a3", "tren_nhan": "#3b0a10" },
+      "tieu_diem": "50% 50%"
+    },
+    {
+      "slug": "mojito",
+      "chu_nen": "MOJITO",
+      "khau_hieu": "Mát lạnh, thơm bạc hà.",
+      "nhan": ["Rum trắng", "Chanh xanh", "Bạc hà"],
+      "mau": { "nen": "#a9cf8e", "chay": "#a9cf8e", "chu_nen": "#96bf7a", "muc": "#14301a", "nhan": "#1f4a2a", "tren_nhan": "#e9f7dc" },
+      "tieu_diem": "50% 50%"
+    },
+    {
+      "slug": "martini-chanh-day",
+      "chu_nen": "CHANH DÂY",
+      "khau_hieu": "Chua thơm, vàng rực.",
+      "nhan": ["Vodka", "Chanh dây tươi", "Vani"],
+      "mau": { "nen": "#eec23d", "chay": "#eec23d", "chu_nen": "#dcae26", "muc": "#2e1905", "nhan": "#4a2608", "tren_nhan": "#ffe9a6" },
+      "tieu_diem": "47% 50%"
+    },
+    {
+      "slug": "blue-lagoon",
+      "chu_nen": "LAGOON",
+      "khau_hieu": "Xanh biển, dễ uống.",
+      "nhan": ["Vodka", "Blue curaçao", "Soda chanh"],
+      "mau": { "nen": "#8fcdf2", "chay": "#8fcdf2", "chu_nen": "#77bce6", "muc": "#0d2a52", "nhan": "#10336e", "tren_nhan": "#dff2ff" },
+      "tieu_diem": "50% 50%"
+    },
+    {
+      "slug": "aviation",
+      "chu_nen": "AVIATION",
+      "khau_hieu": "Tím nhạt, thơm hoa.",
+      "nhan": ["Gin", "Maraschino", "Hoa violet"],
+      "mau": { "nen": "#4b2a8f", "chay": "#a987f2", "chu_nen": "#3e2179", "muc": "#f4ecff", "nhan": "#dccbff", "tren_nhan": "#27124f" },
+      "tieu_diem": "50% 50%"
+    },
+    {
+      "slug": "espresso-martini-ca-phe-phin",
+      "chu_nen": "CÀ PHÊ",
+      "khau_hieu": "Đắng sâu, rất Sài Gòn.",
+      "nhan": ["Vodka", "Cà phê phin", "Rượu mùi cà phê"],
+      "mau": { "nen": "#17110d", "chay": "#e9d3ae", "chu_nen": "#30241a", "muc": "#f3e7d3", "nhan": "#e9d3ae", "tren_nhan": "#1c130b" },
+      "tieu_diem": "42% 50%"
+    }
+  ],
+  "tren_quay": {
+    "nhan": "Thực đơn",
+    "tieu_de": ["Sáu ly", "trên quầy"],
+    "tat_ca": "Tất cả",
+    "nut_xem": "Xem công thức",
+    "nut_mua": "Mua đồ"
+  },
+  "kien_thuc": {
+    "nhan": "Kiến thức pha chế",
+    "tieu_de": ["Biết vì sao,", "rồi hãy lắc."],
+    "ba_buoc": [
+      { "duong_dan": "/kien-thuc/dung-cu-pha-che-co-ban/", "ten": "Chuẩn bị dụng cụ", "mo_ta": "Dùng đồ có sẵn trong nhà, chưa cần mua gì." },
+      { "duong_dan": "/kien-thuc/khi-nao-lac-khi-nao-khuay/", "ten": "Hiểu lắc và khuấy", "mo_ta": "Một quy tắc ngắn giúp bạn pha đúng phần lớn công thức." },
+      { "duong_dan": "/cong-thuc/mojito/", "ten": "Pha ly đầu tiên", "mo_ta": "Mojito: dễ pha, mát lạnh, chanh và bạc hà mua ở chợ là có." }
+    ]
+  },
+  "cau_noi": {
+    "nhan": "Saigon Shake & Stir",
+    "cau": "Một ly ngon không cần quầy bar đắt tiền. Chỉ cần đong cho đúng, lắc cho đủ lạnh, rồi thong thả uống đến giọt cuối.",
+    "ben_canh": "Mỗi trang công thức ghi rõ mức kiểm chứng: đã đối chiếu nguồn, đã pha thử hay đã có bartender duyệt.",
+    "lien_ket": { "duong_dan": "/cach-kiem-chung/", "chu": "Cách kiểm chứng" }
+  },
+  "ket": {
+    "tieu_de": ["Nhà bạn", "có gì?"],
+    "mo_ta": "Gõ một nguyên liệu, xem ngay ly nào pha được.",
+    "goi_y": "Chanh dây, cà phê, gin...",
+    "nut": "Tìm công thức",
+    "ly_trong": "Ly tiếp theo còn trống.",
+    "quan_bar": { "nhan": "Đang xây dựng", "ten": "Cẩm nang quán bar Sài Gòn", "duong_dan": "/quan-bar/" },
+    "chu_lon": "Shake & Stir"
+  }
+}
