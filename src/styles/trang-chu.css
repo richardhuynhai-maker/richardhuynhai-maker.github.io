@@ -238,7 +238,7 @@ body.trang-chu .site-header .logo { color: currentColor; }
 .tc-noi { position: absolute; width: clamp(64px, 9vw, 132px); height: auto; filter: drop-shadow(0 14px 18px rgb(0 0 0 / .22)); }
 .tc-noi-1 { left: -6%; top: 14%; transform: translate3d(calc(var(--px, 0) * -22px), calc(var(--py, 0) * -14px), 0) rotate(-12deg); }
 .tc-noi-2 { right: -8%; top: 8%; transform: translate3d(calc(var(--px, 0) * 26px), calc(var(--py, 0) * -18px), 0) rotate(14deg); }
-.tc-noi-3 { right: -4%; bottom: 20%; transform: translate3d(calc(var(--px, 0) * 34px), calc(var(--py, 0) * 20px), 0) rotate(-6deg); }
+.tc-noi-3 { z-index: 2; right: -4%; bottom: 20%; transform: translate3d(calc(var(--px, 0) * 34px), calc(var(--py, 0) * 20px), 0) rotate(-6deg); }
 
 /* Bảng "Pha ly này" */
 .tc-bang {
@@ -633,6 +633,27 @@ body.trang-chu .site-header .logo { color: currentColor; }
   overflow: hidden;
 }
 .tc-bai-phut { font: 500 .62rem/1 var(--f-mono); letter-spacing: .18em; text-transform: uppercase; opacity: .86; }
+/* Thẻ có ảnh vật (tách nền từ ảnh Nano Banana): vật nằm góc trên bên phải, đè lên số thứ tự */
+.tc-bai.co-anh a { min-height: 330px; }
+.tc-bai-anh {
+  position: absolute;
+  top: 16px;
+  right: 5%;
+  z-index: 1;
+  width: auto;
+  height: 50%;
+  max-width: 60%;
+  object-fit: contain;
+  filter: drop-shadow(0 18px 20px rgb(0 0 0 / .28));
+  --xoay: -6deg;
+  transform: rotate(var(--xoay));
+  transition: transform .7s var(--e-vao);
+  pointer-events: none;
+}
+.tc-bai:nth-child(even) .tc-bai-anh { --xoay: 7deg; }
+.tc-bai a:hover .tc-bai-anh { transform: translateY(-8px) rotate(calc(var(--xoay) * .4)) scale(1.04); }
+.tc-bai.co-anh h3, .tc-bai.co-anh p, .tc-bai.co-anh .tc-bai-phut { position: relative; z-index: 2; }
+.tc-ly-trong--anh { width: auto; height: clamp(190px, 24vw, 330px); max-width: 100%; object-fit: contain; filter: drop-shadow(0 24px 30px rgb(0 0 0 / .5)); }
 
 /* ------------------------------------------------------------ Dải chữ chạy */
 .tc-chay { overflow: clip; background: var(--dem); border-top: 1px solid rgb(244 239 229 / .08); padding: clamp(26px, 4vw, 56px) 0; }
@@ -770,5 +791,6 @@ body.trang-chu .site-header .logo { color: currentColor; }
 }
 @media (hover: none) {
   .tc-nut:hover, .tc-chon:hover, .tc-bai a:hover, .tc-dau-nut:hover, .tc-tim button:hover { transform: none; }
+  .tc-bai a:hover .tc-bai-anh { transform: rotate(var(--xoay)); }
   .tc-the:hover .tc-the-anh img { transform: none; }
 }

@@ -76,7 +76,7 @@ Trang chủ (`src/pages/index.astro`) là một "sân khấu" sáu ly: chọn ly
 - `src/trang-chu.json`: toàn bộ chữ riêng của trang chủ, danh sách sáu ly (`"slug"` trùng tên file công thức), chữ nền lớn, câu khẩu hiệu, ba nhãn và bộ màu của từng ly. Tên ly, mô tả, nguyên liệu, thời gian và độ khó lấy thẳng từ file công thức, nên sửa công thức là trang chủ đổi theo.
 - `src/styles/trang-chu.css` và `src/scripts/trang-chu.js`: giao diện và chuyển động, chỉ dùng cho trang chủ. Các trang khác vẫn dùng `src/styles/global.css`.
 - `src/lib/nhan-luong.js`: nhân định lượng theo số ly và đổi ml sang oz cho bảng "Pha ly này".
-- Ảnh ly đứng riêng trên nền màu: xem `PROMPT-ANH-TRANG-CHU.md`. Đặt ảnh vào `anh-goc/trang-chu/`, bước `prebuild` (`scripts/cat-nen.mjs`) tự tách nền ra `public/anh/cat/` trước mỗi lần build. Thư mục `public/anh/cat/` là đồ sinh ra, không lưu vào git.
+- Ảnh ly đứng riêng trên nền màu, nguyên liệu bay, vật trên thẻ kiến thức và ly rỗng cuối trang: xem `PROMPT-ANH-TRANG-CHU.md` (tạo bằng Nano Banana trong ứng dụng Gemini). Đặt ảnh vào `anh-goc/trang-chu/`, bước `prebuild` (`scripts/cat-nen.mjs`) tự tách nền ra `public/anh/cat/` trước mỗi lần build. Thư mục `public/anh/cat/` là đồ sinh ra, không lưu vào git.
 - Trang vẫn đọc được khi tắt JavaScript, và bỏ hết chuyển động khi máy bật "giảm chuyển động".
 
 Đổi một ly trong sáu ly: sửa `"slug"` trong `src/trang-chu.json` sang công thức khác (công thức đó phải có `"anh"`), rồi sửa chữ nền, khẩu hiệu, nhãn và màu cho hợp. Sai `"slug"` thì build báo lỗi ngay.

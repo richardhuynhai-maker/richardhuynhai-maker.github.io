@@ -1,10 +1,16 @@
 // Tách nền ảnh ly cho trang chủ.
 //
-// Đầu vào : anh-goc/trang-chu/<slug>.png|jpg|webp      ảnh ly trên nền phẳng một màu
-//           anh-goc/trang-chu/<slug>-1.png (… -2, -3)   nguyên liệu bay quanh ly (không bắt buộc)
-// Đầu ra  : public/anh/cat/<slug>.webp       1120×1400, nền trong suốt, ly đứng sát đáy khung
-//           public/anh/cat/nho/<slug>.webp   480×600, dùng cho thẻ ở phần "Sáu ly trên quầy"
-//           public/anh/cat/<slug>-N.webp     nguyên liệu bay, cắt sát mép
+// Đầu vào (anh-goc/trang-chu/, đuôi .png, .jpg hoặc .webp), ảnh nào cũng trên nền phẳng một màu:
+//   <slug>            một ly           -> public/anh/cat/<slug>.webp (1120×1400, ly đứng sát đáy khung)
+//                                         và public/anh/cat/nho/<slug>.webp (480×600, cho thẻ thực đơn)
+//   <slug>-noi        tấm 3 nguyên liệu xếp một hàng ngang -> public/anh/cat/<slug>-1.webp, -2, -3
+//                     (đếm từ trái sang phải)
+//   <slug>-1, -2, -3  từng nguyên liệu riêng lẻ (thay cho tấm -noi)
+//   kien-thuc-1..3    tấm 3 vật xếp một hàng ngang cho thẻ kiến thức -> public/anh/cat/kt/<bài>.webp;
+//                     bài nào ứng với vật nào: danh sách "anh" trong "kien_thuc" của src/trang-chu.json
+//   ly-trong          ly rỗng ở phần cuối trang -> public/anh/cat/ly-trong.webp
+//
+// Dấu ngôi sao nhỏ mà ứng dụng Gemini đóng ở góc dưới bên phải ảnh được tự xóa.
 //
 // Lệnh này tự chạy trước mỗi lần `npm run build` (xem "prebuild" trong package.json), nên chỉ cần
 // đặt ảnh vào anh-goc/trang-chu/ rồi đẩy lên GitHub. Thư mục public/anh/cat/ là đồ sinh ra, không
@@ -17,7 +23,7 @@
 // được giữ lại thành bóng đen mờ. Đặt lên đúng màu nền gốc thì ảnh tách ra trông y như ảnh gốc.
 //
 // Chạy tay: node scripts/cat-nen.mjs [--lai] [--vao=thu-muc] [--ra=thu-muc]
-import { existsSync, mkdirSync, readdirSync, statSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import path from 'node:path';
 
 const thamSo = process.argv.slice(2);
@@ -30,6 +36,8 @@ const LAM_LAI = co('lai');
 const KHUNG = { rong: 1120, cao: 1400 };
 const KHUNG_NHO = { rong: 480, cao: 600 };
 const CANH_NOI = 420; // cạnh dài nhất của ảnh nguyên liệu bay
+const CANH_KT = 560; // cạnh dài nhất của ảnh vật trên thẻ kiến thức
+const CANH_LY_TRONG = 900;
 const CANH_XU_LY = 1600; // ảnh lớn hơn thì thu lại trước khi tách cho nhanh
 const NGUONG = { duoi: 10, tren: 36, loang: 46, bong: 15 }; // khoảng cách màu (0–441) tới màu nền
 const O = 12; // cạnh ô lưới khi dựng "bản đồ màu nền"
@@ -197,34 +205,94 @@ function banDoNen(px, w, h, laNen) {
   };
 }
 
-// Xóa các đốm lẻ nhỏ còn sót lại trên nền (nhiễu, hạt bụi).
-function xoaDomLe(px, w, h) {
+// Chia phần còn lại thành các mảng liền nhau; xóa đốm nhiễu và dấu ngôi sao của Gemini ở góc dưới
+// bên phải. Trả về danh sách mảng còn giữ: { dt (số điểm), x0, y0, x1, y1, ds (vị trí các điểm) }.
+function donDep(px, w, h) {
   const nhan = new Int32Array(w * h);
   const hang = new Int32Array(w * h);
-  const nguong = Math.max(64, Math.round(w * h * 0.0002));
+  const nhoNhat = Math.max(64, Math.round(w * h * 0.0002));
+  const mang = [];
   let soNhan = 0;
   for (let bd = 0; bd < w * h; bd++) {
-    if (nhan[bd] || !px[bd * 4 + 3]) continue;
+    if (nhan[bd] || px[bd * 4 + 3] < 8) continue;
     soNhan++;
     let dau = 0;
     let cuoi = 0;
     hang[cuoi++] = bd;
     nhan[bd] = soNhan;
+    let x0 = w;
+    let y0 = h;
+    let x1 = 0;
+    let y1 = 0;
     while (dau < cuoi) {
       const i = hang[dau++];
       const x = i % w;
+      const y = (i / w) | 0;
+      if (x < x0) x0 = x;
+      if (x > x1) x1 = x;
+      if (y < y0) y0 = y;
+      if (y > y1) y1 = y;
       for (const j of [x > 0 ? i - 1 : -1, x < w - 1 ? i + 1 : -1, i - w, i + w]) {
-        if (j < 0 || j >= w * h || nhan[j] || !px[j * 4 + 3]) continue;
+        if (j < 0 || j >= w * h || nhan[j] || px[j * 4 + 3] < 8) continue;
         nhan[j] = soNhan;
         hang[cuoi++] = j;
       }
     }
-    if (cuoi < nguong) for (let k = 0; k < cuoi; k++) px[hang[k] * 4 + 3] = 0;
+    const ds = hang.slice(0, cuoi);
+    const ngoiSao = x0 > w * 0.8 && y0 > h * 0.8 && cuoi < w * h * 0.01;
+    if (cuoi < nhoNhat || ngoiSao) {
+      for (const i of ds) px[i * 4 + 3] = 0;
+      continue;
+    }
+    mang.push({ dt: cuoi, x0, y0, x1, y1, ds });
   }
+  return mang;
 }
 
-// Trả về { px, w, h, hop } đã có kênh trong suốt, hoặc { loi } nếu ảnh không tách được.
-async function tachNen(duongDan) {
+const xoaMang = (px, m) => {
+  for (const i of m.ds) px[i * 4 + 3] = 0;
+};
+const hopCua = (ds) => {
+  const x0 = Math.min(...ds.map((m) => m.x0));
+  const y0 = Math.min(...ds.map((m) => m.y0));
+  const x1 = Math.max(...ds.map((m) => m.x1));
+  const y1 = Math.max(...ds.map((m) => m.y1));
+  return { left: x0, top: y0, width: x1 - x0 + 1, height: y1 - y0 + 1 };
+};
+
+// Một vật: bỏ các mảnh vụn quá nhỏ so với mảng lớn nhất, trả về một khung bao.
+function motVat(px, mang) {
+  const lonNhat = Math.max(...mang.map((m) => m.dt));
+  const giu = mang.filter((m) => m.dt >= lonNhat * 0.005);
+  for (const m of mang) if (!giu.includes(m)) xoaMang(px, m);
+  return [hopCua(giu)];
+}
+
+// Tấm nhiều vật xếp một hàng ngang: gom các mảng chồng nhau theo chiều ngang thành từng vật,
+// giữ tối đa `so` vật lớn nhất, trả về khung bao của từng vật theo thứ tự từ trái sang phải.
+function nhieuVat(px, w, mang, so) {
+  const khe = Math.round(w * 0.012);
+  const nhom = [];
+  for (const m of [...mang].sort((a, b) => a.x0 - b.x0)) {
+    const cuoi = nhom.at(-1);
+    if (cuoi && m.x0 <= cuoi.x1 + khe) {
+      cuoi.ds.push(m);
+      cuoi.x1 = Math.max(cuoi.x1, m.x1);
+      cuoi.dt += m.dt;
+    } else nhom.push({ ds: [m], x1: m.x1, dt: m.dt });
+  }
+  const lonNhat = Math.max(...nhom.map((n) => n.dt));
+  const giu = nhom
+    .filter((n) => n.dt >= lonNhat * 0.04)
+    .sort((a, b) => b.dt - a.dt)
+    .slice(0, so);
+  for (const n of nhom) if (!giu.includes(n)) n.ds.forEach((m) => xoaMang(px, m));
+  return giu.sort((a, b) => a.ds[0].x0 - b.ds[0].x0).map((n) => hopCua(n.ds));
+}
+
+// Trả về { px, w, h, hops } (kênh trong suốt và khung bao từng vật), hoặc { loi } nếu không tách được.
+// so: số vật cần lấy trong ảnh (1 cho ảnh một vật, 3 cho tấm nhiều vật).
+async function tachNen(duongDan, so) {
   const { data: px, info } = await sharp(duongDan)
     .rotate()
     .resize({ width: CANH_XU_LY, height: CANH_XU_LY, fit: 'inside', withoutEnlargement: true })
@@ -302,47 +370,79 @@ async function tachNen(duongDan) {
         px[i * 4 + 3] = Math.round(a * 255);
       }
     }
-    xoaDomLe(px, w, h);
   }
 
-  let x0 = w;
-  let y0 = h;
-  let x1 = -1;
-  let y1 = -1;
+  const mang = donDep(px, w, h);
   let dac = 0;
-  for (let y = 0; y < h; y++) {
-    for (let x = 0; x < w; x++) {
-      const a = px[(y * w + x) * 4 + 3];
-      if (a < 8) continue;
-      if (a > 127) dac++;
-      if (x < x0) x0 = x;
-      if (x > x1) x1 = x;
-      if (y < y0) y0 = y;
-      if (y > y1) y1 = y;
-    }
-  }
+  for (let i = 0; i < w * h; i++) if (px[i * 4 + 3] > 127) dac++;
   const phan = dac / (w * h);
-  if (x1 < 0 || phan < 0.02) return { loi: 'sau khi tách không còn lại vật thể nào (ly trùng màu với nền?)' };
+  if (!mang.length || phan < 0.01) return { loi: 'sau khi tách không còn lại vật thể nào (vật trùng màu với nền?)' };
   if (phan > 0.85) return { loi: 'không tách được nền (nền không phẳng hoặc không nối liền với viền ảnh)' };
-  return { px, w, h, hop: { left: x0, top: y0, width: x1 - x0 + 1, height: y1 - y0 + 1 } };
+  const hops = so > 1 ? nhieuVat(px, w, mang, so) : motVat(px, mang);
+  if (hops.length < so) console.warn(`cat-nen: ${path.basename(duongDan)}: chỉ tìm thấy ${hops.length}/${so} vật (các vật cần cách nhau một khoảng trống).`);
+  return { px, w, h, hops };
 }
 
 const webp = { quality: 86, alphaQuality: 92, effort: 5 };
+const vua = (canh) => ({ width: canh, height: canh, fit: 'inside', withoutEnlargement: true });
+const ghiKhung = (anh, k, ra) =>
+  sharp(anh).resize({ width: k.rong, height: k.cao, fit: 'contain', position: 'south', background: TRONG }).webp(webp).toFile(ra);
+
+// Bài kiến thức ứng với từng vật trên ba tấm kien-thuc-1..3, theo thứ tự trái sang phải.
+let baiKienThuc = [];
+try {
+  baiKienThuc = JSON.parse(readFileSync(path.resolve('src/trang-chu.json'), 'utf8')).kien_thuc?.anh ?? [];
+} catch {
+  /* không có file nội dung: bỏ qua phần ảnh kiến thức */
+}
+
+// Ảnh gốc -> số vật cần lấy và danh sách { ra, ghi } cho từng vật.
+function keHoach(goc) {
+  const tep = (...p) => path.join(RA, ...p);
+  let m;
+  if ((m = /^kien-thuc-([1-3])$/.exec(goc))) {
+    const bai = baiKienThuc.slice((m[1] - 1) * 3, m[1] * 3);
+    return { so: 3, ra: bai.map((b) => ({ ra: tep('kt', `${b}.webp`), ghi: (anh, ra) => sharp(anh).resize(vua(CANH_KT)).webp(webp).toFile(ra) })) };
+  }
+  if ((m = /^(.+)-noi$/.exec(goc))) {
+    return { so: 3, ra: [1, 2, 3].map((n) => ({ ra: tep(`${m[1]}-${n}.webp`), ghi: (anh, ra) => sharp(anh).resize(vua(CANH_NOI)).webp(webp).toFile(ra) })) };
+  }
+  if (/-[1-3]$/.test(goc)) return { so: 1, ra: [{ ra: tep(`${goc}.webp`), ghi: (anh, ra) => sharp(anh).resize(vua(CANH_NOI)).webp(webp).toFile(ra) }] };
+  if (goc === 'ly-trong') return { so: 1, ra: [{ ra: tep('ly-trong.webp'), ghi: (anh, ra) => sharp(anh).resize(vua(CANH_LY_TRONG)).webp(webp).toFile(ra) }] };
+  return {
+    so: 1,
+    ra: [
+      {
+        ra: tep(`${goc}.webp`),
+        ghi: async (anh, ra) => {
+          await ghiKhung(anh, KHUNG, ra);
+          await ghiKhung(anh, KHUNG_NHO, tep('nho', `${goc}.webp`));
+        },
+      },
+    ],
+  };
+}
+
 let xong = 0;
 let boQua = 0;
 let conMoi = 0;
 for (const ten of tep) {
   const vao = path.join(VAO, ten);
   const goc = ten.replace(/\.[^.]+$/, '');
-  const laNoi = /-[1-3]$/.test(goc);
-  const ra = path.join(RA, `${goc}.webp`);
-  if (!LAM_LAI && existsSync(ra) && statSync(ra).mtimeMs >= statSync(vao).mtimeMs) {
+  const kh = keHoach(goc);
+  if (!kh.ra.length) {
+    console.warn(`cat-nen: BỎ QUA ${ten}: src/trang-chu.json chưa ghi bài kiến thức cho tấm này ("kien_thuc" > "anh").`);
+    boQua++;
+    continue;
+  }
+  const tgVao = statSync(vao).mtimeMs;
+  if (!LAM_LAI && kh.ra.every((r) => existsSync(r.ra) && statSync(r.ra).mtimeMs >= tgVao)) {
     conMoi++;
     continue;
   }
   let kq;
   try {
-    kq = await tachNen(vao);
+    kq = await tachNen(vao, kh.so);
   } catch (e) {
     kq = { loi: `không đọc được file (${e.message})` };
   }
@@ -351,16 +451,17 @@ for (const ten of tep) {
     console.warn(`cat-nen: BỎ QUA ${ten}: ${kq.loi}.`);
     continue;
   }
-  mkdirSync(path.join(RA, 'nho'), { recursive: true });
-  const cat = await sharp(kq.px, { raw: { width: kq.w, height: kq.h, channels: 4 } }).extract(kq.hop).png().toBuffer();
-  if (laNoi) {
-    await sharp(cat).resize({ width: CANH_NOI, height: CANH_NOI, fit: 'inside', withoutEnlargement: true }).webp(webp).toFile(ra);
-  } else {
-    const dat = (k) => sharp(cat).resize({ width: k.rong, height: k.cao, fit: 'contain', position: 'south', background: TRONG }).webp(webp);
-    await dat(KHUNG).toFile(ra);
-    await dat(KHUNG_NHO).toFile(path.join(RA, 'nho', `${goc}.webp`));
+  const goc4 = sharp(kq.px, { raw: { width: kq.w, height: kq.h, channels: 4 } }).png();
+  const toan = await goc4.toBuffer();
+  for (const [k, hop] of kq.hops.entries()) {
+    const r = kh.ra[k];
+    if (!r) break;
+    mkdirSync(path.dirname(r.ra), { recursive: true });
+    mkdirSync(path.join(RA, 'nho'), { recursive: true });
+    const anh = await sharp(toan).extract(hop).png().toBuffer();
+    await r.ghi(anh, r.ra);
+    console.log(`cat-nen: ${ten} -> ${path.relative(process.cwd(), r.ra)}`);
   }
   xong++;
-  console.log(`cat-nen: ${ten} -> ${path.relative(process.cwd(), ra)}`);
 }
-if (xong || boQua) console.log(`cat-nen: tách ${xong} ảnh, bỏ qua ${boQua}, giữ nguyên ${conMoi}.`);
+if (xong || boQua) console.log(`cat-nen: xử lý ${xong} ảnh, bỏ qua ${boQua}, giữ nguyên ${conMoi}.`);

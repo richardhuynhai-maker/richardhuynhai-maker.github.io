@@ -254,9 +254,10 @@ const anhLon = (x: (typeof dsLy)[number]) => ({ src: `/anh/${x.d.anh}`, srcset: 
         </div>
         <ul class="tc-luoi tc-luoi--bai">
           {kienThuc.map((b, i) => (
-            <li class="tc-bai" data-reveal style={`${kieuMau(dsLy[i % dsLy.length].mau)};--i:${i % 3}`}>
+            <li class={coTep(`anh/cat/kt/${b.id}.webp`) ? 'tc-bai co-anh' : 'tc-bai'} data-reveal style={`${kieuMau(dsLy[i % dsLy.length].mau)};--i:${i % 3}`}>
               <a href={`/kien-thuc/${b.id}/`}>
                 <span class="tc-bai-so" aria-hidden="true">{haiSo(i + 1)}</span>
+                {coTep(`anh/cat/kt/${b.id}.webp`) && <img class="tc-bai-anh" src={`/anh/cat/kt/${b.id}.webp`} alt="" loading="lazy" decoding="async" />}
                 <h3>{tieuDeNgan(b.data.tieu_de)}</h3>
                 <p>{b.data.mo_ta}</p>
                 <span class="tc-bai-phut">{b.data.thoi_gian_doc} phút đọc</span>
@@ -298,7 +299,9 @@ const anhLon = (x: (typeof dsLy)[number]) => ({ src: `/anh/${x.d.anh}`, srcset: 
           </form>
         </div>
         <div class="tc-ket-ly">
-          <Ly ly="coupe" lop="tc-ly-trong" />
+          {coTep('anh/cat/ly-trong.webp')
+            ? <img class="tc-ly-trong tc-ly-trong--anh" src="/anh/cat/ly-trong.webp" alt="" loading="lazy" decoding="async" />
+            : <Ly ly="coupe" lop="tc-ly-trong" />}
           <p>{congThuc.length + 1} / ??? · {ND.ket.ly_trong}</p>
         </div>
         <div class="tc-ket-cot">
