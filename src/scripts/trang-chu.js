@@ -231,9 +231,11 @@ function sanKhau(san) {
     const cao = san.clientHeight;
     const ds = taoGiot(rong, 11 + hienTai * 17);
     const dai = Math.min(cao * 0.36, 320);
-    const batDau = performance.now();
+    // Mốc bắt đầu lấy từ khung hình đầu tiên, cùng đồng hồ với các khung sau.
+    let batDau = -1;
     duongPhu.style.fill = mau;
     const buoc = (t) => {
+      if (batDau < 0) batDau = t;
       const k = kep((t - batDau) / 1050);
       const day = noi(-dai - 12, cao + 6, vaoRa(k));
       duongPhu.setAttribute('d', veGiot(ds, rong, day, (g) => g.dai * dai));
