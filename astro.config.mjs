@@ -8,5 +8,6 @@ const caiDat = JSON.parse(readFileSync(new URL('./src/cau-hinh.json', import.met
 export default defineConfig({
   site: caiDat.dia_chi_web,
   trailingSlash: 'always',
-  build: { format: 'directory' },
+  // CSS gắn thẳng vào từng trang: khách từ Google thường chỉ mở một trang, không phải chờ tải file CSS riêng mới thấy chữ.
+  build: { format: 'directory', inlineStylesheets: 'always' },
 });

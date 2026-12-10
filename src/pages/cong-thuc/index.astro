@@ -66,6 +66,7 @@ const cachPha = (Object.entries(KIEU) as [string, string][]).filter(([k]) => ds.
         </div>
         <p class="finder-count" aria-live="polite" data-dem>{ds.length} công thức</p>
       </form>
+      <h2 class="sr-only">Danh sách {ds.length} công thức</h2>
       <div class="grid" data-luoi>{ds.map((r) => <TheCongThuc r={r} />)}</div>
       <p class="empty" data-rong hidden>Chưa có công thức phù hợp. Thử bỏ bớt bộ lọc hoặc tìm bằng từ khác.</p>
     </div>
