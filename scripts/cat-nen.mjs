@@ -15,7 +15,8 @@
 // Lệnh này tự chạy trước mỗi lần `npm run build` (xem "prebuild" trong package.json), nên chỉ cần
 // đặt ảnh vào anh-goc/trang-chu/ rồi đẩy lên GitHub. Thư mục public/anh/cat/ là đồ sinh ra, không
 // lưu vào git. Ảnh nào không tách được (nền không phẳng, ly chạm mép...) thì bị bỏ qua kèm lời
-// nhắc, và trang chủ vẫn dùng ảnh công thức đặt trong khung vòm cho ly đó.
+// nhắc, và trang chủ vẫn dùng ảnh tách nền tự động (public/anh/ly/, xem scripts/tach-nen-ly.mjs)
+// cho ly đó, hoặc ảnh công thức đặt trong khung vòm nếu chưa có.
 //
 // Cách tách: màu nền lấy từ viền ảnh; vùng nền là vùng nối liền với viền có màu gần màu nền.
 // Phần bên trong ly không bị đụng tới, kể cả khi màu nước gần giống màu nền. Mép ly được làm mềm

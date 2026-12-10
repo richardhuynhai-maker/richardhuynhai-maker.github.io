@@ -1,0 +1,9 @@
+{
+  "ghi_chu": "Màu riêng của từng ly. Mặc định màu được đọc tự động từ ảnh công thức (src/lib/mau-ly.js). Ly nào ra màu chưa đúng thì ghi màu chính của ly vào đây dạng \"slug\": \"#mã-màu\"; các màu chữ, nút, nền tối hay sáng được tính từ màu này. Sáu ly trên sân khấu trang chủ lấy màu ở src/trang-chu.json.",
+  "mau": {
+    "clover-club": "#e98a9b",
+    "cosmopolitan": "#e8667c",
+    "french-martini": "#8e2a4f",
+    "cuba-libre": "#4a2618"
+  }
+}

@@ -71,15 +71,23 @@ Bản in dùng `@media print` ở cuối `src/styles/global.css`. Phần có cla
 Trang [Cocktail không cần bình lắc](/cong-thuc/khong-can-binh-lac/) tự liệt kê mọi công thức có `"kieu"` là `rot`, `khuay` hoặc `dam` (xem `src/lib/khong-binh-lac.ts`). Thêm một công thức rót thẳng, khuấy hay dầm thì trang tự cập nhật. Các dòng Chày dầm, Ly khuấy và Dụng cụ lọc đá trong bảng dụng cụ chỉ hiện khi có công thức cần: hàng Chày dầm gồm mọi món `dam` cộng món kiểu khác có bước nhắc "chày dầm"; hàng Ly khuấy lấy món có bước nhắc "ly khuấy"; hàng Dụng cụ lọc đá lấy món có bước nhắc "lọc". Vì vậy hãy viết bước pha cho đúng tên dụng cụ. Cột "Thay bằng" trong bảng dụng cụ của trang này phải khớp với bảng trong bài Dụng cụ pha chế cơ bản.
 
 ## Trang chủ
-Trang chủ (`src/pages/index.astro`) là một "sân khấu" sáu ly: chọn ly nào thì cả trang đổi màu theo ly đó, cuộn xuống thì màu chảy thành giọt lên phần thực đơn.
+Trang chủ (`src/pages/index.astro`) là một "sân khấu" ly: chọn ly nào thì cả trang đổi màu theo ly đó, cuộn xuống thì màu chảy thành giọt lên phần thực đơn. Sân khấu có đủ mọi công thức: sáu ly nổi bật đứng đầu, sau đó là các công thức còn lại. Lúc khách chưa chọn gì, sân khấu tự đổi sang ly kế tiếp sau vài giây; khách bấm, kéo hay dùng phím là dừng tự đổi.
 
-- `src/trang-chu.json`: toàn bộ chữ riêng của trang chủ, danh sách sáu ly (`"slug"` trùng tên file công thức), chữ nền lớn, câu khẩu hiệu, ba nhãn và bộ màu của từng ly. Tên ly, mô tả, nguyên liệu, thời gian và độ khó lấy thẳng từ file công thức, nên sửa công thức là trang chủ đổi theo.
+- `src/trang-chu.json`: toàn bộ chữ riêng của trang chủ, danh sách sáu ly nổi bật (`"slug"` trùng tên file công thức), chữ nền lớn, câu khẩu hiệu, ba nhãn và bộ màu viết tay của từng ly. `"tu_doi_giay"` trong `"san_khau"` là số giây trước khi tự đổi ly (ghi `0` để tắt). Tên ly, mô tả, nguyên liệu, thời gian và độ khó lấy thẳng từ file công thức, nên sửa công thức là trang chủ đổi theo.
+- `src/lib/san-khau.ts`: dựng dữ liệu từng ly cho sân khấu. Ly ngoài sáu ly nổi bật tự lấy chữ từ file công thức: tên (cũng là chữ nền lớn), nhóm cocktail và kiểu ly, mô tả, ba nguyên liệu chính.
+- `/du-lieu/san-khau.json` (sinh ra lúc build, từ `src/pages/du-lieu/san-khau.json.ts`): dữ liệu mọi ly. Trang chủ chỉ nhúng sẵn sáu ly đầu; trình duyệt tải file này khi rảnh hoặc khi khách chọn ly khác.
+- Màu từng ly: `src/lib/mau-ly.js` đọc màu nước trong ảnh công thức (bỏ tường, quầy và đèn phía sau), `src/lib/bang-mau.js` dựng bộ màu (nền, chữ nền, chữ, nút) và tự chỉnh độ sáng để chữ đủ tương phản (chữ ít nhất 7:1, nút ít nhất 4.5:1). Ly nào màu tự lấy chưa đúng thì ghi màu nước đúng vào `src/mau-ly.json`, ví dụ `"cuba-libre": "#4a2618"`. Sáu ly nổi bật dùng bộ màu viết tay trong `src/trang-chu.json`.
+- Ảnh ly trên sân khấu, lấy theo thứ tự:
+  1. Ảnh Nano Banana đặt trong `anh-goc/trang-chu/<tên file công thức>.png` (hoặc `.jpg`, `.webp`). Bước `prebuild` (`scripts/cat-nen.mjs`) tự tách nền ra `public/anh/cat/` trước mỗi lần build; thư mục này là đồ sinh ra, không lưu vào git. Cách tạo ảnh, nguyên liệu bay, vật trên thẻ kiến thức và ly rỗng cuối trang: xem `PROMPT-ANH-TRANG-CHU.md`.
+  2. Ảnh tách nền tự động từ ảnh công thức: `public/anh/ly/<tên file công thức>.webp` và bản nhỏ trong `public/anh/ly/nho/` (có lưu vào git). Tạo bằng `scripts/tach-nen-ly.mjs` (cách chạy ghi ở đầu file).
+  3. Ảnh công thức đặt trong khung vòm, khi ly chưa có hai loại ảnh trên.
 - `src/styles/trang-chu.css` và `src/scripts/trang-chu.js`: giao diện và chuyển động, chỉ dùng cho trang chủ. Các trang khác vẫn dùng `src/styles/global.css`.
 - `src/lib/nhan-luong.js`: nhân định lượng theo số ly và đổi ml sang oz cho bảng "Pha ly này".
-- Ảnh ly đứng riêng trên nền màu, nguyên liệu bay, vật trên thẻ kiến thức và ly rỗng cuối trang: xem `PROMPT-ANH-TRANG-CHU.md` (tạo bằng Nano Banana trong ứng dụng Gemini). Đặt ảnh vào `anh-goc/trang-chu/`, bước `prebuild` (`scripts/cat-nen.mjs`) tự tách nền ra `public/anh/cat/` trước mỗi lần build. Thư mục `public/anh/cat/` là đồ sinh ra, không lưu vào git.
-- Trang vẫn đọc được khi tắt JavaScript, và bỏ hết chuyển động khi máy bật "giảm chuyển động".
+- Trang vẫn đọc được khi tắt JavaScript (hàng ảnh chọn ly thành link thường sang trang công thức), và bỏ hết chuyển động khi máy bật "giảm chuyển động".
 
-Đổi một ly trong sáu ly: sửa `"slug"` trong `src/trang-chu.json` sang công thức khác (công thức đó phải có `"anh"`), rồi sửa chữ nền, khẩu hiệu, nhãn và màu cho hợp. Sai `"slug"` thì build báo lỗi ngay.
+Đổi một ly trong sáu ly nổi bật: sửa `"slug"` trong `src/trang-chu.json` sang công thức khác (công thức đó phải có `"anh"`), rồi sửa chữ nền, khẩu hiệu, nhãn và màu cho hợp. Sai `"slug"` thì build báo lỗi ngay.
+
+Thêm công thức mới thì sân khấu tự có thêm ly đó, với màu lấy từ ảnh. Ảnh ly tách nền thì phải tạo thêm: nhờ Claude chạy `scripts/tach-nen-ly.mjs` cho ly mới (lệnh này cần thư viện gần 800 MB nên không chạy lúc build), hoặc tạo ảnh Nano Banana theo mục E của `PROMPT-ANH-TRANG-CHU.md`. Chưa có thì ly mới hiện bằng ảnh công thức trong khung vòm.
 
 ## Đăng thay đổi
 Lưu thay đổi bằng git rồi đẩy lên GitHub:

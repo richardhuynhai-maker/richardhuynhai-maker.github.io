@@ -2,10 +2,18 @@
   "ghi_chu": "Toàn bộ chữ và màu riêng của trang chủ. Tên ly, nguyên liệu, thời gian, độ khó lấy từ file công thức (src/noi-dung/cong-thuc/), không ghi lại ở đây. Màu mỗi ly: nen = màu nền, chay = màu chữ trên dải chữ chạy nền tối, chu_nen = màu chữ lớn sau ly, muc = màu chữ, nhan/tren_nhan = màu nút. tieu_diem = điểm giữ trong khung khi cắt ảnh.",
   "san_khau": {
     "nhan_bang": "Pha ly này",
-    "keo": "Kéo để đổi ly",
+    "keo": "Kéo hoặc bấm để đổi ly",
     "nut_xem": "Xem cách pha",
     "nut_mua": "Danh sách mua",
-    "ghi_chu_anh": "Ảnh minh họa tạo bằng AI"
+    "ghi_chu_anh": "Ảnh minh họa tạo bằng AI",
+    "nut_ngau_nhien": "Ly ngẫu nhiên",
+    "_tu_doi": "Sân khấu tự đổi sang ly kế tiếp sau tu_doi_giay giây, cho đến khi khách bấm, kéo hay gõ phím trên sân khấu. Đặt 0 để tắt. Máy khách chọn giảm chuyển động thì không tự đổi.",
+    "tu_doi_giay": 6,
+    "tu_doi_dung": "Dừng tự đổi ly",
+    "tu_doi_chay": "Tiếp tục tự đổi ly",
+    "_tro": "Chữ trong vòng tròn đi theo con trỏ chuột (chỉ máy có chuột): khi ở trên ảnh ly, trên hàng chọn ly.",
+    "tro_keo": "Kéo",
+    "tro_chon": "Chọn"
   },
   "ly": [
     {
@@ -59,12 +67,14 @@
   ],
   "tren_quay": {
     "nhan": "Thực đơn",
+    "tro": "Xem",
     "tieu_de": ["Sáu ly", "trên quầy"],
     "tat_ca": "Tất cả",
     "nut_xem": "Xem công thức",
     "nut_mua": "Mua đồ"
   },
   "kien_thuc": {
+    "tro": "Đọc",
     "_anh": "Bài có ảnh vật trên thẻ, theo thứ tự ba tấm kien-thuc-1..3 (mỗi tấm 3 vật, trái sang phải). Xem PROMPT-ANH-TRANG-CHU.md.",
     "anh": [
       "khi-nao-lac-khi-nao-khuay", "dung-cu-pha-che-co-ban", "cach-lam-syrup-duong",

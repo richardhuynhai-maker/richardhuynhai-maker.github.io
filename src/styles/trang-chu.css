@@ -124,6 +124,18 @@ body.trang-chu .site-header .logo { color: currentColor; }
   color: var(--tc-ghost);
   transition: color .6s var(--e-mem);
 }
+/* Chữ lớn của ly cũ khi đang trượt ra */
+.tc-chu-nen .tc-chu-cu { position: absolute; left: 50%; top: 0; translate: -50% 0; }
+/* Giọt nước màu bắn ngang sân khấu lúc đổi ly */
+.tc-bay { position: absolute; inset: 0; z-index: 2; overflow: hidden; pointer-events: none; }
+.tc-bay i {
+  position: absolute;
+  left: 0;
+  top: 0;
+  border-radius: 50%;
+  background-image: radial-gradient(circle at 34% 30%, rgb(255 255 255 / .6), rgb(255 255 255 / 0) 38%);
+  will-change: transform, opacity;
+}
 .tc-san-trong {
   position: relative;
   z-index: 3;
@@ -198,8 +210,8 @@ body.trang-chu .site-header .logo { color: currentColor; }
 .tc-do-kho strong { font: 800 1.7rem/1 var(--f-lon); font-stretch: 90%; letter-spacing: -.02em; }
 /* Chữ của ly mới trồi lên lần lượt */
 @keyframes tc-len {
-  from { opacity: 0; transform: translate3d(0, 18px, 0); }
-  to { opacity: 1; transform: none; }
+  from { opacity: 0; transform: translate3d(0, 18px, 0); filter: blur(8px); }
+  to { opacity: 1; transform: none; filter: blur(0); }
 }
 .tc-loi.vao > * { animation: tc-len .75s var(--e-vao) both; animation-delay: calc(var(--k, 0) * 70ms + 300ms); }
 .tc-loi > :nth-child(2) { --k: 1; }
@@ -235,6 +247,27 @@ body.trang-chu .site-header .logo { color: currentColor; }
 .tc-cua img { width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: var(--td, 50% 50%); -webkit-user-drag: none; user-select: none; }
 /* Ảnh đã tách nền (public/anh/cat/) */
 .tc-cat { position: relative; z-index: 1; height: 100%; max-height: 640px; width: auto; max-width: 118%; object-fit: contain; filter: drop-shadow(0 30px 34px rgb(0 0 0 / .28)); -webkit-user-drag: none; user-select: none; }
+/* Ly tách tự động từ ảnh công thức (public/anh/ly/): ảnh cắt sát ly, nên ly đứng trên một "mặt quầy" chung ở đáy khung
+   và ly thấp (rocks, coupe) được thu nhỏ theo --cao-ly để không to ngang ly cao. */
+/* Hàng lưới cao đúng bằng khung (minmax(0, 1fr)) để chiều cao % của ảnh tính theo khung, không theo cỡ ảnh gốc. */
+.tc-anh--ly { grid-template: minmax(0, 1fr) / minmax(0, 1fr); place-items: end center; padding-bottom: 4%; }
+.tc-anh--ly .tc-cat {
+  height: calc(92% * var(--cao-ly, 1));
+  max-height: calc(600px * var(--cao-ly, 1));
+  max-width: 100%;
+  filter: drop-shadow(0 26px 26px rgb(0 0 0 / .3)) drop-shadow(0 2px 3px rgb(0 0 0 / .25));
+}
+.tc-anh--ly::after {
+  content: "";
+  position: absolute;
+  bottom: calc(4% - 10px);
+  left: 50%;
+  width: min(62%, 300px);
+  height: 26px;
+  translate: -50% 0;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgb(0 0 0 / .34), rgb(0 0 0 / 0));
+}
 .tc-noi { position: absolute; width: clamp(64px, 9vw, 132px); height: auto; filter: drop-shadow(0 14px 18px rgb(0 0 0 / .22)); }
 .tc-noi-1 { left: -6%; top: 14%; transform: translate3d(calc(var(--px, 0) * -22px), calc(var(--py, 0) * -14px), 0) rotate(-12deg); }
 .tc-noi-2 { right: -8%; top: 8%; transform: translate3d(calc(var(--px, 0) * 26px), calc(var(--py, 0) * -18px), 0) rotate(14deg); }
@@ -328,9 +361,27 @@ body.trang-chu .site-header .logo { color: currentColor; }
 .tc-nut.vien:hover { border-color: var(--tc-ink); }
 
 /* Hàng chọn ly */
-.tc-bo-chon { display: grid; justify-items: center; gap: 12px; min-width: 0; }
-.tc-hang-chon { display: flex; align-items: center; gap: 12px; max-width: 100%; }
-.tc-ds-chon { display: flex; gap: 8px; }
+.tc-bo-chon { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 12px; min-width: 0; }
+.tc-hang-chon { display: flex; align-items: center; gap: 12px; width: min(100%, 760px); }
+/* Hàng ảnh nhỏ của mọi ly: cuộn ngang trong khung riêng, mờ dần ở hai đầu */
+.tc-ds-chon {
+  position: relative;
+  display: flex;
+  flex: 1;
+  gap: 8px;
+  min-width: 0;
+  padding: 7px 26px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 34px, #000 calc(100% - 34px), transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 34px, #000 calc(100% - 34px), transparent);
+}
+.tc-ds-chon::-webkit-scrollbar { display: none; }
+.tc-ds-chon li { flex: none; }
+.js .tc-ds-chon { cursor: grab; }
+.tc-ds-chon.dang-keo { cursor: grabbing; }
+.tc-ds-chon.dang-keo a { pointer-events: none; }
 .tc-chon {
   position: relative;
   display: block;
@@ -342,7 +393,9 @@ body.trang-chu .site-header .logo { color: currentColor; }
   box-shadow: 0 0 0 1px color-mix(in srgb, var(--tc-ink) 30%, transparent);
   transition: transform .4s var(--e-nay), box-shadow .3s var(--e-mem);
 }
-.tc-chon img { width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: var(--td, 50% 50%); transform: scale(1.5); }
+.tc-chon img { width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: var(--td, 50% 50%); transform: scale(1.5); -webkit-user-drag: none; user-select: none; }
+/* Ảnh nhỏ là ly đã tách nền: đặt ly lên màu của nó, chân ly chạm mép dưới vòng tròn */
+.tc-chon--ly img, .tc-chon--cat img { object-fit: contain; object-position: 50% 100%; padding-top: 5px; transform: translateY(9%) scale(1.12); }
 .tc-chon:hover { transform: scale(1.08); }
 .tc-chon[aria-current="true"] { transform: scale(1.16); box-shadow: 0 0 0 2px var(--san-nen), 0 0 0 4px var(--tc-ink); }
 .tc-mui {
@@ -361,7 +414,9 @@ body.trang-chu .site-header .logo { color: currentColor; }
 .tc-mui:hover { background: var(--tc-ink); color: var(--san-nen); }
 .tc-dem {
   align-items: center;
-  gap: 14px;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px 14px;
   margin: 0;
   font: 500 .64rem/1 var(--f-mono);
   letter-spacing: .18em;
@@ -369,6 +424,33 @@ body.trang-chu .site-header .logo { color: currentColor; }
   font-variant-numeric: tabular-nums;
 }
 .tc-dem b { font-weight: 500; }
+.tc-dem-so { display: flex; align-items: center; gap: 14px; margin: 0; }
+.tc-nho {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border: 1px solid color-mix(in srgb, var(--tc-ink) 42%, transparent);
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  cursor: pointer;
+  transition: background-color .25s var(--e-mem), color .25s var(--e-mem), border-color .6s var(--e-mem);
+}
+.tc-nho:hover { background: var(--tc-ink); color: var(--san-nen); }
+/* Nút dừng/tiếp tục tự đổi ly: vòng ngoài đầy dần theo thời gian chờ */
+.tc-tu-chay { width: 32px; height: 32px; padding: 0; justify-content: center; border: 0; }
+.tc-tu-chay[hidden] { display: none; }
+.tc-tu-chay svg { width: 30px; height: 30px; overflow: visible; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
+.tc-tu-chay .vong { stroke-dasharray: 53.41; stroke-dashoffset: calc(53.41 * (1 - var(--tien, 0))); transform: rotate(-90deg); transform-origin: 50% 50%; }
+.tc-tu-chay::before { content: ""; position: absolute; width: 30px; height: 30px; border-radius: 50%; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--tc-ink) 30%, transparent); }
+.tc-tu-chay { position: relative; }
+.tc-tu-chay .chay { fill: currentColor; stroke: none; display: none; }
+.tc-tu-chay[aria-pressed="false"] .chay { display: block; }
+.tc-tu-chay[aria-pressed="false"] .dung { display: none; }
 .tc-thanh { position: relative; width: 110px; height: 2px; border-radius: 2px; background: color-mix(in srgb, var(--tc-ink) 24%, transparent); overflow: hidden; }
 .tc-thanh i { position: absolute; inset: 0; background: currentColor; transform-origin: left; transform: scaleX(var(--k, 0)); transition: transform .6s var(--e-vao); }
 
@@ -390,7 +472,7 @@ body.trang-chu .site-header .logo { color: currentColor; }
   .tc-ds-chon { gap: 7px; }
   .tc-hang-chon { gap: 8px; }
   .tc-mui { width: 34px; height: 34px; font-size: 1.15rem; }
-  .tc-dem span:last-child { display: none; }
+  .tc-dem-keo { display: none; }
 }
 @media (max-width: 385px) {
   .js .tc-mui.tc-can-js { display: none; }
@@ -543,7 +625,7 @@ body.trang-chu .site-header .logo { color: currentColor; }
 .tc-the-anh img { width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: var(--td, 50% 50%); transition: transform .9s var(--e-vao); }
 .tc-the:hover .tc-the-anh img { transform: scale(1.05); }
 .tc-the-anh.cat { width: 64%; aspect-ratio: 4 / 5; overflow: visible; border-radius: 0; box-shadow: none; }
-.tc-the-anh.cat img { object-fit: contain; filter: drop-shadow(0 20px 22px rgb(0 0 0 / .26)); }
+.tc-the-anh.cat img { object-fit: contain; object-position: 50% 100%; filter: drop-shadow(0 20px 22px rgb(0 0 0 / .26)); }
 .tc-the-than { position: relative; z-index: 1; display: flex; flex: 1; flex-direction: column; padding: 22px 22px 22px; }
 .tc-the-nhan { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 0 0 8px; }
 .tc-the-nhan span { font: 500 .64rem/1.4 var(--f-mono); letter-spacing: .16em; text-transform: uppercase; }
@@ -793,4 +875,31 @@ body.trang-chu .site-header .logo { color: currentColor; }
   .tc-nut:hover, .tc-chon:hover, .tc-bai a:hover, .tc-dau-nut:hover, .tc-tim button:hover { transform: none; }
   .tc-bai a:hover .tc-bai-anh { transform: rotate(var(--xoay)); }
   .tc-the:hover .tc-the-anh img { transform: none; }
+}
+
+/* ------------------------------------------------------------ Vòng tròn đi theo con trỏ (chỉ máy có chuột) */
+.tc-tro { display: none; }
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .tc-tro {
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 55;
+    display: grid;
+    place-items: center;
+    width: 84px;
+    height: 84px;
+    margin: -42px 0 0 -42px;
+    border-radius: 50%;
+    background: var(--kem);
+    color: var(--dem);
+    box-shadow: 0 10px 30px -10px rgb(0 0 0 / .45);
+    font: 600 .64rem/1 var(--f-mono);
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    pointer-events: none;
+    scale: 0;
+    transition: scale .45s var(--e-nay);
+  }
+  .tc-tro.hien { scale: 1; }
 }
